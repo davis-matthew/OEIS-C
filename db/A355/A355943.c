@@ -10,9 +10,9 @@
  * Formula:   a(n) = 1 if n is odd and A064989(sigma(n)) divides A064989(n), *
  *            otherwise 0. A064989 is multiplicative with a(2)=1 and
  *            a(p)=prevprime(p) * for odd primes p. Sigma is sum of divisors
- * Range:     u8 n <= 16, u16 n <= 1698, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 65536, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 143 terms through n = 9768 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

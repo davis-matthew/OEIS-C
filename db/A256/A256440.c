@@ -11,7 +11,7 @@
  *            of sigma(k)/k (sigma = sum of divisors)
  * Range:     u8 n <= 67, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 107 terms through n = 4767 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

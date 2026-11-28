@@ -7,7 +7,7 @@
  * Formula:   a(p^e) = (-1)^e * (p+1); multiplicative over prime powers
  * Range:     i8 n <= 65, i16 n <= 12209, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 91 terms through n = 9917 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

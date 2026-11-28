@@ -8,7 +8,7 @@
  * Formula:   a(n) = each decimal digit d of n is replaced by (d+1) mod 10
  * Range:     u8 n <= 144, u16 n <= 54424, u32 n <= 90000, u64 n <= 90000,
  *            u128 n <= 90000, big any n
- * Validated: standard, pass, 88 terms through n = 9796 (2026-11-01)
+ * Validated: full, pass, 90001 terms through n = 90000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

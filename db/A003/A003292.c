@@ -12,7 +12,7 @@
  *            q(m)...
  * Range:     u8 n <= 12, u16 n <= 30, u32 n <= 82, u64 n <= 250,
  *            u128 n <= 827, big any n
- * Validated: standard, pass, 64 terms through n = 958 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

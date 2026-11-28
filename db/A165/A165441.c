@@ -10,9 +10,9 @@
  *            interpreted as the (n‑th) entry obtained by traversing the
  *            entries (i,j) with i+j constant and listing (i=1..d) for each
  *            diagonal d
- * Range:     u8 n <= 24, u16 n <= 508, u32 n <= 1035, u64 n <= 1035,
+ * Range:     u8 n <= 24, u16 n <= 480, u32 n <= 1035, u64 n <= 1035,
  *            u128 n <= 1035, big any n
- * Validated: standard, pass, 82 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

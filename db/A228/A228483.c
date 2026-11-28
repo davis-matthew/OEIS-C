@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2 - mu(n) (where mu is the Möbius function)
  * Range:     i8 n <= 1001, i16 n <= 1001, i32 n <= 1001, i64 n <= 1001,
  *            i128 n <= 1001, big any n
- * Validated: standard, pass, 103 terms through n = 879 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-20)
  * Helpers:   mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

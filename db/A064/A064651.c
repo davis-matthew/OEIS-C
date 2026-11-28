@@ -7,7 +7,7 @@
  * Formula:   a(n) = ceil(a(n-1)/2) + a(n-2), a(0)=0, a(1)=1
  * Range:     u8 n <= 22, u16 n <= 44, u32 n <= 89, u64 n <= 179,
  *            u128 n <= 358, big any n
- * Validated: standard, pass, 65 terms through n = 8626 (2026-11-03)
+ * Validated: full, pass, 9301 terms through n = 9300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

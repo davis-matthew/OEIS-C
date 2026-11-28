@@ -11,7 +11,7 @@
  *            k+1)*(n/2+1)/(n/2) if n is even
  * Range:     u8 n <= 38, u16 n <= 114, u32 n <= 351, u64 n <= 1241,
  *            u128 n <= 4588, big any n
- * Validated: standard, pass, 89 terms through n = 8612 (2026-11-01)
+ * Validated: full, pass, 22651 terms through n = 22650 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

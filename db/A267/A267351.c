@@ -10,7 +10,7 @@
  *            a(0)=1, a(1)=5, a(2)=14, a(3)=119, a(4)=56, a(5)=2015, a(6)=224
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 16, u64 n <= 32, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 825 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -79,6 +79,11 @@ seq_t a(idx_t n)
     if (n == 4) { cache[4] = (seq_t)56; return cache[4]; }
     if (n == 5) { cache[5] = (seq_t)2015; return cache[5]; }
     if (n == 6) { cache[6] = (seq_t)224; return cache[6]; }
+
+    /* the initial values, which a first call with n > 6 has not set */
+    cache[0] = (seq_t)1;   cache[1] = (seq_t)5;    cache[2] = (seq_t)14;
+    cache[3] = (seq_t)119; cache[4] = (seq_t)56;   cache[5] = (seq_t)2015;
+    cache[6] = (seq_t)224;
 
     /* Determine starting point for new computations */
     idx_t start = 0;

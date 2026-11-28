@@ -8,7 +8,7 @@
  *            (r-1)^(r-k). For r=0 the value is 1
  * Range:     u8 n <= 13, u16 n <= 27, u32 n <= 56, u64 n <= 151,
  *            u128 n <= 397, big any n
- * Validated: standard, pass, 61 terms through n = 9338 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

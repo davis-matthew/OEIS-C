@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn, base
  * Formula:   a(n) = the number of decimal digit '1' in n!
- * Range:     u8 n <= 970, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 111 terms through n = 9936 (2026-11-01)
+ * Range:     u8 n <= 970, u16 n <= 6045, u32 n <= 6036, u64 n <= 6036,
+ *            u128 n <= 6040, big n <= 6045
+ * Validated: full, timeout, 6046 terms through n = 6045 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

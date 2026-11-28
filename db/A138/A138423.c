@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (prime(n)^4 - prime(n)^3)/2
- * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 60, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 54, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

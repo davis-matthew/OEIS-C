@@ -10,7 +10,7 @@
  *            Sum_{r=1..n} phi(k*r)
  * Range:     u8 n <= 146, u16 n <= 6398, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 94 terms through n = 9095 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

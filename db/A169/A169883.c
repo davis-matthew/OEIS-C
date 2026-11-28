@@ -8,9 +8,9 @@
  * Formula:   a(n) = 7^n + 1 + ⌊2·7^(n/2)⌋ if (n is even or n = 1 or
  *            ⌊2·7^(n/2)⌋ mod 7 ≠ 0); * a(n) = 7^n + ⌊2·7^(n/2)⌋ otherwise.
  *            (Deuring–Waterhouse)
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 10, u64 n <= 22, u128 n <= 22,
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 10, u64 n <= 22, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

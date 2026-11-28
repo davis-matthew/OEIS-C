@@ -11,9 +11,9 @@
  *            evaluates A396761(n) directly using the closed form derived from
  *            the group action on the n² unit triangles of the equilateral
  *            triangular grid
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 72, u64 n <= 500, u128 n <= 500,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 40, u64 n <= 500, u128 n <= 500,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 497 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

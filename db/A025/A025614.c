@@ -7,7 +7,7 @@
  * Formula:   a(n) = smallest number of the form 3^i * 6^j, i, j ≥ 0 (n ≥ 1)
  * Range:     u8 n <= 12, u16 n <= 39, u32 n <= 142, u64 n <= 533,
  *            u128 n <= 2064, big any n
- * Validated: standard, pass, 60 terms through n = 9891 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

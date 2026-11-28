@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1/3 * limit of the nested product a(n) = (1/3) * floor( …
  *            floor( floor( n*(2/1) )*(3/2) )*(5/4) … ) where the factors
  *            (k+1)/k are taken for all k > 0 with k ≡/≡ 0 (mod 3)
- * Range:     u8 n <= 7, u16 n <= 77, u32 n <= 300, u64 n <= 300,
+ * Range:     u8 n <= 7, u16 n <= 55, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 57 terms through n = 298 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

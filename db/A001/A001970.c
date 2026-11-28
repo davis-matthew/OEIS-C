@@ -12,7 +12,7 @@
  *            1/(1-x^k)^p(k) = Sum_j C(p(k)+j-1, j) x^(k*j), binom...
  * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 37, u64 n <= 86, u128 n <= 197,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 8910 (2026-11-03)
+ * Validated: full, pass, 8998 terms through n = 8997 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

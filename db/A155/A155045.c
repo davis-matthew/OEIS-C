@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 21, u16 n <= 74, u32 n <= 88, u64 n <= 88, u128 n <= 88,
  *            big any n
- * Validated: full, pass, 88 terms through n = 88 (2026-11-02)
+ * Validated: full, pass, 88 terms through n = 88 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

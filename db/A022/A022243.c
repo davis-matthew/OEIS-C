@@ -7,7 +7,7 @@
  * Formula:   a(n) = Prod_{i=1..3} (8^(n-i+1)-1)/(8^i-1)
  * Range:     u8 none, u16 n <= 4, u32 n <= 6, u64 n <= 10, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 183 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

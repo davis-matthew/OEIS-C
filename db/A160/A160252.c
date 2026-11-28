@@ -7,7 +7,7 @@
  * Formula:   a(n) = 29^n * Hermite(n, 9/29)
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 5, i64 n <= 10, i128 n <= 18,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 363 (2026-11-03)
+ * Validated: full, pass, 372 terms through n = 371 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

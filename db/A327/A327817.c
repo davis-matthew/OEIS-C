@@ -8,9 +8,9 @@
  * Formula:   a(n) = φ(n) / ord_9(s) where n = 3^e * s, gcd(3, s) = 1. φ(n) is
  *            Euler's totient and ord_9(s) is the multiplicative order of 9
  *            modulo s
- * Range:     u8 n <= 610, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 8944 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, powmod, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

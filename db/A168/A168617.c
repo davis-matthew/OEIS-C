@@ -7,7 +7,7 @@
  * Formula:   a(n) = 7*2^(n-1) - 2*n - 5
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 62, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 910 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            * (p^17‑1)/(p‑1)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 15, u128 n <= 239,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 4924 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

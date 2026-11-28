@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   n*a(n) = 86*a(n-1) + (n-2)*a(n-2), a(0)=1, a(1)=86
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 6, u64 n <= 18, u128 n <= 64,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 6, u64 n <= 18, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 9605 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

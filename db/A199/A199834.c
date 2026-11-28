@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (115/12)*n^4 - (29/6)*n^3 + (5/12)*n^2 - (7/6)*n
- * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 102, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 78, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

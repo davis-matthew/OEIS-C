@@ -7,7 +7,7 @@
  * Formula:   primes of the form a^4 + b^3 with b>0
  * Range:     u8 n <= 4, u16 n <= 60, u32 n <= 998, u64 n <= 998,
  *            u128 n <= 998, big any n
- * Validated: standard, pass, 56 terms through n = 985 (2026-11-03)
+ * Validated: full, pass, 998 terms through n = 998 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

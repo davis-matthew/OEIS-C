@@ -13,7 +13,7 @@
  *            obtained by flattening the triangle row‑by‑r...
  * Range:     i8 n <= 33, i16 n <= 68, i32 n <= 157, i64 n <= 325,
  *            i128 n <= 325, big any n
- * Validated: standard, pass, 71 terms through n = 305 (2026-11-03)
+ * Validated: full, pass, 325 terms through n = 325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

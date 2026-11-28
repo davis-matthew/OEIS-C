@@ -11,7 +11,7 @@
  *            (Derived from the OEIS entry A187384)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 50, u64 n <= 50, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 50 (2026-11-03)
+ * Validated: full, pass, 50 terms through n = 50 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -57,7 +57,7 @@ seq_t a(idx_t n)
     /* Grow the cache to at least size n */
     if (cache) {
         idx_t needed = n;
-        if (needed > cached*2) needed = cached*2;
+        if (needed < cached*2) needed = cached*2;
         seq_t *tmp = mem_resize(seq_t, cache, needed);
         if (tmp) cache = tmp;  /* ignore reallocation failure; cache stays usable */
     }

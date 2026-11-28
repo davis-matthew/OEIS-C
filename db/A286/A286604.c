@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = n mod sum_of_digits_of_n_in_factorial_base
- * Range:     u8 n <= 120, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
+ * Range:     u8 n <= 207, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 136 terms through n = 9937 (2026-11-01)
+ * Validated: full, pass, 10080 terms through n = 10080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            r*(r+1)/2 * T(r,0) = r * T(r,k) = (2*r – k) * 2^(k-1) (k ≥ 1)
  * Range:     u8 n <= 33, u16 n <= 118, u32 n <= 463, u64 n <= 1889,
  *            u128 n <= 7748, big any n
- * Validated: standard, pass, 82 terms through n = 8681 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

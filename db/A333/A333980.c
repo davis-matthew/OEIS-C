@@ -9,7 +9,7 @@
  *            else b(n) = b(n-1)+n. Computed by direct simulation
  * Range:     u8 n <= 15, u16 n <= 92, u32 n <= 3778, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9289 (2026-11-08)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

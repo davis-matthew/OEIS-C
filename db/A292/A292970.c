@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{k=0..⌊n/5⌋} (-k)^(n-5k)/(k! * (n-5k)!)
  * Range:     i8 n <= 5, i16 n <= 9, i32 n <= 12, i64 n <= 21, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 443 (2026-11-01)
+ * Validated: full, pass, 482 terms through n = 481 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

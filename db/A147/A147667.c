@@ -8,7 +8,7 @@
  *            integer (odd k because even k produce a multiple of 3)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 1, u64 n <= 1, u128 n <= 1,
  *            big any n
- * Validated: standard, pass, 9 terms through n = 9 (2026-11-03)
+ * Validated: full, pass, 9 terms through n = 9 (2026-11-20)
  * Helpers:   ipow, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

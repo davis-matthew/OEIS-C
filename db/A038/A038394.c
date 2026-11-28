@@ -7,7 +7,7 @@
  * Formula:   Concatenate first n primes in reverse order
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 289 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   num_digits0, sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

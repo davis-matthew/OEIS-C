@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = [x^n y^10] ∏_{k≥1} 1/(1−y·x^{k^3})
- * Range:     u8 n <= 6696, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 124 terms through n = 9820 (2026-11-03)
+ * Range:     u8 n <= 6696, u16 n <= 56947, u32 n <= 57402, u64 n <= 54670,
+ *            u128 n <= 45524, big n <= 16471
+ * Validated: full, timeout, 16472 terms through n = 16471 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

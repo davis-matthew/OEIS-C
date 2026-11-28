@@ -8,8 +8,8 @@
  * Formula:   a(n) = Number of ways to write n as an ordered sum of 8 non‑zero
  *            decimal palindromes (n ≥ 8)
  * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 593, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 8250 (2026-11-01)
+ *            u128 n <= 10000, big n <= 8360
+ * Validated: full, timeout, 8353 terms through n = 8360 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            r = n mod d. F denotes the Fibonacci numbers with F(0)=0, F(1)=1
  * Range:     u8 n <= 13, u16 n <= 25, u32 n <= 48, u64 n <= 94, u128 n <= 186,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 4576 (2026-11-01)
+ * Validated: full, pass, 4787 terms through n = 4786 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n‑th integer k such that the period of the *
  *            continued fraction for sqrt(k) contains exactly sixteen 1's
- * Range:     u8 none, u16 n <= 2527, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9314 (2026-11-01)
+ * Range:     u8 none, u16 n <= 2527, u32 n <= 5151, u64 n <= 5159,
+ *            u128 n <= 5158, big n <= 5194
+ * Validated: full, timeout, 5194 terms through n = 5194 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            satisfies 0 <= d_k < prime_{k+1}. This is equivalent to shifting
  *            the primorial‑base representation of n left by one digit
  *            (appending a zero to the right)
- * Range:     u8 n <= 5, u16 n <= 645, u32 n <= 30029, u64 n <= 30029,
+ * Range:     u8 n <= 5, u16 n <= 349, u32 n <= 30029, u64 n <= 30029,
  *            u128 n <= 30029, big any n
- * Validated: standard, pass, 92 terms through n = 9462 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30029 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

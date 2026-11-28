@@ -10,7 +10,7 @@
  *            Lucas(0)=2, Lucas(1)=1 and Lucas(k)=Lucas(k-1)+Lucas(k-2)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 39, u64 n <= 83, u128 n <= 174,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 932 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

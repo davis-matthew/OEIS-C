@@ -8,7 +8,7 @@
  * Formula:   a(n) = 9 * n * (10^n - 1)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 17, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 995 terms through n = 995 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

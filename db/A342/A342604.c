@@ -11,7 +11,7 @@
  *            building Pascal rows by addition
  * Range:     u8 n <= 11, u16 n <= 42, u32 n <= 242, u64 n <= 1301,
  *            u128 n <= 6376, big any n
- * Validated: standard, pass, 66 terms through n = 9874 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

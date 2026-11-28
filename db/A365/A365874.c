@@ -11,7 +11,7 @@
  *            most significant decimal digit of a(n)
  * Range:     u8 n <= 2, u16 n <= 285, u32 n <= 44324, u64 n <= 44324,
  *            u128 n <= 44324, big any n
- * Validated: full, pass, 44324 terms through n = 44324 (2026-11-03)
+ * Validated: full, pass, 44324 terms through n = 44324 (2026-11-20)
  * Helpers:   mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

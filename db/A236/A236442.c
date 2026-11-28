@@ -10,9 +10,9 @@
  *            count by searching over k. A000041 and A000009 come from Euler's
  *            pentagonal recurrences and are held in fixed-width multi-limb
  *            integers, so they never overflow, whatever...
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9963 (2026-11-07)
+ * Range:     u8 n <= 8189, u16 n <= 8226, u32 n <= 8154, u64 n <= 8261,
+ *            u128 n <= 8248, big n <= 8204
+ * Validated: full, timeout, 8204 terms through n = 8204 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

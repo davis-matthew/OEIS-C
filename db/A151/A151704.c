@@ -8,7 +8,7 @@
  *            power. Then a(n) = 2*a(j) + a(j+1)
  * Range:     u8 n <= 123, u16 n <= 4090, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 97 terms through n = 8017 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

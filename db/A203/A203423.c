@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1)^n * (n+1)*(n+2)^n / 2 (= (-1)^n*A053506(n+2)/2)
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 8, i64 n <= 14, i128 n <= 25,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 338 (2026-11-07)
+ * Validated: full, pass, 350 terms through n = 350 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,8 +6,8 @@
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} 1/(1 + prime(k)·x^prime(k))
  * Range:     i8 n <= 14, i16 n <= 26, i32 n <= 56, i64 n <= 116,
- *            i128 n <= 237, big any n
- * Validated: standard, pass, 58 terms through n = 5986 (2026-11-03)
+ *            i128 n <= 237, big n <= 5377
+ * Validated: full, timeout, 5378 terms through n = 5377 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            - 6*a(n-3) + 15*a(n-4) + a(n-5) - 2*a(n-6) (n>9)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 25, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 176 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -46,7 +46,7 @@ seq_t a(idx_t n) {
         cache_len = 9;
     }
     /* Grow cache if required. */
-    else if (cache_len < needed) {
+    if (cache_len < needed) {
         seq_t *tmp = mem_resize(seq_t, cache, needed);
         if (!tmp) abort();
         cache = tmp;

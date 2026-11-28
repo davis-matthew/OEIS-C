@@ -7,7 +7,7 @@
  * Formula:   a(n) = A000005(n!) - 2^(A000720(n))
  * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 49, u64 n <= 118,
  *            u128 n <= 282, big any n
- * Validated: standard, pass, 52 terms through n = 991 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, build_spf, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

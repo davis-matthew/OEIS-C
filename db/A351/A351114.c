@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 1 iff φ(n) divides σ(n), otherwise 0
- * Range:     u8 n <= 97, u16 n <= 100129, u32 n <= 100130, u64 n <= 100130,
+ * Range:     u8 n <= 97, u16 n <= 20789, u32 n <= 100130, u64 n <= 100130,
  *            u128 n <= 100130, big any n
- * Validated: standard, pass, 121 terms through n = 9571 (2026-11-01)
+ * Validated: full, pass, 100130 terms through n = 100130 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-1)^(n-k) * (n-k+1)^(k-1) * Stirling2(n,k)
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 12, i64 n <= 19, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 419 (2026-11-03)
+ * Validated: full, pass, 426 terms through n = 425 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

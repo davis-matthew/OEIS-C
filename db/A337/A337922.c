@@ -11,7 +11,7 @@
  *            2/17 = 1176470588235294 * pattern 1 : digits of 4/17 =
  *            2352941176470588 * pattern 2 : digits of 6/17 = 352941176...
  * Range:     u8 none, u16 none, u32 none, u64 n <= 5, u128 n <= 10, big any n
- * Validated: standard, pass, 26 terms through n = 308 (2026-11-01)
+ * Validated: full, pass, 310 terms through n = 310 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

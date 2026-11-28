@@ -8,7 +8,7 @@
  *            σ₂(n). For n even: a(n) = σ₂(n) – 4·σ₂(n/2)
  * Range:     u8 n <= 14, u16 n <= 242, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9489 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

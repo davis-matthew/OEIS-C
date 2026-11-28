@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(0) = 1, a(1) = 21; Recurrence: for n > 1, n*a(n) =
  *            3*(2*n+5)*a(n-1) - (n+5)*a(n-2)
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 9, u64 n <= 21, u128 n <= 44,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 9, u64 n <= 21, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 794 (2026-11-01)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

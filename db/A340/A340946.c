@@ -9,7 +9,7 @@
  *            squares sum to n
  * Range:     u8 n <= 25, u16 n <= 88, u32 n <= 1632, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 71 terms through n = 9412 (2026-11-03)
+ * Validated: full, pass, 19992 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

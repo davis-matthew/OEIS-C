@@ -8,8 +8,8 @@
  *            q^14*H(q^69)*H(q), B = G(q^23)*H(q^3) - q^4*H(q^23)*G(q^3); G =
  *            g.f. of A003114, H = g.f. of A003106
  * Range:     u8 n <= 42, u16 n <= 112, u32 n <= 341, u64 n <= 1138,
- *            u128 n <= 4057, big any n
- * Validated: standard, pass, 77 terms through n = 9319 (2026-11-07)
+ *            u128 n <= 4057, big n <= 5161
+ * Validated: full, timeout, 5163 terms through n = 5161 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

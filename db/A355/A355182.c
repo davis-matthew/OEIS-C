@@ -10,7 +10,7 @@
  *            8*n + 1)⌋ * m = ⌈j/2⌉ − n + 1 * t(n) = (m*(m + 2*n − 1))/2
  * Range:     u8 n <= 3, u16 n <= 45, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9971 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

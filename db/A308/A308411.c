@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of (i,j,k), i,j >= 0, k >= 1, with n = 2^i*3^j +
  *            A008347(k); computed by direct search over k (A008347(k) =
  *            prime(k) - A008347(k-1), A008347(0) = 0)
- * Range:     u8 n <= 924, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 191, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9479 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

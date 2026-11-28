@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(1) = 1, a(2) = 1, a(n) = (a(n-2)+3) mod n if that remainder ≠
  *            0, otherwise a(n) = n
- * Range:     u8 n <= 210, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 87 terms through n = 1000 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

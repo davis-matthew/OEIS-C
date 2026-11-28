@@ -9,9 +9,9 @@
  * Formula:   a(n) = (1/2)*(2 + ((A002326(n) + A000010(2n+1))^2) - A002326(n)
  *            - 3*A000010(2n+1)) where A002326(n) is the multiplicative order
  *            of 2 modulo (2n+1), A000010 is Euler's totient
- * Range:     u8 n <= 4, u16 n <= 97, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 64, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9529 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

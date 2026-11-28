@@ -9,7 +9,7 @@
  *            (search over m; A001414 = sopfr)
  * Range:     u8 n <= 89, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9891 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            1); i.e. a = Product_{k>=1} 1/(1 - T(x^k)), the Eu...
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 22, u64 n <= 43, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 2041 (2026-11-01)
+ * Validated: full, pass, 2129 terms through n = 2128 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

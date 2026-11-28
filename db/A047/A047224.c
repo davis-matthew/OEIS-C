@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 249, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 87 terms through n = 898 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -56,16 +56,16 @@ static bool is_qr_mod_prime_power(seq_t n, uint64_t p, uint64_t e)
     if (val >= e) return true;  /* n ≡ 0 (mod p^e) */
 
     if (p == 2ULL) {            /* special case for 2^e */
-        if (e == 1) return true;
-        if (e == 2) {                /* modulo 4: residues 0,1 */
-            seq_t m4 = n % 4ULL;
-            return m4 == 0 || m4 == 1;
-        }
-        /* e >= 3 */
+        /* n = 2^val * u, u odd, val < e: a square mod 2^e iff val is even and
+           u is a square mod 2^(e-val): any odd u if e-val = 1, u = 1 (mod 4)
+           if e-val = 2, u = 1 (mod 8) if e-val >= 3. (The old code asked for
+           u = 1 (mod 8) whatever e-val was, so it missed 332 = 4*83 mod 344.) */
+        uint64_t r;
         if (val % 2 == 1) return false;   /* odd valuation */
-        /* need (n / 2^val) ≡ 1 (mod 8) */
-        uint64_t rem8 = ((uint64_t)tmp) % 8ULL;  /* tmp = n / 2^val */
-        return rem8 == 1;
+        r = e - val;
+        if (r == 1) return true;
+        if (r == 2) return ((uint64_t)tmp) % 4ULL == 1;
+        return ((uint64_t)tmp) % 8ULL == 1;
     }
 
     /* p is odd prime */

@@ -9,7 +9,7 @@
  *            z*(z+1)/2, * with x,y,z ≥ 0 and z or z+1 prime
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9162 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

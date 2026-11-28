@@ -10,9 +10,9 @@
  *            -1 and f(n) = A285722(n) for n > 1; computed by scanning m =
  *            1..n and numbering the distinct values of f in order of first
  *            appearance
- * Range:     u8 n <= 397, u16 n <= 25425, u32 n <= 25425, u64 n <= 25425,
- *            u128 n <= 25425, big any n
- * Validated: standard, pass, 116 terms through n = 8452 (2026-11-08)
+ * Range:     u8 n <= 299, u16 n <= 16026, u32 n <= 16044, u64 n <= 16108,
+ *            u128 n <= 14472, big n <= 7600
+ * Validated: full, timeout, 7600 terms through n = 7600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(n) = n - A276334(n); drop the leading greedy digit in base
  *            A001563 (weights k*k!), so a(n) = n mod w, where w is the
  *            largest k*k! <= n (a(0) = 0)
- * Range:     u8 n <= 425, u16 n <= 4320, u32 n <= 4320, u64 n <= 4320,
+ * Range:     u8 n <= 255, u16 n <= 4320, u32 n <= 4320, u64 n <= 4320,
  *            u128 n <= 4320, big any n
- * Validated: standard, pass, 113 terms through n = 3891 (2026-11-08)
+ * Validated: full, pass, 4321 terms through n = 4320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  sign, mult, easy
  * Formula:   a(n) = n^29 (mod 59) – Legendre symbol (n,59) (0 if 59 divides
  *            n, 1 if n is a quadratic residue mod 59, -1 otherwise)
- * Range:     i8 n <= 138, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 127, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 8819 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

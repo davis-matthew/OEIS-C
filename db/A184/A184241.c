@@ -8,7 +8,7 @@
  * Formula:   a(n) = |{(x1,x2,x3) | 0 ≤ xi ≤ n , x1² + 4*x2² + 9*x3² = 9*n² }|
  * Range:     u8 n <= 2, u16 n <= 42, u32 n <= 200, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 116 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

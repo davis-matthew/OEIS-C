@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..floor(sqrt(n))} phi(k) * floor(n / k^2)
  * Range:     u8 n <= 124, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 8328 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

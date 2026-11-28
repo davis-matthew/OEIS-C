@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of q^n in ∏_{d|45} (∑_{k≥0} q^{d·k(k+1)/2})
  * Range:     u8 n <= 137, u16 n <= 2102, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9916 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

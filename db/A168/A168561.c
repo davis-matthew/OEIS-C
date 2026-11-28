@@ -9,7 +9,7 @@
  *            T(r,k) = binomial((r+k)/2 , k) if r+k is even, else 0
  * Range:     u8 n <= 126, u16 n <= 388, u32 n <= 1274, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 107 terms through n = 1152 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

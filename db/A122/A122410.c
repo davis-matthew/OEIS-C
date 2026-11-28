@@ -9,9 +9,9 @@
  *            v_p(n) is the exponent of prime p in n. This follows from the
  *            equivalent expression a(n) = Sum_{d|n, d prime power} v_d *
  *            φ(n/d), with v_d = exponent of the prime contained in d
- * Range:     u8 n <= 295, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 288, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 97 terms through n = 7980 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

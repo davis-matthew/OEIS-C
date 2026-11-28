@@ -10,7 +10,7 @@
  *            r if j odd
  * Range:     i8 n <= 7, i16 n <= 1325, i32 n <= 1325, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1309 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

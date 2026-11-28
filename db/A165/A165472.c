@@ -10,7 +10,7 @@
  *            of * one full period is 1, hence the linear term floor(n/65537)
  * Range:     i8 n <= 8163, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 103 terms through n = 9486 (2026-11-03)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

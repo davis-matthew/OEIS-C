@@ -12,7 +12,7 @@
  *            the sum of two preceding even terms before rou...
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 46, u64 n <= 92, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 93 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

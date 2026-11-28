@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(n)^prime(n+1) - prime(n+1)^prime(n)
  * Range:     i8 n <= 2, i16 n <= 2, i32 n <= 4, i64 n <= 6, i128 n <= 8,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 70 (2026-11-01)
+ * Validated: full, pass, 70 terms through n = 70 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

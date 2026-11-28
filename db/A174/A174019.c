@@ -8,9 +8,9 @@
  * Formula:   a(n) = (2*n^3-9*n^2+54*n-96)/24 + (n mod 2)*(n^2-8*n+18)/8 +
  *            ((2*n^2+1) mod 3)*(n-3)/3 + (n mod 3)*2/3 - 2*([(n mod 4)=0]+[(n
  *            mod 5)=0])
- * Range:     u8 n <= 5, u16 n <= 32, u32 n <= 2024, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 32, u32 n <= 1291, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9842 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

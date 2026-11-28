@@ -12,7 +12,7 @@
  *            derived from this product: Start with a[0] = 1, a[i]...
  * Range:     i8 n <= 7, i16 n <= 11, i32 n <= 18, i64 n <= 29, i128 n <= 49,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 299 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

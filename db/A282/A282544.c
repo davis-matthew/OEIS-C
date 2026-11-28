@@ -8,9 +8,9 @@
  * Formula:   a(n) = 2 * prod over prime powers of b(p^e) where b(2^e) = 3,
  *            b(3^e) = 3^(e+1) – 2, b(p^e) = (p^(e+1) – 1)/(p – 1) for p > 3,
  *            and a(0) = 1
- * Range:     u8 n <= 16, u16 n <= 1086, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9248 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

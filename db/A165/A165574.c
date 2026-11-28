@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 263, i16 n <= 263, i32 n <= 263, i64 n <= 263,
  *            i128 n <= 263, big any n
- * Validated: standard, pass, 100 terms through n = 254 (2026-11-01)
+ * Validated: full, pass, 264 terms through n = 263 (2026-11-20)
  * Helpers:   powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

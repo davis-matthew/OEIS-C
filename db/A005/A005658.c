@@ -9,7 +9,7 @@
  *            until n members are found)
  * Range:     u8 n <= 126, u16 n <= 15889, u32 n <= 15889, u64 n <= 15889,
  *            u128 n <= 15889, big any n
- * Validated: standard, pass, 82 terms through n = 9699 (2026-11-01)
+ * Validated: full, pass, 15889 terms through n = 15889 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = A001222(A007088(n))
- * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 1928, u64 n <= 8190,
+ * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 1023, u64 n <= 8190,
  *            u128 n <= 8190, big any n
- * Validated: standard, pass, 118 terms through n = 7451 (2026-11-01)
+ * Validated: full, pass, 8190 terms through n = 8190 (2026-11-20)
  * Helpers:   bigomega_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

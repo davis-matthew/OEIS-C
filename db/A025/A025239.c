@@ -8,7 +8,7 @@
  *            a(n-2)*a(2) (n ≥ 3)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 30, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 193 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -50,7 +50,7 @@ seq_t a(idx_t n)
 
     /* Initialise or grow the cache */
     if (!cache) {
-        ensure_cache_size(2);
+        ensure_cache_size(n > 2 ? n : 2);
         cache[1] = 2;
         cache[2] = 3;
     } else {

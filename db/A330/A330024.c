@@ -9,7 +9,7 @@
  *            decimal expansion of 2^n, and a(n) = 0 when z = 0
  * Range:     u8 n <= 32000, u16 n <= 32000, u32 n <= 32000, u64 n <= 32000,
  *            u128 n <= 32000, big any n
- * Validated: standard, pass, 89 terms through n = 8191 (2026-11-03)
+ * Validated: full, pass, 32001 terms through n = 32000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

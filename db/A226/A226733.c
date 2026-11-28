@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..n} C(2*k, n-k) * C(4*n-2*k, k)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 182 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

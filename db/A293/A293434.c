@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{d|n, d<n} d if d is a Jacobsthal number
  * Range:     u8 n <= 681, u16 n <= 21845, u32 n <= 21845, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 121 terms through n = 9173 (2026-11-01)
+ * Validated: full, pass, 21845 terms through n = 21845 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

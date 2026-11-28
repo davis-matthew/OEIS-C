@@ -11,7 +11,7 @@
  *            T(r,k) is the coefficient of y^k in (r + y)∏_{i=1}^{2r}(i + y)
  * Range:     u8 n <= 11, u16 n <= 19, u32 n <= 42, u64 n <= 109,
  *            u128 n <= 305, big any n
- * Validated: standard, pass, 88 terms through n = 985 (2026-11-03)
+ * Validated: full, pass, 992 terms through n = 991 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            base of n‑1)
  * Range:     i8 n <= 40320, i16 n <= 40320, i32 n <= 40320, i64 n <= 40320,
  *            i128 n <= 40320, big any n
- * Validated: standard, pass, 88 terms through n = 9804 (2026-11-01)
+ * Validated: full, pass, 40320 terms through n = 40320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

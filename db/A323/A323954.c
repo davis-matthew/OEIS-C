@@ -8,9 +8,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) is the triangle read by rows of T(n,k) with T(n,k) = 1 - n
  *            + Sum_{i=1..floor(n/(k+1))} n*binomial(n-i*k-1,i-1)/i
- * Range:     u8 n <= 28, u16 n <= 136, u32 n <= 528, u64 n <= 1275,
+ * Range:     u8 n <= 28, u16 n <= 120, u32 n <= 465, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1176 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

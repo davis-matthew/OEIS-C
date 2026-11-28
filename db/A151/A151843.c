@@ -9,7 +9,7 @@
  *            then a(n) = a(j) + a(j+1), plus 1 if j = 2^i - 1
  * Range:     u8 n <= 4088, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 119 terms through n = 9512 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = Euler transform of the periodic sequence (-2, -2, 0, -2,
  *            -2, -4) (period 6), with a(0)=1
- * Range:     i8 n <= 15, i16 n <= 635, i32 n <= 2500, i64 n <= 2500,
+ * Range:     i8 n <= 15, i16 n <= 520, i32 n <= 2500, i64 n <= 2500,
  *            i128 n <= 2500, big any n
- * Validated: standard, pass, 89 terms through n = 2393 (2026-11-01)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

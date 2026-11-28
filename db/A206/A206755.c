@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 187 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -56,10 +56,12 @@ seq_t a(idx_t n)
     }
 
     /* enlarge buffer if necessary */
-    if (k > cap)
+    /* buf[n] is written, so the capacity must exceed n (the old check n > cap
+       let n == cap write one past the end and corrupt the heap) */
+    if (k >= cap)
     {
         size_t new_cap = cap;
-        while (new_cap < k)
+        while (new_cap <= k)
             new_cap <<= 1;
         seq_t *tmp = mem_resize(seq_t, buf, new_cap);
         if (!tmp)

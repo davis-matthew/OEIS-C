@@ -6,69 +6,52 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 37, u16 n <= 79, u32 n <= 174, u64 n <= 440,
+ * Formula:   T(n,k) = Sum_m C(k,2m) n^(k-2m) Catalan(m); antidiagonal d lists n = 0..d, k = d-n
+ * Range:     u8 n <= 37, u16 n <= 80, u32 n <= 174, u64 n <= 440,
  *            u128 n <= 1137, big any n
- * Validated: standard, pass, 82 terms through n = 9774 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  OEIS A247495 – Generalized Motzkin numbers
- *  a(n) is the entry read by ascending antidiagonals of the array
- *  T(n,k) where
- *
- *      T(n,k) = Σ_{j=0..⌊k/2⌋} n^{k-2j} * C(k,2j) * C(2j,j) / (j+1)
- *
- *  The mapping from the 1‑dimensional index n to coordinates (i,j) is
- *
- *      let s = floor( (sqrt(8*n+1)-1)/2 )
- *      let off = n - s*(s+1)/2
- *      then i = off                 (row)
- *           j = s - off              (column)
- *
- *  ==============================================================================
- */
-
-#include <stdbool.h>
 #include <stdint.h>
-#include <stdlib.h>
-#include "../utils/binomial.h"
+#include "../utils/mem.h"
 
-seq_t a(idx_t n)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(uint64_t n, uint64_t k)
 {
-    /* find diagonal s such that s(s+1)/2 <= n < (s+1)(s+2)/2 */
-    idx_t s = 0;
-    while ((s + 1) * (s + 2) / 2 <= n)
-        ++s;
-
-    idx_t offset = n - s * (s + 1) / 2;
-    idx_t i = offset;           /* row index */
-    idx_t j = s - offset;       /* column index */
-
-    seq_t sum = 0;
-    for (idx_t t = 0; t <= j / 2; ++t)
-    {
-        /* exponent for n */
-        idx_t exp = j - 2 * t;
-
-        /* n^exp */
-        seq_t npow = 1;
-        for (idx_t e = 0; e < exp; ++e)
-            npow *= (seq_t)i;
-
-        /* binomials */
-        seq_t b1 = binomial(j, 2 * t);
-        seq_t b2 = binomial(2 * t, t);
-
-        /* term = npow * b1 * b2 / (t+1) */
-        seq_t term = npow * b1;
-        term = term * b2;
-        term /= (t + 1);
-
-        sum += term;
+    if (k > n) return 0;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
+    return PC[n * (R + 1) + k];
+}
 
-    return sum;
+static seq_t cat(uint64_t m) { return C(2 * m, m) - C(2 * m, m + 1); }   /* Catalan by Pascal */
+
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    uint64_t nn = k, kk = n - k;
+    seq_t s = 0;
+    for (uint64_t m = 0; 2 * m <= kk; m++) {
+        seq_t p = 1;
+        for (uint64_t e = 0; e < kk - 2 * m; e++) p *= (seq_t)nn;
+        s += C(kk, 2 * m) * p * cat(m);
+    }
+    return s;
 }

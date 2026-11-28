@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 96, u64 n <= 96, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 93 (2026-11-01)
+ * Validated: full, pass, 96 terms through n = 96 (2026-11-20)
  * Helpers:   modinv_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

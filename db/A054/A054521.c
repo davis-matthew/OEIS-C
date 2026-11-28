@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if gcd(row, col)=1 else 0, where (row,col) are obtained
  *            by reading the triangle T(n,k)=1_{gcd(n,k)=1} row‑by‑row.
  *            Implements the sequence A054521
- * Range:     u8 n <= 44, u16 n <= 4586, u32 n <= 7875, u64 n <= 7875,
+ * Range:     u8 n <= 44, u16 n <= 722, u32 n <= 7875, u64 n <= 7875,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 109 terms through n = 7702 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

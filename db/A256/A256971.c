@@ -8,7 +8,7 @@
  *            prime divisor of 4*k^2+1 (trial division by p == 1 mod 4)
  * Range:     u8 n <= 6, u16 n <= 57, u32 n <= 2646, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 56 terms through n = 9290 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

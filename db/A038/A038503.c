@@ -9,7 +9,7 @@
  *            a(0)=a(1)=a(2)=a(3)=1, a(n)=4*a(n-1)-6*a(n-2)+4*a(n-3) for n>=4
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 2737 (2026-11-03)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

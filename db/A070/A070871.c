@@ -7,7 +7,7 @@
  * Formula:   a(n) = A002487(n) * A002487(n+1) (Conway's alimentary function)
  * Range:     u8 n <= 84, u16 n <= 5289, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 82 terms through n = 9954 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(0)=0, a(n)=1 + a(n-A081290(n)) for n>0 where A081290(n) is the
  *            largest Catalan number ≤ n
- * Range:     u8 n <= 212, u16 n <= 16796, u32 n <= 16796, u64 n <= 16796,
+ * Range:     u8 n <= 173, u16 n <= 16796, u32 n <= 16796, u64 n <= 16796,
  *            u128 n <= 16796, big any n
- * Validated: standard, pass, 115 terms through n = 9247 (2026-11-03)
+ * Validated: full, pass, 16797 terms through n = 16796 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

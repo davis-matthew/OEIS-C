@@ -5,128 +5,68 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) is the least integer k such that the mean number of *
- *            divisors of the divisors of k equals n. * That is, [sum_{d|k}
- *            τ(d)] / τ(k) = n, where τ is the divisor counting function. *
- *            The following implementation searches over all possible exponent
- *            * multisets e_i ≥ 0 with product \prod (e_i+2) =...
- * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 66, u128 n <= 126,
+ * Formula:   for k = Prod p_i^e_i the mean of tau over the divisors is Prod (e_i+2)/2, so a(n) is the
+ *            least Prod prime(i)^(f_i-2) over non-increasing f_i >= 3 with Prod f_i = n*2^r; candidates
+ *            are compared by logarithm with an exact bignum tie-break
+ * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 30, u64 n <= 66, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 939 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
 #include <math.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include <string.h>
-#include "../utils/ipow.h"
+#include "../utils/bignum.h"
 
-/* Helper: safe multiplication for seq_t */
-static inline seq_t seq_mul(seq_t a, seq_t b) {
-    return a * b;
+static const uint32_t A374906_pr[40] = {2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,
+    73,79,83,89,97,101,103,107,109,113,127,131,137,139,149,151,157,163,167,173};
+static uint64_t A374906_n;
+static uint64_t A374906_f[40], A374906_bf[40];
+static int A374906_br;
+static double A374906_bl;
+
+static void A374906_val(bn *x, const uint64_t *f, int r)
+{
+    bn t = {0}, u = {0};
+    bn_set_u64(x, 1);
+    for (int i = 0; i < r; i++) { bn_pow_u64(&t, A374906_pr[i], f[i] - 2); bn_mul(&u, x, &t); bn_copy(x, &u); }
+    bn_free(&t); bn_free(&u);
 }
 
-static int seq_cmp(const void *p, const void *q)
+static void A374906_dfs(int r, uint64_t F, uint64_t maxf, double L)
 {
-    const seq_t *a = (const seq_t *)p;
-    const seq_t *b = (const seq_t *)q;
-    if (*a < *b) return -1;
-    if (*a > *b) return 1;
-    return 0;
-}
-
-/* Small list of primes sufficient for n ≤ 10 000.  The algorithm
- * never requires more than 20 distinct primes. */
-static const uint64_t PRIMES[20] =
-{
-    2,3,5,7,11,13,17,19,23,29,
-    31,37,41,43,47,53,59,61,67,71
-};
-
-/* Recursive enumeration of factorizations.  target is the remaining product,
- * min_f is the smallest factor we may use (to avoid duplicates),
- * left counts how many factors still need to be chosen,
- * fact holds the current list of factors,
- * len is the current position in fact, and
- * best stores the best value found so far. */
-static void dfs_fact(uint64_t target, uint64_t min_f, int left,
-                     uint64_t *fact, int len, seq_t *best)
-{
-    if (left == 0)
-    {
-        if (target != 1) return;          /* incomplete factorization */
-        /* Build exponents e_i = f_i - 2 (ignore e_i = 0). */
-        uint64_t exps[20];
-        int exps_len = 0;
-        for (int i = 0; i < len; ++i)
-        {
-            uint64_t e = fact[i] - 2;
-            if (e > 0) exps[exps_len++] = e;
+    if (A374906_br >= 0 && L > A374906_bl * (1 + 1e-12) + 1e-9) return;
+    if (F == (A374906_n << r)) {
+        int better = A374906_br < 0 || L < A374906_bl * (1 - 1e-12) - 1e-9;
+        if (!better) {
+            bn x = {0}, y = {0};
+            A374906_val(&x, A374906_f, r); A374906_val(&y, A374906_bf, A374906_br);
+            better = bn_cmp(&x, &y) < 0;
+            bn_free(&x); bn_free(&y);
         }
-        /* Sort exponents descending. */
-        for (int i = 1; i < exps_len; ++i)
-        {
-            uint64_t key = exps[i];
-            int j = i;
-            while (j > 0 && exps[j - 1] < key)
-            {
-                exps[j] = exps[j - 1];
-                --j;
-            }
-            exps[j] = key;
-        }
-        /* Compute k = ∏ primes[i]^exps[i] */
-        seq_t val = 1;
-        for (int i = 0; i < exps_len; ++i)
-        {
-            seq_t p = PRIMES[i];
-            seq_t e = (seq_t)exps[i];
-            seq_t pow = ipow(p, e);
-            val = seq_mul(val, pow);
-        }
-        /* Update best if smaller. */
-        if (*best == 0 || seq_cmp(&val, best) < 0)
-            *best = val;
+        if (better) { A374906_br = r; A374906_bl = L; for (int i = 0; i < r; i++) A374906_bf[i] = A374906_f[i]; }
         return;
     }
-
-    /* If only one factor remains, it must be the whole target. */
-    if (left == 1)
-    {
-        fact[len] = target;
-        dfs_fact(1, target, 0, fact, len + 1, best);
-        return;
-    }
-
-    /* Try all possible factors from min_f up to sqrt(target). */
-    uint64_t lim = (uint64_t)sqrt((long double)target);
-    for (uint64_t f = min_f; f <= lim; ++f)
-    {
-        if (target % f == 0)
-        {
-            fact[len] = f;
-            dfs_fact(target / f, f, left - 1, fact, len + 1, best);
-        }
+    if (r >= 40) return;
+    for (uint64_t f = maxf; f >= 3; f--) {
+        /* Prod f_i / 2^r stays <= n */
+        if ((unsigned __int128)F * f > ((unsigned __int128)A374906_n << (r + 1))) continue;
+        A374906_f[r] = f;
+        A374906_dfs(r + 1, F * f, f, L + (double)(f - 2) * log((double)A374906_pr[r]));
     }
 }
 
 seq_t a(idx_t n)
 {
-    if (n == 1) return 1;          /* a(1) = 1 */
-
-    seq_t best = 0;
-    /* Try all possible numbers of primes r.  For n ≤ 10 000,
-     * r up to 20 is sufficient. */
-    for (int r = 1; r <= 20; ++r)
-    {
-        uint64_t target = (uint64_t)n << r;   /* n * 2^r */
-        uint64_t cur[20];
-        dfs_fact(target, 2, r, cur, 0, &best);
-    }
-    return best;
+    if (n == 1) return 1;
+    A374906_n = (uint64_t)n;
+    A374906_br = -1;
+    A374906_dfs(0, 1, 2 * (uint64_t)n, 0.0);
+    bn x = {0};
+    A374906_val(&x, A374906_bf, A374906_br);
+    seq_t res = bn_to_seq(&x);
+    bn_free(&x);
+    return res;
 }

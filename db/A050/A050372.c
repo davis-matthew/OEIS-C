@@ -10,7 +10,7 @@
  *            DFS
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9111 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -158,7 +158,7 @@ seq_t a(idx_t n)
 
     free(vis);
     free(comps);
-    /* dp will be freed by caller or leaked; acceptable for this context */
+    mem_free(dp);           /* the old code leaked it: out of memory at 8594 */
 
     return result;
 }

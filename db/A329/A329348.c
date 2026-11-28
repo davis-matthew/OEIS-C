@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least significant nonzero digit of the primorial base
  *            expansion of A108951(n)
- * Range:     u8 n <= 3112, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9985 (2026-11-03)
+ * Range:     u8 n <= 3112, u16 n <= 37986, u32 n <= 38084, u64 n <= 37560,
+ *            u128 n <= 37996, big n <= 38010
+ * Validated: full, timeout, 38010 terms through n = 38010 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

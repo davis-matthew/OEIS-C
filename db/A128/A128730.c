@@ -7,9 +7,9 @@
  * Formula:   a(n) is defined by the D‑finite recurrence +2*(n-1)*(3*n-8)*a(n)
  *            +(-39*n^2+161*n-148)*a(n-1) +(48*n^2-215*n+220)*a(n-2)
  *            -5*(3*n-5)*(n-3)*a(n-3)=0, with a(0)=0, a(1)=0, a(2)=1
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 30, u128 n <= 57,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 30, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 939 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

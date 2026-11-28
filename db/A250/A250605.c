@@ -9,7 +9,7 @@
  * Formula:   a(n) = 36*2^(n-1) + n^2 - n - 10
  * Range:     u8 n <= 3, u16 n <= 11, u32 n <= 27, u64 n <= 59, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

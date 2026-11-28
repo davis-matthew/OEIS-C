@@ -7,9 +7,9 @@
  * Formula:   a(n) is the minimal sum of prime factors with multiplicity among
  *            the integers that lie strictly between the nth and (n+1)th
  *            primes
- * Range:     u8 n <= 264, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
+ * Range:     u8 n <= 96, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 83 terms through n = 9795 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10001 (2026-11-20)
  * Helpers:   build_primes, build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

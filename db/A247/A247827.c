@@ -7,9 +7,9 @@
  * Formula:   a(n) = least prime factor of A247676(n), where A247676 lists the
  *            odd composites == 2 (mod 9), i.e. the composites of the form
  *            18t+11. Computed by search with trial division, cached
- * Range:     u8 n <= 5, u16 n <= 3548, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 2547, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9733 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

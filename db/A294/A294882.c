@@ -10,7 +10,7 @@
  *            GF(2), otherwise 0
  * Range:     u8 n <= 21845, u16 n <= 21845, u32 n <= 21845, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 121 terms through n = 9844 (2026-11-01)
+ * Validated: full, pass, 21845 terms through n = 21845 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -148,7 +148,9 @@ seq_t a(idx_t n)
     for (size_t i = 0; i < div_cnt; ++i) {
         uint32_t d = divs[i];
         if (d == n) continue;        /* proper divisor only */
-        if (!irreducible[d]) result++;
+        /* the table stops at MAX_N; larger divisors are tested directly (the
+           old code read past the table, from n = 20006) */
+        if (!(d <= MAX_N ? irreducible[d] : is_irreducible(d))) result++;
     }
 
     return (seq_t)result;

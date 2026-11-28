@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, easy, look
  * Formula:   a(n) = (A004186(n) - n)/9
- * Range:     u8 n <= 356, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 102, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 106 terms through n = 9573 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

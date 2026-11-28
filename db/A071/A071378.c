@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n^3 / spf(n), where spf(n) is the smallest prime divisor
  *            of n. Equivalent to largest proper divisor of n^3
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 2046, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1625, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9905 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

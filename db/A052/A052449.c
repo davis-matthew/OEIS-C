@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 10, u64 n <= 14, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 92 (2026-11-03)
+ * Validated: full, pass, 93 terms through n = 93 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,7 +40,7 @@ seq_t a(idx_t n)
     idx_t i, new_cap;
 
     /* Ensure at least space for indices 0..n (1‑based for fib). */
-    new_cap = (max_n == 0) ? 3 : n + 1;
+    new_cap = (n + 1 > 3) ? n + 1 : 3;
     if (new_cap > prod_cap)
     {
         prod_cap = new_cap;

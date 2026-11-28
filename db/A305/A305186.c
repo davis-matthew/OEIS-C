@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^16 * ∏_{p|n} (1 – 1/p)(1 – 1/p^2)(1 – 1/p^3)(1 – 1/p^4)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 16, u128 n <= 256,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 9813 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

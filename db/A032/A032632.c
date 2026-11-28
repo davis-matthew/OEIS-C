@@ -8,7 +8,7 @@
  *            with k+9 (i.e. seq_t concat_parts(k, k+9) is prime)
  * Range:     u8 n <= 1, u16 n <= 15, u32 n <= 2317, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 48 terms through n = 2025 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

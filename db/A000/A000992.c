@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..floor(n/2)} a(k)*a(n-k), a(1) = 1
  * Range:     u8 n <= 11, u16 n <= 18, u32 n <= 31, u64 n <= 56, u128 n <= 106,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 2367 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            1) + 1 Flattened by rows of the triangle
  * Range:     u8 n <= 10, u16 n <= 22, u32 n <= 48, u64 n <= 125,
  *            u128 n <= 336, big any n
- * Validated: standard, pass, 61 terms through n = 5120 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

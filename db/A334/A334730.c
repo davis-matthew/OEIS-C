@@ -9,7 +9,7 @@
  * Formula:   a(n) = product_{d|n} gcd(tau(d), pod(d))
  * Range:     u8 n <= 23, u16 n <= 71, u32 n <= 215, u64 n <= 719,
  *            u128 n <= 4319, big any n
- * Validated: standard, pass, 95 terms through n = 9919 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

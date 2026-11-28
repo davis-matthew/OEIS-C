@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) + gcd(n, a(n-1)), a(6) = 7, for n >= 7
  * Range:     u8 n <= 129, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 980 (2026-11-03)
+ * Validated: full, pass, 995 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

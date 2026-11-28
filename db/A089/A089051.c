@@ -8,9 +8,9 @@
  *            (each part is 1,2,4,8,…). Order of parts is irrelevant,
  *            repetitions allowed. Computation uses a simple coin‑change style
  *            DP that counts combinations with an exact number of coins
- * Range:     u8 n <= 104, u16 n <= 65535, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 121 terms through n = 9849 (2026-11-03)
+ * Range:     u8 n <= 127, u16 n <= 32767, u32 n <= 65536, u64 n <= 65536,
+ *            u128 n <= 65536, big n <= 24162
+ * Validated: full, timeout, 24163 terms through n = 24162 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

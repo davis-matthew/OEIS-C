@@ -14,7 +14,7 @@
  *            as * (i=y, j=x) – i is the y‑coordinate, j is the...
  * Range:     u8 n <= 71, u16 n <= 2651, u32 n <= 22154, u64 n <= 22154,
  *            u128 n <= 22154, big any n
- * Validated: standard, pass, 94 terms through n = 9020 (2026-11-01)
+ * Validated: full, pass, 22155 terms through n = 22154 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

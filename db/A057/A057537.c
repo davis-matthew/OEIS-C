@@ -9,8 +9,8 @@
  *            currency (denominations 1, 2, 5, 10, 20, 50, 100, 200, 500,
  *            1000, 2000, 5000, 10000, 20000, 50000)
  * Range:     u8 n <= 41, u16 n <= 194, u32 n <= 1506, u64 n <= 23690,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 78 terms through n = 9468 (2026-11-03)
+ *            u128 n <= 65536, big n <= 54391
+ * Validated: full, timeout, 54392 terms through n = 54391 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

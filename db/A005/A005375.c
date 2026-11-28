@@ -7,7 +7,7 @@
  * Formula:   a(n) = n - a(a(a(a(n-1)))), a(0) = 0
  * Range:     u8 n <= 352, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9052 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

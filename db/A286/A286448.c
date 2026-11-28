@@ -10,7 +10,7 @@
  *            A252748(1..f), f = first index with A252748(f) = A252748(n)
  * Range:     u8 n <= 359, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 8303 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

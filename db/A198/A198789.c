@@ -11,7 +11,7 @@
  *            ((T(i-1,k) + k - 1) mod i) + 1 for i > 1. Then return T(i,j)
  * Range:     u8 n <= 10011, u16 n <= 10011, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 107 terms through n = 9094 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

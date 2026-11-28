@@ -9,9 +9,9 @@
  *            exactly * using only integer arithmetic: * * B(k) = ⌊ k * φ² ⌋ *
  *            = ⌊ k * ( (3+√5)/2 ) ⌋ * = ⌊ (3k + k√5) / 2 ⌋ * = ( 3k + ⌊ k√5 ⌋
  *            ) / 2 * * floor(k√5) is obtained as floo...
- * Range:     u8 none, u16 n <= 8, u32 n <= 1714, u64 n <= 5000,
+ * Range:     u8 none, u16 n <= 8, u32 n <= 2138, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 69 terms through n = 4501 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

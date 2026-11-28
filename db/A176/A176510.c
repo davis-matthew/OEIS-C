@@ -12,7 +12,7 @@
  *            and for n≥5: b(n)=b(n-1)+b(n-2)-b(n-3)+b(n-5)
  * Range:     u8 n <= 174, u16 n <= 564, u32 n <= 2020, u64 n <= 7380,
  *            u128 n <= 7380, big any n
- * Validated: standard, pass, 82 terms through n = 6982 (2026-11-03)
+ * Validated: full, pass, 7381 terms through n = 7380 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (x+j): a(n)/A002209(n) = (1/n!)*Sum_{k=0..n} (-1)^k*c_k/(k+1)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   bit_length_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

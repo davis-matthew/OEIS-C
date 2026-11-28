@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2*n+1)*(16^n - binomial(4*n,2*n))/2
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 818 (2026-11-01)
+ * Validated: full, pass, 829 terms through n = 828 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

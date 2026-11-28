@@ -9,9 +9,9 @@
  *            root modulo prime(n). The implementation follows the definition
  *            exactly, using only the provided helper routines and basic
  *            arithmetic
- * Range:     u8 n <= 54, u16 n <= 6757, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9234 (2026-11-02)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

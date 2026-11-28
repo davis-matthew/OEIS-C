@@ -12,7 +12,7 @@
  *            odd, s = –1 if m is even. * (Because F(m(k+...
  * Range:     u8 n <= 23, u16 n <= 48, u32 n <= 96, u64 n <= 197,
  *            u128 n <= 388, big any n
- * Validated: standard, pass, 71 terms through n = 1804 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

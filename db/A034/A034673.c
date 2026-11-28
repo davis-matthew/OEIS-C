@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∑_{d|120} d^n
  * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 9, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, new
  * Formula:   a(n) = maximum of r + s - n over positive integers r, s such
  *            that r! * s! divides n!
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 8493 (2026-11-02)
+ * Range:     u8 n <= 8504, u16 n <= 9247, u32 n <= 9690, u64 n <= 9869,
+ *            u128 n <= 8918, big n <= 9566
+ * Validated: full, timeout, 9567 terms through n = 9566 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

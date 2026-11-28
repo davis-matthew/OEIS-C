@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1 + ∑_{k=1..n} gcd(k,n)) / gcd(n, 1 + ∑_{k=1..n}
  *            gcd(k,n))
- * Range:     u8 n <= 55, u16 n <= 3959, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 55, u16 n <= 3779, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 94 terms through n = 6826 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

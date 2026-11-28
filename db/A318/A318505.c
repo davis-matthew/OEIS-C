@@ -10,7 +10,7 @@
  *            smallest_prime_factor(n)). a(1) = 0 by convention
  * Range:     u8 n <= 179, u16 n <= 27719, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9506 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd_u64, is_prime_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

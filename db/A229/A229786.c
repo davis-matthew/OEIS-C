@@ -9,7 +9,7 @@
  *            n can be answered in amortised O(1) time
  * Range:     u8 n <= 54, u16 n <= 1900, u32 n <= 1900, u64 n <= 1900,
  *            u128 n <= 1900, big any n
- * Validated: standard, pass, 130 terms through n = 1715 (2026-11-01)
+ * Validated: full, pass, 1900 terms through n = 1900 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

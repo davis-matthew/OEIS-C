@@ -11,7 +11,7 @@
  *            A019565(e). Stop when x = 1. Then A048675(a(n)) = A053446(n)
  * Range:     u8 n <= 11, u16 n <= 12, u32 n <= 28, u64 n <= 52, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 71 terms through n = 1397 (2026-11-08)
+ * Validated: full, pass, 1458 terms through n = 1458 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

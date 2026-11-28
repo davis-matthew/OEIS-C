@@ -9,7 +9,7 @@
  *            the linear (row‑major) indexing of the triangle T
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 23, u64 n <= 58, u128 n <= 141,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 5141 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

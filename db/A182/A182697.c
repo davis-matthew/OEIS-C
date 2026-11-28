@@ -10,7 +10,7 @@
  *            scanning all five‑digit numbers once per program run
  * Range:     u8 n <= 1, u16 n <= 16, u32 n <= 128, u64 n <= 128,
  *            u128 n <= 128, big any n
- * Validated: standard, pass, 60 terms through n = 118 (2026-11-01)
+ * Validated: full, pass, 128 terms through n = 128 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

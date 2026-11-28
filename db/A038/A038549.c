@@ -5,97 +5,79 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = min(A005179(2n-1), A005179(2n))
- * Range:     u8 n <= 8, u16 n <= 18, u32 n <= 36, u64 n <= 78, u128 n <= 138,
+ * Formula:   a(n) = min(L(2n-1), L(2n)), L(d) = least number with exactly d divisors
+ * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 36, u64 n <= 78, u128 n <= 138,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 991 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Computes the least integer with exactly n unordered factorizations x*y
-   (equivalently, least number with 2n or 2n-1 divisors). */
-
 #include <stdint.h>
-#include <stdbool.h>
+#include <stdlib.h>
+#include <math.h>
+#include "../utils/bignum.h"
 
-/* Maximum divisor count needed.  For n up to 10 000, we need up to 20 000. */
-enum { MAX_D = 20000 };
+/* L(d): exponents e_i = f_i - 1 for a factorisation d = f_1 f_2 ... with
+   f_1 >= f_2 >= ... >= 2, placed on 2, 3, 5, ...  Candidates are compared by
+   log, with an exact multi-limb comparison when two logs are within 1e-6. */
+static uint32_t P[64];
+static double LP[64];
+static uint32_t ex[64], bex[64];
+static int bdepth;
+static double blog;
 
-/* First 16 primes are enough to generate all divisor counts up to MAX_D. */
-static const uint64_t _primes[16] = {
-    2ULL, 3ULL, 5ULL, 7ULL, 11ULL,
-    13ULL, 17ULL, 19ULL, 23ULL, 29ULL,
-    31ULL, 37ULL, 41ULL, 43ULL, 47ULL,
-    53ULL
-};
-static const idx_t _prime_cnt = 16;
-
-/* Array holding the minimal number for each divisor count 1..MAX_D.
-   0 indicates “not yet filled” (for divisor count 0 we never index). */
-static seq_t _best[MAX_D + 1];
-static bool _initialized = false;
-
-/* Recursive search to populate _best.  Non‑increasing exponents
-   are ensured by passing prev_e, the upper bound on the next exponent. */
-static void _dfs(idx_t p_idx, idx_t prev_e, seq_t cur_num, idx_t cur_dcnt)
+static void build(bn *x, const uint32_t *e, int d)
 {
-    if (p_idx >= _prime_cnt)
-        return;
+    bn_set_u64(x, 1);
+    for (int i = 0; i < d; i++)
+        for (uint32_t j = 0; j + 1 < e[i]; j++) bn_mul_u32(x, P[i]);
+}
 
-    seq_t prime = (seq_t)_primes[p_idx];
-    seq_t pow = 1;                         /* prime^e, start with exponent 0 */
+static void consider(int depth, double lg)
+{
+    int better;
+    if (bdepth < 0 || lg < blog - 1e-6) better = 1;
+    else if (lg > blog + 1e-6) better = 0;
+    else {
+        bn x = {0}, y = {0};
+        build(&x, ex, depth); build(&y, bex, bdepth);
+        better = bn_cmp(&x, &y) < 0;
+        bn_free(&x); bn_free(&y);
+    }
+    if (better) { blog = lg; bdepth = depth; for (int i = 0; i < depth; i++) bex[i] = ex[i]; }
+}
 
-    for (idx_t e = 1; e <= prev_e; ++e) {
-        /* Stop if the resulting divisor count would exceed MAX_D. */
-        if (cur_dcnt * (e + 1) > MAX_D)
-            break;
-
-        /* Compute prime^e; detect unsigned overflow by comparing
-           the new value to the old ones.  For big‑integer types, this
-           comparison is always false. */
-        seq_t new_pow = pow * prime;
-        if (new_pow < pow || new_pow < prime)
-            break;                         /* overflow or wrap‑around */
-        pow = new_pow;
-
-        idx_t new_dcnt = cur_dcnt * (e + 1);
-
-        /* New candidate number.  Detect overflow in the same manner. */
-        seq_t new_num = cur_num * pow;
-        if (new_num < cur_num || new_num < pow)
-            break;                         /* overflow */
-
-        /* Record minimal value for this divisor count. */
-        if (_best[new_dcnt] == 0 || new_num < _best[new_dcnt])
-            _best[new_dcnt] = new_num;
-
-        /* Recurse for the next prime, allowing exponent <= e. */
-        _dfs(p_idx + 1, e, new_num, new_dcnt);
+static void rec(uint64_t rem, uint64_t maxf, int depth, double lg)
+{
+    if (rem == 1) { consider(depth, lg); return; }
+    for (uint64_t f = rem < maxf ? rem : maxf; f >= 2; f--) {
+        if (rem % f) continue;
+        double nl = lg + (double)(f - 1) * LP[depth];
+        if (bdepth >= 0 && nl > blog + 1e-6) continue;
+        ex[depth] = (uint32_t)f;
+        rec(rem / f, f, depth + 1, nl);
     }
 }
 
-/* Public function required by the test harness. */
 seq_t a(idx_t n)
 {
-    /* Lazy initialization – compute once. */
-    if (!_initialized) {
-        _best[1] = (seq_t)1;              /* 1 has exactly 1 divisor */
-        _dfs(0, MAX_D, (seq_t)1, 1);
-        _initialized = true;
+    if (!P[0]) {
+        int c = 0;
+        for (uint32_t p = 2; c < 64; p++) {
+            int pr = 1;
+            for (uint32_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; }
+            if (pr) { P[c] = p; LP[c] = log((double)p); c++; }
+        }
     }
-
-    idx_t d1 = 2 * n - 1;
-    idx_t d2 = 2 * n;
-
-    seq_t val1 = _best[d1];
-    seq_t val2 = _best[d2];
-
-    /* One of the two values is guaranteed to be non‑zero. */
-    if (val1 == 0)
-        return val2;
-    if (val2 == 0)
-        return val1;
-    return (val1 < val2) ? val1 : val2;
+    uint64_t N = (uint64_t)n;
+    bdepth = -1;
+    if (2 * N - 1 == 1) consider(0, 0.0); else rec(2 * N - 1, 2 * N - 1, 0, 0.0);
+    rec(2 * N, 2 * N, 0, 0.0);                     /* same running minimum */
+    bn x = {0};
+    build(&x, bex, bdepth);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

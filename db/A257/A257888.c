@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*(n-1)*binomial(2*n-2, n-3)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 16, u64 n <= 31, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 189 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

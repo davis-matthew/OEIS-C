@@ -11,9 +11,9 @@
  *            n≡0 (mod 3) g(n) = 632/135, h(n) = 29/27 for n≡1 (mod 3) g(n) =
  *            652/135, h(n) = 31/27 for n≡2 (mod 3) These are equivalent to
  *            the piecewise polynomials given in the OEIS...
- * Range:     u8 none, u16 n <= 3, u32 n <= 68, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 43, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 209 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

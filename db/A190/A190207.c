@@ -8,9 +8,9 @@
  * Formula:   a(n) = [n*u + n*v] - [n*u] - [n*v] where u = sqrt(7) and v =
  *            1/u. Implemented by a(n) = floor((64*n*n)/7)^(1/2) -
  *            floor((7*n*n))^(1/2) - floor((n*n)/7)^(1/2)
- * Range:     u8 n <= 5, u16 n <= 84, u32 n <= 8945, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 84, u32 n <= 8191, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 136 terms through n = 9861 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

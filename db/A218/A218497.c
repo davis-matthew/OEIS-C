@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{j = 0..n} 5 * (n - j + 5)^(n - j - 1) * C(n, j)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 147 (2026-11-01)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

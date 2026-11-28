@@ -10,7 +10,7 @@
  *            C(n-1,2k-2)*Bell(k)*Bell(k-1))
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 17, u64 n <= 28, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 625 (2026-11-03)
+ * Validated: full, pass, 648 terms through n = 647 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

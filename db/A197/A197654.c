@@ -14,7 +14,7 @@
  *            + A^3·B^2 + A^2·B^3 + A·B^4 (T(5, r, r) =...
  * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 38, u64 n <= 125, u128 n <= 418,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 8429 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

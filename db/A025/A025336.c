@@ -11,7 +11,7 @@
  *            the terms
  * Range:     u8 none, u16 n <= 5058, u32 n <= 5058, u64 n <= 5058,
  *            u128 n <= 5058, big any n
- * Validated: standard, pass, 69 terms through n = 5029 (2026-11-03)
+ * Validated: full, pass, 5058 terms through n = 5058 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

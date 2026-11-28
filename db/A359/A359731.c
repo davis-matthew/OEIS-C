@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/2) * Sum_{d|n} (2*d)^d
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 337 (2026-11-01)
+ * Validated: full, pass, 351 terms through n = 351 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

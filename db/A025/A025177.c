@@ -12,7 +12,7 @@
  *            A(n,k)=0 for k<0 and using the recurrence T(...
  * Range:     u8 n <= 68, u16 n <= 178, u32 n <= 548, u64 n <= 1972,
  *            u128 n <= 2499, big any n
- * Validated: standard, pass, 92 terms through n = 2471 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2499 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

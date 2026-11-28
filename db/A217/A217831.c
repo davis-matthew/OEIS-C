@@ -10,7 +10,7 @@
  *            entries are 1 exactly when the two indices are coprime
  * Range:     u8 n <= 11475, u16 n <= 11475, u32 n <= 11475, u64 n <= 11475,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 112 terms through n = 9710 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

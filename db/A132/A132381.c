@@ -9,7 +9,7 @@
  *            are 1 or composite (i.e., not prime)
  * Range:     u8 n <= 20, u16 n <= 55, u32 n <= 171, u64 n <= 565,
  *            u128 n <= 1970, big any n
- * Validated: standard, pass, 66 terms through n = 4726 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

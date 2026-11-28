@@ -10,9 +10,9 @@
  *            13344)*a(n-1) * + (46431*n^4 - 301356*n^3 + 678782*n^2 -
  *            620403*n + 186048)*a(n-2) * + (37989*n^4 - 284553*n^3 +
  *            757682*n^2 - 829732*n + 299712)*a(n-3) * - 2*(n-3)^2*(...
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 32,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 283 (2026-11-02)
+ * Validated: full, pass, 311 terms through n = 310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

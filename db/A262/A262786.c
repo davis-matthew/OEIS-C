@@ -7,7 +7,7 @@
  * Formula:   a(n) = 37^(2*n+1)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 2, u64 n <= 5, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 244 (2026-11-01)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

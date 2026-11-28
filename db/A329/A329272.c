@@ -9,7 +9,7 @@
  *            odd prime), * 0 for e≥2. The value a(1)=1
  * Range:     u8 n <= 22303, u16 n <= 65539, u32 n <= 65539, u64 n <= 65539,
  *            u128 n <= 65539, big any n
- * Validated: standard, pass, 107 terms through n = 9344 (2026-11-01)
+ * Validated: full, pass, 65539 terms through n = 65539 (2026-11-20)
  * Helpers:   gcd, gcd_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

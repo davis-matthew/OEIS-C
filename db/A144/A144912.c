@@ -11,7 +11,7 @@
  *            over the base‑b digits d_i of (2*d_i - (b-1))
  * Range:     i8 n <= 2211, i16 n <= 10012, i32 n <= 10012, i64 n <= 10012,
  *            i128 n <= 10012, big any n
- * Validated: standard, pass, 82 terms through n = 9289 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10012 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

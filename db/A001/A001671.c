@@ -10,7 +10,7 @@
  *            never an integer for n >= 1), a(0) = 1
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 22, u64 n <= 44, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 491 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

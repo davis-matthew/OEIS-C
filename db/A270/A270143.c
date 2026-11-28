@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-1)^(k+1) * k * A000041(n-k)
  * Range:     i8 n <= 18, i16 n <= 47, i32 n <= 134, i64 n <= 428,
  *            i128 n <= 1479, big any n
- * Validated: standard, pass, 66 terms through n = 4983 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

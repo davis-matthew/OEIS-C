@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = floor(sigma(sigma(n)) / n)
- * Range:     u8 n <= 53, u16 n <= 24999, u32 n <= 25000, u64 n <= 25000,
+ * Range:     u8 n <= 53, u16 n <= 5543, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 121 terms through n = 9658 (2026-11-01)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

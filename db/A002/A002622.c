@@ -8,7 +8,7 @@
  *            coin-change DP with parts 1,1,2,3,4,5
  * Range:     u8 n <= 13, u16 n <= 54, u32 n <= 565, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 8929 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

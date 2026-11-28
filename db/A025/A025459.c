@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of partitions of n into 6 positive cubes
  *            Equivalent to the coefficient of x^n y^6 in ∏_{k≥1} 1/(1−y
  *            x^{k^3})
- * Range:     u8 n <= 624, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 215, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 124 terms through n = 8166 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

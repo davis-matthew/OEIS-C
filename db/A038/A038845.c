@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+2,2) * 4^n
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 12, u64 n <= 27, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 375 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

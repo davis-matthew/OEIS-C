@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = smallest integer >= n such that ((n-1)*n)/2 + a(n)
  *            divides (n-1)! * a(n)
- * Range:     u8 n <= 26, u16 n <= 3244, u32 n <= 6386, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 364, u32 n <= 2052, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9813 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

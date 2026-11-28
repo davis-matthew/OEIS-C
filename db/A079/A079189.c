@@ -8,7 +8,7 @@
  * Formula:   a(n) = (n^n)*((n^2-n)^((n^2-n)/2))
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 21 terms through n = 20 (2026-11-01)
+ * Validated: full, pass, 21 terms through n = 20 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

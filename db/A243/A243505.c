@@ -11,7 +11,7 @@
  *            conjugate partition
  * Range:     u8 n <= 11, u16 n <= 29, u32 n <= 68, u64 n <= 156,
  *            u128 n <= 363, big any n
- * Validated: standard, pass, 69 terms through n = 997 (2026-11-07)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, is_prime_u64, nth_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

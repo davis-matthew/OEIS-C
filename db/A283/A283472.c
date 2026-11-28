@@ -8,9 +8,9 @@
  * Formula:   a(n) = A004001(A004001(n-1)) AND A004001(n-A004001(n-1)) for n >
  *            2, a(1) = a(2) = 0; A004001(n) = A004001(A004001(n-1)) +
  *            A004001(n-A004001(n-1)), A004001(1) = A004001(2) = 1
- * Range:     u8 n <= 1014, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 504, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 113 terms through n = 9947 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

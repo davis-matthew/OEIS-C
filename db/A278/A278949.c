@@ -10,7 +10,7 @@
  *            coin‑change DP with the hexagonal numbers as coin values
  * Range:     u8 n <= 112, u16 n <= 408, u32 n <= 1817, u64 n <= 9640,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 107 terms through n = 9766 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

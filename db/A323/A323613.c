@@ -9,7 +9,7 @@
  *            U_m(x)=2x*U_{m-1}(x)-U_{m-2}(x)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 23, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 531 (2026-11-08)
+ * Validated: full, pass, 533 terms through n = 532 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

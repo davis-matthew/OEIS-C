@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least prime p such that p*(p+prime(n)) − 1 is prime.
  *            Computed by iterating over primes and testing each candidate
- * Range:     u8 n <= 11, u16 n <= 1142, u32 n <= 12250, u64 n <= 12250,
+ * Range:     u8 n <= 11, u16 n <= 275, u32 n <= 12250, u64 n <= 12250,
  *            u128 n <= 12250, big any n
- * Validated: standard, pass, 118 terms through n = 9675 (2026-11-03)
+ * Validated: full, pass, 12250 terms through n = 12250 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

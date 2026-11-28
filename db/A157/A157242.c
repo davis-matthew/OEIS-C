@@ -10,7 +10,7 @@
  *            (mod 6), x>0, y>0}
  * Range:     u8 n <= 200000, u16 n <= 200000, u32 n <= 200000,
  *            u64 n <= 200000, u128 n <= 200000, big any n
- * Validated: standard, pass, 76 terms through n = 9442 (2026-11-01)
+ * Validated: full, pass, 200000 terms through n = 200000 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

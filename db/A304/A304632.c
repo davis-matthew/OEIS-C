@@ -8,7 +8,7 @@
  *            of k into parts congruent to 1 or 5 modulo 6
  * Range:     u8 n <= 24, u16 n <= 80, u32 n <= 277, u64 n <= 1015,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 74 terms through n = 1863 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

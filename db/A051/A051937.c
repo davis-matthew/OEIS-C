@@ -6,9 +6,9 @@
  * Offset:    4    (a(4) is the first term)
  * Keywords:  easy, nice, nonn
  * Formula:   a(n) = (1/6)*(n-3)*(n^2+6*n-34)
- * Range:     u8 n <= 7, u16 n <= 39, u32 n <= 2746, u64 n <= 5000,
+ * Range:     u8 n <= 7, u16 n <= 39, u32 n <= 1624, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 60 terms through n = 4743 (2026-11-01)
+ * Validated: full, pass, 4997 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

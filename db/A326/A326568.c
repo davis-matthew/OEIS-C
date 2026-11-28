@@ -8,9 +8,9 @@
  *            Σ e copies of the index of each prime factor p (with
  *            multiplicity e); S = Σ (index_of(p) * e), k = Σ e. The returned
  *            value is the denominator of the reduced average of this multiset
- * Range:     u8 n <= 7627, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 6435, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 123 terms through n = 9944 (2026-11-03)
+ * Validated: full, pass, 65536 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

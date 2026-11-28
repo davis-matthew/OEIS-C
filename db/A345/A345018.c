@@ -8,9 +8,9 @@
  * Formula:   a(n) = r + n - T(r-1) - 1, where r = least integer with
  *            ∑_{i=1}^r i² ≥ n, and T(k) = k(k+1)(2k+1)/6 (the k‑th sum of
  *            squares)
- * Range:     u8 n <= 253, u16 n <= 10416, u32 n <= 10416, u64 n <= 10416,
+ * Range:     u8 n <= 204, u16 n <= 10416, u32 n <= 10416, u64 n <= 10416,
  *            u128 n <= 10416, big any n
- * Validated: standard, pass, 107 terms through n = 9992 (2026-11-01)
+ * Validated: full, pass, 10416 terms through n = 10416 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

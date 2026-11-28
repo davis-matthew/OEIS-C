@@ -10,7 +10,7 @@
  *            T(1,1)=1 and T(n,k)=0 when k<1 or k>n
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 48, u64 n <= 110,
  *            u128 n <= 284, big any n
- * Validated: standard, pass, 61 terms through n = 266 (2026-11-03)
+ * Validated: full, pass, 325 terms through n = 325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

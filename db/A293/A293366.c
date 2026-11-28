@@ -11,7 +11,7 @@
  *            the coefficient of q^n in ∏_{i≥1} 1/(1-q^i)
  * Range:     u8 n <= 5, u16 n <= 12, u32 n <= 27, u64 n <= 59, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 954 (2026-11-03)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

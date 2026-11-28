@@ -10,7 +10,7 @@
  *            recurrence B(n,m)=B(n,m-1)+binomial(m+n-1,n)*2^(m-1)
  * Range:     u8 n <= 28, u16 n <= 80, u32 n <= 280, u64 n <= 958,
  *            u128 n <= 3593, big any n
- * Validated: standard, pass, 82 terms through n = 9565 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

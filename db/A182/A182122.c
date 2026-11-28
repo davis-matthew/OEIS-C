@@ -4,72 +4,42 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign
- * Formula:   a(n) satisfies 2*a(n)+∑_{i=1}^{n-1} a(i)*a(n-i)=4*a(n-1), with
- *            a(0)=1. This gives a(n) = (4*a(n-1) - ∑_{i=1}^{n-1} a(i)*a(n-i))
- *            / 2 (n ≥ 1)
- * Range:     i8 n <= 11, i16 n <= 21, i32 n <= 39, i64 n <= 73, i128 n <= 137,
+ * Formula:   2x + sqrt(1 + 4x^2): a(0) = 1, a(1) = 2, a(2k) = (-1)^(k-1) 2 Catalan(k-1), other odd: 0
+ * Range:     i8 n <= 13, i16 n <= 21, i32 n <= 39, i64 n <= 73, i128 n <= 137,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 943 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  Standard headers for memory allocation and string handling. */
-#include <stdlib.h>
-#include <string.h>
+#include <stdint.h>
 #include "../utils/mem.h"
 
-/*  Mutable cache for memoised coefficients. */
-static seq_t *cache = NULL;        /* array of computed values */
-static size_t cache_size = 0;      /* current allocation size */
-static idx_t last_computed = (idx_t)-1;  /* index of the largest computed value */
+/* Catalan numbers by their convolution (exact mod 2^w in fixed widths) */
+static seq_t *CT = NULL;
+static uint64_t ncat = 0;
 
-/*  Ensure that the cache can hold indices up to n (inclusive).  */
-static void ensure_cache(idx_t n) {
-    if (cache == NULL) {
-        cache = mem_new(seq_t, (size_t)(n + 1));
-        if (!cache) abort();
-        cache_size = (size_t)(n + 1);
-        return;
+static seq_t cat(uint64_t m)
+{
+    if (m >= ncat) {
+        uint64_t nn = ncat ? 2 * ncat : 64;
+        while (nn <= m) nn *= 2;
+        mem_free(CT);
+        CT = mem_new(seq_t, nn);
+        CT[0] = 1;
+        for (uint64_t i = 1; i < nn; i++) { seq_t s = 0; for (uint64_t k = 0; k < i; k++) s += CT[k] * CT[i - 1 - k]; CT[i] = s; }
+        ncat = nn;
     }
-    if (cache_size >= (size_t)(n + 1))
-        return;
-    /* Reallocate with the larger size. */
-    seq_t *tmp = mem_resize(seq_t, cache, (size_t)(n + 1));
-    if (!tmp) abort();
-    cache = tmp;
-    cache_size = (size_t)(n + 1);
+    return CT[m];
 }
 
-/*  Main sequence function.  */
-seq_t a(idx_t n) {
-    /* Initialise the cache and base coefficient if needed. */
-    if (cache == NULL) {
-        cache = mem_new(seq_t, 1);
-        if (!cache) abort();
-        cache[0] = (seq_t)1;           /* a(0) = 1 */
-        cache_size = 1;
-        last_computed = 0;
-    }
-
-    /* Make the cache large enough. */
-    ensure_cache(n);
-
-    /* Compute missing values up to n. */
-    if (last_computed < n) {
-        for (idx_t i = last_computed + 1; i <= n; ++i) {
-            /* Sum_{k=1}^{i-1} a(k)*a(i-k) */
-            seq_t s = 0;
-            for (idx_t k = 1; k < i; ++k) {
-                s += cache[k] * cache[i - k];
-            }
-            /* a(i) = (4*a(i-1) - s) / 2 */
-            seq_t tmp = (seq_t)4 * cache[i - 1];
-            cache[i] = (tmp - s) / (seq_t)2;
-        }
-        last_computed = n;
-    }
-
-    return cache[n];
+seq_t a(idx_t n)
+{
+    if (n == 0) return 1;
+    if (n == 1) return 2;
+    if (n & 1) return 0;
+    uint64_t k = (uint64_t)n / 2;
+    seq_t v = (seq_t)2 * cat(k - 1);
+    return ((k - 1) & 1) ? (seq_t)0 - v : v;
 }

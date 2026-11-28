@@ -8,7 +8,7 @@
  * Formula:   a(n) = n - ∏_{p^e∥n} (p^e - 1)
  * Range:     u8 n <= 389, u16 n <= 21210, u32 n <= 21210, u64 n <= 21210,
  *            u128 n <= 21210, big any n
- * Validated: standard, pass, 110 terms through n = 8254 (2026-11-01)
+ * Validated: full, pass, 21210 terms through n = 21210 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

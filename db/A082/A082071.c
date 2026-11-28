@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest prime divisor of gcd(phi(n), sigma_2(n)), or 1
  *            if gcd = 1
- * Range:     u8 n <= 35, u16 n <= 5407, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 35, u16 n <= 241, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9436 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

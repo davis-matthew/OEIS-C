@@ -7,7 +7,7 @@
  * Formula:   a(n) = ((n+3)*(2n+9)^n + 1)/(n+4)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 295 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

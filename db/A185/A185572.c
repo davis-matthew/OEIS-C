@@ -10,7 +10,7 @@
  *            such that no two consecutive 2×2 subblocks have equal sums
  * Range:     u8 none, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 181 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

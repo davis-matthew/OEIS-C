@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{d|n} binomial(d(n/d), d) for n > 0, with a(0) = 1
  * Range:     u8 n <= 119, u16 n <= 1439, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9886 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

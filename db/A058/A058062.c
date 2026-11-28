@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A001221(A000203(n)) -- number of distinct prime factors
  *            of sigma(n)
- * Range:     u8 n <= 188, u16 n <= 5001, u32 n <= 5001, u64 n <= 5001,
+ * Range:     u8 n <= 107, u16 n <= 5001, u32 n <= 5001, u64 n <= 5001,
  *            u128 n <= 5001, big any n
- * Validated: standard, pass, 121 terms through n = 4639 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5001 (2026-11-20)
  * Helpers:   omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,80 +4,64 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
- * Formula:   a(n) = product over prime powers p^e in n of (sum_{d infinitary
- *            divisor of e} p^d) where an infinitary divisor of e is a divisor
- *            whose prime exponents are either 0 or the corresponding exponent
- *            of e
+ * Formula:   multiplicative with a(p^e) = sum of p^d over the infinitary
+ *            divisors d of e (each prime exponent of d a bitwise subset of
+ *            that of e)
  * Range:     u8 n <= 171, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9698 (2026-11-01)
- * Helpers:   factor_u64, ipow_idx
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* This implementation factors n, computes the sum over
-   exponential infinitary divisors for each prime power,
-   and multiplies these sums.  All operations use the
-   provided utilities for arbitrary‑precision arithmetic. */
-
 #include <stdint.h>
-#include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/factor_u64.h"
-#include "../utils/ipow_idx.h"
+
+/* The old code took unitary divisors of e (prime exponents 0 or all) for infinitary ones; they differ from e = 8, whose infinitary divisors are 1, 2, 4, 8. */
+static seq_t ipow_s(seq_t b, uint64_t e)
+{
+    seq_t r = 1;
+    while (e) { if (e & 1) r *= b; b *= b; e >>= 1; }
+    return r;
+}
+
+/* d is an infinitary divisor of e: d | e and every prime exponent of d is a
+   bitwise subset of the matching exponent of e */
+static int inf_div(uint64_t d, uint64_t e)
+{
+    uint64_t q;
+    if (e % d) return 0;
+    for (q = 2; d > 1; q++) {
+        uint64_t f = 0, g = 0;
+        while (e % q == 0) { e /= q; f++; }
+        while (d % q == 0) { d /= q; g++; }
+        if ((g & f) != g) return 0;
+    }
+    return 1;
+}
+
+static seq_t A361175_pp(seq_t p, uint64_t e)
+{
+    seq_t s = 0;
+    uint64_t d;
+    for (d = 1; d <= e; d++)
+        if (inf_div(d, e)) s += ipow_s(p, d);
+    return s;
+}
 
 seq_t a(idx_t n)
 {
-    if (n == (idx_t)1) return (seq_t)1;
-
-    uint64_t N = (uint64_t)n;
-
-    /* factor n */
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t pcount = 0;
-    factor_u64(N, primes, exps, &pcount);
-
-    seq_t result = (seq_t)1;
-
-    for (size_t i = 0; i < pcount; ++i)
-    {
-        seq_t p = (seq_t)primes[i];
-        uint64_t e = exps[i];
-
-        /* sum over infinitary divisors of e */
-        seq_t sum = ipow_idx(p, (idx_t)1);   /* d = 1 gives p^1 */
-
-        /* factor the integer e itself */
-        uint64_t ep[64];
-        uint64_t ef[64];
-        size_t ecnt = 0;
-        factor_u64(e, ep, ef, &ecnt);
-
-        /* iterate over all non‑empty subsets of prime factors of e */
-        unsigned int maskmax = (unsigned int)(1u << ecnt);
-        for (unsigned int mask = 1; mask < maskmax; ++mask)
-        {
-            uint64_t d = 1;
-            for (size_t j = 0; j < ecnt; ++j)
-            {
-                if (mask & (1u << j))
-                {
-                    uint64_t q = ep[j];
-                    uint64_t f = ef[j];
-                    /* compute q^f */
-                    uint64_t qpow = 1;
-                    for (uint64_t t = 0; t < f; ++t)
-                        qpow *= q;
-                    d *= qpow;   /* product of selected prime powers */
-                }
-            }
-            sum += ipow_idx(p, d);
+    uint64_t m = (uint64_t)n, P;
+    seq_t r = 1;
+    if (n < 1) return (seq_t)0;
+    for (P = 2; m > 1; P = (P == 2 ? 3 : P + 2)) {
+        uint64_t e = 0;
+        if (P > m / P) P = m;                 /* what is left is prime */
+        while (m % P == 0) { m /= P; e++; }
+        if (e) {
+            seq_t p = (seq_t)P;
+            r *= A361175_pp(p, e);
         }
-
-        result *= sum;
     }
-
-    return result;
+    return r;
 }

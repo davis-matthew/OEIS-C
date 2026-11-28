@@ -10,7 +10,7 @@
  *            via prime‐factor exponents
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 21, u64 n <= 35, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 720 (2026-11-01)
+ * Validated: full, pass, 747 terms through n = 747 (2026-11-20)
  * Helpers:   build_primes_upto, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{k=1..n} k^floor(n/k)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 14, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 190 (2026-11-01)
+ * Validated: full, pass, 190 terms through n = 190 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

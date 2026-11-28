@@ -10,9 +10,9 @@
  *            not divisible by 5 are 1,3,7,9,11,13,17,19,21,23,27,... * For
  *            each such integer p, a(n) is the multiplicative order of 10
  *            modulo * 9·p (since R_m ≡ 0 (mod p) ⇔ 10^m ≡ 1 (m...
- * Range:     u8 n <= 11, u16 n <= 3235, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 2913, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9279 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

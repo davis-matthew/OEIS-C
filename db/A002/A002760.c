@@ -8,7 +8,7 @@
  *            each common value (sixth power) counted once; a(1) = 0
  * Range:     u8 n <= 20, u16 n <= 290, u32 n <= 10444, u64 n <= 10444,
  *            u128 n <= 10444, big any n
- * Validated: standard, pass, 69 terms through n = 9270 (2026-11-01)
+ * Validated: full, pass, 10444 terms through n = 10444 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

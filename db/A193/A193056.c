@@ -10,7 +10,7 @@
  *            with at least 3 distinct prime factors, 0 otherwise
  * Range:     i8 n <= 10000, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 136 terms through n = 8913 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -72,8 +72,10 @@ seq_t a(idx_t n)
     /* Three or more distinct prime factors.  If n is square‑free,
        then total_exp == distinct and a(n) = -1; otherwise a(n) = 0. */
     if (distinct >= 3) {
-        if (total_exp == distinct)   /* square‑free with ω(n) ≥ 3 */
-            return (seq_t)(-1);
+        if (total_exp == distinct)   /* square-free: mu(n) = (-1)^omega (the
+                                        old code returned -1 for every omega,
+                                        a(210) = +1) */
+            return (seq_t)((distinct % 2) ? -1 : 1);
         else
             return (seq_t)0;
     }

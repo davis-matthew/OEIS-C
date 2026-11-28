@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn, base
  * Formula:   A104693 – numbers n such that in n³ the decimal representation
  *            contains more odd digits than even digits
- * Range:     u8 n <= 2, u16 n <= 19, u32 n <= 837, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 19, u32 n <= 705, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

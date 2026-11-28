@@ -13,7 +13,7 @@
  *            is interpreted as a decimal integer, and the cumulat...
  * Range:     u8 n <= 26, u16 n <= 239, u32 n <= 1536, u64 n <= 1536,
  *            u128 n <= 1536, big any n
- * Validated: full, pass, 1536 terms through n = 1536 (2026-11-03)
+ * Validated: full, pass, 1536 terms through n = 1536 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

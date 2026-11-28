@@ -7,7 +7,7 @@
  * Formula:   a(0) = 0, a(1) = 1; for n > 1, a(n) = a(n-1) + a(n - A002487(n))
  * Range:     u8 n <= 13, u16 n <= 31, u32 n <= 83, u64 n <= 223,
  *            u128 n <= 607, big any n
- * Validated: standard, pass, 66 terms through n = 999 (2026-11-08)
+ * Validated: full, pass, 1025 terms through n = 1024 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9347 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -66,7 +66,7 @@ static size_t      single_occurrence = 0; /* number of values with frequency exa
 static void
 ensure_seq_capacity(idx_t needed)
 {
-    if (needed <= seq_cap) return;
+    if ((size_t)needed < seq_cap) return;   /* seq_vals[needed] is used: needed + 1 slots */
     idx_t new_cap = seq_cap ? seq_cap : 256;
     while (new_cap <= needed) new_cap <<= 1;
     seq_t *tmp = mem_resize(seq_t, seq_vals, new_cap);
@@ -78,7 +78,7 @@ ensure_seq_capacity(idx_t needed)
 static void
 ensure_dist_capacity(idx_t needed)
 {
-    if (needed <= dist_cap) return;
+    if ((size_t)needed < dist_cap) return;  /* dist_counts[needed] is used */
     idx_t new_cap = dist_cap ? dist_cap : 256;
     while (new_cap <= needed) new_cap <<= 1;
     size_t *tmp = (size_t *)realloc((void *)dist_counts, new_cap * sizeof(size_t));

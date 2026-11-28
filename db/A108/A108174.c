@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(n+1)/2 - (m*(m+1)*(2*m+1))/3, where m = floor(sqrt(n))
  * Range:     i8 n <= 18, i16 n <= 266, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 81 terms through n = 925 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

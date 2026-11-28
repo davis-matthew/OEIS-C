@@ -8,7 +8,7 @@
  *            representation of n of Catalan(length). By convention a(0)=1
  * Range:     u8 n <= 126, u16 n <= 4094, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 104 terms through n = 8107 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

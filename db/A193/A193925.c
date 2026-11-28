@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1)^2 - n^(n-2) + n Initial values: a(0) = 0, a(1) = 0
  * Range:     i8 n <= 5, i16 n <= 6, i32 n <= 7, i64 n <= 8, i128 n <= 9,
  *            big any n
- * Validated: standard, pass, 15 terms through n = 14 (2026-11-03)
+ * Validated: full, pass, 15 terms through n = 14 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

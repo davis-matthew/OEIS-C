@@ -7,7 +7,7 @@
  * Formula:   a(n) = tau(n) * 2^(tau(n)-1)
  * Range:     u8 n <= 23, u16 n <= 119, u32 n <= 719, u64 n <= 5039,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9489 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

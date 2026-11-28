@@ -11,7 +11,7 @@
  *            constructing its base‑5 * digits from most to least signi...
  * Range:     u8 n <= 24, u16 n <= 96, u32 n <= 96, u64 n <= 96, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 96 (2026-11-01)
+ * Validated: full, pass, 96 terms through n = 96 (2026-11-20)
  * Helpers:   ipow_idx_to_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

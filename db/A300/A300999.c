@@ -9,7 +9,7 @@
  *            first_digit(x) is the most significant decimal digit of x
  * Range:     u8 n <= 294, u16 n <= 10002, u32 n <= 10002, u64 n <= 10002,
  *            u128 n <= 10002, big any n
- * Validated: standard, pass, 87 terms through n = 8820 (2026-11-01)
+ * Validated: full, pass, 10002 terms through n = 10002 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

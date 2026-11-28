@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of iterations of k -> n mod k starting at k = sum
  *            of prime factors of n (counting multiplicity) until k = 0. This
  *            implements OEIS sequence A329656
- * Range:     u8 n <= 2688, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 262, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 8284 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

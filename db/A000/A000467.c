@@ -12,7 +12,7 @@
  *            F_k(n-m) - Sum_{m==0 mod (k+1), m>0} C(n,...
  * Range:     u8 n <= 8, u16 n <= 10, u32 n <= 14, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 436 (2026-11-03)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

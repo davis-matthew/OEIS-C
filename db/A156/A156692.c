@@ -12,7 +12,7 @@
  *            k-1 and i ≤ n-k-1 n-i otherwise
  * Range:     i8 n <= 7, i16 n <= 16, i32 n <= 23, i64 n <= 39, i128 n <= 70,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 470 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

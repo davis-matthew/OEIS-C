@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = #{p | T_n < p < n²} (primes strictly between the n‑th
  *            triangular number T_n = n(n+1)/2 and the n‑th square S_n = n²)
- * Range:     u8 n <= 15, u16 n <= 444, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

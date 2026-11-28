@@ -7,37 +7,26 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   not stated
- * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 9, u64 n <= 19, u128 n <= 38,
+ * Formula:   a(0) = 1, a(1) = 10; even n: 11 * 10^(n-1); odd n >= 3: repunit of n-2 ones
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 123 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
 
-/*
- * Formula: a(0)=1, a(1)=10;
- * for n even > 0:  a(n) = 11 * 10^(n-1)
- * for n odd  > 1:  a(n) = (10^n – 100) / 900
- */
+/* products and sums only (exact mod 2^w in fixed widths) */
+static seq_t p10(uint64_t e) { seq_t r = 1; for (uint64_t i = 0; i < e; i++) r *= (seq_t)10; return r; }
+static seq_t rep(uint64_t m) { seq_t r = 0; for (uint64_t i = 0; i < m; i++) r = r * (seq_t)10 + (seq_t)1; return r; }  /* 11...1, m ones */
+
 seq_t a(idx_t n)
 {
-    if (n == 0)
-        return (seq_t)1;
-    if (n == 1)
-        return (seq_t)10;
-
-    if ((n & 1U) == 0) {                   /* even n   */
-        seq_t p = ipow((seq_t)10, (seq_t)(n - 1));
-        return p * (seq_t)11;
-    } else {                                /* odd n    */
-        seq_t p = ipow((seq_t)10, (seq_t)n);
-        p = p - (seq_t)100;
-        return p / (seq_t)900;
-    }
+    uint64_t N = (uint64_t)n;
+    if (N == 0) return 1;
+    if (N == 1) return 10;
+    if ((N & 1) == 0) return (seq_t)11 * p10(N - 1);
+    return rep(N - 2);
 }

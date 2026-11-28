@@ -7,9 +7,9 @@
  * Formula:   a(n) = A099610(n) - n^2, where A099610(n) is the smallest odd
  *            number > n^2 that is a product of two distinct primes; computed
  *            by a forward search
- * Range:     u8 n <= 15, u16 n <= 303, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 129 terms through n = 975 (2026-11-10)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

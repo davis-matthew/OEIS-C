@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)^15 - n^15 (Nexus numbers)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 3, u64 n <= 19, u128 n <= 465,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 9731 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

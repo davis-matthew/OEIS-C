@@ -13,7 +13,7 @@
  *            a(n) is then returned from the cache
  * Range:     i8 n <= 24, i16 n <= 70, i32 n <= 225, i64 n <= 769,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 981 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

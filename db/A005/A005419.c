@@ -10,9 +10,9 @@
  *            [z^m] G(z)^r = r/(6m+r) * binomial(6m+r, m), so a(n) = (12*T1(n)
  *            - 5*T2(n) + 21*[n even]*T1(n/2) + 14*[n odd]*T3((n-1)/2) + 12*[n
  *            == 1 mod 7]*T1((n-1)/7)) / 28, with Tr(m) = r*bino...
- * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 20, u128 n <= 33,
+ * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 20, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 850 (2026-11-01)
+ * Validated: full, pass, 850 terms through n = 850 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            binom(round(sqrt(2*(n-1)))+1,2)
  * Range:     u8 n <= 253, u16 n <= 45150, u32 n <= 45150, u64 n <= 45150,
  *            u128 n <= 45150, big any n
- * Validated: standard, pass, 88 terms through n = 9508 (2026-11-01)
+ * Validated: full, pass, 45150 terms through n = 45150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

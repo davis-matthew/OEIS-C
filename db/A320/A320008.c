@@ -9,7 +9,7 @@
  *            number of 1‑bits in the binary expansion of n
  * Range:     u8 n <= 19, u16 n <= 36, u32 n <= 69, u64 n <= 133,
  *            u128 n <= 133, big any n
- * Validated: standard, pass, 72 terms through n = 121 (2026-11-03)
+ * Validated: full, pass, 134 terms through n = 133 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

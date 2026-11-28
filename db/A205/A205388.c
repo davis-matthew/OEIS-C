@@ -5,53 +5,34 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(n) = s(k) for the least k >= 1 such that s(k) == s(j) (mod n) for some j < k,
+ *            s(j) = C(2j,j)/2 (exact)
  * Range:     u8 n <= 5, u16 n <= 22, u32 n <= 58, u64 n <= 276, u128 n <= 630,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 9854 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Compute a(n) from A205388.
-   a(n) is the first value s(k) = C(2k,k)/2 that repeats modulo n.
-   The function iterates k≥1, uses the provided binom() routine to
-   compute s(k) exactly, keeps a table of seen residues modulo n,
-   and stops when a repeat occurs.  The returned value is the exact
-   multivariate integer s(k).  For n<1 the function returns 0. */
-
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/binomial.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    if (n < 1U)          /* sequence undefined for n=0 */
-        return (seq_t)0;
-
-    /* Boolean table of residues modulo n (0 … n‑1).  */
-    bool *seen = (bool *)calloc((size_t)n, sizeof(bool));
-    if (!seen)         /* allocation failure */
-        return (seq_t)0;
-
-    idx_t k = 1;       /* start with s(1) */
-    while (1) {
-        /* Exact value of s(k) = C(2k,k)/2 */
-        seq_t val = binomial((idx_t)(2 * k), k);
-        val = val / (seq_t)2;
-
-        /* Residue of s(k) modulo n */
-        seq_t mod_val = val % (seq_t)n;
-        idx_t r = (idx_t)mod_val;   /* safe:   mod_val < n <= 10000 */
-
-        if (seen[r]) {              /* repeat found → a(n) = s(k) */
-            free(seen);
-            return val;
-        }
-        seen[r] = true;              /* record this residue */
-
-        ++k;
+    uint64_t N = (uint64_t)n;
+    unsigned char *seen = (unsigned char *)calloc(N, 1);
+    bn c = {0}, s = {0};
+    bn_set_u64(&c, 1);                         /* C(0,0) */
+    for (uint64_t k = 1;; k++) {
+        bn_mul_u64(&c, 2 * (2 * k - 1)); bn_divmod_u32(&c, (uint32_t)k);   /* C(2k,k) */
+        bn_copy(&s, &c); bn_shr(&s, 1);
+        uint32_t r = bn_mod_u32(&s, (uint32_t)N);
+        if (seen[r]) break;
+        seen[r] = 1;
     }
+    seq_t v = bn_to_seq(&s);
+    free(seen); bn_free(&c); bn_free(&s);
+    return v;
 }

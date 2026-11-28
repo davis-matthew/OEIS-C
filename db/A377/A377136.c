@@ -12,9 +12,9 @@
  *            Fibonacci sequence (F(0)=0,F(1)=1). The term lies in row r,
  *            block starting at low = F(r+2) and having length len = F(r+1).
  *            For the position k = n‑low+1 (1‑based) in that row th...
- * Range:     u8 n <= 243, u16 n <= 6764, u32 n <= 6764, u64 n <= 6764,
+ * Range:     u8 n <= 232, u16 n <= 6764, u32 n <= 6764, u64 n <= 6764,
  *            u128 n <= 6764, big any n
- * Validated: standard, pass, 105 terms through n = 6075 (2026-11-01)
+ * Validated: full, pass, 6764 terms through n = 6764 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

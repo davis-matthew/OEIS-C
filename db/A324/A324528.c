@@ -10,7 +10,7 @@
  *            pod(n) = product of divisors of n
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 59, u64 n <= 179,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 63 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, ipow, ipow_i32, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

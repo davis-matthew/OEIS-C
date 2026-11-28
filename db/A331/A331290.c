@@ -7,9 +7,9 @@
  * Formula:   a(n) = gcd(A001222(n), A329348(n)), where A001222 = bigomega and
  *            A329348 = least significant nonzero digit of the primorial base
  *            expansion of A108951(n)
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9376 (2026-11-08)
+ * Range:     u8 n <= 37851, u16 n <= 37957, u32 n <= 38052, u64 n <= 37798,
+ *            u128 n <= 37870, big n <= 38236
+ * Validated: full, timeout, 38236 terms through n = 38236 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

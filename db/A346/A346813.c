@@ -8,7 +8,7 @@
  * Formula:   a(n) = \sum_{t=1}^{n} S(n,t) * (C(t+3,3)+1)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 23, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 551 (2026-11-03)
+ * Validated: full, pass, 574 terms through n = 573 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  * Formula:   a(n) = 2 * Sum_{j=0..⌊n/2⌋} C(n,2j) * A000110(j)
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 22, u64 n <= 40, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 996 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

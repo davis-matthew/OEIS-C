@@ -12,7 +12,7 @@
  *            * (row, col) of that antidiagonal and evaluate...
  * Range:     u8 n <= 24, u16 n <= 50, u32 n <= 86, u64 n <= 184,
  *            u128 n <= 429, big any n
- * Validated: standard, pass, 71 terms through n = 7955 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            Catalan(k+1) = Catalan(k)*(4k+2)/(k+2), Catalan(0) = 1
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 37, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1551 (2026-11-01)
+ * Validated: full, pass, 1670 terms through n = 1670 (2026-11-20)
  * Helpers:   binomial, catalan, gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

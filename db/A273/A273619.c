@@ -12,7 +12,7 @@
  *            floor((sqrt(8p+1)-1)/2) (diagonal index) * left = d*(d+1)...
  * Range:     u8 n <= 10012, u16 n <= 10012, u32 n <= 10012, u64 n <= 10012,
  *            u128 n <= 10012, big any n
- * Validated: standard, pass, 102 terms through n = 8595 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10012 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

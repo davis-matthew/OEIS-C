@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = rank (by first appearance) of f(n) = [A000120(n), n AND
  *            (sigma(n)-n)], with f(1)=0; computed by sieve + sort
- * Range:     u8 n <= 519, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 117 terms through n = 8781 (2026-11-08)
+ * Range:     u8 n <= 519, u16 n <= 46046, u32 n <= 45930, u64 n <= 45789,
+ *            u128 n <= 46053, big n <= 45826
+ * Validated: full, timeout, 45826 terms through n = 45826 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

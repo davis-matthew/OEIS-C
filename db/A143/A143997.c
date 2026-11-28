@@ -11,9 +11,9 @@
  * Formula:   a(n) = m*n - floor(m*n/4) where (m,n) are the rectangle
  *            dimensions that correspond to the n-th entry of the table read
  *            along antidiagonals (m decreasing)
- * Range:     u8 n <= 544, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 480, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 97 terms through n = 1224 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

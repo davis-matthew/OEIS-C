@@ -8,7 +8,7 @@
  *            2^132049 - 1 (the 30th Mersenne prime)
  * Range:     u8 n <= 79501, u16 n <= 79501, u32 n <= 79501, u64 n <= 79501,
  *            u128 n <= 79501, big any n
- * Validated: full, pass, 39751 terms through n = 79501 (2026-11-03)
+ * Validated: full, pass, 39751 terms through n = 79501 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

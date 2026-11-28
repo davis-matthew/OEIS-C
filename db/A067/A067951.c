@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k|n, 1 <= k <= n} a(n-k), with a(0)=1
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 45, u64 n <= 91, u128 n <= 181,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 4023 (2026-11-03)
+ * Validated: full, pass, 4681 terms through n = 4680 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

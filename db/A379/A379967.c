@@ -11,7 +11,7 @@
  *            p_i^{e_i-1} and * a(n) = Σ_{i : e_i > 1} (e_i-1) * m / p_i
  * Range:     u8 n <= 255, u16 n <= 32767, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 120 terms through n = 9344 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

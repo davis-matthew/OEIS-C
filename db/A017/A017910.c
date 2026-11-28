@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor(2^(n/2)) (powers of sqrt(2) rounded down)
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 63, u64 n <= 127,
- *            u128 n <= 154, big any n
- * Validated: standard, pass, 55 terms through n = 942 (2026-11-01)
+ *            u128 n <= 128, big any n
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

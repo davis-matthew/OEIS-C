@@ -14,7 +14,7 @@
  *            with k * descending). Thus a(0)=0, a(1)=0, a(2)=1,...
  * Range:     u8 n <= 32895, u16 n <= 32895, u32 n <= 32895, u64 n <= 32895,
  *            u128 n <= 32895, big any n
- * Validated: standard, pass, 136 terms through n = 9348 (2026-11-01)
+ * Validated: full, pass, 32896 terms through n = 32895 (2026-11-20)
  * Helpers:   popcount_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

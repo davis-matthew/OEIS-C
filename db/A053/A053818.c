@@ -7,9 +7,9 @@
  * Formula:   a(n) = ((2*n^2 + (-1)^Ω(n)*rad(n)) * φ(n)) / 6, where Ω(n) is
  *            the number of distinct prime factors, rad(n) their product. a(1)
  *            = 1
- * Range:     u8 n <= 6, u16 n <= 36, u32 n <= 1580, u64 n <= 2500,
+ * Range:     u8 n <= 6, u16 n <= 36, u32 n <= 1290, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 59 terms through n = 2282 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

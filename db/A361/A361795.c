@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ⌊n/√2⌋² or ⌊n/√2⌋·(⌊n/√2⌋+1) depending on whether
  *            ⌊n/√2⌋²+ (⌊n/√2⌋+1)² ≤ n²
- * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 511, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 8815 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

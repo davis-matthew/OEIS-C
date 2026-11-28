@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2*Fibonacci(n) + 8*Fibonacci(n-5)
  * Range:     u8 n <= 11, u16 n <= 22, u32 n <= 45, u64 n <= 91, u128 n <= 183,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 967 (2026-11-01)
+ * Validated: full, pass, 996 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

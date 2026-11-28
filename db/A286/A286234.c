@@ -14,7 +14,7 @@
  *            A(1,3), A(2,2), A(3,1), … This implementation...
  * Range:     u8 n <= 299, u16 n <= 10585, u32 n <= 10585, u64 n <= 10585,
  *            u128 n <= 10585, big any n
- * Validated: standard, pass, 121 terms through n = 9612 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

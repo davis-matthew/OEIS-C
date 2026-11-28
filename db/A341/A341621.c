@@ -8,9 +8,9 @@
  * Keywords:  sign
  * Formula:   a(n) is the minimal k such that 2^k * n is abundant, or -1 if n
  *            is a power of two. Abundant means σ(m) > 2m
- * Range:     i8 n <= 12, i16 n <= 486, i32 n <= 65536, i64 n <= 65537,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 46348, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8620 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, is_pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

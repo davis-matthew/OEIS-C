@@ -6,9 +6,9 @@
  * Keywords:  nonn, less, easy
  * Formula:   a(n) is the n-th k such that (3*k-4 , 3*k-2) form a twin prime
  *            pair. Computation: incremental search with caching
- * Range:     u8 n <= 16, u16 n <= 999, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 16, u16 n <= 859, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 65 terms through n = 846 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

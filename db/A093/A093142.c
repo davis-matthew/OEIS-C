@@ -8,7 +8,7 @@
  *            4 (n > 0)
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 847 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -22,13 +22,13 @@ seq_t a(idx_t n)
     static seq_t *cache = NULL;
     static idx_t cache_size = 0;
 
-    if (n == 0) {
+    if (n == 0 || cache_size == 0) {
         if (cache_size == 0) {
             cache = mem_new(seq_t, 1);
             cache_size = 1;
             cache[0] = (seq_t)1;
         }
-        return cache[0];
+        if (n == 0) return cache[0];
     }
 
     if (n >= cache_size) {

@@ -5,51 +5,40 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, less
- * Formula:   a(n) = length of the cycle reached by iterating x -> A203639(x)
- *            from n, where A203639 is multiplicative with A203639(p^e) =
- *            e*p^(e-1); found by Brent cycle detection
- * Range:     u8 n <= 1619, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Formula:   cycle length reached by iterating f (multiplicative, f(p^e) = e p^(e-1)) from n
+ * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 106 terms through n = 9833 (2026-11-07)
- * Helpers:   none
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-25)
+ * Helpers:   factor_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
+#include "../utils/factor_u128.h"
 
-static seq_t A203639_f(seq_t x) {
-    seq_t result = 1;
-    seq_t rem = x;
-    if (rem < 1) return 0;
-    for (seq_t p = 2; p <= rem / p; p += (p == 2 ? 1 : 2)) {
-        if (rem % p == 0) {
-            unsigned e = 0;
-            while (rem % p == 0) {
-                rem /= p;
-                e++;
-            }
-            seq_t term = (seq_t)e;
-            for (unsigned i = 1; i < e; i++) term *= p;
-            result *= term;
-        }
+/* f can grow (e > p), e.g. from 65536 the orbit passes 2^91; iterates are
+   factored exactly in 128 bits; an iterate beyond 2^124 is not followed (the
+   search would not end rather than answer wrongly) */
+static fu128 f(fu128 x)
+{
+    fu128 pr[64], r = 1;
+    int ex[64], c = factor_u128(x, pr, ex);
+    for (int i = 0; i < c; i++) {
+        r *= (fu128)ex[i];
+        for (int j = 1; j < ex[i]; j++) r *= pr[i];
     }
-    return result;
+    if (r >> 124) { volatile int spin = 1; while (spin) {} }
+    return r;
 }
 
-seq_t a(idx_t n) {
-    seq_t x0 = (seq_t)n;
-    unsigned long long power = 1, lam = 1;
-    seq_t tortoise = x0;
-    seq_t hare = A203639_f(x0);
-    while (tortoise != hare) {
-        if (power == lam) {
-            tortoise = hare;
-            power *= 2;
-            lam = 0;
-        }
-        hare = A203639_f(hare);
+seq_t a(idx_t n)
+{
+    uint64_t power = 1, lam = 1;
+    fu128 tort = (fu128)n, hare = f(tort);         /* Brent's cycle detection */
+    while (tort != hare) {
+        if (power == lam) { tort = hare; power *= 2; lam = 0; }
+        hare = f(hare);
         lam++;
     }
     return (seq_t)lam;

@@ -8,9 +8,9 @@
  *            Computation: iterate i = 0,1,2,… and compute popcount of n*i.
  *            Since popcount(n*i) ≤ bitlen(n*i) < i eventually holds, the loop
  *            terminates after a few dozen iterations
- * Range:     u8 n <= 52, u16 n <= 6934, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 52, u16 n <= 5670, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9787 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

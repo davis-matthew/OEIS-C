@@ -7,7 +7,7 @@
  * Formula:   a(1) = 3, a(n+1) = a(n) + floor(a(n)/3)
  * Range:     u8 n <= 17, u16 n <= 37, u32 n <= 75, u64 n <= 152,
  *            u128 n <= 306, big any n
- * Validated: standard, pass, 61 terms through n = 7311 (2026-11-03)
+ * Validated: full, pass, 7987 terms through n = 7987 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

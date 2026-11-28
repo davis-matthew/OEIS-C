@@ -6,9 +6,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = k / gcd(k, r) where r and k satisfy n = r*(r-1)/2 + k (1
  *            ≤ k ≤ r)
- * Range:     u8 n <= 45, u16 n <= 5422, u32 n <= 7260, u64 n <= 7260,
+ * Range:     u8 n <= 45, u16 n <= 723, u32 n <= 7260, u64 n <= 7260,
  *            u128 n <= 7260, big any n
- * Validated: standard, pass, 107 terms through n = 7117 (2026-11-01)
+ * Validated: full, pass, 7260 terms through n = 7260 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

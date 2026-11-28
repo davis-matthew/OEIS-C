@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor(n*phi) + 3*n - 2 where phi = (1 + sqrt(5)) / 2. The
  *            integer part of n*phi can be computed without floating point as
  *            floor(n*phi) = floor((n + floor(n*sqrt(5))) / 2)
- * Range:     u8 n <= 3, u16 n <= 55, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 57, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9309 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

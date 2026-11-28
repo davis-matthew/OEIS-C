@@ -12,7 +12,7 @@
  *            expand the product directly with exact binomi...
  * Range:     u8 n <= 14, u16 n <= 23, u32 n <= 41, u64 n <= 75, u128 n <= 141,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

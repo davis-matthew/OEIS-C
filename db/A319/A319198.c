@@ -11,7 +11,7 @@
  *            a(n) is the partial sum of the first n+1 digits (0‑indexed)
  * Range:     u8 n <= 414, u16 n <= 10600, u32 n <= 10600, u64 n <= 10600,
  *            u128 n <= 10600, big any n
- * Validated: standard, pass, 87 terms through n = 9563 (2026-11-03)
+ * Validated: full, pass, 10601 terms through n = 10600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            product directly (exact modulo 2^w)
  * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 33, u64 n <= 109, u128 n <= 384,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 9819 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

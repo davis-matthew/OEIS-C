@@ -10,8 +10,8 @@
  *            partitions with parts * ≥ m. While processing each m, the
  *            algorithm accumulates the required * contribution to B[n]...
  * Range:     u8 n <= 19, u16 n <= 50, u32 n <= 143, u64 n <= 452,
- *            u128 n <= 1543, big any n
- * Validated: standard, pass, 65 terms through n = 9475 (2026-11-03)
+ *            u128 n <= 1543, big n <= 5335
+ * Validated: full, timeout, 5335 terms through n = 5335 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

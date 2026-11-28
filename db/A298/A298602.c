@@ -8,8 +8,8 @@
  *            * Equivalent: let c(n) be the coefficient of x^n in prod_{p
  *            prime} (1 - x^p), * then a(n) = c(n) - c(n-1) (with c(-1) = 0)
  * Range:     i8 n <= 166, i16 n <= 442, i32 n <= 1331, i64 n <= 4561,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 99 terms through n = 9903 (2026-11-03)
+ *            i128 n <= 10000, big n <= 6316
+ * Validated: full, timeout, 6317 terms through n = 6316 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

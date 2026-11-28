@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{i=1..10} ((-5)^(n-i+1)-1)/((-5)^i-1)
  * Range:     u8 n <= 10, u16 n <= 10, u32 n <= 11, u64 n <= 12, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 136 (2026-11-03)
+ * Validated: full, pass, 141 terms through n = 150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

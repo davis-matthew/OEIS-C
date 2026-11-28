@@ -11,8 +11,8 @@
  *            p_k^(1+ik-i_{k-1})
  * Range:     u8 n <= 12, u16 n <= 30, u32 n <= 72, u64 n <= 180,
  *            u128 n <= 420, big any n
- * Validated: standard, pass, 70 terms through n = 464 (2026-11-07)
- * Helpers:   factor_u64, ipow_idx, nth_prime, prime_pi
+ * Validated: full, pass, 512 terms through n = 512 (2026-11-25)
+ * Helpers:   bignum, factor_u64, ipow_idx, nth_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -24,6 +24,9 @@
 #include "../utils/ipow_idx.h"
 #include "../utils/prime_pi.h"
 #include "../utils/nth_prime.h"
+
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
@@ -42,7 +45,8 @@ seq_t a(idx_t n)
         }
     }
 
-    seq_t result = (seq_t)1;
+    bn result = {0};                    /* formed exactly so that (result + 1)/2 is exact */
+    bn_set_u64(&result, 1);
     for (size_t j = 0; j < total; ++j) {
         uint64_t p = nth_prime((idx_t)(j + 1));
         idx_t exp;
@@ -54,7 +58,10 @@ seq_t a(idx_t n)
         } else {
             exp = ind[j] - ind[j - 1];
         }
-        result = result * ipow_idx((seq_t)p, exp);
+        for (idx_t e = 0; e < exp; ++e) bn_mul_u64(&result, p);
     }
-    return (result + 1) / 2;
+    bn_add_u64(&result, 1); bn_shr(&result, 1);
+    seq_t v = bn_to_seq(&result);
+    bn_free(&result);
+    return v;
 }

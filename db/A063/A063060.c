@@ -8,7 +8,7 @@
  *            (reverse_digits: decimal reversal of the integer)
  * Range:     u8 none, u16 n <= 1, u32 n <= 12, u64 n <= 35, u128 n <= 78,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 2403 (2026-11-03)
+ * Validated: full, pass, 2424 terms through n = 2423 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

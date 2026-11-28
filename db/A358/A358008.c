@@ -12,7 +12,7 @@
  *            * and counting their sums
  * Range:     u8 n <= 10086, u16 n <= 10086, u32 n <= 10086, u64 n <= 10086,
  *            u128 n <= 10086, big any n
- * Validated: standard, pass, 100 terms through n = 9736 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10086 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

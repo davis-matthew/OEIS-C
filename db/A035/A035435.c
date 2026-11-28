@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   number of partitions of n into parts 7k+3 or 7k+4
  * Range:     u8 n <= 61, u16 n <= 153, u32 n <= 443, u64 n <= 1434,
- *            u128 n <= 5029, big any n
- * Validated: standard, pass, 86 terms through n = 9597 (2026-11-03)
+ *            u128 n <= 5029, big n <= 8422
+ * Validated: full, timeout, 8423 terms through n = 8422 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

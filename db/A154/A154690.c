@@ -9,7 +9,7 @@
  *            T(r,k) = (2^(r-k)+2^k) * C(r,k) (C is binomial coefficient)
  * Range:     u8 n <= 7, u16 n <= 79, u32 n <= 258, u64 n <= 956,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 71 terms through n = 1173 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow_i32, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

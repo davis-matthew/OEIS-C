@@ -8,7 +8,7 @@
  *            A252463(1) = 1, A252463(2k) = k, A252463(2k+1) = A064989(2k+1)
  * Range:     u8 n <= 268, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 115 terms through n = 8066 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

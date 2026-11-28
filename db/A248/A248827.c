@@ -8,7 +8,7 @@
  *            Prod_{i=1..m} C(i*k,k) (antidiagonal sums of A187783)
  * Range:     u8 n <= 5, u16 n <= 6, u32 n <= 8, u64 n <= 10, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 53 (2026-11-07)
+ * Validated: full, pass, 54 terms through n = 53 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

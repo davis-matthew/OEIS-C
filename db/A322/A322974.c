@@ -9,9 +9,9 @@
  * Formula:   a(n) = rank of first occurrence of f(n) among f(1..n), where
  *            f(1)=0, f(2)=1, f(n)=3 if gcd(n,tau(n))=1, else n-tau(n);
  *            computed by direct scan (restricted growth labeling)
- * Range:     u8 n <= 673, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9261 (2026-11-08)
+ * Range:     u8 n <= 673, u16 n <= 39104, u32 n <= 39174, u64 n <= 39628,
+ *            u128 n <= 39707, big n <= 40085
+ * Validated: full, timeout, 40085 terms through n = 40085 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

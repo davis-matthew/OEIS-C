@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma_2(n) * sigma_3(n) / sigma(n)
  * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 256, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 56 terms through n = 9478 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

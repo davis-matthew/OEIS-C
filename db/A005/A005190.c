@@ -10,7 +10,7 @@
  *            maximal coefficient is that of x^k
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 34, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 189 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

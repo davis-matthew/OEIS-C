@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of steps to reach 1 under the map n -> n/3 if n ≡
  *            0 (mod 3) n -> (4n-1)/3 if n ≡ 1 (mod 3) n -> (4n+1)/3 if n ≡ 2
  *            (mod 3) Computing via direct simulation
- * Range:     u8 n <= 67, u16 n <= 7185, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 67, u16 n <= 387, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9774 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

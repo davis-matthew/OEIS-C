@@ -8,7 +8,7 @@
  * Formula:   a(1) = 7; for n > 1, a(n) = a(n-1) + gcd(n, a(n-1))
  * Range:     u8 n <= 100, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 82 terms through n = 9049 (2026-11-01)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -67,20 +67,21 @@ seq_t a(idx_t n)
     }
 
     /* For n beyond the preallocated limit, compute on the fly.  Older
-     * cached values are preserved; only the tail is newly generated. */
-    seq_t prev;
-    if (cached_up_to >= 1)
-        prev = cache[cached_up_to];
-    else
-        prev = (seq_t)7;
-
-    for (idx_t i = cached_up_to + 1; i <= n; ++i)
-    {
-        seq_t g    = seq_gcd(prev, (seq_t)i);
-        prev       = prev + g;
-        if (i <= MAX_N)
-            cache[i] = prev;
+     * cached values are preserved; only the tail is newly generated.
+     * The tail keeps its own position, so cached_up_to never passes MAX_N. */
+    static idx_t tail_n = 0;
+    static seq_t tail_v;
+    if (cached_up_to < MAX_N)
+        a(MAX_N);                    /* fill the cache first */
+    if (tail_n == 0 || n < tail_n) {
+        tail_n = MAX_N;
+        tail_v = cache[MAX_N];
     }
-    cached_up_to = n;
-    return prev;
+    for (idx_t i = tail_n + 1; i <= n; ++i)
+    {
+        seq_t g = seq_gcd(tail_v, (seq_t)i);
+        tail_v  = tail_v + g;
+    }
+    tail_n = n;
+    return tail_v;
 }

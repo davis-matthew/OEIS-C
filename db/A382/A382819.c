@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, changed
  * Formula:   a(n) = binomial(floor(n/3)+3,3) + binomial(floor((n-1)/3)+3,3) *
  *            + binomial(floor((n-2)/3)+3,3) - n
- * Range:     u8 n <= 14, u16 n <= 56, u32 n <= 56, u64 n <= 56, u128 n <= 56,
- *            big any n
- * Validated: partial, pass, 57 terms through n = 56 (2026-11-01)
+ * Range:     u8 n <= 14, u16 n <= 116, u32 n <= 4871, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

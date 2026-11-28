@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = number of distinct lcm(i,j) for 1 ≤ i < j ≤ n
- * Range:     u8 n <= 16, u16 n <= 315, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 980 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   popcount_u8
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

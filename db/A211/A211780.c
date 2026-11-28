@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{d|n, d<n} d * tau(n/d), tau = number of divisors
  * Range:     u8 n <= 59, u16 n <= 6719, u32 n <= 27144, u64 n <= 27144,
  *            u128 n <= 27144, big any n
- * Validated: standard, pass, 83 terms through n = 9364 (2026-11-01)
+ * Validated: full, pass, 27144 terms through n = 27144 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

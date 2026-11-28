@@ -9,9 +9,9 @@
  *            prime. The sequence starts as
  *            0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,
  *            i.e. indices at which Euler's polynomial yields a prime
- * Range:     u8 n <= 15, u16 n <= 530, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 189, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 8077 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

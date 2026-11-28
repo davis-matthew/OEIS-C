@@ -8,7 +8,7 @@
  *            begins with n consecutive 9's
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 4, u64 n <= 9, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 483 (2026-11-01)
+ * Validated: full, pass, 499 terms through n = 499 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

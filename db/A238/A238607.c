@@ -11,7 +11,7 @@
  *            k parts, we compute directly with the classic coin‑change DP
  * Range:     u8 n <= 10, u16 n <= 27, u32 n <= 89, u64 n <= 327,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 57 terms through n = 958 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

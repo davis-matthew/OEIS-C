@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (1/96)*(n-1)*(n^3+n^2+39*n-9) for odd n, a(n) =
  *            (1/96)*n*(n^3+32*n-24) for even n
- * Range:     u8 n <= 2, u16 n <= 15, u32 n <= 279, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 15, u32 n <= 255, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1)=1; for n>=2, a(n)=the smallest integer >= a(n-1) such that
  *            gcd(n,a(n)) is a power of a prime (p^k, k>=1)
- * Range:     u8 n <= 87, u16 n <= 4903, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 81, u16 n <= 4873, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9099 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            k(k+3)/2 (k ≥ 0) a(n) = -1 if n = 2k^2 - 1 (k ≥ 1) otherwise 0
  * Range:     i8 n <= 22154, i16 n <= 22154, i32 n <= 22154, i64 n <= 22154,
  *            i128 n <= 22154, big any n
- * Validated: standard, pass, 136 terms through n = 9824 (2026-11-01)
+ * Validated: full, pass, 22155 terms through n = 22154 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

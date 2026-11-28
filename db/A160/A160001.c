@@ -12,7 +12,7 @@
  *            equals n. The value is computed by dynamic progr...
  * Range:     u8 n <= 55, u16 n <= 100, u32 n <= 100, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 89 terms through n = 99 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

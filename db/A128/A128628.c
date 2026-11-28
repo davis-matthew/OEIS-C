@@ -10,7 +10,7 @@
  *            concatenated by row (row m contains all partitions of m)
  * Range:     u8 n <= 9295, u16 n <= 9295, u32 n <= 9295, u64 n <= 9295,
  *            u128 n <= 9295, big any n
- * Validated: standard, pass, 112 terms through n = 7125 (2026-11-03)
+ * Validated: full, pass, 9295 terms through n = 9295 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

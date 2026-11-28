@@ -11,8 +11,8 @@
  *            simple dynamic * programming solution runs in O(n²) time and
  *            uses O(n) space, * which is adequate for n up to...
  * Range:     u8 n <= 100, u16 n <= 243, u32 n <= 679, u64 n <= 2150,
- *            u128 n <= 7441, big any n
- * Validated: standard, pass, 93 terms through n = 9556 (2026-11-03)
+ *            u128 n <= 7441, big n <= 6984
+ * Validated: full, timeout, 6985 terms through n = 6984 (2026-11-20)
  * Helpers:   is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

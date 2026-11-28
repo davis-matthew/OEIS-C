@@ -9,7 +9,7 @@
  *            * by any sequence of split‑and‑multiply operations
  * Range:     u8 n <= 17999, u16 n <= 17999, u32 n <= 17999, u64 n <= 17999,
  *            u128 n <= 17999, big any n
- * Validated: standard, pass, 156 terms through n = 9683 (2026-11-01)
+ * Validated: full, pass, 18000 terms through n = 17999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

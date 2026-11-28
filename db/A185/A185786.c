@@ -7,9 +7,9 @@
  * Formula:   a(n) = T(i,j) where T(n,k) = (n+k+3)*C(n+3,4)*C(k+3,4)/5 and
  *            (i,j) are determined by ordering the 2‑D array along
  *            antidiagonals (sum n+k fixed)
- * Range:     u8 n <= 6, u16 n <= 47, u32 n <= 924, u64 n <= 1275,
+ * Range:     u8 n <= 6, u16 n <= 47, u32 n <= 836, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 75 terms through n = 1167 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

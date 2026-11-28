@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = SumXOR_{d|n} [moebius(n/d) > 0]*(sigma(d)-d)
  * Range:     u8 n <= 143, u16 n <= 25199, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 107 terms through n = 9463 (2026-11-03)
+ *            u128 n <= 65537, big n <= 40978
+ * Validated: full, timeout, 40978 terms through n = 40978 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

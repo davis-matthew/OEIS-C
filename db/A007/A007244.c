@@ -8,9 +8,9 @@
  *            where f = prod_{k>=1, 3 not| k} (1-q^k)^12 is computed by the
  *            log-derivative recurrence f(0) = 1, m*f(m) = Sum_{k=1..m}
  *            c(k)*f(m-k), c(k) = -12*(sigma(k) - 3*sigma(k/3))
- * Range:     i8 n <= 2, i16 n <= 9, i32 n <= 33, i64 n <= 129, i128 n <= 453,
+ * Range:     i8 n <= 2, i16 n <= 9, i32 n <= 33, i64 n <= 129, i128 n <= 429,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 904 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

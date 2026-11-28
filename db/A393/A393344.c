@@ -10,7 +10,7 @@
  *            recurrence is derived from the generating function of A393344
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 41, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 99 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 99 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -45,7 +45,6 @@ static void ensure_cache(idx_t n)
 {
     if (!cache) {
         init_cache();
-        return;
     }
     /* Grow capacity if necessary (doubling growth). */
     if ((size_t)n >= cache_size) {

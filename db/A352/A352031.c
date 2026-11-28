@@ -8,7 +8,7 @@
  *            (n^3 if n odd, else 0)
  * Range:     u8 n <= 13, u16 n <= 81, u32 n <= 3209, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9956 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

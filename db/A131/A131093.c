@@ -8,7 +8,7 @@
  * Formula:   a(1) = 1, a(n) = a(n-1) + sum of odd a(k) for 1 ≤ k < n
  * Range:     u8 n <= 8, u16 n <= 15, u32 n <= 30, u64 n <= 59, u128 n <= 117,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 894 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

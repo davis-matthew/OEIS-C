@@ -10,7 +10,7 @@
  *            A064989(sigma(nextprime(p)^e))
  * Range:     i8 n <= 35, i16 n <= 1023, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 109 terms through n = 9593 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, is_prime, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

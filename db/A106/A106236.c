@@ -6,10 +6,10 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   not stated
- * Range:     u8 n <= 21, u16 n <= 78, u32 n <= 325, u64 n <= 1128,
+ * Range:     u8 n <= 36, u16 n <= 105, u32 n <= 325, u64 n <= 1128,
  *            u128 n <= 3916, big any n
- * Validated: standard, pass, 107 terms through n = 9828 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -26,6 +26,8 @@
 
 #include <stdbool.h>
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 #define NMAX 200   /* enough for n ≤ 10 000 (triangle 200*201/2 = 20 100) */
 
@@ -34,23 +36,29 @@ static seq_t dp[NMAX + 1][NMAX + 1];/* dp[sum][size] */
 static bool initialized = false;   /* tables built flag */
 
 /* Compute A000081(k) for k = 1..NMAX using Otter's recurrence. */
+/* A000081 by its recurrence (n-1) A(n) = Sum_k S(k) A(n-k), S(k) = Sum_{d|k} d A(d),
+   evaluated exactly in multi-limb arithmetic (the division is exact) and
+   then folded into seq_t: exact in the big build, exact mod 2^w otherwise,
+   which is all the later sums and products need. */
 static void compute_A(void)
 {
+    static bn AB[NMAX + 1], S[NMAX + 1];
+    bn t = {0}, total = {0};
+    bn_set_u64(&AB[0], 0); bn_set_u64(&AB[1], 1);
+    bn_set_u64(&S[1], 1);
     A[0] = 0;
     A[1] = 1;
     for (idx_t n = 2; n <= NMAX; ++n) {
-        seq_t total = 0;
-        for (idx_t k = 1; k <= n - 1; ++k) {
-            seq_t inner = 0;
-            for (idx_t d = 1; d <= k; ++d) {
-                if (k % d == 0) {
-                    inner += (seq_t)d * A[d];
-                }
-            }
-            total += inner * A[n - k];
-        }
-        A[n] = total / (n - 1);
+        bn_set_u64(&total, 0);
+        for (idx_t k = 1; k <= n - 1; ++k) { bn_mul(&t, &S[k], &AB[n - k]); bn_add(&total, &total, &t); }
+        bn_divmod_u32(&total, (uint32_t)(n - 1));
+        bn_copy(&AB[n], &total);
+        A[n] = bn_to_seq(&AB[n]);
+        bn_set_u64(&S[n], 0);                     /* S(n) = Sum_{d|n} d A(d) */
+        for (idx_t d = 1; d <= n; ++d)
+            if (n % d == 0) { bn_copy(&t, &AB[d]); bn_mul_u64(&t, d); bn_add(&S[n], &S[n], &t); }
     }
+    bn_free(&t); bn_free(&total);
 }
 
 /* Build the subset DP table.  dp[s][t] contains the sum of products

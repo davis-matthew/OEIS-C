@@ -12,7 +12,7 @@
  *            and f(k)=f(k-1)+f(k-2) for k≥2
  * Range:     u8 n <= 13153, u16 n <= 13153, u32 n <= 13153, u64 n <= 13153,
  *            u128 n <= 13153, big any n
- * Validated: standard, pass, 121 terms through n = 9091 (2026-11-03)
+ * Validated: full, pass, 13154 terms through n = 13153 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

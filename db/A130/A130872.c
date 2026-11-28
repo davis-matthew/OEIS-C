@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = number of ways to write 8n-1 as a sum of 7 odd squares
- * Range:     u8 n <= 130, u16 n <= 1819, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 91 terms through n = 9886 (2026-11-03)
+ * Range:     u8 n <= 130, u16 n <= 1819, u32 n <= 13543, u64 n <= 12727,
+ *            u128 n <= 10421, big n <= 4899
+ * Validated: full, timeout, 4899 terms through n = 4899 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

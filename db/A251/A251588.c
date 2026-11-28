@@ -9,7 +9,7 @@
  *            525875*n^4 + 1074745*n^3 + 1294846*n^2 + 876856*n + 262144)
  * Range:     u8 none, u16 none, u32 n <= 6, u64 n <= 11, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 270 (2026-11-01)
+ * Validated: full, pass, 297 terms through n = 296 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

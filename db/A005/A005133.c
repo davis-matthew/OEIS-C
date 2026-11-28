@@ -11,7 +11,7 @@
  *            Sum_{j=1..n-1} a(j)*h(n-j)*(n-1)!/(n-j)!, where h(n) =...
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 34, u64 n <= 63, u128 n <= 117,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 951 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

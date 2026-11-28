@@ -8,7 +8,7 @@
  * Formula:   a(n) = floor((3n+2)*sqrt(2)) - 3*floor(n*sqrt(2)) - 2
  * Range:     u8 n <= 1, u16 n <= 29, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 144 terms through n = 864 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

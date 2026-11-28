@@ -9,7 +9,7 @@
  *            to divisors of n
  * Range:     u8 n <= 23, u16 n <= 575, u32 n <= 4096, u64 n <= 4096,
  *            u128 n <= 4096, big any n
- * Validated: standard, pass, 76 terms through n = 3993 (2026-11-08)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

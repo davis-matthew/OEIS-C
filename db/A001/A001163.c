@@ -13,7 +13,7 @@
  *            arithmetic on i...
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 7, i64 n <= 10, i128 n <= 17,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 224 (2026-11-01)
+ * Validated: full, pass, 228 terms through n = 227 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

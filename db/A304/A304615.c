@@ -7,7 +7,7 @@
  * Formula:   a(n) = 507*2^n - 273
  * Range:     u8 n <= 0, u16 n <= 7, u32 n <= 23, u64 n <= 55, u128 n <= 119,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 715 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

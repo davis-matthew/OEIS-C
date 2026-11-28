@@ -10,7 +10,7 @@
  *            into prime parts
  * Range:     u8 n <= 48, u16 n <= 118, u32 n <= 363, u64 n <= 1342,
  *            u128 n <= 5455, big any n
- * Validated: standard, pass, 83 terms through n = 9727 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -69,7 +69,11 @@ static seq_t sopfr_idx(idx_t n)
     idx_t temp = n;
     if (temp <= 1) return sum;
 
-    ensure_primes((idx_t)2);  /* at least true to start factorization */
+    {   /* every prime up to sqrt(n), not just those earlier calls happened to need */
+        idx_t r = 2;
+        while ((r + 1) * (r + 1) <= temp) ++r;
+        ensure_primes(r);
+    }
 
     for (size_t pi = 0; pi < prime_cnt && (uint64_t)prime_list[pi] * prime_list[pi] <= temp; ++pi) {
         uint32_t p = prime_list[pi];
@@ -85,7 +89,7 @@ static seq_t sopfr_idx(idx_t n)
 /* --- prime partitions ------------------------------------------------------ */
 static void ensure_partitions(idx_t limit)
 {
-    if (limit <= part_limit) return;
+    if (part != NULL && limit <= part_limit) return;   /* (a first call may ask for 0) */
 
     /* resize array */
     part = mem_resize(seq_t, part, (limit + 1));

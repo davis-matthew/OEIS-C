@@ -10,9 +10,9 @@
  *            [A002487(n), A083254(n)], i.e. ids assigned in order of first
  *            appearance of each pair; A002487 by binary iteration, A083254(n)
  *            = 2*phi(n) - n
- * Range:     u8 n <= 309, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 109 terms through n = 9478 (2026-11-08)
+ * Range:     u8 n <= 309, u16 n <= 32858, u32 n <= 33535, u64 n <= 33579,
+ *            u128 n <= 33688, big n <= 33841
+ * Validated: full, timeout, 33841 terms through n = 33841 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

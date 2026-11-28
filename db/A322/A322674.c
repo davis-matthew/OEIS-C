@@ -11,9 +11,9 @@
  *            equals the product of the decimal values of the binary digits of
  *            i and j, * where (i,j) are the antidiagonal coordinates of index
  *            n; otherwise 0
- * Range:     u8 n <= 22, u16 n <= 3585, u32 n <= 10584, u64 n <= 10584,
+ * Range:     u8 n <= 22, u16 n <= 81, u32 n <= 10584, u64 n <= 10584,
  *            u128 n <= 10584, big any n
- * Validated: standard, pass, 94 terms through n = 7178 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10584 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

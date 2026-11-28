@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 if n is an odd square, otherwise 0
  * Range:     u8 n <= 65025, u16 n <= 65025, u32 n <= 65025, u64 n <= 65025,
  *            u128 n <= 65025, big any n
- * Validated: standard, pass, 121 terms through n = 9987 (2026-11-01)
+ * Validated: full, pass, 65026 terms through n = 65025 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

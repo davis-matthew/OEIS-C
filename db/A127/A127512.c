@@ -8,8 +8,8 @@
  *            element (1‑based rows) and c is the column position (1‑based)
  *            within that row
  * Range:     i8 n <= 59, i16 n <= 179, i32 n <= 611, i64 n <= 2374,
- *            i128 n <= 8836, big any n
- * Validated: standard, pass, 94 terms through n = 9853 (2026-11-01)
+ *            i128 n <= 8062, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -50,10 +50,16 @@ static seq_t binomial_u128(idx_t n, idx_t k)
 {
     if (k > n) return 0;
     if (k > n - k) k = n - k;
-    unsigned __int128 result = 1;
+#ifdef __cplusplus
+typedef seq_t W128;          /* big: exact */
+#else
+typedef unsigned __int128 W128;   /* fixed widths: headroom for the u64 build */
+#endif
+    /* (under big the old unsigned __int128 intermediates cut values past 2^128) */
+    W128 result = 1;
     for (idx_t i = 1; i <= k; ++i) {
-        result = result * (unsigned __int128)(n - k + i);
-        result /= i;  /* division is exact */
+        result = result * (W128)(n - k + i);
+        result /= (W128)i;  /* division is exact */
     }
     return (seq_t)result;   /* fits in seq_t because term is bounded for n≤10000 */
 }
@@ -89,5 +95,5 @@ seq_t a(idx_t n)
        before conversion to seq_t. */
     seq_t mu = mobius(r);
     seq_t bin = binomial_u128(r - 1, c - 1);
-    return (seq_t)((__int128)mu * (__int128)bin);
+    return mu * bin;
 }

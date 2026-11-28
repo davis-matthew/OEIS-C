@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A115004(2*n)/4 = n^2 + (Sum_{i=2..2n}
  *            (2*n+1-i)*(4*n+2-i)*phi(i))/4
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 288, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 204, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9908 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            (i+1)*(-1)^i*binomial(n,i)*a(i)*a(n-i) (n≥0)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 10, i64 n <= 18, i128 n <= 29,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 316 (2026-11-03)
+ * Validated: full, pass, 406 terms through n = 405 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            is even, else (A084451(k-1)-1)/2+2^e with e the least value such
  *            that the result is new and has >=3 one-bits; computed by direct
  *            simulation
- * Range:     u8 n <= 37, u16 n <= 288, u32 n <= 2882, u64 n <= 22697,
+ * Range:     u8 n <= 37, u16 n <= 371, u32 n <= 3615, u64 n <= 22697,
  *            u128 n <= 22697, big any n
- * Validated: standard, pass, 90 terms through n = 9886 (2026-11-10)
+ * Validated: full, pass, 22697 terms through n = 22697 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

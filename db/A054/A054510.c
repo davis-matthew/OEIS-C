@@ -8,9 +8,9 @@
  * Formula:   a(n) = discrete logarithm of 7 to the base b modulo the n-th
  *            prime p, where b is the smallest primitive root modulo p (OEIS
  *            A001918). Offset = 5. For n < 5 a(n) = 0
- * Range:     u8 n <= 54, u16 n <= 6634, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9689 (2026-11-01)
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

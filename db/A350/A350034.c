@@ -7,7 +7,7 @@
  * Formula:   a(n) = n/gcd(n,6) if gcd(n,6)>1, 5n + 1 otherwise
  * Range:     u8 n <= 52, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 82 terms through n = 9824 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

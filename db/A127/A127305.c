@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   primes p such that p + (sum of prime factors of p-1) + (sum of
  *            prime factors of p+1) is a prime. a(1)=2, a(2)=13, a(3)=47, …
- * Range:     u8 n <= 3, u16 n <= 48, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 205, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 956 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

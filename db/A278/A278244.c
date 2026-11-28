@@ -8,9 +8,9 @@
  * Formula:   a(n) = A046523(A001844(n)) A001844(n) = 2*n^2 + 2*n + 1 A046523
  *            gives the least integer having the same prime signature as its
  *            argument
- * Range:     u8 n <= 10, u16 n <= 2258, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 180, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 131 terms through n = 9963 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

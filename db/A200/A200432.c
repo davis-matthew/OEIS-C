@@ -8,9 +8,9 @@
  * Formula:   a(n) = (115*n^4 - 130*n^3 + 65*n^2 - 50*n) / 12 (equivalent
  *            polynomial with rational coefficients) a(1) = 0, a(2) = 80, a(3)
  *            = 520,
- * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 80, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 78, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

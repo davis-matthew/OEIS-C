@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..⌊n/2⌋} 2^((n-2*k)*k)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 15, u64 n <= 22, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 142 (2026-11-01)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

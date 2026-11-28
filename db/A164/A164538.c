@@ -7,7 +7,7 @@
  * Formula:   a(n) = 10*a(n-1) - 23*a(n-2) for n > 1; a(0) = 5, a(1) = 33
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 22, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 149 (2026-11-03)
+ * Validated: full, pass, 152 terms through n = 151 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

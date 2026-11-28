@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (n^6 + 18*n^5 + 100*n^4 + 240*n^3 + 799*n^2 + 642*n +
  *            1080) / 360
- * Range:     u8 none, u16 n <= 3, u32 n <= 40, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 37, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 208 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

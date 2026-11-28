@@ -12,7 +12,7 @@
  *            S(n) = h(n) + Sum_{k=1..n-1} C(n-1,k-1)*S(k)*h(n-k)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 6, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 187 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

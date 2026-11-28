@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} C(n,k)^4 * Sum_{j=0..k} C(k,j)^4
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 6, u64 n <= 12, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 493 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

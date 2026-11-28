@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the nth integer k ≥ 0 whose leading decimal digit equals
  *            that of k³ (OEIS A144582)
- * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 797, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 392, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9844 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

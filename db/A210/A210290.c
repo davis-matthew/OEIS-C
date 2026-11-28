@@ -10,9 +10,9 @@
  *            The number of zero‑determinant matrices is * Z(n) = 2*(n+1)^2 –
  *            1 + Σ_{m=1..n} S_m * ⌊n/m⌋^2 * with S_1 = 3 and S_m = 2*φ(m) (φ
  *            = Euler’s totient) for m>1
- * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 302, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 254, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 53 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

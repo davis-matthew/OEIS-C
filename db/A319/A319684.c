@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{d|n} A003415(d) Implementation of a(n) using prime
  *            factorisation. A003415(d) = d * sum_{p|d} (e_p / p) where e_p is
  *            the exponent of prime p in d
- * Range:     u8 n <= 31, u16 n <= 5759, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 31, u16 n <= 4095, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 107 terms through n = 9251 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

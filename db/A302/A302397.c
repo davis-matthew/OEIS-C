@@ -7,7 +7,7 @@
  * Formula:   a(n) = -n * Σ_{k=0}^{n-1} a(k) * binomial(n-1, k)
  * Range:     i8 n <= 6, i16 n <= 9, i32 n <= 14, i64 n <= 23, i128 n <= 37,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 455 (2026-11-03)
+ * Validated: full, pass, 475 terms through n = 474 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,13 +40,13 @@ static void ensure_cache(idx_t n)
 seq_t a(idx_t n)
 {
     /* Base case: a(0) = 1 */
-    if (n == 0) {
+    if (n == 0 || !seq_cache) {
         if (!seq_cache) {
             ensure_cache(0);
             seq_cache[0] = (seq_t)1;
             cache_max = 0;
         }
-        return seq_cache[0];
+        if (n == 0) return seq_cache[0];
     }
 
     /* Extend cache if necessary */

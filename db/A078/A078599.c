@@ -9,7 +9,7 @@
  *            rad(n)^{2^{ω(n)-1}}, and a(1) = 1
  * Range:     u8 n <= 20, u16 n <= 29, u32 n <= 209, u64 n <= 329,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 74 terms through n = 742 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

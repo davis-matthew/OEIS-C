@@ -8,9 +8,9 @@
  * Formula:   a(n) = numerator of f(n), f multiplicative, f(1)=1, f(n) =
  *            (A065769(n) - Sum_{d|n, 1<d<n} f(d)f(n/d))/2; computed per prime
  *            power with H(k)=2^(2k-1)f(p^k)
- * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 8191, u64 n <= 65537,
+ * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 8191, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 103 terms through n = 8888 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

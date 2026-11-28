@@ -9,7 +9,7 @@
  * Formula:   a(n) = ∏_{k=1..n} lcm(k, n+1–k)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 14, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 221 (2026-11-01)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

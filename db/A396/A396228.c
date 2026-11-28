@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n) = -∑_{k=1}^{n-1} (-1)^k * a(k) * floor((n-1)/k)
  * Range:     i8 n <= 261, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9769 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

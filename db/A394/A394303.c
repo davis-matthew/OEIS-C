@@ -10,9 +10,9 @@
  * Formula:   a(n) = (number of unit squares of the integer lattice having
  *            three vertices strictly inside the circle (x‑1/2)² + (y‑1/2)² =
  *            n and one vertex strictly outside) / 4
- * Range:     u8 n <= 16, u16 n <= 2377, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9640 (2026-11-01)
+ * Range:     u8 n <= 16, u16 n <= 1980, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4659
+ * Validated: full, timeout, 4660 terms through n = 4659 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

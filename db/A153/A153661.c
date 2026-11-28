@@ -11,7 +11,7 @@
  *            m‑th composite number
  * Range:     u8 n <= 1035, u16 n <= 1035, u32 n <= 1035, u64 n <= 1035,
  *            u128 n <= 1035, big any n
- * Validated: standard, pass, 121 terms through n = 1030 (2026-11-01)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   is_prime_seq, powmod, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

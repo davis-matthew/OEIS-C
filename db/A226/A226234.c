@@ -9,7 +9,7 @@
  *            S(r-1) ≤ n < S(r) with S(t) = (t+1)(t+2)/2, and k = n - S(r-1)
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 24, u64 n <= 49, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 490 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

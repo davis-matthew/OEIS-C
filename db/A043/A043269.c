@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, base
  * Formula:   a(n) = sum of digits of the n-th base-10 palindrome (OEIS
  *            A043269)
- * Range:     u8 n <= 35, u16 n <= 756, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 754, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 8217 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

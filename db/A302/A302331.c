@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 8, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 419 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -27,7 +27,6 @@ static void ensure_cache(idx_t n)
     /* Initial allocation: at least two slots to store a(0) and a(1). */
     if (!cache) {
         size_t init = 2;
-        if ((size_t)n + 1 > init) init = (size_t)n + 1;
         cache = mem_new(seq_t, init);
         cache[0] = (seq_t)1;
         if (init > 1) cache[1] = (seq_t)141;

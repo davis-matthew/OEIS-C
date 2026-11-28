@@ -7,7 +7,7 @@
  * Formula:   a(n) = A003145(n+1) - A003145(n)
  * Range:     u8 n <= 10608, u16 n <= 10608, u32 n <= 10608, u64 n <= 10608,
  *            u128 n <= 10608, big any n
- * Validated: standard, pass, 116 terms through n = 9943 (2026-11-03)
+ * Validated: full, pass, 10608 terms through n = 10608 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

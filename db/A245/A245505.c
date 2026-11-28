@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{k=0..n} C(n,k) * k^{n-k} * A_8(k)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 11, u64 n <= 18, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            left‑to‑right. Row n is the factorial base digits of n
  * Range:     u8 n <= 11133, u16 n <= 11133, u32 n <= 11133, u64 n <= 11133,
  *            u128 n <= 11133, big any n
- * Validated: standard, pass, 122 terms through n = 9633 (2026-11-01)
+ * Validated: full, pass, 11134 terms through n = 11133 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

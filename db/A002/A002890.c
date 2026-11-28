@@ -12,7 +12,7 @@
  *            (-6j*g_k + (2j+k-1)*g_{k-1})/(k+1), giving the coefficients...
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 18, u64 n <= 32, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 474 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

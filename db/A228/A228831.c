@@ -10,9 +10,9 @@
  *            - x^m)): * let e_m = -2 if m odd * = 10 if m ≡ 2 (mod 4) * = 6
  *            if m ≡ 0 (mod 4) * let σ_j = Σ_{d|j} d * e_d * a(0) = 1 * for n
  *            ≥ 1: * a(n) = –( Σ_{j=1..n} a(n‑j) * σ_j...
- * Range:     i8 n <= 4, i16 n <= 114, i32 n <= 2500, i64 n <= 2500,
+ * Range:     i8 n <= 4, i16 n <= 61, i32 n <= 2500, i64 n <= 2500,
  *            i128 n <= 2500, big any n
- * Validated: standard, pass, 70 terms through n = 2461 (2026-11-03)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

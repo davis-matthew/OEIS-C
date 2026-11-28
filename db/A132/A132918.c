@@ -9,7 +9,7 @@
  *            square and that square ≡ 3 (mod 4)
  * Range:     u8 n <= 11175, u16 n <= 11175, u32 n <= 11175, u64 n <= 11175,
  *            u128 n <= 11175, big any n
- * Validated: standard, pass, 107 terms through n = 9086 (2026-11-01)
+ * Validated: full, pass, 11175 terms through n = 11175 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

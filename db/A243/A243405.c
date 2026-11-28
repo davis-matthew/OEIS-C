@@ -9,7 +9,7 @@
  *            (gpf) to avoid iterating over all divisors
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 63, u64 n <= 127,
  *            u128 n <= 242, big any n
- * Validated: standard, pass, 69 terms through n = 1595 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow, largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            r*(r+1)/2, * T(r,c) = binomial(r,c) * sum_{k=0}^c binomial(r,k)
  * Range:     u8 n <= 17, u16 n <= 58, u32 n <= 178, u64 n <= 611,
  *            u128 n <= 2245, big any n
- * Validated: standard, pass, 71 terms through n = 4775 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

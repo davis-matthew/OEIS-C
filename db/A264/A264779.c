@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the nth integer m such that 6m+1, 3m+2, 6m+7 are all odd
  *            composite squarefree numbers, and not all three are semiprimes
- * Range:     u8 none, u16 n <= 774, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 none, u16 n <= 720, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 63 terms through n = 1573 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_u64, is_squarefree, mem, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

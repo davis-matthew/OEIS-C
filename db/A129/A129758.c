@@ -8,9 +8,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = the largest prime p < prime(n) such that 2*prime(n) – p
  *            is also prime (prime(n) is the n‑th prime, 1‑based, and n ≥ 3)
- * Range:     u8 n <= 47, u16 n <= 6544, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 47, u16 n <= 6529, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9812 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

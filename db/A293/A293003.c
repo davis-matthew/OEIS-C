@@ -6,8 +6,8 @@
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1 - x^(2k)) / (1 - x^(3k))
  * Range:     i8 n <= 44, i16 n <= 128, i32 n <= 404, i64 n <= 1382,
- *            i128 n <= 4997, big any n
- * Validated: standard, pass, 75 terms through n = 9658 (2026-11-03)
+ *            i128 n <= 4997, big n <= 5949
+ * Validated: full, timeout, 5950 terms through n = 5949 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

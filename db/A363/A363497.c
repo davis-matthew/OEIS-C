@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{k=0..n} floor(sqrt(k))^3 Closed form from the OEIS
  *            entry: a(n) = (n+1)*m^3 - m*(m+1)*(3m-1)*(12m^2+7m-4)/60, where
  *            m = floor(sqrt(n))
- * Range:     u8 n <= 3, u16 n <= 24, u32 n <= 4399, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 24, u32 n <= 1680, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9795 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

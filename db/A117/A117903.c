@@ -9,7 +9,7 @@
  *            a(3)=-2, a(4)=4, a(5)=-2, a(6)=-5, a(7)=14
  * Range:     i8 n <= 12, i16 n <= 24, i32 n <= 48, i64 n <= 96, i128 n <= 192,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 951 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

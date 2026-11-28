@@ -11,7 +11,7 @@
  *            mod prime(r)
  * Range:     u8 n <= 4181, u16 n <= 4181, u32 n <= 4181, u64 n <= 4181,
  *            u128 n <= 4181, big any n
- * Validated: standard, pass, 107 terms through n = 4174 (2026-11-02)
+ * Validated: full, pass, 4181 terms through n = 4181 (2026-11-20)
  * Helpers:   is_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

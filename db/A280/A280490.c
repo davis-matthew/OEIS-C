@@ -8,7 +8,7 @@
  *            conjugate of the partition given by the prime indices of n
  * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 113 terms through n = 7903 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

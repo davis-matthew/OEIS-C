@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of primes ≤ n that end in the digit 1
  * Range:     u8 n <= 5000, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 136 terms through n = 4979 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

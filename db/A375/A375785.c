@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of unordered positive integer solutions (x,y,z) to
  *            x*y + y*z + x*z = 3*n*n
- * Range:     u8 n <= 179, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9494 (2026-11-01)
+ * Range:     u8 n <= 179, u16 n <= 6486, u32 n <= 6397, u64 n <= 6340,
+ *            u128 n <= 6283, big n <= 6402
+ * Validated: full, timeout, 6402 terms through n = 6402 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

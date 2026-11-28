@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = round(n*(4*n*n - 1) / (3 * prime(n))) for n ≥ 2, a(1) = 0
- * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 1161, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 1023, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 8084 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

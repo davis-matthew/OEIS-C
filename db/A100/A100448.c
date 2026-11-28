@@ -8,7 +8,7 @@
  * Formula:   a(n) = (1/6) * (-1 + Σ_{k=1..n} μ(k) * ⌊n/k⌋³)
  * Range:     u8 n <= 12, u16 n <= 77, u32 n <= 3140, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9135 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

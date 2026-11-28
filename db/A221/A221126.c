@@ -11,7 +11,7 @@
  *            memoisation and is O(n)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 87 (2026-11-03)
+ * Validated: full, pass, 88 terms through n = 88 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            imaginary quadratic order of discriminant -(24n-1))
  * Range:     u8 n <= 750, u16 n <= 750, u32 n <= 750, u64 n <= 750,
  *            u128 n <= 750, big any n
- * Validated: standard, pass, 82 terms through n = 647 (2026-11-01)
+ * Validated: full, pass, 750 terms through n = 750 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

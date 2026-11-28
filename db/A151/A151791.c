@@ -7,7 +7,7 @@
  * Formula:   a(1)=1; for n>1, a(n) = 7 * 6^(popcount(n-1)-1)
  * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 8191, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 73 terms through n = 8024 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

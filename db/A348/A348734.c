@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
  * Formula:   a(n) = A003959(n)/gcd(A003959(n), A034448(n))
- * Range:     u8 n <= 47, u16 n <= 4095, u32 n <= 21125, u64 n <= 21125,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 21125, u64 n <= 21125,
  *            u128 n <= 21125, big any n
- * Validated: standard, pass, 115 terms through n = 9911 (2026-11-01)
+ * Validated: full, pass, 21125 terms through n = 21125 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

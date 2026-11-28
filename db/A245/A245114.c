@@ -7,9 +7,9 @@
  * Formula:   2*a(n+3)*(n+3)*(n+2)*(n+1)*(2*n+7) =
  *            135*a(n)*(5*n+1)*(5*n+4)*(5*n+7)*(5*n+13) (a(0)=1, a(1)=3,
  *            a(2)=36)
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 15, u128 n <= 27,
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 15, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 661 (2026-11-01)
+ * Validated: full, pass, 697 terms through n = 696 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

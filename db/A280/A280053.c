@@ -9,9 +9,9 @@
  *            phase, the largest sum of consecutive squares not exceeding the
  *            current pile size is removed; the process repeats until the pile
  *            is empty. The k‑th phase removes T(k)=k(k+...
- * Range:     u8 n <= 1376, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9258 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            * possible numbers is {100·h + m | h = 0..23, m = 0..59}
  * Range:     u8 n <= 60, u16 n <= 414, u32 n <= 414, u64 n <= 414,
  *            u128 n <= 414, big any n
- * Validated: full, pass, 414 terms through n = 414 (2026-11-03)
+ * Validated: full, pass, 414 terms through n = 414 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

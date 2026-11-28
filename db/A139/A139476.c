@@ -10,7 +10,7 @@
  *            cached state so that repeated calls are fast
  * Range:     u8 n <= 6, u16 n <= 104, u32 n <= 143, u64 n <= 143,
  *            u128 n <= 143, big any n
- * Validated: standard, pass, 64 terms through n = 137 (2026-11-03)
+ * Validated: full, pass, 143 terms through n = 143 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

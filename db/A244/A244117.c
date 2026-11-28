@@ -10,7 +10,7 @@
  *            k>0, T(n,0) = (n==0 ? 1 : 0)
  * Range:     i8 n <= 17, i16 n <= 31, i32 n <= 62, i64 n <= 147,
  *            i128 n <= 394, big any n
- * Validated: standard, pass, 71 terms through n = 4864 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

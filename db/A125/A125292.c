@@ -9,9 +9,9 @@
  *            representation uses only digits 0/1 or only digits 0/2. Sequence
  *            consists of sorting the union of A005823 (digits 0/1) and
  *            A005836 (digits 0/2)
- * Range:     u8 n <= 62, u16 n <= 2301, u32 n <= 8190, u64 n <= 8190,
+ * Range:     u8 n <= 62, u16 n <= 2046, u32 n <= 8190, u64 n <= 8190,
  *            u128 n <= 8190, big any n
- * Validated: standard, pass, 79 terms through n = 7746 (2026-11-03)
+ * Validated: full, pass, 8190 terms through n = 8190 (2026-11-20)
  * Helpers:   ilog2, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

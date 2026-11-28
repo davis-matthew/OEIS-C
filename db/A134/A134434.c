@@ -6,62 +6,39 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabf
- * Formula:   a(n) is the flattened triangle T(r,k) where T(2m,k) = (m! *
- *            C(m,k))^2 T(2m+1,k) = ((m+1)! * C(m,k))^2 / (k+1) 0 ≤ k ≤
- *            floor(r/2)
+ * Formula:   T(2m,k) = (m! C(m,k))^2; T(2m+1,k) = ((m+1)! C(m,k))^2/(k+1); row n has
+ *            k = 0..floor(n/2) (exact)
  * Range:     u8 n <= 12, u16 n <= 25, u32 n <= 57, u64 n <= 134,
- *            u128 n <= 328, big any n
- * Validated: standard, pass, 58 terms through n = 9935 (2026-11-01)
- * Helpers:   binomial
+ *            u128 n <= 329, big any n
+ * Validated: full, pass, 10201 terms through n = 10200 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* This implements the OEIS sequence A134434. */
-
 #include <stdint.h>
 #include <stdlib.h>
-#include "../utils/binomial.h"
+#include "../utils/bignum.h"
 
-/* Helper: compute factorials iteratively.
-   For built‑in integer types the result may overflow for large n,
-   but the tests use only n for which the value fits in seq_t. */
-static seq_t factorial(idx_t n)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    seq_t result = 1;
-    for (idx_t i = 2; i <= n; ++i)
-        result *= (seq_t)i;
-    return result;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    idx_t r = 0;          /* current row index */
-    idx_t cum = 0;        /* total elements before this row */
-    idx_t len;
-
-    /* Find the row r such that the n‑th element lies in it. */
-    while (1) {
-        len = (r >> 1) + 1;          /* number of entries in row r */
-        if (cum + len > n)
-            break;                  /* n is inside this row */
-        cum += len;
-        r++;
-    }
-
-    idx_t k = n - cum;               /* column index within row r */
-    idx_t m = r >> 1;                /* floor(r/2) */
-
-    if ((r & 1) == 0) {              /* even row: r = 2m */
-        seq_t fac = factorial(m);
-        seq_t bin = binomial(m, k);
-        seq_t prod = fac * bin;
-        return prod * prod;
-    } else {                         /* odd row: r = 2m+1 */
-        seq_t fac = factorial(m + 1);
-        seq_t bin = binomial(m, k);
-        seq_t prod = fac * bin;
-        seq_t sq   = prod * prod;
-        return sq / ((seq_t)(k + 1));
-    }
+    uint64_t N = (uint64_t)idx, r = 0, cum = 0;
+    while (cum + r / 2 + 1 <= N) { cum += r / 2 + 1; r++; }
+    uint64_t k = N - cum, m = r / 2;
+    bn x = {0};
+    binom(&x, m, k);
+    for (uint64_t i = 2; i <= (r & 1 ? m + 1 : m); i++) bn_mul_u64(&x, i);
+    bn_mul(&x, &x, &x);
+    if (r & 1) bn_divmod_u32(&x, (uint32_t)(k + 1));
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor( n*(n-1)*(n-2)/11 )
- * Range:     u8 n <= 7, u16 n <= 41, u32 n <= 1709, u64 n <= 2000,
+ * Range:     u8 n <= 7, u16 n <= 41, u32 n <= 1626, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 67 terms through n = 1888 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

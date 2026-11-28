@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(n^2-1)
  * Range:     u8 n <= 7, u16 n <= 80, u32 n <= 97, u64 n <= 97, u128 n <= 97,
  *            big any n
- * Validated: standard, pass, 59 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 96 terms through n = 97 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

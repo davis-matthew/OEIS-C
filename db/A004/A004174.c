@@ -12,7 +12,7 @@
  *            E(i,t) = E(i,t-1) + E(i-1,i-t), zigzag(i) = E(i...
  * Range:     i8 n <= 21, i16 n <= 46, i32 n <= 121, i64 n <= 300,
  *            i128 n <= 779, big any n
- * Validated: standard, pass, 74 terms through n = 1324 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, isqrt_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

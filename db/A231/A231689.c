@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=0..n} digsum(i)^4
  * Range:     u8 n <= 3, u16 n <= 27, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 70 terms through n = 9398 (2026-11-03)
+ * Validated: full, pass, 10002 terms through n = 10001 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

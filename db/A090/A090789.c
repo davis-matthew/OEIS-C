@@ -9,9 +9,9 @@
  *            arithmetic progressions 284 + 1332·k (k≥0), 1184 + 1332·k (k≥0)
  *            * and 2738·k (k≥1). These are precisely the even indices n for
  *            which * 37² divides the numerator of the Bernoulli number B(n)
- * Range:     u8 none, u16 n <= 119, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 none, u16 n <= 117, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

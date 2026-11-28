@@ -8,7 +8,7 @@
  *            kernel of n (product of distinct prime divisors)
  * Range:     u8 n <= 11, u16 n <= 19, u32 n <= 43, u64 n <= 67, u128 n <= 131,
  *            big any n
- * Validated: standard, pass, 67 terms through n = 2921 (2026-11-01)
+ * Validated: full, pass, 3315 terms through n = 3315 (2026-11-20)
  * Helpers:   binomial, radical_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

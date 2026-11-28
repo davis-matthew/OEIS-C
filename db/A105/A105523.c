@@ -4,38 +4,41 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, sign
- * Formula:   a(0)=1; for n>0: if n is even -> a(n)=0; if n is odd -> let
- *            k=(n-1)/2; a(n)=(-1)^(k+1) * Catalan(k) Catalan numbers are
- *            computed by the recurrence C(0)=1, C(m+1)=C(m)*(4*m+2)/(m+2)
- *            (m>=0) This follows from C(n+1)=(2(2n+1)/ (n+2))*C(n)
- * Range:     i8 n <= 12, i16 n <= 22, i32 n <= 34, i64 n <= 72, i128 n <= 138,
+ * Formula:   a(0) = 1, a(2k) = 0 (k > 0), a(2k+1) = (-1)^(k+1) Catalan(k)
+ * Range:     i8 n <= 12, i16 n <= 22, i32 n <= 40, i64 n <= 72, i128 n <= 138,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 912 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+#include "../utils/mem.h"
+
+/* Catalan numbers by C(i) = Sum C(k) C(i-1-k) (exact mod 2^w in fixed widths) */
+static seq_t *CT = NULL;
+static uint64_t ncat = 0;
+
+static seq_t cat(uint64_t m)
+{
+    if (m >= ncat) {
+        uint64_t nn = ncat ? 2 * ncat : 64;
+        while (nn <= m) nn *= 2;
+        mem_free(CT);
+        CT = mem_new(seq_t, nn);
+        CT[0] = 1;
+        for (uint64_t i = 1; i < nn; i++) { seq_t s = 0; for (uint64_t k = 0; k < i; k++) s += CT[k] * CT[i - 1 - k]; CT[i] = s; }
+        ncat = nn;
+    }
+    return CT[m];
+}
+
 seq_t a(idx_t n)
 {
-    if (n == 0)
-        return (seq_t)1;
-
-    if ((n & 1) == 0)          /* even n > 0  */
-        return (seq_t)0;
-
-    /* odd n: compute Catalan(k) with k=(n-1)/2 */
-    idx_t k = (n - 1) / 2;
-    seq_t cat = (seq_t)1;      /* C(0) = 1 */
-
-    for (idx_t i = 0; i < k; ++i) {
-        /* compute C(i+1) from C(i) */
-        cat = cat * ( (seq_t)(4 * i + 2) ) / ( (seq_t)(i + 2) );
-    }
-
-    /* sign: (-1)^(k+1) */
-    if ( ((k + 1) & 1) == 1 )  /* k+1 odd -> negative sign */
-        cat = -cat;
-
-    return cat;
+    if (n == 0) return 1;
+    if ((n & 1) == 0) return 0;
+    uint64_t k = ((uint64_t)n - 1) / 2;
+    seq_t v = cat(k);
+    return ((k + 1) & 1) ? (seq_t)0 - v : v;
 }

@@ -8,9 +8,9 @@
  * Keywords:  nonn, look
  * Formula:   a(0) = 0; for n>0 let k be the smallest positive integer with
  *            k(k+1)/2 ≥ n, then a(n) = k + a(k(k+1)/2 – n)
- * Range:     u8 n <= 70, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 253, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9518 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

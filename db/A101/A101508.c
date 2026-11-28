@@ -4,69 +4,42 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn, tabl
- * Formula:   a(n) = T(r,c) where r = floor((√(8*n + 1) - 1)/2), c = n -
- *            r*(r+1)/2. T(r,c) = Σ_{m≥1, m*(c+1) ≤ r+1} C(r, m*(c+1)-1)
+ * Formula:   T(n,k) = Sum_{i=0..n, (k+1) | (i+1)} C(n,i) (Pascal's triangle by additions)
  * Range:     u8 n <= 35, u16 n <= 135, u32 n <= 527, u64 n <= 2079,
- *            u128 n <= 8254, big any n
- * Validated: standard, pass, 94 terms through n = 9098 (2026-11-03)
- * Helpers:   binomial
+ *            u128 n <= 8255, big any n
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include "../utils/binomial.h"
+#include <stdint.h>
+#include "../utils/mem.h"
 
-/* the code below runs in wide_t: 128 bits at the fixed widths (never narrower
-   than seq_t), seq_t itself for big, so values that pass 2^64 on the way to a
-   term that fits stay exact; a() returns the term in seq_t */
-#ifdef __cplusplus
-typedef seq_t wide_t;
-#else
-typedef __typeof__((seq_t)0 + (__int128)0) wide_t;
-#endif
-#define seq_t wide_t
+static seq_t *row = NULL;
+static uint64_t rown = (uint64_t)-1, rcap = 0;
 
-/* Compute T(row, col) as defined above.  */
-static inline seq_t compute_T(idx_t row, idx_t col)
+seq_t a(idx_t idx)
 {
-    seq_t sum = 0;
-    idx_t step = col + 1;
-
-    /* i = 0 case */
-    if (step == 1)
-        sum += 1;          /* C(row,0) = 1 */
-
-    seq_t bin = 1;          /* C(row,0) */
-    for (idx_t i = 1; i <= row; ++i) {
-        /* update bin = C(row,i) */
-        bin = bin * (seq_t)(row - i + 1) / (seq_t)i;
-        if ( (i + 1) % step == 0 )   /* (i+1) divisible by (col+1) */
-            sum += bin;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;
+    if (rown == (uint64_t)-1 || n < rown) {
+        if (rcap < n + 2) { mem_free(row); rcap = 2 * (n + 2); row = mem_new(seq_t, rcap); }
+        row[0] = 1; rown = 0;
     }
-    return sum;
-}
-
-/* Main sequence function required by the build system.  */
-seq_t a_wide(idx_t n)
-{
-    /* Find row r such that r*(r+1)/2 <= n < (r+1)*(r+2)/2 */
-    idx_t lo = 0, hi = n;      /* upper bound hi cannot exceed n */
-    while (lo < hi) {
-        idx_t mid = (lo + hi + 1) >> 1;
-        if (mid * (mid + 1) / 2 <= n)
-            lo = mid;
-        else
-            hi = mid - 1;
+    if (rcap < n + 2) {
+        uint64_t nc = 2 * (n + 2);
+        row = mem_resize(seq_t, row, nc);
+        for (uint64_t i = rcap; i < nc; i++) row[i] = 0;
+        rcap = nc;
     }
-    idx_t row = lo;
-    idx_t start = row * (row + 1) / 2;
-    idx_t col = n - start;
-
-    return compute_T(row, col);
-}
-
-#undef seq_t
-seq_t a(idx_t n)
-{
-    return (seq_t)a_wide(n);
+    while (rown < n) {                         /* row n of Pascal's triangle */
+        rown++;
+        row[rown] = 1;
+        for (uint64_t j = rown - 1; j >= 1; j--) row[j] += row[j - 1];
+    }
+    seq_t s = 0;
+    for (uint64_t i = k; i <= n; i += k + 1) s += row[i];   /* i+1 == 0 (mod k+1) */
+    return s;
 }

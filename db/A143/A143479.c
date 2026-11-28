@@ -12,7 +12,7 @@
  *            +8554 t⁶ -3875 t⁷ +1140 t⁸ -210 t⁹ +22 t¹⁰ - t¹¹
  * Range:     i8 n <= 1, i16 n <= 4, i32 n <= 11, i64 n <= 27, i128 n <= 60,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 100 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

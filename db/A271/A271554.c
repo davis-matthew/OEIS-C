@@ -9,8 +9,8 @@
  *            B_{b} replaces all occurrences of hereditary base b within a
  *            number by b+1
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 15, u64 n <= 425,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 42 terms through n = 9977 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6760
+ * Validated: full, timeout, 6761 terms through n = 6760 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

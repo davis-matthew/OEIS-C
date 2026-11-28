@@ -12,7 +12,7 @@
  *            i. Then * offset = i - (s-2)*(s-1)/2 * k =...
  * Range:     u8 n <= 8255, u16 n <= 11324, u32 n <= 11324, u64 n <= 11324,
  *            u128 n <= 11324, big any n
- * Validated: standard, pass, 107 terms through n = 9697 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11324 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

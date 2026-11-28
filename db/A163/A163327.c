@@ -10,7 +10,7 @@
  *            mapping {0→0, 1→3, 2→6, 3→1, 4→4, 5→7, 6→2, 7→5, 8→8}
  * Range:     u8 n <= 89, u16 n <= 728, u32 n <= 728, u64 n <= 728,
  *            u128 n <= 728, big any n
- * Validated: standard, pass, 88 terms through n = 706 (2026-11-01)
+ * Validated: full, pass, 729 terms through n = 728 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

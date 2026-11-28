@@ -8,9 +8,9 @@
  *            A260273(k+1) = A260273(k) + (smallest positive integer whose
  *            binary form is not a substring of A260273(k)'s binary form).
  *            Computed by direct iteration
- * Range:     u8 n <= 60, u16 n <= 17456, u32 n <= 126224, u64 n <= 126224,
+ * Range:     u8 n <= 60, u16 n <= 9071, u32 n <= 126224, u64 n <= 126224,
  *            u128 n <= 126224, big any n
- * Validated: standard, pass, 81 terms through n = 8267 (2026-11-07)
+ * Validated: full, pass, 126224 terms through n = 126224 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

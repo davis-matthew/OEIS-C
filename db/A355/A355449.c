@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 1 if n^2 + 2 is prime, 0 otherwise
- * Range:     u8 n <= 15, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 65535, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 142 terms through n = 9736 (2026-11-03)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

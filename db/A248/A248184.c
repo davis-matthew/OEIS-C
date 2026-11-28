@@ -9,7 +9,7 @@
  *            #{j<=m : A248183(j+1)=A248183(j)} = m - A248183(m+1) + 1
  * Range:     u8 n <= 4, u16 n <= 66, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 74 terms through n = 495 (2026-11-07)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

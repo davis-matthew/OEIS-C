@@ -8,7 +8,7 @@
  *            prime
  * Range:     u8 n <= 15120, u16 n <= 15120, u32 n <= 15120, u64 n <= 15120,
  *            u128 n <= 15120, big any n
- * Validated: standard, pass, 121 terms through n = 8393 (2026-11-03)
+ * Validated: full, pass, 15120 terms through n = 15120 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of divisors d of n whose decimal representation
  *            has 4 as its largest digit (i.e. all digits ≤ 4 and at least one
  *            digit equal to 4)
- * Range:     u8 n <= 2190, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 259, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9060 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_counts
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

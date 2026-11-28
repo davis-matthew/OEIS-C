@@ -8,7 +8,7 @@
  * Formula:   a(0)=0; a(n>0)=1+number of 0’s in the binary representation of n
  * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 122 terms through n = 9912 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = k such that k + bigomega(k) is prime (OEIS A158458)
- * Range:     u8 n <= 52, u16 n <= 6844, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 52, u16 n <= 6842, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 8570 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

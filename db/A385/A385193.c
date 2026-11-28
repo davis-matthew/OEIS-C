@@ -8,9 +8,9 @@
  *            for which that order is odd. The function searches primes in
  *            order, * keeps the odd orders in a cache, and returns the n‑th
  *            cached value
- * Range:     u8 n <= 20, u16 n <= 4000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 20, u16 n <= 2174, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9118 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, is_prime, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

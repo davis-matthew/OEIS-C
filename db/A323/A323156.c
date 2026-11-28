@@ -10,9 +10,9 @@
  *            m=1..n, by order of first appearance; f(1)=0, f(n)=A323155(n) =
  *            Product_{d|n, d-1 prime} (d-1)^(1+A286561(n,d-1)) otherwise
  *            (computed by hashing/memoized scan)
- * Range:     u8 n <= 29, u16 n <= 2867, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 29, u16 n <= 769, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9596 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

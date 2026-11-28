@@ -10,7 +10,7 @@
  *            form 4^a*(8b+7) (Legendre's 3-square theorem)
  * Range:     u8 n <= 96, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 80 terms through n = 9952 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

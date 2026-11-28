@@ -10,9 +10,9 @@
  *            choose j (1 ≤ j ≤ r) and take all numbers ≤ n that are divisible
  *            by at least one of {2q_1,…,2q_j, q_1···q_j}. The largest such
  *            set gives a(n). The following function comp...
- * Range:     u8 n <= 335, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 130, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9330 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

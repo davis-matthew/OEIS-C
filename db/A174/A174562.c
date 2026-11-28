@@ -10,7 +10,7 @@
  *            also be written as a(n) = a(n-2)+a(n-4)
  * Range:     u8 n <= 20, u16 n <= 42, u32 n <= 88, u64 n <= 182,
  *            u128 n <= 366, big any n
- * Validated: standard, pass, 64 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

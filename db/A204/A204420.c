@@ -10,7 +10,7 @@
  *            = (2n-1) * ( T(n-1,k-1) + 2*(n-1)*T(n-1,k) )
  * Range:     u8 n <= 10, u16 n <= 15, u32 n <= 28, u64 n <= 66, u128 n <= 171,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 3739 (2026-11-03)
+ * Validated: full, pass, 3741 terms through n = 3740 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

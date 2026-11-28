@@ -12,7 +12,7 @@
  *            follows. Write m = lambda/16 = x^4, so that q^4 = m...
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 780 (2026-11-03)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

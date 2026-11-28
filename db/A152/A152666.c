@@ -12,7 +12,7 @@
  *            = m! * (m+1)! * binomial(m,k-1) * binomial(m+1,k)
  * Range:     u8 n <= 16, u16 n <= 30, u32 n <= 65, u64 n <= 146,
  *            u128 n <= 347, big any n
- * Validated: standard, pass, 64 terms through n = 9517 (2026-11-01)
+ * Validated: full, pass, 10301 terms through n = 10300 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

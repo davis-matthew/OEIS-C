@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 46, u16 n <= 2032, u32 n <= 2032, u64 n <= 2032,
  *            u128 n <= 2032, big any n
- * Validated: full, pass, 2032 terms through n = 2032 (2026-11-02)
+ * Validated: full, pass, 2032 terms through n = 2032 (2026-11-20)
  * Helpers:   digit_sum_u64_to_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            where p is an odd prime and x,y are positive integers
  * Range:     u8 n <= 50000, u16 n <= 50000, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 104 terms through n = 8982 (2026-11-03)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            (n = 1..17): 0, 0, 0, 30, 260, 2358, 20430, 176774, 152...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 203 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

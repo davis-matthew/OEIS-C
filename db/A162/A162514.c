@@ -12,7 +12,7 @@
  *            (r+1)*(r+2)/2 and m = n − r*(r+1)/2. (Offset: 0. a(0)=2.)
  * Range:     u8 n <= 112, u16 n <= 364, u32 n <= 1300, u64 n <= 4802,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 111 terms through n = 3961 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

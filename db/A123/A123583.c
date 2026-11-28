@@ -6,71 +6,50 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  tabf, sign
- * Formula:   a(n) = ((k==0 ? 1 : 0) - coeff_T(2r,k)) / 2 where (r,k) are the
- *            row and column indices in the triangle read by rows, and
- *            coeff_T(m,k) is the coefficient of x^k in the m‑th Chebyshev
- *            polynomial of the first kind, with m even. The Chebyshev
- *            coefficients are obtained by the closed‑form expression fr...
- * Range:     i8 n <= 19, i16 n <= 58, i32 n <= 213, i64 n <= 762,
+ * Formula:   1 - T_r(x)^2 = (1 - T_2r(x))/2: row r lists x^0..x^2r; with m = 2r and k = m - 2j > 0,
+ *            the coefficient is -(-1)^j (C(m-j,j) + C(m-j-1,j-1)) 2^(k-2); x^0: (1 - (-1)^r)/2
+ * Range:     i8 n <= 21, i16 n <= 71, i32 n <= 213, i64 n <= 762,
  *            i128 n <= 2499, big any n
- * Validated: standard, pass, 80 terms through n = 2194 (2026-11-01)
- * Helpers:   binomial, isqrt, pow2
+ * Validated: full, pass, 2500 terms through n = 2499 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
+#include "../utils/mem.h"
 
-#include "../utils/binomial.h"
-#include "../utils/isqrt.h"
-#include "../utils/pow2.h"
+/* m/(m-j) C(m-j,j) = C(m-j,j) + C(m-j-1,j-1): Pascal's triangle by additions,
+   powers of 2 by products, so exact mod 2^w in fixed widths */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
 
-static seq_t coeff_T_even(idx_t m, idx_t k)
+static seq_t C(int64_t n, int64_t k)
 {
-    /* m is even, 0 <= k <= m, and m,k are of type idx_t. */
-    if (((m - k) & 1U) != 0U)
-        return (seq_t)0;          /* odd exponents are absent */
-
-    idx_t j = (m - k) >> 1U;      /* j = (m - k)/2 */
-
-    /* binom(m-j, j) */
-    seq_t bin = binomial(m - j, j);
-
-    /* c = bin * m / (m - j) */
-    seq_t c = bin * (seq_t)m;
-    c = c / (seq_t)(m - j);
-
-    /* Multiply by 2^(m - 2j - 1) unless m == 2j (constant term) */
-    if (m == 2U * j)                /* exponent would be –1 */
-        c = c / (seq_t)2U;          /* divide by 2 exactly */
-    else {
-        idx_t exp = m - 2U * j - 1U;
-        c = c * pow2(exp);
+    if (n < 0 || k < 0 || k > n) return 0;
+    if ((uint64_t)n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < (uint64_t)n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-
-    /* Apply sign: (–1)^j */
-    if (j & 1U)
-        c = -c;
-
-    return c;
+    return PC[(uint64_t)n * (R + 1) + (uint64_t)k];
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* For n == 0 the triangle row 0, col 0 is 0. */
-    if (n == 0)
-        return (seq_t)0;
-
-    /* Determine row r and column k in the concatenated triangle. */
-    idx_t r = isqrt(n);        /* floor(sqrt(n)) */
-    idx_t k = n - r * r;                  /* offset within row r */
-
-    /* Compute coefficient of x^k in T_{2r}(x). */
-    idx_t m = r << 1U;                    /* m = 2r (even) */
-    seq_t coeff_T = coeff_T_even(m, k);
-
-    /* Coefficient of x^k in (1 – T_{2r})/2  */
-    seq_t delta = (k == 0U) ? (seq_t)1 : (seq_t)0;
-    return (delta - coeff_T) / (seq_t)2U;
+    uint64_t N = (uint64_t)idx, r = 0;
+    while ((r + 1) * (r + 1) <= N) r++;
+    uint64_t k = N - r * r, m = 2 * r;
+    if (k & 1) return 0;
+    if (k == 0) return (seq_t)((r & 1) ? 1 : 0);
+    int64_t j = (int64_t)((m - k) / 2);
+    seq_t c = C((int64_t)m - j, j) + C((int64_t)m - j - 1, j - 1);
+    for (uint64_t i = 2; i < k; i++) c *= (seq_t)2;
+    return (j & 1) ? c : (seq_t)0 - c;
 }

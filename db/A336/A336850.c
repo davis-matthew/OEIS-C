@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(A003961(n), sigma(A003961(n))); A003961 shifts each
  *            prime of n to the next prime
- * Range:     u8 n <= 31, u16 n <= 16383, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 31, u16 n <= 1023, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9917 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

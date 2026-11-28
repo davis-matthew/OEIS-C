@@ -8,9 +8,9 @@
  *            (A034448(n)+A048250(n))/2 with A034448 = prod(1+p^e), A048250 =
  *            prod(1+p), and A326043 is multiplicative with a(p^e) =
  *            floor((e-1+sigma(p^e))/e)
- * Range:     u8 n <= 767, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 149, u16 n <= 25409, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9286 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            multiplicative; we cache its values for reuse
  * Range:     i8 n <= 128, i16 n <= 16384, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 95 terms through n = 9897 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, mem, mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

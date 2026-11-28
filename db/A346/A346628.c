@@ -7,9 +7,9 @@
  * Formula:   a(n) satisfies the recurrence a(0) = 1, a(1) = 0, a(2) = 2. For
  *            n ≥ 3: a(n) = [(15n‑4)(n‑1)a(n‑1) + 2(n‑1)(21n‑22)a(n‑2) +
  *            23(n‑1)(n‑2)a(n‑3)] / [2n(2n+1)]
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 29, u128 n <= 54,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 29, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 995 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            Π_{i=0}^{3} (1 - (-3)^{n-i}) / (1 - (-3)^{i+1}) (n ≥ 4)
  * Range:     u8 n <= 4, u16 none, u32 n <= 9, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 444 (2026-11-01)
+ * Validated: full, pass, 497 terms through n = 500 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            a(1) = 6. This implements the recurrence defined in OEIS A177122
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 24, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 944 (2026-11-03)
+ * Validated: full, pass, 1174 terms through n = 1173 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

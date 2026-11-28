@@ -10,7 +10,7 @@
  *            p·10^(2*j) with p∈{1,4,9} and j≥3
  * Range:     u8 n <= 10, u16 n <= 19, u32 n <= 26, u64 n <= 41, u128 n <= 69,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 936 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A010846(A019565(n)) for n >= 0 (flat index of the table;
  *            row r>=1 has k=0..2^(r-1)-1 and uses A019565(2^(r-1)+k));
  *            a(0)=1. Counts m-smooth-over-prime-set numbers by DFS
- * Range:     u8 n <= 22, u16 n <= 509, u32 n <= 3961, u64 n <= 16384,
- *            u128 n <= 16384, big any n
- * Validated: standard, pass, 80 terms through n = 9788 (2026-11-10)
+ * Range:     u8 n <= 22, u16 n <= 118, u32 n <= 1022, u64 n <= 16384,
+ *            u128 n <= 16384, big n <= 13273
+ * Validated: full, timeout, 13274 terms through n = 13273 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

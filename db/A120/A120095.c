@@ -12,7 +12,7 @@
  *            computes the required T(r,c). Complexity is O(r²)...
  * Range:     u8 n <= 23, u16 n <= 48, u32 n <= 125, u64 n <= 332,
  *            u128 n <= 915, big any n
- * Validated: standard, pass, 71 terms through n = 9504 (2026-11-03)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 93, u64 n <= 362, u128 n <= 362,
  *            big any n
- * Validated: full, pass, 362 terms through n = 362 (2026-11-03)
+ * Validated: full, pass, 362 terms through n = 362 (2026-11-20)
  * Helpers:   get_digits, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

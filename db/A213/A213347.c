@@ -10,7 +10,7 @@
  *            triangle A213347
  * Range:     u8 n <= 8, u16 n <= 20, u32 n <= 69, u64 n <= 265,
  *            u128 n <= 1040, big any n
- * Validated: standard, pass, 49 terms through n = 2344 (2026-11-01)
+ * Validated: full, pass, 2352 terms through n = 2356 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

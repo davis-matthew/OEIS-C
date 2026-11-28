@@ -9,7 +9,7 @@
  *            k) * Bell(ceil(n/2)-k)
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 30, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 769 (2026-11-03)
+ * Validated: full, pass, 773 terms through n = 772 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

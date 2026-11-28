@@ -8,7 +8,7 @@
  *            A008966(m)=1 if m squarefree else 0
  * Range:     u8 n <= 23, u16 n <= 47, u32 n <= 119, u64 n <= 359,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 106 terms through n = 8045 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

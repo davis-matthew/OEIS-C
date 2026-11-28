@@ -10,9 +10,9 @@
  * Formula:   a(0)=0, a(1)=1; for n>1, let u be the least unused integer of
  *            opposite sign. If |a(n)-u| is a perfect square, a(n+1)=u;
  *            otherwise a(n+1)=a(n)+sign(a(n))
- * Range:     i8 n <= 24, i16 n <= 1302, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 24, i16 n <= 399, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9139 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

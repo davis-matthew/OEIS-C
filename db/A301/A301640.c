@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   not stated
- * Range:     i8 n <= 11, i16 n <= 228, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 11, i16 n <= 181, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8483 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

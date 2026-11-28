@@ -8,7 +8,7 @@
  *            that every suffix (in base‑6) is prime. a(1) is the first term
  * Range:     u8 none, u16 none, u32 n <= 212, u64 n <= 454, u128 n <= 454,
  *            big any n
- * Validated: full, pass, 454 terms through n = 454 (2026-11-03)
+ * Validated: full, pass, 454 terms through n = 454 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2 * (3^n - 6 * 4^n + 12 * 5^n)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 11, u64 n <= 25, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1199 (2026-11-01)
+ * Validated: full, pass, 1429 terms through n = 1428 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

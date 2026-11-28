@@ -4,126 +4,47 @@
  *
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
- * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 10000, u64 n <= 10000,
+ * Formula:   a(n) = p^Omega(n), p = greatest prime <= floor(n^(1/Omega(n))) (products only)
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9836 (2026-11-02)
- * Helpers:   bigomega, ipow, is_prime_seq
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  Computes OEIS A273284: a(n) = (A273282(n))^Ω(n)
- *  where Ω(n) = total number of prime factors of n (counted with multiplicity)
- *  and A273282(n) = largest prime p such that p^Ω(n) ≤ n.
- *
- *  For each n ≥ 2 this function returns a(n) exactly.
- *  It uses a cache of primes up to the largest root seen so far,
- *  and a binary search to find the correct prime.  All arithmetic
- *  is performed with seq_t as required by the build.
- */
-
 #include <stdint.h>
-#include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/bigomega.h"
-#include "../utils/ipow.h"
-#include "../utils/is_prime_seq.h"
 
-static uint64_t *prime_list = NULL;   /* primes <= current_limit, sorted */
-static size_t prime_count  = 0;
-static idx_t  current_limit = 0;
-
-/* Build a prime sieve up to 'limit' (inclusive).  Resulting array is
- * sorted ascending.  Call only when 'limit' > current_limit. */
-static void ensure_prime_sieve(idx_t limit)
+static uint64_t cpow(uint64_t x, uint64_t k, uint64_t n)       /* x^k, capped at n+1 */
 {
-    if (limit <= current_limit)
-        return;
-
-    /* free previous list if any */
-    free(prime_list);
-
-    /* Simple sieve of Eratosthenes */
-    size_t sz = (size_t)limit + 1;
-    bool *is_composite = (bool*)malloc(sz);
-    for (size_t i = 0; i < sz; ++i)
-        is_composite[i] = false;
-
-    for (idx_t i = 2; i * i <= limit; ++i)
-        if (!is_composite[(size_t)i])
-            for (idx_t j = i * i; j <= limit; j += i)
-                is_composite[(size_t)j] = true;
-
-    /* Count primes */
-    size_t cnt = 0;
-    for (idx_t i = 2; i <= limit; ++i)
-        if (!is_composite[(size_t)i])
-            ++cnt;
-
-    /* Allocate result array */
-    prime_list = (uint64_t*)malloc(cnt * sizeof(uint64_t));
-    prime_count = cnt;
-    size_t k = 0;
-    for (idx_t i = 2; i <= limit; ++i)
-        if (!is_composite[(size_t)i])
-            prime_list[k++] = (uint64_t)i;
-
-    free(is_composite);
-    current_limit = limit;
+    unsigned __int128 r = 1;
+    for (uint64_t i = 0; i < k; i++) { r *= x; if (r > n) return n + 1; }
+    return (uint64_t)r;
+}
+static uint64_t iroot(uint64_t n, uint64_t k)                  /* floor(n^(1/k)) */
+{
+    uint64_t lo = 1, hi = n;
+    while (lo < hi) { uint64_t mid = lo + (hi - lo + 1) / 2; if (cpow(mid, k, n) <= n) lo = mid; else hi = mid - 1; }
+    return lo;
+}
+static uint64_t bigomega64(uint64_t m)
+{
+    uint64_t c = 0;
+    for (uint64_t p = 2; p * p <= m; p++) while (m % p == 0) { m /= p; c++; }
+    return c + (m > 1);
+}
+static int isprime64(uint64_t m)
+{
+    if (m < 2) return 0;
+    for (uint64_t q = 2; q * q <= m; q++) if (m % q == 0) return 0;
+    return 1;
 }
 
-/* Integer k-th root of n: floor(n^(1/k)).  Using binary search and big_pow. */
-static seq_t kth_root(seq_t n, idx_t k)
-{
-    seq_t low  = 1;
-    seq_t high = n;
-    seq_t ans  = 1;
-
-    while (low <= high) {
-        seq_t mid = (low + high) / 2;
-        seq_t powmid = ipow(mid, (seq_t)k);
-
-        if (powmid <= n) {
-            ans = mid;
-            low = mid + 1;
-        } else {
-            high = mid - 1;
-        }
-    }
-    return ans;
-}
-
-/* Main sequence function. */
 seq_t a(idx_t n)
 {
-    if (n < 2)          /* behaviour below offset irrelevant */
-        return 0;
-
-    seq_t omega_seq = bigomega(n);      /* Ω(n) as seq_t */
-    idx_t omega = (idx_t)omega_seq;     /* small enough for idx_t */
-
-    /* Compute floor(n^(1/ω)) */
-    seq_t root = kth_root((seq_t)n, omega);
-    uint64_t root_uint = (uint64_t)root;    /* for prime search */
-
-    /* Ensure primes up to root */
-    ensure_prime_sieve((idx_t)root_uint);
-
-    /* Binary search largest prime ≤ root */
-    size_t lo = 0, hi = prime_count - 1;
-    size_t best = 0;
-    while (lo <= hi) {
-        size_t mid = (lo + hi) / 2;
-        if (prime_list[mid] <= root_uint) {
-            best = mid;
-            lo   = mid + 1;
-        } else {
-            if (mid == 0) break;
-            hi = mid - 1;
-        }
-    }
-    seq_t p = (seq_t)prime_list[best];
-
-    return ipow(p, (seq_t)omega);
+    uint64_t N = (uint64_t)n, k = bigomega64(N), r = iroot(N, k);
+    while (!isprime64(r)) r--;
+    seq_t v = 1;
+    for (uint64_t i = 0; i < k; i++) v *= (seq_t)r;
+    return v;
 }

@@ -9,7 +9,7 @@
  *            binomial(m,j)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 5, u64 n <= 7, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 21 terms through n = 21 (2026-11-10)
+ * Validated: full, pass, 21 terms through n = 21 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

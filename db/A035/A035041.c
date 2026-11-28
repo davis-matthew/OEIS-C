@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^n - C(n,0) - C(n,1) - ... - C(n,8)
  * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

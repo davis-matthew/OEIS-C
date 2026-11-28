@@ -10,9 +10,9 @@
  *            a(4)=4, a(5)=5, a(6)=6, a(7)=7, * a(8)=8, a(9)=9, a(10)=10,
  *            a(11)=11, a(12)=12, a(13)=13, * a(14)=14, a(15)=15, a(16)=17, …
  *            (OEIS A046100)
- * Range:     u8 n <= 72, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 105, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9410 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

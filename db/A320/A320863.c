@@ -6,7 +6,7 @@
  * Keywords:  base, nonn
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 none, u64 n <= 2, u128 n <= 6, big any n
- * Validated: standard, pass, 25 terms through n = 166 (2026-11-03)
+ * Validated: full, pass, 170 terms through n = 170 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(0) = 0; for n > 0, a(n) = a(n-1) + (A008966(4n-1) –
  *            A008966(4n+1))
- * Range:     i8 n <= 33, i16 n <= 8495, i32 n <= 11111, i64 n <= 11111,
+ * Range:     i8 n <= 33, i16 n <= 8191, i32 n <= 11111, i64 n <= 11111,
  *            i128 n <= 11111, big any n
- * Validated: standard, pass, 122 terms through n = 9801 (2026-11-03)
+ * Validated: full, pass, 11112 terms through n = 11111 (2026-11-20)
  * Helpers:   is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            representation)
  * Range:     u8 n <= 10098, u16 n <= 10098, u32 n <= 10098, u64 n <= 10098,
  *            u128 n <= 10098, big any n
- * Validated: standard, pass, 106 terms through n = 9853 (2026-11-01)
+ * Validated: full, pass, 10098 terms through n = 10098 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

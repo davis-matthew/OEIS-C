@@ -10,7 +10,7 @@
  *            k*(k+1)/2 (mod 2^r) for the irregular table A329278
  * Range:     u8 n <= 533, u16 n <= 8190, u32 n <= 8190, u64 n <= 8190,
  *            u128 n <= 8190, big any n
- * Validated: standard, pass, 91 terms through n = 7065 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8190 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = sigma(n) - Sum_{k=0}^{v2(n)} 2^k where sigma(n) is the
  *            sum of all divisors of n and v2(n) is the exponent of 2 in n's
  *            prime factorisation
- * Range:     u8 n <= 16, u16 n <= 4908, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9566 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

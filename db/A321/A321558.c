@@ -8,9 +8,9 @@
  *            implementation uses the multiplicative closed form: For p odd
  *            prime, a(p^k) = (p^(2k+2) - 1)/(p^2 - 1) For p = 2, a(2^k) = -
  *            (2^(2k+1) + 7)/3 and a(1) = 1
- * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 3208, i64 n <= 10000,
+ * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 222, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 8142 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_u64_idx, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

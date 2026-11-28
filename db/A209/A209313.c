@@ -8,7 +8,7 @@
  * Formula:   a(n) = A006128(n) – A089251(n)
  * Range:     u8 n <= 12, u16 n <= 34, u32 n <= 106, u64 n <= 360,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 991 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

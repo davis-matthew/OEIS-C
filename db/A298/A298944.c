@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 2^(c-1) mod c^2, where c is the nth composite number
- * Range:     u8 n <= 8, u16 n <= 213, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 200, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9162 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

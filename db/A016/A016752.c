@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2*n)^12
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 3, u64 n <= 20, u128 n <= 812,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 9229 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

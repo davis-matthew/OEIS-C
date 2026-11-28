@@ -10,9 +10,9 @@
  *            Möbius function). The implementation keeps a sieve of μ up to
  *            the current limit, a prefix‑sum array to test sums in O(1), and
  *            a cache of previously computed a(n)
- * Range:     u8 n <= 206, u16 n <= 68, u32 n <= 66, u64 n <= 1000,
+ * Range:     u8 n <= 128, u16 n <= 68, u32 n <= 66, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 98 terms through n = 971 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

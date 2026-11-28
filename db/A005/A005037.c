@@ -12,7 +12,7 @@
  *            quotients are built from prime exponents (Legendre's for...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 23, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

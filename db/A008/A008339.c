@@ -4,70 +4,67 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(1) = 1; for n ≥ 1, a(n+1) = lcm(a(n),n)/gcd(a(n),n)
- *            (equivalently a(n+1) = a(n)*n/gcd(a(n),n)^2)
+ * Formula:   a(n+1) = lcm(a(n),n)/gcd(a(n),n): v_p(a(n+1)) = |v_p(a(n)) - v_p(n)|
  * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 32, u64 n <= 65, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 998 (2026-11-03)
- * Helpers:   gcd, mem
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include <string.h>
-#include "../utils/gcd.h"
-#include "../utils/mem.h"
+#include <stdlib.h>
 
-/* Helper: safe multiplication for seq_t */
-static inline seq_t seq_mul(seq_t a, seq_t b) {
-    return a * b;
+/* a(n) is kept as its prime exponent vector E[p] (p <= current index), and
+   the value is the product Prod p^E[p] taken in seq_t, which is exact in the
+   big build and exact mod 2^w in fixed widths (multiplications only). */
+static uint32_t *E = NULL;
+static uint64_t ecap = 0, done = 1;
+
+static void need(uint64_t m)
+{
+    if (m < ecap) return;
+    uint64_t nc = ecap ? ecap : 1024;
+    while (nc <= m) nc *= 2;
+    E = (uint32_t *)realloc(E, nc * sizeof(uint32_t));
+    for (uint64_t i = ecap; i < nc; i++) E[i] = 0;
+    ecap = nc;
 }
 
-static seq_t *cache = NULL;          /* cache[0] unused, cache[1] = 1 */
-static size_t cache_size = 0;        /* allocated size, in slots with index 0 */
-static idx_t  computed_upto = 0;     /* highest n whose a(n) is stored */
-
-/* Ensure that the cache can hold at least indices 0..max_needed. */
-static void ensure_cache(size_t max_needed) {
-    if (cache_size > max_needed) return;
-    size_t new_size = cache_size > 0 ? cache_size * 2 : 64;
-    while (new_size <= max_needed) new_size *= 2;
-    seq_t *tmp = mem_resize(seq_t, cache, new_size);
-    if (!tmp) exit(EXIT_FAILURE);     /* allocation failure */
-    cache = tmp;
-    cache_size = new_size;
+static seq_t value(uint64_t upto)
+{
+    seq_t v = 1;
+    for (uint64_t p = 2; p <= upto && p < ecap; p++)
+        for (uint32_t j = 0; j < E[p]; j++) v *= (seq_t)p;
+    return v;
 }
 
-seq_t a(idx_t n) {
-    if (n < 1) return 0;   /* offset starts at 1 */
+/* exponents of m: pr[i]^ex[i] */
+static int factor(uint64_t m, uint64_t *pr, uint32_t *ex)
+{
+    int c = 0;
+    for (uint64_t p = 2; p * p <= m; p++)
+        if (m % p == 0) { pr[c] = p; ex[c] = 0; while (m % p == 0) { m /= p; ex[c]++; } c++; }
+    if (m > 1) { pr[c] = m; ex[c] = 1; c++; }
+    return c;
+}
 
-    /* Initialise the cache on first call. */
-    if (!cache) {
-        cache_size = 64;
-        cache = mem_new(seq_t, cache_size);
-        if (!cache) exit(EXIT_FAILURE);
-        cache[0] = 0;          /* unused */
-        cache[1] = (seq_t)1;   /* a(1) */
-        computed_upto = 1;
+seq_t a(idx_t n)
+{
+    uint64_t N = (uint64_t)n;
+    if (N < done) {
+        for (uint64_t i = 0; i < ecap; i++) E[i] = 0;
+        done = 1;
     }
-
-    /* Grow cache to accommodate index n. */
-    ensure_cache((size_t)n);
-
-    /* Compute missing values up to n using the recurrence:
-       a(i) = a(i-1) * (i-1) / gcd(a(i-1), i-1)^2  for i ≥ 2. */
-    for (idx_t i = computed_upto + 1; i <= n; ++i) {
-        seq_t prev = cache[(size_t)(i - 1)];
-        idx_t m = (idx_t)(i - 1);
-        seq_t g   = gcd(prev, (seq_t)m);
-        seq_t p   = prev / g;
-        seq_t q   = (seq_t)m / g;
-        cache[(size_t)i] = seq_mul(p, q);
+    need(N + 1);
+    for (; done < N; done++) {
+        uint64_t pr[64]; uint32_t ex[64];
+        int c = factor(done, pr, ex);
+        for (int i = 0; i < c; i++) {
+            uint32_t e = E[pr[i]];
+            E[pr[i]] = e > ex[i] ? e - ex[i] : ex[i] - e;
+        }
     }
-    computed_upto = n;
-
-    return cache[(size_t)n];
+    return value(N);
 }

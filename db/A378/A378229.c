@@ -11,7 +11,7 @@
  *            A003961(p) = nextprime(p)
  * Range:     i8 n <= 5, i16 n <= 69, i32 n <= 12389, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 74 terms through n = 9902 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

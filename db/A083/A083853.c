@@ -12,7 +12,7 @@
  *            counting subsets of the Fibonacci coins
  * Range:     u8 n <= 22, u16 n <= 82, u32 n <= 82, u64 n <= 82, u128 n <= 82,
  *            big any n
- * Validated: standard, pass, 72 terms through n = 81 (2026-11-03)
+ * Validated: full, pass, 82 terms through n = 82 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

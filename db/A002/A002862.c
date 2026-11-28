@@ -12,7 +12,7 @@
  *            B_{n/k}. Fixed-width builds compute modulo several prim...
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 24, u64 n <= 45, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 667 (2026-11-03)
+ * Validated: full, pass, 750 terms through n = 750 (2026-11-20)
  * Helpers:   mem, mulmod, powmod_u64, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

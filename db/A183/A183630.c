@@ -8,7 +8,7 @@
  * Formula:   a(n) = 6050 + 127*2^(n+2) + 3^(n+1) (OEIS A183630)
  * Range:     u8 none, u16 n <= 6, u32 n <= 19, u64 n <= 39, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 149 (2026-11-01)
+ * Validated: full, pass, 149 terms through n = 149 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

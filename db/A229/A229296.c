@@ -8,9 +8,9 @@
  * Formula:   a(n) = 2*A086933(n) – the number of solutions to x^2 + y^2 ≡ n
  *            (mod 2n) with 0 ≤ x,y < 2n. The function works for all supported
  *            seq_t and idx_t types
- * Range:     u8 n <= 8, u16 n <= 203, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 83 terms through n = 981 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

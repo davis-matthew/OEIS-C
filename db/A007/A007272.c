@@ -8,7 +8,7 @@
  *            60*(2n)!/(n!*(n+3)!)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 21, u64 n <= 38, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1574 (2026-11-03)
+ * Validated: full, pass, 1678 terms through n = 1677 (2026-11-20)
  * Helpers:   gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

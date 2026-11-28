@@ -10,7 +10,7 @@
  *            prime powers
  * Range:     u8 n <= 3, u16 n <= 19, u32 n <= 124, u64 n <= 124,
  *            u128 n <= 124, big any n
- * Validated: standard, pass, 56 terms through n = 123 (2026-11-01)
+ * Validated: full, pass, 124 terms through n = 124 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

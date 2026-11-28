@@ -5,30 +5,32 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac, easy
- * Formula:   a(1)=a(2)=a(3)=2; for n≥4, a(n)=1+2^(n‑2) if n even,
- *            a(n)=(1+2^(n‑2))/3 if n odd
+ * Formula:   a(1..3) = 2; a(n) = 2^(n-2) + 1, divided by 3 when n is odd
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 970 (2026-11-01)
- * Helpers:   pow2
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include "../utils/pow2.h"
+#include <stdint.h>
 
+/* The division by 3 is exact; in fixed widths it is a multiplication by the
+   inverse of 3 mod 2^128 (0xAAAA...AB), which is exact mod 2^w. */
 seq_t a(idx_t n)
 {
-    if (n == 1 || n == 2 || n == 3)
-        return (seq_t)2;
-
-    /* n ≥ 4 */
-    seq_t p = pow2(n - 2);     /* p = 2^(n-2) */
-    seq_t res = p + 1;         /* 1 + 2^(n-2) */
-
-    if (n & 1)                /* odd n → divide by 3 */
-        res = res / 3;
-
-    return res;
+    if (n <= 3) return 2;
+    seq_t p = 1;
+    for (idx_t i = 0; i < n - 2; i++) p *= (seq_t)2;
+    seq_t r = p + (seq_t)1;
+    if (n & 1) {
+#ifdef __cplusplus
+        r = r / (seq_t)3;
+#else
+        unsigned __int128 inv3 = ((unsigned __int128)0xAAAAAAAAAAAAAAAAull << 64) | 0xAAAAAAAAAAAAAAABull;
+        r = (seq_t)((unsigned __int128)r * inv3);
+#endif
+    }
+    return r;
 }

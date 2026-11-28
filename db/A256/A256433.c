@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if n is a dodecahedral number, 0 otherwise. A
  *            dodecahedral number is m(3m-1)(3m-2)/2 for some integer m ≥ 0
- * Range:     u8 n <= 623, u16 n <= 105994, u32 n <= 105995, u64 n <= 105995,
+ * Range:     u8 n <= 231, u16 n <= 20824, u32 n <= 105995, u64 n <= 105995,
  *            u128 n <= 105995, big any n
- * Validated: standard, pass, 101 terms through n = 8787 (2026-11-01)
+ * Validated: full, pass, 105996 terms through n = 105995 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

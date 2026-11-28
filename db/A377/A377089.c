@@ -8,7 +8,7 @@
  *            (A376272); computed by a search with cycle detection on each map
  * Range:     u8 n <= 3, u16 n <= 1045, u32 n <= 12205, u64 n <= 12205,
  *            u128 n <= 12205, big any n
- * Validated: standard, pass, 63 terms through n = 9974 (2026-11-10)
+ * Validated: full, pass, 12205 terms through n = 12205 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n)=1 for 1 ≤ n ≤ 8; a(n)=a(n-1)+…+a(n-8) for n>8
  * Range:     u8 n <= 14, u16 n <= 22, u32 n <= 38, u64 n <= 70, u128 n <= 134,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 998 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

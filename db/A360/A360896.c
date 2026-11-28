@@ -8,7 +8,7 @@
  *            k) * a(n-1-2k) (n >= 1)
  * Range:     i8 n <= 11, i16 n <= 16, i32 n <= 25, i64 n <= 41, i128 n <= 69,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 947 (2026-11-03)
+ * Validated: full, pass, 953 terms through n = 952 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

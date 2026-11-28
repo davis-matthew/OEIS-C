@@ -5,12 +5,12 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
- * Formula:   a(n) = signum(A033879(n)) * A103977(n) A033879(n) = 2*n - σ(n)
- *            If A033879(n) ≥ 0, a(n) = A033879(n); otherwise a(n) =
- *            -A103977(n) (Zumkeller deficiency)
+ * Formula:   a(n) = 2n - sigma(n) if that is >= 0, else -A103977(n), the Zumkeller
+ *            deficiency min |sum +-d| over the divisors = min |sigma - 2S| over
+ *            subset sums S of the divisors (exact bitset DP)
  * Range:     i8 n <= 130, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 107 terms through n = 8737 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -18,87 +18,27 @@
 
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
+#include <string.h>
 
-/* sum of all divisors of n, including n itself */
-static seq_t sigma_of(uint64_t n)
-{
-    seq_t sum = 1;                 /* initialise with divisor 1 */
-    uint64_t m = n;
-    for (uint64_t p = 2; p * p <= m; ++p) {
-        if (m % p == 0) {
-            seq_t term = 1;
-            seq_t p_pow = 1;
-            while (m % p == 0) {
-                m /= p;
-                p_pow *= (seq_t)p;   /* p^k */
-                term += p_pow;       /* 1 + p + p^2 + … + p^k */
-            }
-            sum *= term;              /* multiply by factor contribution */
-        }
-    }
-    if (m > 1) {                   /* remaining prime factor */
-        sum *= ((seq_t)1 + (seq_t)m);
-    }
-    return sum;
-}
-
-/* Signed variant of Zumkeller deficiency: a(n) */
+/* (The old code got the Zumkeller deficiency wrong, e.g. 945 is Zumkeller,
+   so a(945) = 0, not -1.) */
 seq_t a(idx_t n)
 {
-    uint64_t N = (uint64_t)n;
-
-    seq_t sigma = sigma_of(N);
-    seq_t deficiency = (seq_t)2 * (seq_t)N - sigma;
-
-    if (deficiency >= 0) {
-        return deficiency;          /* non‑abundant case */
+    uint64_t m = (uint64_t)n, d, sig = 0, s, best;
+    unsigned char *R;
+    if (m < 1) return (seq_t)0;
+    for (d = 1; d <= m; d++) if (m % d == 0) sig += d;
+    if (2 * m >= sig) return (seq_t)(2 * m - sig);
+    R = (unsigned char *)calloc(sig + 1, 1);
+    if (!R) exit(EXIT_FAILURE);
+    R[0] = 1;
+    for (d = 1; d <= m; d++) {
+        if (m % d) continue;
+        for (s = sig; s >= d; s--) if (R[s - d]) R[s] = 1;
     }
-
-    /* Gather proper divisors (exclude N itself) */
-    uint64_t divisors[256];
-    size_t dcnt = 0;
-    for (uint64_t d = 1; d * d <= N; ++d) {
-        if (N % d == 0) {
-            uint64_t d1 = d;
-            uint64_t d2 = N / d;
-            if (d1 != N) {
-                divisors[dcnt++] = d1;
-            }
-            if (d2 != N && d2 != d1) {
-                divisors[dcnt++] = d2;
-            }
-        }
-    }
-
-    /* Sum of proper divisors */
-    uint64_t sum_total = 0;
-    for (size_t i = 0; i < dcnt; ++i) {
-        sum_total += divisors[i];
-    }
-    int total = (int)sum_total;            /* used as array size (small n) */
-
-    /* Subset sum DP to find minimal deficit to equal partition */
-    uint8_t *dp = (uint8_t*)calloc(total + 1, sizeof(uint8_t));
-    if (!dp) return 0; /* safety, though unlikely */
-    dp[0] = 1;
-    for (size_t idx = 0; idx < dcnt; ++idx) {
-        int di = (int)divisors[idx];
-        for (int s = total; s >= di; --s) {
-            if (dp[s - di]) dp[s] = 1;
-        }
-    }
-
-    /* Find largest achievable sum ≤ total/2 */
-    int half = total / 2;
-    seq_t best_diff = (seq_t)sum_total;    /* initialise with sum_total (worst) */
-    for (int s = half; s >= 0; --s) {
-        if (dp[s]) {
-            best_diff = (seq_t)sum_total - (seq_t)(2 * (seq_t)s);
-            break;
-        }
-    }
-    free(dp);
-
-    return -best_diff;                     /* negative of Zumkeller deficiency */
+    best = sig;
+    for (s = 0; s <= sig; s++)
+        if (R[s]) { uint64_t v = sig > 2 * s ? sig - 2 * s : 2 * s - sig; if (v < best) best = v; }
+    free(R);
+    return (seq_t)0 - (seq_t)best;
 }

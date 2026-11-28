@@ -11,7 +11,7 @@
  *            multiplies the series by 1/(1-x^k) c(k) times (additions only)
  * Range:     u8 n <= 22, u16 n <= 43, u32 n <= 94, u64 n <= 220,
  *            u128 n <= 548, big any n
- * Validated: standard, pass, 66 terms through n = 9308 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

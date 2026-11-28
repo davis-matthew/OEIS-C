@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d divides n} (d!)^(n/d)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 441 (2026-11-01)
+ * Validated: full, pass, 449 terms through n = 449 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

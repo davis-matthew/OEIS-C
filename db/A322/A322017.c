@@ -10,7 +10,7 @@
  *            n-1 if g(n) > g(n-1), else n+1 if g(n+1) < g(n), else 0
  * Range:     u8 n <= 256, u16 n <= 16383, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 107 terms through n = 9854 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            Here c(k) is the number of connected labeled graphs on k nodes
  * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 44, u64 n <= 77, u128 n <= 152,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 902 (2026-11-03)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

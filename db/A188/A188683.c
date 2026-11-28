@@ -8,9 +8,9 @@
  *            Recurrence: 4*(n+2)^2*(4*n^2+16*n+15)*a(n+2) -
  *            (713*n^4+4246*n^3+9421*n^2+9224*n+3360)*a(n+1) -
  *            9*(9*n^2+27*n+20)^2*a(n) = 0 Base values: a(0)=1, a(1)=2
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 24,
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 587 (2026-11-01)
+ * Validated: full, pass, 607 terms through n = 606 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

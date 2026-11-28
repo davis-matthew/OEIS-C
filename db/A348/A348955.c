@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, d <= sqrt(n)} a(d)^2 (OEIS A348955)
  * Range:     u8 n <= 1439, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 106 terms through n = 8446 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

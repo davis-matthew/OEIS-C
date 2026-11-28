@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 126, u16 n <= 15625, u32 n <= 15625, u64 n <= 15625,
  *            u128 n <= 15625, big any n
- * Validated: standard, pass, 94 terms through n = 9503 (2026-11-01)
+ * Validated: full, pass, 15626 terms through n = 15625 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

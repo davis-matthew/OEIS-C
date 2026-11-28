@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = [(b*n+c)*r] - b*[n*r] - [c*r], with r = (1+sqrt(5))/2, b
  *            = 3, c = 2
- * Range:     u8 n <= 37, u16 n <= 9845, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 37, u16 n <= 9768, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 131 terms through n = 9846 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_u128_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

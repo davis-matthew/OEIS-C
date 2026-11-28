@@ -10,7 +10,7 @@
  *            C(k-1)*(4k-2)/(k+1), so odd(C(k)) = odd(C(k-1))*(2k-1)/odd(k+1)
  * Range:     i8 n <= 7, i16 n <= 12, i32 n <= 21, i64 n <= 37, i128 n <= 71,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            A318833(n) = n + prod_{p|n}(1-p)
  * Range:     i8 n <= 59, i16 n <= 1439, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 98 terms through n = 9220 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

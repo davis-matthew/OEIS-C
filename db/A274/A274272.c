@@ -8,7 +8,7 @@
  *            a(n)=155*a(n-1)-3874*a(n-2)+15470*a(n-3)+3875*a(n-4)-15625*a(n-5)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 10, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 439 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

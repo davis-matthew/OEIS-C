@@ -7,7 +7,7 @@
  * Formula:   a(n) = -1 + Sum_{i=1..n} (n-i+1)*phi(i) for n >= 2, a(1) = 1
  * Range:     u8 n <= 12, u16 n <= 85, u32 n <= 100, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 63 terms through n = 87 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

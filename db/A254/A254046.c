@@ -9,7 +9,7 @@
  *            a(1) = 1 (indices start at 1)
  * Range:     u8 n <= 9842, u16 n <= 9842, u32 n <= 9842, u64 n <= 9842,
  *            u128 n <= 9842, big any n
- * Validated: standard, pass, 144 terms through n = 9800 (2026-11-03)
+ * Validated: full, pass, 9842 terms through n = 9842 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

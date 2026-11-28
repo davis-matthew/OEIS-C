@@ -7,9 +7,9 @@
  * Formula:   a(n) = T(r,k) = (k+1)*(r-k+1) where r is the smallest positive
  *            integer with r(r+1)/2 >= n and k = n - (r-1)r/2 (the position of
  *            n in row r)
- * Range:     u8 n <= 274, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 255, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1239 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

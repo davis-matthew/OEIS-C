@@ -9,7 +9,7 @@
  *            [x^k] d/dx log((1+x)^(1-x)) = -log(1+x) + (1-x)/(1+x))
  * Range:     i8 n <= 6, i16 n <= 11, i32 n <= 16, i64 n <= 23, i128 n <= 37,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 439 (2026-11-03)
+ * Validated: full, pass, 454 terms through n = 453 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

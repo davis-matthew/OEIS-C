@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{i=1..n} Π_{j=1..n} (i^2 + j)
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 3, u64 n <= 4, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 22 (2026-11-03)
+ * Validated: full, pass, 23 terms through n = 22 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   not stated
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 199 (2026-11-01)
- * Helpers:   sieve_first_n_primes
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-24)
+ * Helpers:   sieve_first_n_primes, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -30,17 +30,7 @@
 #include <string.h>
 #include <math.h>
 #include "../utils/sieve_first_n_primes.h"
-
-/* Helper to grow an array */
-static void ensure_capacity(size_t needed, size_t *cap, void **ptr, size_t elem_size)
-{
-    if (needed > *cap) {
-        void *tmp = realloc(*ptr, needed * elem_size);
-        if (!tmp) abort();             /* allocation failure */
-        *ptr = tmp;
-        *cap = needed;
-    }
-}
+#include "../utils/mem.h"
 
 seq_t a(idx_t n)
 {
@@ -55,8 +45,11 @@ seq_t a(idx_t n)
 
     /* ensure cache has space for indices up to n (1‑based) */
     size_t needed = (size_t)n + 1;
-    if (cache_cap < needed)
-        ensure_capacity(needed, &cache_cap, (void **)&cache, sizeof(seq_t));
+    if (cache_cap < needed) {           /* mem_resize: realloc cannot move big values */
+        cache = mem_resize(seq_t, cache, needed);
+        if (!cache) abort();
+        cache_cap = needed;
+    }
 
     /* initialise first two values if not done yet */
     if (cache_last < 1 && n >= 1) cache[1] = 1;

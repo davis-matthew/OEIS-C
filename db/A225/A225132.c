@@ -11,7 +11,7 @@
  *            generating function
  * Range:     i8 n <= 16, i16 n <= 32, i32 n <= 65, i64 n <= 130,
  *            i128 n <= 260, big any n
- * Validated: standard, pass, 59 terms through n = 958 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

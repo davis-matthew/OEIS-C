@@ -9,7 +9,7 @@
  * Formula:   a(n) = A003959(A276086(n))
  * Range:     u8 n <= 10, u16 n <= 52, u32 n <= 207, u64 n <= 2096,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 77 terms through n = 8494 (2026-11-01)
+ * Validated: full, pass, 11551 terms through n = 11550 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

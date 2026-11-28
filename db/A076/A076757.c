@@ -8,7 +8,7 @@
  *            pi(k) is prime (that is, k = A077510(n))
  * Range:     u8 n <= 42, u16 n <= 5942, u32 n <= 6414, u64 n <= 6414,
  *            u128 n <= 6414, big any n
- * Validated: standard, pass, 69 terms through n = 5377 (2026-11-03)
+ * Validated: full, pass, 6414 terms through n = 6414 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

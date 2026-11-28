@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   search over primes p, keeping those where (p+1)/2 is also prime
- * Range:     u8 n <= 8, u16 n <= 486, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9794 (2026-11-03)
+ * Range:     u8 n <= 8, u16 n <= 486, u32 n <= 5046, u64 n <= 5053,
+ *            u128 n <= 5063, big n <= 4938
+ * Validated: full, timeout, 4938 terms through n = 4938 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

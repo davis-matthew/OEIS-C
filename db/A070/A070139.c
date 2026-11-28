@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of isosceles integer triangles with perimeter n
  *            having integral area
- * Range:     u8 n <= 7, u16 n <= 25, u32 n <= 369, u64 n <= 1000,
+ * Range:     u8 n <= 7, u16 n <= 25, u32 n <= 412, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 106 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

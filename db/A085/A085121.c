@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   number of ways of writing n as the sum of three odd squares.
  *            a(n) = 8 * #{(x,y,z) | x,y,z odd > 0, x² + y² + z² = n}
- * Range:     u8 n <= 65, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9300 (2026-11-01)
+ * Range:     u8 n <= 65, u16 n <= 16385, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 32203
+ * Validated: full, timeout, 32204 terms through n = 32203 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

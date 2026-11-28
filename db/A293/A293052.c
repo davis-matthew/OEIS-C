@@ -13,7 +13,7 @@
  *            pos * * T(n,m) = (n + ⌊m/√3⌋)·(m+1) + Σ_{t=1...
  * Range:     u8 n <= 7, u16 n <= 1830, u32 n <= 1830, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 83 terms through n = 1701 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

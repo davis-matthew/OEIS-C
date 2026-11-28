@@ -8,7 +8,7 @@
  *            A001764(n-3*k), A001764(n) = binomial(3*n,n)/(2*n+1)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 939 (2026-11-10)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

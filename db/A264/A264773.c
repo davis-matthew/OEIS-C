@@ -10,7 +10,7 @@
  *            r*(r+1)/2
  * Range:     u8 n <= 9, u16 n <= 20, u32 n <= 65, u64 n <= 230, u128 n <= 860,
  *            big any n
- * Validated: standard, pass, 71 terms through n = 9890 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

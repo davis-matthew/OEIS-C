@@ -10,9 +10,9 @@
  *            gcd(x,y)=1, * |k*x| < n, |k*y| < n. * * The implementation uses
  *            the Möbius inversion identity * Σ_{gcd(x,y)=1} g(x)h(y) =
  *            Σ_{d=1}^{min(m,n)} μ(d) Σ_{x'} g(dx') Σ_{y'} h(dy') * w...
- * Range:     u8 n <= 8, u16 n <= 32, u32 n <= 567, u64 n <= 1000,
+ * Range:     u8 n <= 8, u16 n <= 32, u32 n <= 528, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 60 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

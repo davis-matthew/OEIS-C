@@ -12,7 +12,7 @@
  *            other than 3, * so the function stops immediately wh...
  * Range:     u8 n <= 100, u16 n <= 100, u32 n <= 100, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: partial, pass, 100 terms through n = 100 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   digit_sum, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            3^n * n!)), using 9*(2k-1)^2 - 4 = (6k-5)*(6k-1)
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 16, u64 n <= 24, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 435 (2026-11-01)
+ * Validated: full, pass, 459 terms through n = 459 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

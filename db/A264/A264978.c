@@ -10,7 +10,7 @@
  *            digits of the rest, and multiply the factors of 3 back in
  * Range:     u8 n <= 30, u16 n <= 7381, u32 n <= 7381, u64 n <= 7381,
  *            u128 n <= 7381, big any n
- * Validated: standard, pass, 98 terms through n = 6670 (2026-11-07)
+ * Validated: full, pass, 7382 terms through n = 7381 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

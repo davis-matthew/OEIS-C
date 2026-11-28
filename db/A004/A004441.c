@@ -8,7 +8,7 @@
  *            distinct nonzero squares); for n > 120, a(n) = 4*a(n-35)
  * Range:     u8 n <= 96, u16 n <= 236, u32 n <= 516, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

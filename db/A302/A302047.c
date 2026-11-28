@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 66013, u16 n <= 66013, u32 n <= 66013, u64 n <= 66013,
+ * Range:     u8 n <= 3273, u16 n <= 66013, u32 n <= 66013, u64 n <= 66013,
  *            u128 n <= 66013, big any n
- * Validated: standard, pass, 136 terms through n = 8073 (2026-11-01)
+ * Validated: full, pass, 66013 terms through n = 66013 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

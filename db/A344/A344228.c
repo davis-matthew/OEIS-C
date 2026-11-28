@@ -9,7 +9,7 @@
  *            (n-1)*binomial(2*n-2,n+1)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 30, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 1572 (2026-11-01)
+ * Validated: full, pass, 1658 terms through n = 1658 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

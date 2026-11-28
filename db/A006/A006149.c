@@ -10,7 +10,7 @@
  *            (Legendre's formula)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 522 (2026-11-01)
+ * Validated: full, pass, 565 terms through n = 564 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

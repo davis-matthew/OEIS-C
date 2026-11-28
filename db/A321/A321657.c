@@ -7,7 +7,7 @@
  * Formula:   a(n) is the nth base‑4 deletable prime (OEIS A321657)
  * Range:     u8 n <= 40, u16 n <= 2796, u32 n <= 2796, u64 n <= 2796,
  *            u128 n <= 2796, big any n
- * Validated: standard, pass, 72 terms through n = 2494 (2026-11-03)
+ * Validated: full, pass, 2796 terms through n = 2796 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

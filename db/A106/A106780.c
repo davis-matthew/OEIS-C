@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 3300, u64 n <= 3300, u128 n <= 3300,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 3249 (2026-11-03)
+ * Validated: full, pass, 3300 terms through n = 3300 (2026-11-20)
  * Helpers:   digit_sum_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

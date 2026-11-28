@@ -9,9 +9,9 @@
  *            the p‑th Fibonacci number, using the recurrence
  *            D(ab)=aD(b)+bD(a)). The 3‑adic valuation is the maximum exponent
  *            t such that 3ᵗ divides D(n)
- * Range:     u8 n <= 1942, u16 n <= 99999, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 188, u16 n <= 65535, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 123 terms through n = 9517 (2026-11-01)
+ * Validated: full, pass, 99999 terms through n = 100000 (2026-11-20)
  * Helpers:   factorize
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

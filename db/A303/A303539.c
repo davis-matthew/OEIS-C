@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = #{(k,m) : 0 ≤ k ≤ m, n - binom(2k,k) - binom(2m,m) can be
  *            written as a sum of two squares}
- * Range:     u8 n <= 443, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 251, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 8626 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

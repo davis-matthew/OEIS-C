@@ -12,7 +12,7 @@
  *            A025610 is found b...
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 26, u64 n <= 54, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 978 (2026-11-08)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

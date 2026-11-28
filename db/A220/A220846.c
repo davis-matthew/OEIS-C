@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_(d|n) ((product_(d|n) d) / d)
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 59, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 63 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   factor_u64, ipow, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = n*(n+1)*(n^2 + 21*n + 50)/24
  * Range:     u8 n <= 5, u16 n <= 30, u32 n <= 561, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

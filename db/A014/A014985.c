@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1 - (-4)^n)/5
  * Range:     i8 n <= 4, i16 n <= 8, i32 n <= 16, i64 n <= 32, i128 n <= 64,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 972 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

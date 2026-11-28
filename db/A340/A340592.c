@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = concatenation of the prime factors of n (with
  *            multiplicity), interpreted as a decimal integer, taken modulo n
- * Range:     u8 n <= 271, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 8616 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits0, powmod, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

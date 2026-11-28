@@ -10,7 +10,7 @@
  *            2^(floor((k-1)/2))+2^(floor(k/2)))
  * Range:     u8 n <= 21, u16 n <= 105, u32 n <= 391, u64 n <= 391,
  *            u128 n <= 391, big any n
- * Validated: standard, pass, 73 terms through n = 368 (2026-11-01)
+ * Validated: full, pass, 391 terms through n = 391 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

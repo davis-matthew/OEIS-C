@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1 + ∑_{k=1..n} 8 * (k+8)^(k-1) * C(n,k)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 14, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 126 (2026-11-01)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

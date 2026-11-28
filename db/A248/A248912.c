@@ -8,7 +8,7 @@
  * Formula:   a(n) = floor(prime(n) - (n+1)*(log(n)+log(log(n))) + n)
  * Range:     i8 n <= 1399, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 9918 (2026-11-01)
+ * Validated: full, pass, 19999 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

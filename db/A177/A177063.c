@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 166 terms through n = 9656 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -67,11 +67,9 @@ seq_t a(idx_t n)
         idx_t e = two_n / d;
         if (d > e) continue;           /* ensure each unordered pair once */
 
-        seq_t d_sq = (seq_t)d * (seq_t)d;
-        seq_t e_sq = (seq_t)e * (seq_t)e;
-        seq_t sum  = d_sq + e_sq;
-
-        seq_t r = isqrt_seq(sum);
+        unsigned __int128 sum = (unsigned __int128)d * d + (unsigned __int128)e * e, r = 0;
+        for (unsigned __int128 b = (unsigned __int128)1 << 63; b; b >>= 1)   /* isqrt in 128 bits */
+            if ((r + b) * (r + b) <= sum) r += b;
         if (r * r == sum) {
             count += 1;
         }

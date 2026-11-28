@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 48, u16 n <= 8119, u32 n <= 9826, u64 n <= 9826,
  *            u128 n <= 9826, big any n
- * Validated: standard, pass, 74 terms through n = 9392 (2026-11-03)
+ * Validated: full, pass, 9826 terms through n = 9826 (2026-11-20)
  * Helpers:   largest_prime_factor, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            col; T(row, col) = 1 if col == 0 or col == row; T(row, col) = -1
  *            if (binomial(row, col) mod 2) == 1; otherwise T(row, col) = 0.
  *            The triangle is flattened row by row
- * Range:     i8 n <= 192, i16 n <= 1325, i32 n <= 1325, i64 n <= 1325,
+ * Range:     i8 n <= 127, i16 n <= 1325, i32 n <= 1325, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 107 terms through n = 1288 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            column index given by k = n - r*(r-1)/2 + 1
  * Range:     i8 n <= 16, i16 n <= 60, i32 n <= 241, i64 n <= 885,
  *            i128 n <= 3452, big any n
- * Validated: standard, pass, 66 terms through n = 4906 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

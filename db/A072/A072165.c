@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 3001, u16 n <= 3001, u32 n <= 3001, u64 n <= 3001,
  *            u128 n <= 3001, big any n
- * Validated: standard, pass, 131 terms through n = 2843 (2026-11-03)
+ * Validated: full, pass, 3001 terms through n = 3001 (2026-11-20)
  * Helpers:   isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   Sequence A268513 – numbers n such that bigomega(n) =
  *            bigomega(n*(n+1) + 41)
- * Range:     u8 n <= 6, u16 n <= 516, u32 n <= 19999, u64 n <= 20000,
+ * Range:     u8 n <= 6, u16 n <= 71, u32 n <= 12860, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 71 terms through n = 9795 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   bigomega, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A305421(n)+1)/2, where A305421(n) replaces each
  *            irreducible factor of n in GF(2)[X] with the next irreducible
  *            and multiplies them carry-lessly
- * Range:     u8 n <= 16, u16 n <= 513, u32 n <= 13106, u64 n <= 13106,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 13106, u64 n <= 13106,
  *            u128 n <= 13106, big any n
- * Validated: standard, pass, 98 terms through n = 9582 (2026-11-08)
+ * Validated: full, pass, 13106 terms through n = 13106 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

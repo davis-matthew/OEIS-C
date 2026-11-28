@@ -8,8 +8,8 @@
  * Formula:   Enumerates integers whose base‑7 representation contains a
  *            non‑zero equal number of 0’s and 1’s
  * Range:     u8 n <= 19, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 8459 (2026-11-01)
+ *            u128 n <= 10000, big n <= 8546
+ * Validated: full, timeout, 8546 terms through n = 8546 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

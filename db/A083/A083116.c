@@ -5,60 +5,35 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn
- * Formula:   a(n) = the smallest repdigit (a positive integer consisting of
- *            one digit repeated) that is a multiple of n; if no such number
- *            exists, a(n) = 0
+ * Formula:   least repdigit d...d (m digits) divisible by n, over d = 1..9; 0 if none (exact)
  * Range:     u8 n <= 11, u16 n <= 12, u32 n <= 16, u64 n <= 22, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 934 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* Find the smallest multiple of n that is a repdigit (consisting of a single digit repeated).  Return 0 if none exists. */
+/* for digit d the residues of d...d (m digits) repeat within n steps, so the
+   shortest length is found or ruled out by m <= n; shorter wins, then smaller d */
 seq_t a(idx_t n)
 {
-    if (n == 0)
-        return 0;
-
-    seq_t best = 0;
-    bool has_best = false;
-
-    for (int d = 1; d <= 9; ++d) {
-        seq_t val = d;
-        idx_t rem = (idx_t)(d % n);
-
-        /* If the single digit already works, record it. */
-        if (rem == 0) {
-            if (!has_best || val < best) {
-                best = val;
-                has_best = true;
-            }
-            continue;
-        }
-
-        /* Generate longer repdigits of the same digit and look for a divisor. */
-        for (idx_t step = 1; step < n; ++step) {
-            /* Compute the new remainder: (rem*10 + d) mod n.
-               Use 128‑bit arithmetic to avoid overflow on 64‑bit builds. */
-            __uint128_t t = (__uint128_t)rem * 10 + d;
-            rem = (idx_t)(t % n);
-
-            /* Update the numeric value of the repdigit. */
-            val = val * 10 + d;
-
-            if (rem == 0) {
-                if (!has_best || val < best) {
-                    best = val;
-                    has_best = true;
-                }
-                break; /* Found the shortest repdigit for this digit. */
-            }
-        }
+    uint64_t N = (uint64_t)n, bm = 0;
+    int bd = 0;
+    for (int d = 1; d <= 9; d++) {
+        uint64_t r = (uint64_t)d % N, m = 1;
+        while (r && m < N) { r = (r * 10 + (uint64_t)d) % N; m++; }
+        if (r == 0 && (!bd || m < bm)) { bm = m; bd = d; }
     }
-
-    return has_best ? best : 0;
+    if (!bd) return 0;
+    bn v = {0};
+    bn_set_u64(&v, 0);
+    for (uint64_t i = 0; i < bm; i++) { bn_mul_u32(&v, 10); bn_add_u64(&v, (uint64_t)bd); }
+    seq_t r = bn_to_seq(&v);
+    bn_free(&v);
+    return r;
 }

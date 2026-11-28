@@ -7,8 +7,8 @@
  * Formula:   a(n) = n * q(n), where q(n) is the number of partitions of n
  *            into distinct parts
  * Range:     u8 n <= 13, u16 n <= 42, u32 n <= 155, u64 n <= 600,
- *            u128 n <= 2377, big any n
- * Validated: standard, pass, 61 terms through n = 9626 (2026-11-03)
+ *            u128 n <= 2377, big n <= 5542
+ * Validated: full, timeout, 5543 terms through n = 5542 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

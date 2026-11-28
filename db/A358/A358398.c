@@ -11,7 +11,7 @@
  *            inclusion–exclusion over the integer roots a of the cubic
  * Range:     u8 n <= 4, u16 n <= 67, u32 n <= 1250, u64 n <= 1250,
  *            u128 n <= 1250, big any n
- * Validated: standard, pass, 61 terms through n = 1203 (2026-11-02)
+ * Validated: full, pass, 1250 terms through n = 1250 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

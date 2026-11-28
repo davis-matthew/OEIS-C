@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = n^2 / gcd(n^2, σ₂(n)) where σ₂(n) = Σ_{d|n} d²
  *            (Denominator of the reduced fraction Σ_{d|n} 1/d²)
- * Range:     u8 n <= 5, u16 n <= 21, u32 n <= 2551, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 21, u32 n <= 345, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9884 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

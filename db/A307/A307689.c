@@ -5,104 +5,48 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look
- * Formula:   not stated
+ * Formula:   C(n) = min_{1<=a<=n/2} (n - 2a + C(a) + C(n-a)); a(n) = Sum over minimising a of
+ *            a(a) a(n-a) (a < n-a) or C(a(a)+1, 2) (a = n-a); a(1) = 1 (exact)
  * Range:     u8 n <= 41, u16 n <= 82, u32 n <= 164, u64 n <= 329,
  *            u128 n <= 658, big any n
- * Validated: standard, pass, 80 terms through n = 3795 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Sequence A307689: number of rooted binary trees on n leaves with minimal Colless index.
-   Recurrence:
-   a(1)=1.
-   For n≥2:
-      C[n] = min_{1≤a≤n/2} ( (n-2*a) + C[a] + C[n‑a] ).
-      a[n] = Σ_{1≤a≤n/2, val==C[n]} ( a[a]*a[n‑a]   if a< n‑a
-                                      binomial(a[a]+1,2)  if a==n‑a ).
-   (The binomial term accounts for symmetry when the two subtrees have equal size.) */
-
 #include <stdint.h>
 #include <stdlib.h>
-#include <stddef.h>
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
 
-static seq_t *a_cache = NULL;       /* a[n] values                           */
-static idx_t *C_cache = NULL;       /* minimal Colless index for each n      */
-static idx_t  cache_size = 0;       /* allocated capacity in indices         */
-static idx_t  next_needed = 0;      /* next index not yet computed          */
+static bn *A = NULL;
+static uint64_t *Cx = NULL, cap = 0;
 
-/* Ensure a_cache[0..n] and C_cache[0..n] are computed. */
-static void ensure_upto(idx_t n)
-{
-    if (n < next_needed) return;    /* already computed */
-
-    /* Determine new capacity: at least n+1, double each time. */
-    size_t new_cap = cache_size > 0 ? (size_t)cache_size : 2;
-    while ((size_t)n + 1 > new_cap) new_cap <<= 1;
-
-    /* Allocate or grow the arrays. */
-    if (a_cache == NULL) {
-        a_cache = mem_new(seq_t, new_cap);
-        C_cache = (idx_t *)malloc(new_cap * sizeof(idx_t));
-    } else {
-        a_cache = mem_resize(seq_t, a_cache, new_cap);
-        C_cache = (idx_t *)realloc(C_cache, new_cap * sizeof(idx_t));
-    }
-    cache_size = (idx_t)new_cap;
-
-    /* Initialise for the offset. */
-    if (next_needed == 0) {
-        a_cache[0] = 0;
-        C_cache[0] = 0;
-        if (cache_size > 1) {
-            a_cache[1] = 1;
-            C_cache[1] = 0;
-        }
-        next_needed = 2;
-    }
-
-    /* Compute values up to n. */
-    for (idx_t i = next_needed; i <= n; ++i) {
-        if (i == 1) continue;   /* already initialised */
-
-        /* 1. Compute minimal Colless index C_cache[i] */
-        idx_t best = UINT64_MAX;
-        idx_t half = i >> 1;          /* floor(i/2)                        */
-        for (idx_t a = 1; a <= half; ++a) {
-            idx_t b    = i - a;          /* b >= a                           */
-            idx_t diff = b - a;          /* non‑negative                     */
-            idx_t val  = diff + C_cache[a] + C_cache[b];
-            if (val < best) best = val;
-        }
-        C_cache[i] = best;
-
-        /* 2. Count trees achieving the minimal index. */
-        seq_t sum = 0;
-        for (idx_t a = 1; a <= half; ++a) {
-            idx_t b    = i - a;
-            idx_t diff = b - a;
-            idx_t val  = diff + C_cache[a] + C_cache[b];
-            if (val != best) continue;   /* not minimal                    */
-
-            if (a < b) {
-                sum += a_cache[a] * a_cache[b];
-            } else {
-                /* a == b (only when i even) */
-                seq_t m = a_cache[a];
-                sum += (m * (m + (seq_t)1)) / (seq_t)2;  /* binomial(m+1,2) */
-            }
-        }
-        a_cache[i] = sum;
-    }
-    next_needed = n + 1;
-}
-
-/* Public function: a(n) for n >= 1. */
 seq_t a(idx_t n)
 {
-    if (n == 0) return 0;
-    ensure_upto(n);
-    return a_cache[n];
+    uint64_t N = (uint64_t)n;
+    if (N >= cap) {
+        uint64_t nc = cap ? 2 * cap : 256;
+        while (nc <= N) nc *= 2;
+        A = (bn *)realloc(A, nc * sizeof(bn));
+        Cx = (uint64_t *)realloc(Cx, nc * sizeof(uint64_t));
+        for (uint64_t i = cap; i < nc; i++) { bn z = {0}; A[i] = z; }
+        bn t = {0};
+        for (uint64_t m = cap ? cap : 1; m < nc; m++) {
+            if (m == 1) { bn_set_u64(&A[1], 1); Cx[1] = 0; continue; }
+            uint64_t best = UINT64_MAX;
+            for (uint64_t x = 1; 2 * x <= m; x++) { uint64_t v = m - 2 * x + Cx[x] + Cx[m - x]; if (v < best) best = v; }
+            Cx[m] = best;
+            bn_set_u64(&A[m], 0);
+            for (uint64_t x = 1; 2 * x <= m; x++) {
+                if (m - 2 * x + Cx[x] + Cx[m - x] != best) continue;
+                if (2 * x < m) bn_mul(&t, &A[x], &A[m - x]);
+                else { bn_copy(&t, &A[x]); bn_add_u64(&t, 1); bn_mul(&t, &t, &A[x]); bn_shr(&t, 1); }
+                bn_add(&A[m], &A[m], &t);
+            }
+        }
+        bn_free(&t);
+        cap = nc;
+    }
+    return bn_to_seq(&A[N]);
 }

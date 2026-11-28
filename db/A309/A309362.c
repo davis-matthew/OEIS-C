@@ -11,7 +11,7 @@
  *            are the greedy set of non-attacking 3D q...
  * Range:     u8 n <= 19, u16 n <= 904, u32 n <= 9964, u64 n <= 9964,
  *            u128 n <= 9964, big any n
- * Validated: standard, pass, 69 terms through n = 9778 (2026-11-08)
+ * Validated: full, pass, 9965 terms through n = 9964 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

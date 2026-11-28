@@ -10,7 +10,7 @@
  *            binomial(n, floor(n/2)) equals 1 )
  * Range:     u8 n <= 34, u16 n <= 98, u32 n <= 218, u64 n <= 511,
  *            u128 n <= 1174, big any n
- * Validated: standard, pass, 78 terms through n = 9969 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

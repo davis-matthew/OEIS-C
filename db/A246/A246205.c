@@ -13,8 +13,8 @@
  *            A091242(m)) a(n) = A117967(1+a(m)). Computed by a sieve of
  *            carryless products plus a running table
  * Range:     u8 n <= 28, u16 n <= 103, u32 n <= 576, u64 n <= 6094,
- *            u128 n <= 10001, big any n
- * Validated: standard, pass, 92 terms through n = 9325 (2026-11-07)
+ *            u128 n <= 10001, big n <= 8889
+ * Validated: full, timeout, 8889 terms through n = 8889 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

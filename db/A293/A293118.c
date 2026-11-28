@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * sum_{k=1..⌊n/3⌋} (-1)^k * C(n-2k-1, k-1) / k!
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 12, i64 n <= 20, i128 n <= 33,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 428 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

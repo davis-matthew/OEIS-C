@@ -9,7 +9,7 @@
  *            (The φ function is implemented with memoisation.)
  * Range:     i8 n <= 29, i16 n <= 564, i32 n <= 564, i64 n <= 564,
  *            i128 n <= 564, big any n
- * Validated: standard, pass, 97 terms through n = 548 (2026-11-03)
+ * Validated: full, pass, 564 terms through n = 564 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

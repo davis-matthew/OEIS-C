@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of unordered solutions of * n = P(a) + P(b) + 3^c
  *            + 3^d with 0 ≤ a ≤ b, * 0 ≤ c ≤ d, P(x) = x*(3*x-1)/2
  *            (pentagonal numbers)
- * Range:     u8 n <= 110, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 145, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9812 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

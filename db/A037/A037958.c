@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n, floor((n-8)/2))
  * Range:     u8 n <= 13, u16 n <= 21, u32 n <= 36, u64 n <= 68, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 3180 (2026-11-01)
+ * Validated: full, pass, 3325 terms through n = 3324 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

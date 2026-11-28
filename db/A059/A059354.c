@@ -12,7 +12,7 @@
  *            standard integer type utilities are used
  * Range:     u8 none, u16 n <= 29, u32 n <= 107, u64 n <= 107, u128 n <= 107,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 104 (2026-11-03)
+ * Validated: full, pass, 107 terms through n = 107 (2026-11-20)
  * Helpers:   is_prime, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

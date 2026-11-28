@@ -8,9 +8,9 @@
  * Formula:   a(n) = T(r,k,6) where r and k are obtained by reading the
  *            triangle by rows, and T(r,k,6) = round( ∏_{j=0..6}
  *            C(2(r+j),2(k+j)) / C(2(r-k+j),2j) )
- * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 22, u64 n <= 58, u128 n <= 141,
+ * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 22, u64 n <= 58, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 479 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   binomial, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

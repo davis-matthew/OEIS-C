@@ -12,7 +12,7 @@
  *            ((n-1)(n-2)/2)·a(n-2)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 22, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 231 (2026-11-03)
+ * Validated: full, pass, 241 terms through n = 240 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

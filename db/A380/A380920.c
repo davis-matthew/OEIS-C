@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   not stated
- * Range:     u8 n <= 25, u16 n <= 850, u32 n <= 2962, u64 n <= 5050,
+ * Range:     u8 n <= 84, u16 n <= 850, u32 n <= 3153, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 96 terms through n = 4913 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-24)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -43,25 +43,33 @@
 
 /* Helper: compute T(n,k) as defined above.
    n >= k >= 1 */
+static uint64_t A380920_gcd(uint64_t x, uint64_t y)
+{
+    while (y) { uint64_t r = x % y; x = y; y = r; }
+    return x;
+}
+
+/* b = p/q in lowest terms. While floor(i b) = i (i (p-q) < q) the step
+   leaves b unchanged, so i jumps to ceil(q/(p-q)): T(n,k) reaches 3.9e10,
+   yet only a few real steps occur, with p, q below 2^36 for the b-file
+   range. (The old code stepped i one by one and its products wrapped in
+   u64, making floor 0 and dividing by zero.) */
 static seq_t triangle_T(idx_t n, idx_t k)
 {
-    seq_t num = (seq_t)n;
-    seq_t den = (seq_t)k;
-    idx_t i = 1;
-
-    while (num != den) {
-        /* f = floor(i * num / den)  */
-        seq_t f = (seq_t)i * num / den;
-        seq_t new_num = (seq_t)i * num;
-        seq_t new_den = den * f;
-
-        seq_t g = gcd(new_num, new_den);
-        new_num /= g;
-        new_den /= g;
-
-        num = new_num;
-        den = new_den;
-        ++i;
+    uint64_t p = (uint64_t)n, q = (uint64_t)k, i = 1, g = A380920_gcd(p, q);
+    p /= g; q /= g;
+    while (p != q) {
+        if (p > q && (unsigned __int128)i * (p - q) < q) {
+            i = (q + (p - q) - 1) / (p - q);
+            continue;
+        }
+        unsigned __int128 x = (unsigned __int128)i * p;      /* i b = x/q */
+        unsigned __int128 f = x / q;                         /* floor */
+        unsigned __int128 nq = (unsigned __int128)q * f;
+        unsigned __int128 aa= x, bb = nq;
+        while (bb) { unsigned __int128 r = aa % bb; aa = bb; bb = r; }
+p = (uint64_t)(x / aa); q = (uint64_t)(nq / aa);
+        i++;
     }
     return (seq_t)i;
 }

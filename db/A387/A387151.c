@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*n! / ∏_{k=1..n}radical(k)
  * Range:     u8 n <= 10, u16 n <= 23, u32 n <= 39, u64 n <= 74, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 3147 (2026-11-03)
+ * Validated: full, pass, 3168 terms through n = 3167 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

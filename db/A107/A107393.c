@@ -10,7 +10,7 @@
  *            primes, 2 if n is the sum of two primes, else 0
  * Range:     i8 n <= 65537, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 117 terms through n = 8811 (2026-11-03)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

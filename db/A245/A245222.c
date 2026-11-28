@@ -10,7 +10,7 @@
  *            floor((n+1)r) - floor(n r), r = (3-sqrt(3))/2
  * Range:     u8 n <= 1999, u16 n <= 1999, u32 n <= 1999, u64 n <= 1999,
  *            u128 n <= 1999, big any n
- * Validated: standard, pass, 102 terms through n = 1960 (2026-11-07)
+ * Validated: full, pass, 2000 terms through n = 1999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

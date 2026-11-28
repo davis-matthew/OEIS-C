@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, mult
  * Formula:   a(n) = sum of exponentially odd divisors of n^2. a(p^e) =
  *            (p^(2*e+1) - p)/(p^2-1) + 1 a(n) is multiplicative
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 3757, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9065 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

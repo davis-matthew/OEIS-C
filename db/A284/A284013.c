@@ -8,7 +8,7 @@
  *            series B(0)=0, B(1)=1, B(2k)=B(k), B(2k+1)=B(k)+B(k+1)
  * Range:     u8 n <= 263, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 102 terms through n = 7130 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

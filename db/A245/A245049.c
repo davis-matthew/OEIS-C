@@ -5,79 +5,42 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   A(n,k) = 1/((k-1)*n+1) * Σ_{i=0..n} C((k-1)*n+i,i) *
- *            C((k-1)*n+i+1,n-i) a(0) = A(0,1), a(1) = A(0,2), a(2) = A(1,1),
- *            … (anti‑diagonal read)
+ * Formula:   A(n,k) = Sum_{i=0..n} C((k-1)n+i, i) C((k-1)n+i+1, n-i) / ((k-1)n+1); antidiagonal d lists
+ *            n = 0..d with k = 1+d-n (exact)
  * Range:     u8 n <= 24, u16 n <= 49, u32 n <= 99, u64 n <= 244,
- *            u128 n <= 618, big any n
- * Validated: standard, pass, 82 terms through n = 9598 (2026-11-01)
- * Helpers:   binomial
+ *            u128 n <= 619, big any n
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/binomial.h"
-#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-#if defined(__cplusplus)
-#include <type_traits>
-static seq_t compute_A(idx_t n, idx_t k)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    idx_t denom_idx = (k - 1) * n + 1;
-    seq_t denom = (seq_t)denom_idx;
-
-    if constexpr (std::is_integral<seq_t>::value) {
-        /* 64‑bit or smaller: use 128‑bit arithmetic for exactness          */
-        using big = unsigned __int128;
-        big sum = 0;
-        for (idx_t i = 0; i <= n; ++i) {
-            seq_t t1 = binomial((k - 1) * n + i, i);
-            seq_t t2 = binomial((k - 1) * n + i + 1, n - i);
-            sum += (big)t1 * (big)t2;
-        }
-        return (seq_t)(sum / denom);
-    } else {
-        /* arbitrary‑precision class: built‑in multiplication is safe      */
-        seq_t sum = 0;
-        for (idx_t i = 0; i <= n; ++i) {
-            seq_t t1 = binomial((k - 1) * n + i, i);
-            seq_t t2 = binomial((k - 1) * n + i + 1, n - i);
-            sum += t1 * t2;
-        }
-        return sum / denom;
-    }
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
-#else
-/* C implementation – seq_t is an unsigned 8/16/32/64‑bit type            */
-static seq_t compute_A(idx_t n, idx_t k)
-{
-    idx_t denom_idx = (k - 1) * n + 1;
-    seq_t denom = (seq_t)denom_idx;
 
-    unsigned __int128 sum = 0;
-    for (idx_t i = 0; i <= n; ++i) {
-        seq_t t1 = binomial((k - 1) * n + i, i);
-        seq_t t2 = binomial((k - 1) * n + i + 1, n - i);
-        sum += (unsigned __int128)t1 * (unsigned __int128)t2;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    uint64_t nn = k, kk = 1 + n - nn, b = (kk - 1) * nn;
+    bn s = {0}, t = {0}, u = {0};
+    bn_set_u64(&s, 0);
+    for (uint64_t i = 0; i <= nn; i++) {
+        binom(&t, b + i, i); binom(&u, b + i + 1, nn - i);
+        bn_mul(&t, &t, &u); bn_add(&s, &s, &t);
     }
-    return (seq_t)(sum / denom);
-}
-#endif
-
-/* Map the linear index n to coordinates (internal_nodes, k) in the square array.
-   The array is read anti‑diagonally:  A(0,1), A(0,2), A(1,1), A(0,3), A(1,2), A(2,1), …   */
-seq_t a(idx_t N)
-{
-    idx_t d = 0;                      /* will be the diagonal number minus one */
-    while ((d + 1) * (d + 2) / 2 <= N)  /* find the largest d with cumulative ≤ N */
-        ++d;
-
-    idx_t prev = d * (d + 1) / 2;   /* cumulative count up to previous diagonal */
-    idx_t offset = N - prev;        /* offset inside the current diagonal   */
-
-    idx_t internal = offset;           /* n                */
-    idx_t k = d - offset + 1;          /* k = d - offset   */
-
-    return compute_A(internal, k);
+    bn_divmod_u32(&s, (uint32_t)(b + 1));
+    seq_t v = bn_to_seq(&s);
+    bn_free(&s); bn_free(&t); bn_free(&u);
+    return v;
 }

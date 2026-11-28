@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{d|n} (-1)^(d+1) * (n/d)^n / d!
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 232 (2026-11-01)
+ * Validated: full, pass, 232 terms through n = 232 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

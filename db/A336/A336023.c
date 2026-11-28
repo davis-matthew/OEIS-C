@@ -9,7 +9,7 @@
  *            binomial(n-2,k) * a(k) * a(n-k-2) (n>=3)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 18, u64 n <= 29, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 452 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

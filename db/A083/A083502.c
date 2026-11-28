@@ -4,54 +4,40 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = (x^n – 1)/n – n , where x is the least integer > 1 with
- *            x^n ≡ 1 (mod n)
+ * Formula:   a(n) = (x^n - 1)/n - n for the least x >= 2 with x^n == 1 (mod n); a(1) = 1 (exact)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 382 (2026-11-01)
- * Helpers:   ipow, is_prime, powmod
+ * Validated: full, pass, 388 terms through n = 388 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
 #include <stdint.h>
 #include <stdlib.h>
-#include <string.h>
-#include "../utils/ipow.h"
-#include "../utils/is_prime.h"
-#include "../utils/powmod.h"
+#include "../utils/bignum.h"
+
+static uint64_t pw(uint64_t b, uint64_t e, uint64_t m)
+{
+    uint64_t r = 1 % m;
+    b %= m;
+    while (e) { if (e & 1) r = (unsigned __int128)r * b % m; b = (unsigned __int128)b * b % m; e >>= 1; }
+    return r;
+}
 
 seq_t a(idx_t n)
 {
-    if (n == 1)   /* a(1) = 1 by definition */
-        return (seq_t)1;
-
-    seq_t n_seq = (seq_t)n;
-
-    /* For prime n the minimal x is n+1 (from Fermat). */
-    if (is_prime(n))
-    {
-        seq_t x = n_seq + (seq_t)1;
-        seq_t x_pow = ipow(x, n_seq);
-        seq_t res = (x_pow - (seq_t)1) / n_seq - n_seq;
-        return res;
-    }
-
-    /* For composite n search x from 2 upward until x^n ≡ 1 (mod n). */
-    for (idx_t x_int = 2; x_int <= n + 1; ++x_int)
-    {
-        seq_t x_seq = (seq_t)x_int;
-        seq_t mod_res = powmod(x_seq, n, n_seq);
-        if (mod_res == (seq_t)1)
-        {
-            seq_t x_pow = ipow(x_seq, n_seq);
-            seq_t res = (x_pow - (seq_t)1) / n_seq - n_seq;
-            return res;
-        }
-    }
-
-    /* The loop above always finds a solution (x = n+1 works), so this
-       return is unreachable, but required for completeness. */
-    return (seq_t)0;
+    uint64_t N = (uint64_t)n;
+    if (N == 1) return 1;
+    uint64_t x = 2;
+    while (pw(x, N, N) != 1 % N) x++;
+    bn v = {0}, d = {0}, q = {0};
+    bn_pow_u64(&v, x, N);
+    bn_sub_u64(&v, 1);
+    bn_set_u64(&d, N);
+    bn_divmod(&q, NULL, &v, &d);
+    bn_sub_u64(&q, N);
+    seq_t r = bn_to_seq(&q);
+    bn_free(&v); bn_free(&d); bn_free(&q);
+    return r;
 }

@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn, changed
  * Formula:   a(n) = (127^n - 7*126^n + 21*125^n - 35*124^n + 35*123^n * -
  *            21*122^n + 7*121^n - 120^n) / 7! with a(7)=1
- * Range:     u8 none, u16 n <= 8, u32 n <= 10, u64 n <= 14, u128 n <= 19,
+ * Range:     u8 none, u16 n <= 8, u32 n <= 10, u64 n <= 14, u128 n <= 21,
  *            big any n
- * Validated: partial, pass, 13 terms through n = 19 (2026-11-01)
+ * Validated: full, pass, 471 terms through n = 477 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

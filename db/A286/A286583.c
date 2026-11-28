@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A007814(A048673(n)), where A048673(n) = (A003961(n)+1)/2
  *            and A007814 is the 2-adic valuation
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 354, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 129 terms through n = 9423 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

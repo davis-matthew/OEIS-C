@@ -8,9 +8,9 @@
  * Formula:   a(n) = A022290(A057889(A003714(n))): take the Zeckendorf
  *            (fibbinary) word of n, bit-reverse its odd part keeping trailing
  *            zeros, then read the result with 2^k replaced by Fibonacci(k+2)
- * Range:     u8 n <= 54, u16 n <= 2645, u32 n <= 10946, u64 n <= 10946,
+ * Range:     u8 n <= 54, u16 n <= 2583, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 84 terms through n = 9149 (2026-11-10)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} 2^k * Stirling2(n,2k)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 14, u64 n <= 24, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 492 (2026-11-03)
+ * Validated: full, pass, 568 terms through n = 567 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

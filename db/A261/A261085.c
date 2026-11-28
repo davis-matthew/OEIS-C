@@ -11,7 +11,7 @@
  *            the divisor count from the n‑th prime until zero
  * Range:     u8 n <= 241, u16 n <= 6543, u32 n <= 6543, u64 n <= 6543,
  *            u128 n <= 6543, big any n
- * Validated: standard, pass, 120 terms through n = 6430 (2026-11-01)
+ * Validated: full, pass, 6543 terms through n = 6543 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

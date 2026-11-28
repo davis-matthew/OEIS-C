@@ -12,7 +12,7 @@
  *            a(n)=252*a(n‑4)+1304*a(n‑6)-1908*a(n‑8)-1312*a(n‑10)+1280*a(n‑12)-2304*a(n‑14)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 13, u64 n <= 28, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 207 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

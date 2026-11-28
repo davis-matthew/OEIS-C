@@ -9,7 +9,7 @@
  * Formula:   a(n) = A051903(A276086(n)) - A051903(n)
  * Range:     i8 n <= 30030, i16 n <= 30030, i32 n <= 30030, i64 n <= 30030,
  *            i128 n <= 30030, big any n
- * Validated: standard, pass, 121 terms through n = 9902 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

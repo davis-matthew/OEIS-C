@@ -11,9 +11,9 @@
  *            of x, starting from x = n, until a number whose largest prime
  *            factor is >= that of n is reached. If 1 is reached first, a(n) =
  *            0
- * Range:     u8 n <= 2540, u16 n <= 102752, u32 n <= 102753, u64 n <= 102753,
+ * Range:     u8 n <= 164, u16 n <= 33344, u32 n <= 102753, u64 n <= 102753,
  *            u128 n <= 102753, big any n
- * Validated: standard, pass, 137 terms through n = 9179 (2026-11-01)
+ * Validated: full, pass, 102753 terms through n = 102753 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

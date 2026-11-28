@@ -12,7 +12,7 @@
  *            a(n) is the row‑by‑row flattening of that array
  * Range:     u8 n <= 10, u16 n <= 22, u32 n <= 56, u64 n <= 154,
  *            u128 n <= 436, big any n
- * Validated: standard, pass, 61 terms through n = 3683 (2026-11-03)
+ * Validated: full, pass, 4095 terms through n = 4095 (2026-11-25)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -53,6 +53,10 @@ static seq_t triangular_T(idx_t n, idx_t k)
 
     cur[0] = (seq_t)1;                  /* c(0,0) = 1 */
 
+    /* row n of Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+    seq_t *binrow = mem_new(seq_t, (size_t)n + 2);
+    binrow[0] = 1;
+    for (idx_t m = 1; m <= n; ++m) { binrow[m] = 1; for (idx_t j = m - 1; j >= 1; --j) binrow[j] += binrow[j - 1]; }
     seq_t binom = (seq_t)1;              /* C(n,0) = 1 */
     seq_t sum   = (seq_t)0;              /* accumulating T(n,k) */
 
@@ -77,9 +81,10 @@ static seq_t triangular_T(idx_t n, idx_t k)
         cur[0] = (seq_t)0;
 
         /* Update binomial coefficient C(n, s+1) from C(n, s) */
-        binom = binom * (seq_t)(n - s) / (seq_t)(s + 1);
+        binom = binrow[s + 1];                   /* C(n, s+1) from the additive row */
     }
 
     mem_free(cur);
+    mem_free(binrow);
     return sum;
 }

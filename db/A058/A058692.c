@@ -10,7 +10,7 @@
  *            subsequent elements are last element + element above
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 15, u64 n <= 25, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 194 (2026-11-03)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

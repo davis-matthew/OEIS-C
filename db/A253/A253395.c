@@ -11,7 +11,7 @@
  *            > 16; initial values a(1)…a(16) are given in the OEIS entry
  * Range:     u8 none, u16 n <= 23, u32 n <= 210, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 197 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,7 @@ seq_t a(idx_t n)
 
     /* Initialise cache on first call: at least indices 1…16. */
     if (cache_len == 0) {
-        idx_t needed = (n > 16) ? n : 16;   /* allocate up to the larger of n or 16 */
+        idx_t needed = 16;                  /* a(1)..a(16); extended below */
         cache_len = needed + 1;             /* +1 for index 0 unused */
         cache = mem_new(seq_t, (size_t)cache_len);
         cache[0] = 0;                      /* safety */

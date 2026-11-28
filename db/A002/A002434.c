@@ -11,7 +11,7 @@
  *            psi(x) = Sum_{k>=0} x^(k(k+1)/2). Then a(n) = [q^n] Sum...
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 9, u64 n <= 55, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 939 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

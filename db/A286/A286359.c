@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (1/2)*(2 + ((σ(n)+σ(2n))^2) - σ(n) - 3σ(2n))
- * Range:     u8 n <= 3, u16 n <= 35, u32 n <= 8399, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 35, u32 n <= 6299, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9185 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

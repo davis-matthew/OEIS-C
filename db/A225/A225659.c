@@ -7,7 +7,7 @@
  * Formula:   A225659 – primes p with p + sumDigits(p) ± 3 prime
  * Range:     u8 n <= 25, u16 n <= 394, u32 n <= 394, u64 n <= 394,
  *            u128 n <= 394, big any n
- * Validated: standard, pass, 62 terms through n = 376 (2026-11-03)
+ * Validated: full, pass, 394 terms through n = 394 (2026-11-20)
  * Helpers:   digit_sum, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

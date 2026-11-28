@@ -11,7 +11,7 @@
  *            required nondecreasing sequences
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 51, u64 n <= 282, u128 n <= 363,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 346 (2026-11-03)
+ * Validated: full, pass, 363 terms through n = 363 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

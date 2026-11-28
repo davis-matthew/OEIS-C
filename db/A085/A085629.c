@@ -6,85 +6,159 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
- * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 36, u64 n <= 66, u128 n <= 130,
+ * Formula:   a(n) = min Prod prime(i)^f_i over multiplicative partitions
+ *            n = f_1*f_2*... with f_1 >= f_2 >= ... >= 2; a(1) = 1
+ * Range:     u8 n <= 9, u16 n <= 16, u32 n <= 36, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 9678 (2026-11-01)
- * Helpers:   ipow_i32
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* a(1) = 1.
-   For n ≥ 2, a(n) is the least integer k such that the product of
-   exponents in the prime factorization of k equals n.
-   The implementation recursively explores all exponent partitions of n
-   and keeps the minimal resulting k. */
 #include <stdint.h>
-#include <stddef.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include <string.h>
-#include "../utils/ipow_i32.h"
+#include <math.h>
 
-/* Helper: safe multiplication for seq_t */
-static inline seq_t seq_mul(seq_t a, seq_t b) {
-    return a * b;
+/* minimal unsigned bignum: little-endian 32-bit limbs, growable */
+typedef struct { uint32_t *d; int n, cap; } bn;
+
+static void bn_reserve(bn *x, int c)
+{
+    if (c <= x->cap) return;
+    int nc = x->cap ? x->cap : 8;
+    while (nc < c) nc *= 2;
+    x->d = (uint32_t *)realloc(x->d, (size_t)nc * sizeof(uint32_t));
+    x->cap = nc;
+}
+static void bn_free(bn *x) { free(x->d); x->d = NULL; x->n = x->cap = 0; }
+static void bn_set(bn *x, uint64_t v)
+{
+    bn_reserve(x, 2);
+    x->n = 0;
+    while (v) { x->d[x->n++] = (uint32_t)v; v >>= 32; }
+}
+static void bn_copy(bn *x, const bn *y)
+{
+    bn_reserve(x, y->n);
+    for (int i = 0; i < y->n; i++) x->d[i] = y->d[i];
+    x->n = y->n;
+}
+static void bn_mulsmall(bn *x, uint32_t m)
+{
+    uint64_t c = 0;
+    if (m == 0) { x->n = 0; return; }
+    for (int i = 0; i < x->n; i++) { c += (uint64_t)x->d[i] * m; x->d[i] = (uint32_t)c; c >>= 32; }
+    if (c) { bn_reserve(x, x->n + 1); x->d[x->n++] = (uint32_t)c; }
+}
+static void bn_add(bn *x, const bn *y)
+{
+    uint64_t c = 0;
+    int n = x->n > y->n ? x->n : y->n;
+    bn_reserve(x, n + 1);
+    for (int i = 0; i < n; i++) {
+        c += (uint64_t)(i < x->n ? x->d[i] : 0) + (i < y->n ? y->d[i] : 0);
+        x->d[i] = (uint32_t)c; c >>= 32;
+    }
+    x->n = n;
+    if (c) x->d[x->n++] = (uint32_t)c;
+}
+static void bn_sub(bn *x, const bn *y)   /* x -= y, requires x >= y */
+{
+    int64_t b = 0;
+    for (int i = 0; i < x->n; i++) {
+        int64_t t = (int64_t)x->d[i] - (i < y->n ? (int64_t)y->d[i] : 0) - b;
+        b = t < 0;
+        if (t < 0) t += (int64_t)1 << 32;
+        x->d[i] = (uint32_t)t;
+    }
+    while (x->n && !x->d[x->n - 1]) x->n--;
+}
+static uint32_t bn_divsmall(bn *x, uint32_t m)  /* x /= m, returns remainder */
+{
+    uint64_t r = 0;
+    for (int i = x->n - 1; i >= 0; i--) { r = (r << 32) | x->d[i]; x->d[i] = (uint32_t)(r / m); r %= m; }
+    while (x->n && !x->d[x->n - 1]) x->n--;
+    return (uint32_t)r;
+}
+static seq_t bn_to_seq(const bn *x)   /* exact in the big build, mod 2^w otherwise */
+{
+#ifdef __cplusplus
+    seq_t v = 0;
+    for (int i = x->n - 1; i >= 0; i--) v = (v << 32) + (seq_t)x->d[i];
+    return v;
+#else
+    unsigned __int128 v = 0;
+    for (int i = x->n - 1; i >= 0; i--) v = (v << 32) | x->d[i];
+    return (seq_t)v;
+#endif
 }
 
-/* comparison function for qsort */
-static int cmp_seq_t(const void *p1, const void *p2)
+/* The least k with exponent product n puts non-increasing exponents on
+   2, 3, 5, ...  Candidates are compared by log (pruning); candidates whose
+   logs are within 1e-6 of the best are compared exactly on multi-limb values,
+   and the winner is built exactly, so every width gets the exact value
+   (mod 2^w where it does not fit). */
+static uint32_t P[64];
+static double LP[64];
+static uint32_t ex[64], bex[64];
+static int bdepth;
+static double blog;
+
+static void build_bn(bn *x, const uint32_t *e, int d)
 {
-    const seq_t *x = (const seq_t *)p1;
-    const seq_t *y = (const seq_t *)p2;
-    if (*x < *y) return -1;
-    if (*y < *x) return 1;
+    bn_set(x, 1);
+    for (int i = 0; i < d; i++)
+        for (uint32_t j = 0; j < e[i]; j++) bn_mulsmall(x, P[i]);
+}
+
+static int bn_cmp(const bn *x, const bn *y)
+{
+    if (x->n != y->n) return x->n < y->n ? -1 : 1;
+    for (int i = x->n - 1; i >= 0; i--) if (x->d[i] != y->d[i]) return x->d[i] < y->d[i] ? -1 : 1;
     return 0;
 }
 
-static const uint64_t primes[64] = {
-    2ULL, 3ULL, 5ULL, 7ULL, 11ULL, 13ULL, 17ULL, 19ULL,
-    23ULL, 29ULL, 31ULL, 37ULL, 41ULL, 43ULL, 47ULL, 53ULL,
-    59ULL, 61ULL, 67ULL, 71ULL, 73ULL, 79ULL, 83ULL, 89ULL,
-    97ULL, 101ULL, 103ULL, 107ULL, 109ULL, 113ULL, 127ULL, 131ULL,
-    137ULL, 139ULL, 149ULL, 151ULL, 157ULL, 163ULL, 167ULL, 173ULL,
-    179ULL, 181ULL, 191ULL, 193ULL, 197ULL, 199ULL, 211ULL, 223ULL,
-    227ULL, 229ULL, 233ULL, 239ULL, 241ULL, 251ULL, 257ULL, 263ULL,
-    269ULL, 271ULL, 277ULL, 281ULL, 283ULL, 293ULL, 307ULL, 311ULL
-};
-
-/* Recursive search of exponent partitions of 'rem'.
-   'max_factor' limits the largest exponent allowed to keep non‑increasing order.
-   'depth' chooses the prime (primes[depth]) to apply the exponent to.
-   'cur' is the product built so far.
-   '*best' holds the minimal candidate found; 0 means none found yet. */
-static void rec(idx_t rem, idx_t max_factor, unsigned int depth,
-                seq_t cur, seq_t *best)
+static void rec(uint64_t rem, uint64_t maxf, int depth, double lg)
 {
     if (rem == 1) {
-        if (*best == 0 || cmp_seq_t(&cur, best) < 0) {
-            *best = cur;
+        int better;
+        if (bdepth < 0 || lg < blog - 1e-6) better = 1;
+        else if (lg > blog + 1e-6) better = 0;
+        else {
+            bn x = {0}, y = {0};
+            build_bn(&x, ex, depth); build_bn(&y, bex, bdepth);
+            better = bn_cmp(&x, &y) < 0;
+            bn_free(&x); bn_free(&y);
         }
+        if (better) { blog = lg; bdepth = depth; for (int i = 0; i < depth; i++) bex[i] = ex[i]; }
         return;
     }
-
-    idx_t limit = rem < max_factor ? rem : max_factor;
-    for (idx_t f = limit; f >= 2; --f) {
-        if (rem % f == 0) {
-            seq_t pw  = ipow_i32((seq_t)primes[depth], (int)f);
-            seq_t prod = seq_mul(cur, pw);
-            if (*best != 0 && cmp_seq_t(&prod, best) >= 0) {
-                continue; /* prune */
-            }
-            rec(rem / f, f, depth + 1, prod, best);
-        }
+    for (uint64_t f = rem < maxf ? rem : maxf; f >= 2; f--) {
+        if (rem % f) continue;
+        double nl = lg + (double)f * LP[depth];
+        if (bdepth >= 0 && nl > blog + 1e-6) continue;
+        ex[depth] = (uint32_t)f;
+        rec(rem / f, f, depth + 1, nl);
     }
 }
 
 seq_t a(idx_t n)
 {
-    if (n == 1) return 1;          /* b(1)=1 → a(1)=1 */
-    seq_t best = 0;
-    rec(n, n, 0, 1, &best);
-    return best;
+    if (!P[0]) {
+        int c = 0;
+        for (uint32_t p = 2; c < 64; p++) {
+            int pr = 1;
+            for (uint32_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; }
+            if (pr) { P[c] = p; LP[c] = log((double)p); c++; }
+        }
+    }
+    if (n == 1) return 1;
+    bdepth = -1;
+    rec((uint64_t)n, (uint64_t)n, 0, 0.0);   /* at most 63 factors >= 2 for n < 2^63 */
+    bn x = {0};
+    build_bn(&x, bex, bdepth);
+    seq_t r = bn_to_seq(&x);
+    bn_free(&x);
+    return r;
 }

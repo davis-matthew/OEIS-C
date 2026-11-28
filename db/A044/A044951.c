@@ -11,7 +11,7 @@
  *            candidate integer it counts the number of 1‑bits and the tot...
  * Range:     u8 n <= 206, u16 n <= 14031, u32 n <= 14031, u64 n <= 14031,
  *            u128 n <= 14031, big any n
- * Validated: standard, pass, 79 terms through n = 9754 (2026-11-01)
+ * Validated: full, pass, 14031 terms through n = 14031 (2026-11-20)
  * Helpers:   popcount_idx_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; for n >= 2, a(n) = 1 - Σ_{d|n, 2≤d≤n-1} a(n/d) * a(d)
  * Range:     i8 n <= 143, i16 n <= 2879, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9524 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

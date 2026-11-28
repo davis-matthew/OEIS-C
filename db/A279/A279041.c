@@ -9,7 +9,7 @@
  *            recurrence a(n) = sum_{p=octagonal <= n} a(n-p) with a(0)=1
  * Range:     u8 n <= 157, u16 n <= 580, u32 n <= 2622, u64 n <= 14079,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 107 terms through n = 9547 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

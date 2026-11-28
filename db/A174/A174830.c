@@ -9,9 +9,9 @@
  *            abundant (σ(k²) > 2·k²) using prime factorizations supplied by
  *            `factor_u64`. The discovered terms are cached so that calls with
  *            arbitrary order are efficient
- * Range:     u8 none, u16 n <= 1, u32 n <= 356, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 1, u32 n <= 342, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9770 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

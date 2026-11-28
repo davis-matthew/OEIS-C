@@ -11,7 +11,7 @@
  *            an upper bound on the number of distinct sums any c...
  * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 105, u64 n <= 105,
  *            u128 n <= 105, big any n
- * Validated: standard, pass, 52 terms through n = 104 (2026-11-10)
+ * Validated: full, pass, 105 terms through n = 105 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

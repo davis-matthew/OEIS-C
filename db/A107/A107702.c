@@ -11,7 +11,7 @@
  *            (Catalan number). * This enumerates the triangle row‑wise
  * Range:     u8 n <= 24, u16 n <= 49, u32 n <= 100, u64 n <= 246,
  *            u128 n <= 655, big any n
- * Validated: standard, pass, 82 terms through n = 8669 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

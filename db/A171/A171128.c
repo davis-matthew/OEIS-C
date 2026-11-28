@@ -11,7 +11,7 @@
  *            A002426(0)=1, A002426(1)=1, * A002426(n) = ((2n-1)*A0024...
  * Range:     u8 n <= 21, u16 n <= 66, u32 n <= 192, u64 n <= 670,
  *            u128 n <= 2358, big any n
- * Validated: standard, pass, 71 terms through n = 4808 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

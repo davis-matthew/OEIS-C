@@ -10,7 +10,7 @@
  *            again. a(0) = 0
  * Range:     u8 n <= 197, u16 n <= 6917, u32 n <= 6917, u64 n <= 6917,
  *            u128 n <= 6917, big any n
- * Validated: standard, pass, 87 terms through n = 6775 (2026-11-07)
+ * Validated: full, pass, 6918 terms through n = 6917 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            k/m < s. (OEIS A214965)
  * Range:     u8 n <= 142, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 84 terms through n = 294 (2026-11-01)
+ * Validated: full, pass, 299 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

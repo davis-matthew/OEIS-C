@@ -8,9 +8,9 @@
  * Formula:   a(n) = Σ_{k≥0, k(k+1)/2 ≤ n} (-1)^(k+[k/4]) * ( n==k(k+1)/2 ? 1
  *            : ((n-k(k+1)/2) even && ((n-k(k+1)/2)/2 is a perfect square) ? 2
  *            : 0 )
- * Range:     i8 n <= 49, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 49, i16 n <= 799, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 121 terms through n = 904 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            n>=3
  * Range:     u8 n <= 2, u16 n <= 64, u32 n <= 4999, u64 n <= 4999,
  *            u128 n <= 4999, big any n
- * Validated: standard, pass, 60 terms through n = 4842 (2026-11-01)
+ * Validated: full, pass, 4999 terms through n = 4999 (2026-11-20)
  * Helpers:   num_digits_idx, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

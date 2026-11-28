@@ -6,9 +6,9 @@
  * Keywords:  sign, mult
  * Formula:   a(n) is multiplicative with a(2^e) = 3 - 2^{floor(e/2)+1},
  *            a(p^e) = (p^{floor(e/2)+1}-1)/(p-1) for odd primes p
- * Range:     i8 n <= 5183, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 168, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9535 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            by r*(r+1)/2 <= n < (r+1)*(r+2)/2 and k = n - r*(r+1)/2
  * Range:     i8 n <= 42, i16 n <= 117, i32 n <= 432, i64 n <= 1650,
  *            i128 n <= 6214, big any n
- * Validated: standard, pass, 81 terms through n = 9831 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

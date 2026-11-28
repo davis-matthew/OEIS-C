@@ -7,7 +7,7 @@
  * Formula:   a(n) = 12^(5*n + 2)
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 1, u64 n <= 3, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

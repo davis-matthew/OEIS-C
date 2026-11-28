@@ -7,7 +7,7 @@
  * Formula:   a(0)=0; for n>0, a(n)=((4^((n-1)/3+1)-1)/3)*(((n-1)%3)+1)
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 48, u64 n <= 96, u128 n <= 192,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 288 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

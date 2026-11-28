@@ -6,81 +6,76 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, easy, frac, look
- * Formula:   a(n) = A276086(n) / gcd(A003415(n), A276086(n)) where A276086 is
- *            the primorial base exp-function and A003415 is the arithmetic
- *            derivative
- * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 416, u64 n <= 2308,
+ * Formula:   a(n) = denominator of n'/A276086(n), A276086(n) = prod p_i^d_i over
+ *            the primorial-base digits d_i of n: prod p_i^(d_i - min(d_i,
+ *            v_{p_i}(n'))), n' the arithmetic derivative
+ * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 417, u64 n <= 2308,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 85 terms through n = 9738 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 11551 terms through n = 11550 (2026-11-24)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
-#include "../utils/gcd.h"
+typedef unsigned __int128 U128;
 
-/* First 20 primes – sufficient for n up to 2^63 and for all
-   relevant multibase representations. */
-static const uint32_t primes[20] = {
-    2u, 3u, 5u, 7u, 11u, 13u, 17u, 19u,
-    23u, 29u, 31u, 37u, 41u, 43u, 47u,
-    53u, 59u, 61u, 67u, 71u
-};
-
-/* Compute the primorial base exp-function A276086(n). */
-static seq_t primorial_exp(idx_t n)
+/* primorial-base digits of n: n = sum d_i * (p_1 ... p_{i-1}), 0 <= d_i < p_i */
+static int prim_digits(uint64_t n, uint64_t *P, uint64_t *Dg)
 {
-    if (n == 0u) return (seq_t)1;  /* 0 has digits all 0 → product = 1 */
-
-    seq_t prod = (seq_t)1;
-    idx_t temp = n;
-    for (size_t i = 0; i < 20 && temp > 0u; ++i) {
-        uint32_t p = primes[i];
-        unsigned int digit = (unsigned int)(temp % p);
-        if (digit != 0u) {
-            seq_t mult = (seq_t)1;
-            for (unsigned int k = 1u; k <= digit; ++k) mult *= (seq_t)p;
-            prod *= mult;
+    int k = 0;
+    uint64_t p = 2;
+    while (n > 0) {
+        uint64_t q;
+        P[k] = p; Dg[k] = n % p; n /= p; k++;
+        for (q = p + 1;; q++) {                /* next prime */
+            uint64_t r;
+            for (r = 2; r * r <= q && q % r; r++) ;
+            if (r * r > q) break;
         }
-        temp /= p;  /* prepare for next digit */
+        p = q;
     }
-    return prod;
+    return k;
 }
 
-/* Compute the arithmetic derivative A003415(n). */
-static seq_t arithmetic_derivative(idx_t n)
+static U128 powmod128(U128 b, uint64_t e, U128 m)   /* m < 2^63 here */
 {
-    if (n < 2u) return (seq_t)0;  /* derivative of 0 and 1 is 0 */
-
-    seq_t deriv = (seq_t)0;
-    idx_t temp = n;
-    const idx_t orig = n;   /* original value for numerator */
-
-    for (size_t i = 0; i < 20 && temp > 1u; ++i) {
-        uint32_t p = primes[i];
-        if (temp % p == 0u) {
-            unsigned int exp = 0u;
-            while (temp % p == 0u) {
-                temp /= p;
-                ++exp;
-            }
-            deriv += (seq_t)(orig / p) * (seq_t)exp;
-        }
-    }
-    if (temp > 1u) {  /* remaining prime factor */
-        deriv += (seq_t)(orig / temp);
-    }
-    return deriv;
+    U128 r = 1 % m;
+    b %= m;
+    while (e) { if (e & 1) r = r * b % m; b = b * b % m; e >>= 1; }
+    return r;
 }
 
-/* Public sequence implementation. */
+/* v_p(x), capped at cap, from x mod p^cap */
+static uint64_t vp_cap(U128 x, uint64_t p, uint64_t cap)
+{
+    uint64_t v = 0;
+    if (x == 0) return cap;
+    while (v < cap && x % p == 0) { x /= p; v++; }
+    return v;
+}
+
+/* (The old code factored n with the primes up to 71 only, so 5329 = 73^2 was
+   taken for a prime and n' came out wrong.) */
 seq_t a(idx_t n)
 {
-    seq_t denom = primorial_exp(n);
-    seq_t deriv = arithmetic_derivative(n);
-    seq_t g = gcd(denom, deriv);
-    return denom / g;
+    uint64_t N = (uint64_t)n, x = N, p, P[64], Dg[64];
+    U128 der = 0;
+    int k, i;
+    for (p = 2; p * p <= x; p++)
+        if (x % p == 0) { uint64_t e = 0; while (x % p == 0) { x /= p; e++; } der += (U128)(N / p) * e; }
+    if (x > 1 && N > 1) der += N / x;
+    k = prim_digits(N, P, Dg);
+    {
+        seq_t r = 1;
+        for (i = 0; i < k; i++) {
+            uint64_t d = Dg[i], v = 0, e;
+            U128 y = der;
+            if (d == 0) continue;
+            if (y == 0) v = d;
+            else while (v < d && y % P[i] == 0) { y /= P[i]; v++; }
+            for (e = v; e < d; e++) r *= (seq_t)P[i];
+        }
+        return r;
+    }
 }

@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = digit_sum(a(n-1)) + digit_sum(n) a(0) = 0 where
  *            digit_sum(x) is the sum of the decimal digits of x
- * Range:     u8 n <= 307, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 93 terms through n = 918 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

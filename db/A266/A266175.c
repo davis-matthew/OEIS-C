@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 10^n for even n; * a(n) = floor(10*100^n/9) -
  *            101*10^(n-1) for odd n (OEIS A266175)
- * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
+ * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

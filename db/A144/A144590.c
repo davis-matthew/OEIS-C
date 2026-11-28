@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = number of ordered ways of writing 2n+1 = i + j, where i
  *            is a prime and j is k*(k+1) with k > 0
- * Range:     u8 n <= 180, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 128, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9696 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

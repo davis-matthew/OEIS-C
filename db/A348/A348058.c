@@ -8,9 +8,9 @@
  * Formula:   a(n) = Min {k > n : A235137(k) == n (mod k)}; search over k,
  *            using A235137(k) mod p^e == (k/p^e)*phi(p^e) mod p^e for each
  *            prime power p^e || k
- * Range:     u8 n <= 36, u16 n <= 85, u32 n <= 672, u64 n <= 672,
- *            u128 n <= 672, big any n
- * Validated: standard, pass, 77 terms through n = 622 (2026-11-10)
+ * Range:     u8 n <= 36, u16 n <= 85, u32 n <= 408, u64 n <= 408,
+ *            u128 n <= 408, big n <= 408
+ * Validated: full, timeout, 408 terms through n = 408 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

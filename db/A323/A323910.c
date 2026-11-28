@@ -7,8 +7,8 @@
  * Formula:   a(n) = - ∑_{d|n, d<n} ( 2*(n/d) - σ(n/d) ) * a(d) where σ(m) =
  *            sum of divisors of m and a(1) = 1
  * Range:     i8 n <= 130, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
- *            i128 n <= 20000, big any n
- * Validated: standard, pass, 108 terms through n = 9980 (2026-11-03)
+ *            i128 n <= 20000, big n <= 14212
+ * Validated: full, timeout, 14212 terms through n = 14212 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

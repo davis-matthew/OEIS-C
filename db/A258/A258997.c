@@ -9,7 +9,7 @@
  *            antidiagonals (n ascending, k = d-n)
  * Range:     u8 n <= 38, u16 n <= 69, u32 n <= 158, u64 n <= 413,
  *            u128 n <= 1137, big any n
- * Validated: standard, pass, 82 terms through n = 9475 (2026-11-07)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   prime_pi, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

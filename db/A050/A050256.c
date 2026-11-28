@@ -4,51 +4,23 @@
  *
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = floor(47*(n-3/2)^(3/2))
- * Range:     u8 none, u16 n <= 3, u32 n <= 20, u64 n <= 10000,
+ * Formula:   a(n) = floor(sqrt(2209 (2n-3)^3 / 8)) = isqrt(floor(2209 (2n-3)^3 / 8))
+ * Range:     u8 n <= 4, u16 n <= 126, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9345 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Computation: a(n) = floor( sqrt( floor( 2209*(2n-3)^3 / 8 ) ) ) */
+#include <stdint.h>
 
-static seq_t int_sqrt(seq_t v)
-{
-    /* Generic integer square‑root (floor) by binary search */
-    seq_t low = 0;
-    seq_t high = v;
-    while (low <= high) {
-        seq_t mid = low + ((high - low) >> 1);
-        seq_t mid2 = mid * mid;
-        if (mid2 <= v)
-            low = mid + 1;
-        else
-            high = mid - 1;
-    }
-    return high;
-}
+typedef unsigned __int128 u128;
 
 seq_t a(idx_t n)
 {
-    /* Behaviour for n < 2 is irrelevant; return 0 for safety */
     if (n < 2) return 0;
-
-    /* u = 2*n - 3  */
-    seq_t u = ((seq_t)2 * n) - 3;
-
-    /* u^3 = u * u * u  */
-    seq_t u2 = u * u;
-    seq_t u3 = u2 * u;
-
-    /* prod = 2209 * u^3 */
-    seq_t prod = u3 * 2209ULL;   /* 2209 fits in uint64_t */
-
-    /* div = floor(prod / 8)  */
-    seq_t div = prod / 8;
-
-    /* result = floor( sqrt(div) )  */
-    return int_sqrt(div);
+    u128 u = 2 * (u128)n - 3, v = 2209 * u * u * u / 8, r = 0;
+    for (u128 b = (u128)1 << 63; b; b >>= 1) if ((r + b) * (r + b) <= v) r += b;
+    return (seq_t)r;
 }

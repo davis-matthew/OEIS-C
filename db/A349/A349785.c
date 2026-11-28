@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Product_{d|n, d < n} a(d)^phi(n/d)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 15, u64 n <= 23, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 161 (2026-11-03)
+ * Validated: full, pass, 179 terms through n = 179 (2026-11-20)
  * Helpers:   ipow, mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

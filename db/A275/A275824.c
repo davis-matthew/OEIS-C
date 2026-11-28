@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of tuples (x,y,z,w) with 0≤x≤y≤z such that
  *            pen(x)+pen(y)+pen(z)+2*pen(w)=n where pen(k)=k*(3*k-1)/2
- * Range:     u8 n <= 299, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 246, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9179 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

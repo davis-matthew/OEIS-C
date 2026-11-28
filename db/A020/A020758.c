@@ -7,7 +7,7 @@
  * Formula:   a(n) = 22*a(n-1) - 120*a(n-2) + 6^n ; a(0) = 1, a(1) = 28
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 8, u64 n <= 16, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 725 (2026-11-03)
+ * Validated: full, pass, 926 terms through n = 925 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

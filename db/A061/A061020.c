@@ -7,9 +7,9 @@
  * Formula:   a(n) = Σ_{d|n} d · λ(d) (λ = Liouville, λ(d)=(-1)^Ω(d))
  *            Equivalent multiplicative form: a(n) = ∏_{p^e‖n} (1 -
  *            (-p)^{e+1}) / (p + 1)
- * Range:     i8 n <= 12, i16 n <= 1408, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9404 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

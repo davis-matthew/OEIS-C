@@ -8,9 +8,9 @@
  *            non‑prime arithmetic numbers (numbers m with sigma(m)/tau(m)
  *            integral). a(1)=1 is included. The routine builds A023883
  *            incrementally and caches the corresponding ratios
- * Range:     u8 n <= 11, u16 n <= 306, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 278, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9635 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

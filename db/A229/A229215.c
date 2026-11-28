@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 19683, i16 n <= 19683, i32 n <= 19683, i64 n <= 19683,
  *            i128 n <= 19683, big any n
- * Validated: standard, pass, 83 terms through n = 9925 (2026-11-01)
+ * Validated: full, pass, 19683 terms through n = 19683 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

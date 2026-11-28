@@ -11,7 +11,7 @@
  *            = k..N: T(j) = (j-k)*T(j-1) + (j-k+2)*T(j). Exact mu...
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 8, u64 n <= 12, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

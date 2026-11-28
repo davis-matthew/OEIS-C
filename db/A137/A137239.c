@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 12034, u16 n <= 12034, u32 n <= 12034, u64 n <= 12034,
  *            u128 n <= 12034, big any n
- * Validated: standard, pass, 121 terms through n = 9812 (2026-11-03)
+ * Validated: full, pass, 12034 terms through n = 12034 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

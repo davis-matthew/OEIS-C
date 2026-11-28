@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..n} binomial(n,k)^2 * catalan(k)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 23, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 496 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            where d(n) is the number of divisors of n
  * Range:     u8 n <= 513, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 105 terms through n = 9008 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

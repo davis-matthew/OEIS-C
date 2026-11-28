@@ -14,7 +14,7 @@
  *            significant first)
  * Range:     i8 n <= 2196, i16 n <= 2196, i32 n <= 2196, i64 n <= 2196,
  *            i128 n <= 2196, big any n
- * Validated: standard, pass, 97 terms through n = 1921 (2026-11-01)
+ * Validated: full, pass, 2197 terms through n = 2196 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

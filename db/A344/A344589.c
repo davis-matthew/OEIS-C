@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = sum_{d|n} [A011772(d) < A011772(n)]
- * Range:     u8 n <= 1471, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9932 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -101,14 +101,16 @@ static seq_t get_tri(idx_t n) {
 static void factor_uint64(uint64_t n, uint64_t *pr, int *exp, int *cnt) {
     int c = 0;
     uint64_t tmp = n;
-    for (int i = 0; i < prime_cnt && prime_tbl[i] * prime_tbl[i] <= tmp; ++i) {
-        if (tmp % prime_tbl[i] == 0) {
+    /* trial division by every candidate up to sqrt(tmp) (the old loop used
+       the primes below 200 only, so 211^2 = 44521 was taken for a prime) */
+    for (uint64_t q = 2; q * q <= tmp; q += (q == 2 ? 1 : 2)) {
+        if (tmp % q == 0) {
             int e = 0;
-            while (tmp % prime_tbl[i] == 0) {
-                tmp /= prime_tbl[i];
+            while (tmp % q == 0) {
+                tmp /= q;
                 ++e;
             }
-            pr[c] = prime_tbl[i];
+            pr[c] = q;
             exp[c] = e;
             ++c;
         }

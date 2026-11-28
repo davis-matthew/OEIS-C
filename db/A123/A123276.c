@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2^(4^n + (n+1)*2^n - 3*2^n + 1)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 2, u128 n <= 3,
  *            big any n
- * Validated: standard, pass, 6 terms through n = 5 (2026-11-01)
+ * Validated: full, pass, 6 terms through n = 5 (2026-11-20)
  * Helpers:   ipow, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

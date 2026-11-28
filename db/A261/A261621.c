@@ -8,7 +8,7 @@
  *            A073846(2k)=prime(k), A073846(2k+1)=k-th composite
  * Range:     u8 n <= 8, u16 n <= 49, u32 n <= 54, u64 n <= 54, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 54 (2026-11-07)
+ * Validated: full, pass, 55 terms through n = 54 (2026-11-20)
  * Helpers:   mem, nth_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

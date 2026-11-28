@@ -9,8 +9,8 @@
  *            smallest part is even. Computed by dynamic programming over the
  *            generating function product_{j>=t} (1+x^j)
  * Range:     u8 n <= 36, u16 n <= 90, u32 n <= 257, u64 n <= 826,
- *            u128 n <= 2887, big any n
- * Validated: standard, pass, 75 terms through n = 9408 (2026-11-03)
+ *            u128 n <= 2887, big n <= 5861
+ * Validated: full, timeout, 5862 terms through n = 5861 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

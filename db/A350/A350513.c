@@ -9,7 +9,7 @@
  *            3^floor(3*n/2)) / 4 for n > 2 Special cases: a(1)=3, a(2)=21
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 480 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

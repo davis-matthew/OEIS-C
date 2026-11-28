@@ -9,7 +9,7 @@
  *            c_n is n‑th composite number
  * Range:     u8 n <= 59, u16 n <= 493, u32 n <= 6928, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9705 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

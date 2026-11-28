@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (x-1)/gcd(x-1,phi(x)) where x is n with each prime factor
  *            replaced by its successor prime
- * Range:     u8 n <= 47, u16 n <= 2047, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 101 terms through n = 7715 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx, next_prime, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

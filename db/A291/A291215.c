@@ -9,7 +9,7 @@
  *            a(3k) = 9*(10^(22k)-1)/69. * with k = (n+2)/3 if n%3==1, k =
  *            (n+1)/3 if n%3==2, k = n/3 otherwise
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 n <= 3, big any n
- * Validated: standard, pass, 23 terms through n = 133 (2026-11-01)
+ * Validated: full, pass, 135 terms through n = 135 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

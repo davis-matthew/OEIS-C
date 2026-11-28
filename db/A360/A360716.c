@@ -9,7 +9,7 @@
  * Formula:   a(n) = n*(n-1)/32 * (5^(n-2) - 2*3^(n-2) + 1)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 27, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 499 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

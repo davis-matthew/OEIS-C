@@ -11,7 +11,7 @@
  *            __int128, or arbitrary-precision)
  * Range:     u8 n <= 10201, u16 n <= 10201, u32 n <= 10201, u64 n <= 10201,
  *            u128 n <= 10201, big any n
- * Validated: standard, pass, 137 terms through n = 8673 (2026-11-01)
+ * Validated: full, pass, 10201 terms through n = 10201 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            first few terms are * 1,1,1,1,1,2,1,1,4,3,1,1,8,9,5,1,1,16...
  * Range:     u8 n <= 32, u16 n <= 59, u32 n <= 111, u64 n <= 200,
  *            u128 n <= 391, big any n
- * Validated: standard, pass, 82 terms through n = 4293 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   fibonacci, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

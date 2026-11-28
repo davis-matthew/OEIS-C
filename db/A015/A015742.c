@@ -10,8 +10,8 @@
  *            code pre‑computes the table of partitions without part 7 and
  *            returns the value in O(1)
  * Range:     u8 n <= 38, u16 n <= 89, u32 n <= 253, u64 n <= 817,
- *            u128 n <= 2866, big any n
- * Validated: standard, pass, 70 terms through n = 9205 (2026-11-03)
+ *            u128 n <= 2866, big n <= 6002
+ * Validated: full, timeout, 6002 terms through n = 6002 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

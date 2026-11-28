@@ -6,8 +6,8 @@
  * Keywords:  nonn, nice, easy
  * Formula:   Numbers divisible only by primes ≡ 1 (mod 4), by trial division
  * Range:     u8 n <= 34, u16 n <= 6420, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9258 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5384
+ * Validated: full, timeout, 5384 terms through n = 5384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

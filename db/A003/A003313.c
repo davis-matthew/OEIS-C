@@ -9,9 +9,9 @@
  *            ... < cL = n, with pruning c_k * 2^(L-k) >= n, starting from the
  *            proven lower bound floor(log_2 n) + [v(n) >= 2] + [v(n) >= 3],
  *            where v(n) = A000120(n)
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 116 terms through n = 9550 (2026-11-01)
+ * Range:     u8 n <= 7794, u16 n <= 7650, u32 n <= 7642, u64 n <= 7659,
+ *            u128 n <= 7630, big n <= 7664
+ * Validated: full, timeout, 7664 terms through n = 7664 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

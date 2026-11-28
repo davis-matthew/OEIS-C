@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = Sum_{d|n} d*(d-1)/2
- * Range:     u8 n <= 7, u16 n <= 48, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 48, u32 n <= 1680, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 8247 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

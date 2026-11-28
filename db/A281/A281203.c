@@ -14,7 +14,7 @@
  *            a(10)=78356, a(11)=155834, a(12)=306840. The recurrence is...
  * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 26, u64 n <= 63, u128 n <= 138,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 193 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

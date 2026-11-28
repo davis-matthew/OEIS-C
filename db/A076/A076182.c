@@ -7,9 +7,9 @@
  * Formula:   a(n) = A006666(n) mod 2, where A006666(n) is the number of steps
  *            of T(x) = x/2 (x even), (3x+1)/2 (x odd) needed to reach 1 from
  *            n
- * Range:     u8 n <= 26, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9949 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

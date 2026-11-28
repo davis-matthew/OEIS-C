@@ -9,7 +9,7 @@
  *            if k odd
  * Range:     u8 n <= 21, u16 n <= 75, u32 n <= 246, u64 n <= 882,
  *            u128 n <= 3332, big any n
- * Validated: standard, pass, 75 terms through n = 9608 (2026-11-01)
+ * Validated: full, pass, 15876 terms through n = 15875 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

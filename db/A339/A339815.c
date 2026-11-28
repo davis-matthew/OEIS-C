@@ -8,9 +8,9 @@
  * Formula:   a(n) = A007814(A000010(A019565(2n))) - A007814(A019565(2n)-1); x
  *            = A019565(2n) = product of prime(k+2) over set bits k of n,
  *            v2(phi(x)) = sum of v2(p-1)
- * Range:     i8 n <= 8195, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 158, i16 n <= 18389, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9993 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

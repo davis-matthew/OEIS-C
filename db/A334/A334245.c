@@ -14,7 +14,7 @@
  *            increasing sequences, with a step cap
  * Range:     u8 n <= 70, u16 n <= 6042, u32 n <= 6042, u64 n <= 6042,
  *            u128 n <= 6042, big any n
- * Validated: standard, pass, 85 terms through n = 5649 (2026-11-08)
+ * Validated: full, pass, 6041 terms through n = 6042 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

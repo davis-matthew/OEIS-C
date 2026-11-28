@@ -8,7 +8,7 @@
  * Formula:   a(n) = (a(n-1)-a(n-2))*sumDigits(a(n-1)+a(n-2)), a(1)=1, a(2)=2
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 12, u64 n <= 18, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 322 (2026-11-03)
+ * Validated: full, pass, 325 terms through n = 325 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

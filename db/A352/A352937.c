@@ -7,9 +7,9 @@
  * Formula:   a(n) = index of the n-th record (new maximum) in A121216; found
  *            by direct search over A121216, with a(1)=1, a(2)=2 and a(k) =
  *            smallest unused positive integer coprime to a(k-2)
- * Range:     u8 n <= 82, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 102, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9891 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

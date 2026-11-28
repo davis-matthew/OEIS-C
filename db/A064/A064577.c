@@ -8,8 +8,8 @@
  *            Sum_{composite c<=m} (number of partitions of m into powers of
  *            c, minus 1); computed by sieve + coin-change DP
  * Range:     u8 n <= 526, u16 n <= 3838, u32 n <= 16383, u64 n <= 16383,
- *            u128 n <= 16383, big any n
- * Validated: standard, pass, 115 terms through n = 9826 (2026-11-07)
+ *            u128 n <= 16383, big n <= 8805
+ * Validated: full, timeout, 8805 terms through n = 8805 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

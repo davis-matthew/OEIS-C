@@ -9,9 +9,9 @@
  *            a(n)=∑_{k=1}^{n} s(k). The sign sequence is periodic with period
  *            59881. The implementation pre‑computes one period of cumulative
  *            sums and then uses it to answer any query in O(1)
- * Range:     i8 n <= 0, i16 n <= 59880, i32 n <= 59881, i64 n <= 59881,
+ * Range:     i8 n <= 0, i16 n <= 32768, i32 n <= 59881, i64 n <= 59881,
  *            i128 n <= 59881, big any n
- * Validated: standard, pass, 92 terms through n = 8525 (2026-11-01)
+ * Validated: full, pass, 59882 terms through n = 59881 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

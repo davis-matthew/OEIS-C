@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of positive odd integer quadruples (a,b,c,d)
  *            satisfying a^2 + 3*b^2 + 5*c^2 + 15*d^2 = 8*n + 24
- * Range:     u8 n <= 13, u16 n <= 8139, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9711 (2026-11-01)
+ * Range:     u8 n <= 13, u16 n <= 7918, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6773
+ * Validated: full, timeout, 6774 terms through n = 6773 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

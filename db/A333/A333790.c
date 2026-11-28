@@ -8,7 +8,7 @@
  * Formula:   a(n) = n + min{ a(n - n/p) | p prime and p | n }
  * Range:     u8 n <= 78, u16 n <= 17902, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 93 terms through n = 9928 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

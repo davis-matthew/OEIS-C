@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(n) = - Sum_{k=1..n} [k is a perfect square] * a(n-k)
  * Range:     i8 n <= 23, i16 n <= 49, i32 n <= 98, i64 n <= 193,
  *            i128 n <= 387, big any n
- * Validated: standard, pass, 70 terms through n = 9172 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

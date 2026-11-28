@@ -12,7 +12,7 @@
  *            word begins 3,1,2,3,2,3,1,2,3,1,2,3,2,3,1,2,3,3,1,2,3,2,3,1,
  * Range:     u8 n <= 13744, u16 n <= 13744, u32 n <= 13744, u64 n <= 13744,
  *            u128 n <= 13744, big any n
- * Validated: standard, pass, 106 terms through n = 9336 (2026-11-03)
+ * Validated: full, pass, 13745 terms through n = 13744 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

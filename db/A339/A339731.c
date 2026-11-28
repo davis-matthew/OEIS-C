@@ -8,11 +8,12 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = BFS distance from g_1 to g_n in the graph with edges
- *            k--k+1 and A064413(k)--A064413(k+1); computed by BFS on a
- *            truncated node set 1..2n+100
+ *            k--k+1 and A064413(k)--A064413(k+1); computed by BFS on the
+ *            nodes 1..20N+1000, N >= n (distances through 10^4 are the same
+ *            with 10^6 nodes)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9856 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -27,7 +28,11 @@ static long long g_cached = 0;
 
 static void build_graph_dist(long long N)
 {
-    long long M = 2 * N + 100;          /* node limit */
+    /* node limit: shortest paths can pass through nodes above n; with
+       2N + 100 nodes a(2693) came out 27, not 25. With 5N or more every
+       distance through n = 10000 equals the one with 10^6 nodes, so 20N is
+       used */
+    long long M = 20 * N + 1000;
     long long K = 3 * M;                /* EKG terms generated */
     long long VB = 4 * K + 100;         /* value bound */
     int *e = (int *)calloc((size_t)(K + 2), sizeof(int));
@@ -96,7 +101,9 @@ seq_t a(idx_t n)
     long long nn = (long long)n;
     if (nn < 1) return (seq_t)0;
     if (nn > g_cached || g_dist == NULL) {
-        long long N = nn < 1000 ? 1000 : nn;
+        long long N = 2 * g_cached;
+        if (N < nn) N = nn;
+        if (N < 1000) N = 1000;
         build_graph_dist(N);
     }
     return (seq_t)g_dist[nn];

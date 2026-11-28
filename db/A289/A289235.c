@@ -5,89 +5,52 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
- * Formula:   not stated
+ * Formula:   limit of the iterates of 00 -> 0010, 01 -> 100, 10 -> 000 from "00"
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9931 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*
- * Formula: a(n) is the n‑th bit of the fixed point of the block substitution
- * mapping 00 → 0010, 01 → 100, 10 → 000, starting from the word "00".
- * The function generates the word up to the requested index and returns the
- * corresponding bit as a seq_t value.
- */
 #include <stdlib.h>
+#include <string.h>
 
-#ifdef __cplusplus
-#define ALLOC_SEQ(n) new seq_t[(size_t)(n)]
-#define FREE_SEQ(p) delete[] (p)
-#else
-#define ALLOC_SEQ(n) ((seq_t*)malloc((size_t)(n)*sizeof(seq_t)))
-#define FREE_SEQ(p) free((p))
-#endif
+/* Iterates w_{k+1} = image of w_k, read as in the entry's Mathematica
+   StringReplace: scanning left to right, a block 00, 01 or 10 is replaced by
+   its image; a letter starting "11" (or a final single letter) is copied and
+   the scan moves on by one.  a(n) is taken once two consecutive iterates agree
+   on their first n letters: the scans of the agreeing prefix coincide, and
+   since every replaced block grows (2 -> 3 or 4 letters, and the prefix starts
+   with a block) the agreement never shrinks, so those letters are final. */
+static const char *IMG[4] = {"0010", "100", "000", ""};   /* blocks 00, 01, 10 (11 is not replaced) */
+static unsigned char *cur = NULL, *prv = NULL;
+static size_t clen = 0, plen = 0, stable = 0;
 
-seq_t a(idx_t n) {
-    /* n is 1‑based (n ≥ 1) */
-    if (n == 0) return (seq_t)0; /* safety, not used in OEIS offset */
-
-    static seq_t *cache = NULL;   /* previously computed word          */
-    static size_t clen   = 0;     /* length of the cached word         */
-
-    /* use cached value if it already contains the desired index */
-    if ((size_t)n <= clen) {
-        return cache[(size_t)(n - 1)];
+static void step(void)
+{
+    size_t cap = 2 * clen + 4, k = 0;
+    unsigned char *nx = (unsigned char *)malloc(cap);
+    size_t i = 0;
+    while (i < clen) {
+        if (i + 1 < clen && !(cur[i] && cur[i + 1])) {
+            const char *s = IMG[cur[i] * 2 + cur[i + 1]];
+            for (; *s; s++) nx[k++] = (unsigned char)(*s - '0');
+            i += 2;
+        } else
+            nx[k++] = cur[i++];
     }
+    free(prv);
+    prv = cur; plen = clen;
+    cur = nx; clen = k;
+    stable = 0;
+    while (stable < plen && stable < clen && prv[stable] == cur[stable]) stable++;
+}
 
-    /* we need to generate the word up to at least index n */
-    size_t target = (size_t)n;
-    size_t cur_len = 2;
-    seq_t *cur = ALLOC_SEQ(2);
-    cur[0] = (seq_t)0;
-    cur[1] = (seq_t)0;
-
-    /* iterate until the current word is long enough */
-    while (cur_len < target) {
-        size_t pairs = cur_len >> 1;
-        size_t next_est = pairs * 4 + (cur_len & 1);
-        seq_t *next = ALLOC_SEQ(next_est);
-        size_t pos = 0;
-
-        for (size_t i = 0; i + 1 < cur_len; i += 2) {
-            seq_t a1 = cur[i];
-            seq_t a2 = cur[i + 1];
-
-            if (a1 == (seq_t)0 && a2 == (seq_t)0) {        /* 00 → 0010 */
-                next[pos++] = (seq_t)0;
-                next[pos++] = (seq_t)0;
-                next[pos++] = (seq_t)1;
-                next[pos++] = (seq_t)0;
-            } else if (a1 == (seq_t)0 && a2 == (seq_t)1) {   /* 01 → 100 */
-                next[pos++] = (seq_t)1;
-                next[pos++] = (seq_t)0;
-                next[pos++] = (seq_t)0;
-            } else { /* a1 == 1 && a2 == 0  →  10 → 000 */
-                next[pos++] = (seq_t)0;
-                next[pos++] = (seq_t)0;
-                next[pos++] = (seq_t)0;
-            }
-        }
-        if (cur_len & 1) { /* carry the last symbol if length is odd */
-            next[pos++] = cur[cur_len - 1];
-        }
-
-        FREE_SEQ(cur);          /* free previous word */
-        cur = next;             /* move to the next word */
-        cur_len = pos;
-    }
-
-    /* replace the cache with the new word */
-    FREE_SEQ(cache);
-    cache = cur;
-    clen = cur_len;
-
-    return cache[(size_t)(n - 1)];
+seq_t a(idx_t n)
+{
+    if (!cur) { cur = (unsigned char *)calloc(2, 1); clen = 2; step(); }
+    while (stable < (size_t)n) step();
+    return (seq_t)cur[n - 1];
 }

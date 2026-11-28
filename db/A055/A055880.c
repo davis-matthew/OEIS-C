@@ -11,7 +11,7 @@
  *            a(n) = 5^(n-1) + a(n-1) / 2
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 28, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 1397 (2026-11-03)
+ * Validated: full, pass, 1431 terms through n = 1431 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

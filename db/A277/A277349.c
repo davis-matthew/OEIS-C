@@ -8,7 +8,7 @@
  *            congruent to 1 modulo 6 (i.e., 7, 13, 19, ...)
  * Range:     u8 n <= 149, u16 n <= 339, u32 n <= 900, u64 n <= 2736,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 117 terms through n = 2869 (2026-11-03)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

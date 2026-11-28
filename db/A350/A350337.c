@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{d|n} d * (u(d)+v(d)) where u(d) = 1 if d is prime
  *            else 0, and v(d) = 1 if d is a semiprime (prime squared or
  *            product of two primes) else 0
- * Range:     u8 n <= 73, u16 n <= 73, u32 n <= 73, u64 n <= 73, u128 n <= 73,
- *            big any n
- * Validated: partial, pass, 73 terms through n = 73 (2026-11-01)
+ * Range:     u8 n <= 177, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

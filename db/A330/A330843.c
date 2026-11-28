@@ -12,7 +12,7 @@
  *            s*(s+1)/2 then a(n) = T(offset, s - offset)
  * Range:     i8 n <= 17, i16 n <= 39, i32 n <= 85, i64 n <= 203,
  *            i128 n <= 552, big any n
- * Validated: standard, pass, 71 terms through n = 9564 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

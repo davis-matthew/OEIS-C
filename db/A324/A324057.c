@@ -7,9 +7,9 @@
  * Formula:   a(n) = A106315(A005940(1+n)) = (m*d(m)) mod sigma(m), m =
  *            A005940(1+n); d and sigma are computed from the prime exponents
  *            of m given by the binary expansion of n
- * Range:     u8 n <= 51, u16 n <= 487, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 51, u16 n <= 467, u32 n <= 6119, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 104 terms through n = 7492 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

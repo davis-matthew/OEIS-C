@@ -8,7 +8,7 @@
  * Formula:   a(1)=16; a(2)=41; a(3)=68; a(n)=27*n-13 for n>=4
  * Range:     u8 n <= 9, u16 n <= 200, u32 n <= 200, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 67 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

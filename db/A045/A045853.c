@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   Number of nonnegative solutions of x1^2 + x2^2 + ... + x12^2 = n
  * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 244, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9928 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9622
+ * Validated: full, timeout, 9623 terms through n = 9622 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

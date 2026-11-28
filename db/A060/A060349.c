@@ -5,9 +5,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n^(n+2)*(n^2 - 1)*(n+3)*(n+2)*(5*n - 7)/5760 (n ≥ 3)
- * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 22,
+ * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 184 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 200 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

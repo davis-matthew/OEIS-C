@@ -11,7 +11,7 @@
  *            2^(r+min(k,r-k)-2)*prime(min(k,r-k)) + (r mod 2)
  * Range:     u8 n <= 23, u16 n <= 59, u32 n <= 219, u64 n <= 839,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1062 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

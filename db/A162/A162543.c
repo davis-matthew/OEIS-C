@@ -7,9 +7,9 @@
  * Formula:   (n+1)*a(n) = (5-n)*a(n-6) + 3*(2*n-7)*a(n-5) + (11-4*n)*a(n-4) +
  *            12*(n-2)*a(n-3) + (5-4*n)*a(n-2) + 3*(2*n-1)*a(n-1),
  *            a(0)=1,a(1)=2,a(2)=5,a(3)=18,a(4)=73,a(5)=312
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 28, u128 n <= 53,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 28, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 1328 (2026-11-03)
+ * Validated: full, pass, 1336 terms through n = 1335 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

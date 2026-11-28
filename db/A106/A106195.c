@@ -10,7 +10,7 @@
  *            array (1/(1−2x), x(1−x)/(1−2x))
  * Range:     u8 n <= 28, u16 n <= 93, u32 n <= 330, u64 n <= 1233,
  *            u128 n <= 4581, big any n
- * Validated: standard, pass, 81 terms through n = 7868 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

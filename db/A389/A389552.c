@@ -7,9 +7,9 @@
  * Formula:   a(n) = ∏_{1≤i<j≤τ(n)} (d_j – d_i) where d_1, …, d_{τ(n)} are all
  *            divisors of n sorted in increasing order (the Vandermonde
  *            determinant of the divisor set)
- * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 23, u128 n <= 35,
+ * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 23, u128 n <= 47,
  *            big any n
- * Validated: partial, pass, 35 terms through n = 35 (2026-11-01)
+ * Validated: full, pass, 1259 terms through n = 1259 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

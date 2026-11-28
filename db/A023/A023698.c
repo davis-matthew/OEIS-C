@@ -9,8 +9,8 @@
  *            and counts the 1's in each ternary representation until the n‑th
  *            occurrence is found
  * Range:     u8 none, u16 n <= 1072, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 52 terms through n = 8834 (2026-11-01)
+ *            u128 n <= 10000, big n <= 3362
+ * Validated: full, timeout, 3362 terms through n = 3362 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -14,7 +14,7 @@
  *            searching candidates in increasing absolute value
  * Range:     i8 n <= 22, i16 n <= 64, i32 n <= 64, i64 n <= 64, i128 n <= 64,
  *            big any n
- * Validated: partial, pass, 64 terms through n = 64 (2026-11-03)
+ * Validated: full, pass, 64 terms through n = 64 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

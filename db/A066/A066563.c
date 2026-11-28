@@ -4,34 +4,31 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = smallest Catalan number divisible by n
+ * Formula:   a(n) = least Catalan number divisible by n (exact Catalan numbers)
  * Range:     u8 n <= 7, u16 n <= 7, u32 n <= 15, u64 n <= 26, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 356 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
 seq_t a(idx_t n)
 {
-    /*   C₀ = 1   */
-    seq_t catal = (seq_t)1;
-
-    /* check the initial value */
-    if (catal % (seq_t)n == 0)
-        return catal;
-
-    /* iterate over m = 0,1,2,… – C₀ already tested, C₁ will be computed in the loop */
-    for (idx_t m = 0; ; ++m)
-    {
-        /* recurrence: C_{m+1} = C_m * 2*(2m+1) / (m+2)   */
-        idx_t numerator   = 2 * (2 * m + 1);
-        idx_t denominator = m + 2;
-
-        catal = (catal * (seq_t)numerator) / (seq_t)denominator;
-
-        if (catal % (seq_t)n == 0)
-            return catal;
+    uint64_t N = (uint64_t)n;
+    bn c = {0}, d = {0}, q = {0};
+    bn_set_u64(&c, 1);                         /* C_0 = 1 */
+    for (uint64_t m = 0; bn_mod_u32(&c, (uint32_t)N) != 0; m++) {
+        bn_mul_u64(&c, 2 * (2 * m + 1));        /* C_{m+1} = C_m (4m+2)/(m+2) */
+        bn_set_u64(&d, m + 2);
+        bn_divmod(&q, NULL, &c, &d);
+        bn_copy(&c, &q);
     }
+    seq_t v = bn_to_seq(&c);
+    bn_free(&c); bn_free(&d); bn_free(&q);
+    return v;
 }

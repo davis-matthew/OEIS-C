@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = # of distinct squares obtainable by inserting at most one
  *            decimal digit into the decimal representation of n
- * Range:     u8 n <= 9, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 1008, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9083 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

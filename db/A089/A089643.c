@@ -8,7 +8,7 @@
  *            ⌊2n/3^k⌋ ) Computed in O(log_3 n) by iterating over powers of 3
  * Range:     u8 n <= 19683, u16 n <= 19683, u32 n <= 19683, u64 n <= 19683,
  *            u128 n <= 19683, big any n
- * Validated: standard, pass, 121 terms through n = 9544 (2026-11-01)
+ * Validated: full, pass, 19684 terms through n = 19683 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

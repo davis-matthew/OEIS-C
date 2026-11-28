@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, tabf, frac
  * Formula:   not stated
- * Range:     u8 n <= 55, u16 n <= 671, u32 n <= 6000, u64 n <= 6000,
+ * Range:     u8 n <= 55, u16 n <= 664, u32 n <= 6000, u64 n <= 6000,
  *            u128 n <= 6000, big any n
- * Validated: standard, pass, 91 terms through n = 5865 (2026-11-03)
+ * Validated: full, pass, 6000 terms through n = 6000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

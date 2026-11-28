@@ -9,7 +9,7 @@
  *            is the n‑th prime. Return 0 if no such prime exists
  * Range:     u8 n <= 4, u16 n <= 4, u32 n <= 10, u64 n <= 10, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 83 (2026-11-03)
+ * Validated: full, pass, 86 terms through n = 86 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

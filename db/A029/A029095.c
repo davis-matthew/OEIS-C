@@ -9,7 +9,7 @@
  *            {1,5,7,12} The algorithm runs in O(4·n) time and O(n) memory
  * Range:     u8 n <= 74, u16 n <= 536, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 85 terms through n = 986 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            A006369(d)*b(n/d)
  * Range:     i8 n <= 59, i16 n <= 1679, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 92 terms through n = 7965 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = A246200(A263273(n)), where A263273 is the bijective
  *            base-3 reverse and A246200(m) = A057889(3*m)/3
- * Range:     u8 n <= 87, u16 n <= 19682, u32 n <= 19682, u64 n <= 19682,
+ * Range:     u8 n <= 82, u16 n <= 19682, u32 n <= 19682, u64 n <= 19682,
  *            u128 n <= 19682, big any n
- * Validated: standard, pass, 98 terms through n = 9541 (2026-11-07)
+ * Validated: full, pass, 19683 terms through n = 19682 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

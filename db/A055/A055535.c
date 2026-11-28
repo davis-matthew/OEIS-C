@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, frac
  * Formula:   not stated
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 15, u128 n <= 26,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 15, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 360 (2026-11-03)
+ * Validated: full, pass, 378 terms through n = 377 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -59,6 +59,11 @@ seq_t a(idx_t n)
             den[i] = 0;
         }
         cap = newcap;
+    }
+
+    if (den[0] == 0) {                  /* a(0), which a first call with n > 0 needs */
+        num[0] = 1;
+        den[0] = 1;
     }
 
     /* Already computed? */

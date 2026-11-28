@@ -10,7 +10,7 @@
  *            number of 1's in the binary * representation of k (A000120)
  * Range:     u8 n <= 8191, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 103 terms through n = 7975 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n‑th integer m (m ≥ 1) such that (σ(m)-m-1) mod τ(m)
  *            ≠ 0, where σ is the sum of divisors of m and τ is the number of
  *            divisors of m
- * Range:     u8 n <= 161, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 125, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 83 terms through n = 902 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

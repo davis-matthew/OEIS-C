@@ -10,7 +10,7 @@
  *            binomial(i+t, t) / t. The sequence starts with a(1)=1
  * Range:     i8 n <= 19, i16 n <= 35, i32 n <= 90, i64 n <= 230,
  *            i128 n <= 594, big any n
- * Validated: standard, pass, 82 terms through n = 1217 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

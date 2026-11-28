@@ -10,7 +10,7 @@
  *            c(k)*d(m-2k); a(0)=1, a(n)=2*sum_{j=1..n} b(j)*d(n-j)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 17, u64 n <= 33, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 717 (2026-11-07)
+ * Validated: full, pass, 751 terms through n = 750 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

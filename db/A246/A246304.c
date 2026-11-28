@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n‑th integer k such that cos(k) > cos(k+1) < cos(k+2)
  * Range:     u8 n <= 41, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 895 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -45,7 +45,7 @@ seq_t a(idx_t n)
             }
 
             /* grow cache if needed */
-            if (term_cnt == 0 || term_cnt == (idx_t)(-1)) {
+            if (term_cnt >= 64 && (term_cnt & (term_cnt - 1)) == 0) {
                 /* no space, double capacity */
                 size_t new_cap = 64;
                 if (term_cnt > 0) new_cap = term_cnt * 2;

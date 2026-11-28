@@ -7,9 +7,9 @@
  * Formula:   a(n) = (25*(125*n^5+825*n^4+1925*n^3+2895*n^2+2990*n+744)*L(n+2)
  *            + (1875*n^5+13125*n^4+31875*n^3+37875*n^2+29250*n+19200)*L(n+1))
  *            / 75000 L(k) is the k‑th Lucas number
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 18, u64 n <= 54, u128 n <= 118,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 18, u64 n <= 54, u128 n <= 115,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 921 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

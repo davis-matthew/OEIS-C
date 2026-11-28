@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th integer k such that the decimal number obtained
  *            by concatenating the digit 6 with the k‑th triangular number
  *            T(k) is prime (OEIS A158864)
- * Range:     u8 none, u16 n <= 3, u32 n <= 464, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 342, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 62 terms through n = 925 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

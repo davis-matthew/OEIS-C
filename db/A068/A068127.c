@@ -8,7 +8,7 @@
  *            = 1…6: 3, 21, 120, 210, 300, 10011
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 9, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 482 (2026-11-01)
+ * Validated: full, pass, 504 terms through n = 504 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

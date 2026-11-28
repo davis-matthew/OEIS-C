@@ -7,9 +7,9 @@
  * Keywords:  nonn, nice, easy
  * Formula:   a(n) = n^2*(n-2)*(n-4)*(n^2-6*n+12)/6 if n is even, a(n) =
  *            n^2*(n-1)*(n-3)*(n^2-8*n+18)/6 if n is odd
- * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 55, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 42, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 45 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

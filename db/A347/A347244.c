@@ -8,9 +8,9 @@
  *            A006530(A000593^(k)(n)) >= A006530(n), else 0. The code computes
  *            this by iterating the sum of odd divisors, with trial-division
  *            factoring
- * Range:     u8 n <= 1910, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 164, u16 n <= 33344, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 137 terms through n = 9969 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

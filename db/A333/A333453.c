@@ -8,9 +8,9 @@
  * Formula:   * a(0) = 0, a(1) = 1 * for n > 1: * a(n) =
  *            (a(n-1)*A062383(a(n-2)) + a(n-2)) mod n * where A062383(k) = bit
  *            length of k in binary (0 if k = 0)
- * Range:     u8 n <= 211, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
+ * Range:     u8 n <= 255, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 89 terms through n = 9257 (2026-11-03)
+ * Validated: full, pass, 32769 terms through n = 32768 (2026-11-20)
  * Helpers:   bit_length, mem, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

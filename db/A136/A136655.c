@@ -8,7 +8,7 @@
  *            divisors of the odd part of n
  * Range:     u8 n <= 20, u16 n <= 44, u32 n <= 224, u64 n <= 944,
  *            u128 n <= 3464, big any n
- * Validated: standard, pass, 82 terms through n = 9867 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

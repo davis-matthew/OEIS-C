@@ -11,7 +11,7 @@
  *            = n – i*(i+1)/2. Then a(n) = binomial(i,j)*3^(i-j)*8^j
  * Range:     u8 n <= 7, u16 n <= 22, u32 n <= 60, u64 n <= 220, u128 n <= 766,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 835 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

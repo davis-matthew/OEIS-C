@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{p^k||n} ((-1)^k * binomial(n, k))
  * Range:     i8 n <= 11, i16 n <= 23, i32 n <= 95, i64 n <= 767,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 61 terms through n = 9632 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

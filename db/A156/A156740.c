@@ -5,91 +5,43 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
+ * Formula:   T(n,k) = round(Prod_{j=0..7} b(n+j,k+j)/b(n-k+j,j)), b(n,k) = C(2n,2k) (exact
+ *            rational product, rounded half up)
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 22, u64 n <= 48, u128 n <= 125,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 456 (2026-11-01)
- * Helpers:   binomial, gcd
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* a(n) is the nth element of the triangle T(n,k,7) read by rows.
-   For index n: let row r be the largest integer with r(r+1)/2 ≤ n,
-   which equals floor((√(1+8n)-1)/2).  The column is k = n - r(r+1)/2.
-   Then
-          a(n) = round( ∏_{j=0..7} binom(2(r+j), 2(k+j)) / binom(2(r-k+j), 2j) ).
-*/
 #include <stdint.h>
 #include <stdlib.h>
-#include <math.h>
-#include "../utils/binomial.h"
-#include "../utils/gcd.h"
+#include "../utils/bignum.h"
 
-/* compute a single T(r,k,7) value */
-static inline seq_t compute_T(idx_t r, idx_t k)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    const idx_t M = 7;
-    seq_t num = (seq_t)1;
-    seq_t den = (seq_t)1;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
+}
 
-    for (idx_t j = 0; j <= M; ++j)
-    {
-        idx_t a1 = 2 * (r + j);
-        idx_t b1 = 2 * (k + j);
-        seq_t bin1 = binomial(a1, b1);
-
-        idx_t a2 = 2 * (r - k + j);
-        idx_t b2 = 2 * j;
-        seq_t bin2 = binomial(a2, b2);
-
-        /* reduce bin1 with current denominator */
-        seq_t g1 = gcd(bin1, den);
-        if (g1 > (seq_t)1) {
-            bin1 /= g1;
-            den   /= g1;
-        }
-
-        /* reduce bin2 with current numerator */
-        seq_t g2 = gcd(num, bin2);
-        if (g2 > (seq_t)1) {
-            num  /= g2;
-            bin2  /= g2;
-        }
-
-        num *= bin1;
-        den *= bin2;
-
-        /* final reduction */
-        seq_t g3 = gcd(num, den);
-        if (g3 > (seq_t)1) {
-            num /= g3;
-            den /= g3;
-        }
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    bn num = {0}, den = {0}, t = {0}, q = {0};
+    bn_set_u64(&num, 1); bn_set_u64(&den, 1);
+    for (uint64_t j = 0; j <= 7; j++) {
+        binom(&t, 2 * (n + j), 2 * (k + j)); bn_mul(&num, &num, &t);
+        binom(&t, 2 * (n - k + j), 2 * j);   bn_mul(&den, &den, &t);
     }
-
-    /* round the resulting fraction: (num + den/2) / den */
-    return (num + den / (seq_t)2) / den;
-}
-
-/* deterministic mapping from flattened index n to (row r, col k) */
-static inline idx_t row_of_index(idx_t n)
-{
-    /* approximate row using floating point sqrt, then correct */
-    double t = sqrt((double)1 + 8.0 * (double)n);
-    idx_t r = (idx_t)((t - 1.0) * 0.5);
-
-    /* fine‑tune to guarantee r(r+1)/2 <= n < (r+1)(r+2)/2 */
-    while ((r + 1) * (r + 2) / 2 <= n) ++r;
-    while (r * (r + 1) / 2 > n) --r;
-
-    return r;
-}
-
-/* public sequence function */
-seq_t a(idx_t n)
-{
-    idx_t r = row_of_index(n);
-    idx_t k = n - r * (r + 1) / 2;
-    return compute_T(r, k);
+    bn_add(&num, &num, &num); bn_add(&num, &num, &den);   /* floor((2N + D)/(2D)) */
+    bn_add(&den, &den, &den);
+    bn_divmod(&q, NULL, &num, &den);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&num); bn_free(&den); bn_free(&t); bn_free(&q);
+    return v;
 }

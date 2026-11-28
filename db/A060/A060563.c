@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn, base
  * Formula:   a(n) = the first n digits after the decimal point of √n, or 0 if
  *            n is a perfect square (leading zeros omitted)
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 19, u128 n <= 38,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 19, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 239 (2026-11-01)
+ * Validated: full, pass, 256 terms through n = 256 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

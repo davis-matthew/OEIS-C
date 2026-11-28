@@ -9,7 +9,7 @@
  *            the lengths of its runs of consecutive bits
  * Range:     u8 n <= 36, u16 n <= 292, u32 n <= 5460, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 8031 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ilog2, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

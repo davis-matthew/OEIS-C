@@ -13,7 +13,7 @@
  *            divided by 4 and converted to seq_t
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            > 0, 0 <= k <= A003056(n); a(n) is the triangle read by rows
  * Range:     i8 n <= 37, i16 n <= 184, i32 n <= 968, i64 n <= 5958,
  *            i128 n <= 9981, big any n
- * Validated: standard, pass, 81 terms through n = 9977 (2026-11-08)
+ * Validated: full, pass, 9982 terms through n = 9981 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

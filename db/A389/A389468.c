@@ -11,7 +11,7 @@
  *            overall (direct scan)
  * Range:     u8 n <= 924, u16 n <= 10490, u32 n <= 10490, u64 n <= 10490,
  *            u128 n <= 10490, big any n
- * Validated: standard, pass, 97 terms through n = 8309 (2026-11-10)
+ * Validated: full, pass, 10488 terms through n = 10490 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

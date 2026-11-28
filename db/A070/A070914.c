@@ -11,7 +11,7 @@
  *            = s - offset
  * Range:     u8 n <= 32, u16 n <= 72, u32 n <= 145, u64 n <= 317,
  *            u128 n <= 808, big any n
- * Validated: standard, pass, 87 terms through n = 9944 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

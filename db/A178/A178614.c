@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(n)! / (n+1)!
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 6, u64 n <= 9, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 71 (2026-11-01)
+ * Validated: full, pass, 75 terms through n = 75 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

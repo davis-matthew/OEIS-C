@@ -10,7 +10,7 @@
  *            at offset 1 (a(1) = 1)
  * Range:     u8 n <= 29, u16 n <= 81, u32 n <= 195, u64 n <= 473,
  *            u128 n <= 1283, big any n
- * Validated: standard, pass, 83 terms through n = 1754 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   build_primes, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

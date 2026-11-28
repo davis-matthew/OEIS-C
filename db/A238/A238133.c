@@ -10,8 +10,8 @@
  *            function of the generalized pentagonal numbers, yielding the
  *            difference between the number of parts in all partitions o...
  * Range:     i8 n <= 10000, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 9631 (2026-11-01)
+ *            i128 n <= 10000, big n <= 8431
+ * Validated: full, timeout, 8432 terms through n = 8431 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

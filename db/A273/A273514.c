@@ -10,7 +10,7 @@
  *            and p having no digit '2' in their base‑3 representation
  * Range:     u8 n <= 14761, u16 n <= 19683, u32 n <= 19683, u64 n <= 19683,
  *            u128 n <= 19683, big any n
- * Validated: standard, pass, 103 terms through n = 9064 (2026-11-01)
+ * Validated: full, pass, 19684 terms through n = 19683 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

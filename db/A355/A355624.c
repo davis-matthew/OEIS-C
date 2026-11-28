@@ -8,7 +8,7 @@
  * Formula:   a(0)=0; a(3*n)=3*a(n); a(3*n+1)=1-3*a(n); a(3*n+2)=2-3*a(n)
  * Range:     i8 n <= 161, i16 n <= 6561, i32 n <= 6561, i64 n <= 6561,
  *            i128 n <= 6561, big any n
- * Validated: standard, pass, 78 terms through n = 6269 (2026-11-01)
+ * Validated: full, pass, 6562 terms through n = 6561 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

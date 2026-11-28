@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1)^n*(n+3)!/(2*(n+1))
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 10, i64 n <= 18, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 438 (2026-11-03)
+ * Validated: full, pass, 449 terms through n = 448 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

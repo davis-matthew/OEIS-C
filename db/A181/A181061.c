@@ -6,10 +6,10 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  base, nonn
  * Formula:   not stated
- * Range:     u8 n <= 8, u16 n <= 44, u32 n <= 998, u64 n <= 100000,
+ * Range:     u8 n <= 8, u16 n <= 98, u32 n <= 998, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 93 terms through n = 9375 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -17,6 +17,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <stdbool.h>
+#include "../utils/bignum.h"
 
 /* Find the smallest positive k such that the decimal digits of n*k belong
  * to {0,1,2}.  This is done by BFS over remainders of a multiple consisting
@@ -84,18 +85,18 @@ seq_t a(idx_t n)
         cur = parent[cur];
     }
 
-    /* Assemble the number from most significant digit to least */
-    seq_t m = (seq_t)0;
-    for (int i = (int)rev_len - 1; i >= 0; --i) {
-        m = m * (seq_t)10 + (seq_t)rev[i];
-    }
-
-    /* Clean up */
+    /* Assemble m exactly (multi-limb) and divide by n: the quotient is exact
+       in the big build and exact mod 2^w in fixed widths */
+    bn m = {0}, dv = {0}, q = {0};
+    bn_set_u64(&m, 0);
+    for (int i = (int)rev_len - 1; i >= 0; --i) { bn_mul_u32(&m, 10); bn_add_u64(&m, rev[i]); }
+    bn_set_u64(&dv, (uint64_t)n);
+    bn_divmod(&q, NULL, &m, &dv);
+    seq_t res = bn_to_seq(&q);
+    bn_free(&m); bn_free(&dv); bn_free(&q);
     free(rev);
     free(queue);
     free(digit);
     free(parent);
-
-    /* The desired a(n) is the quotient m / n */
-    return m / (seq_t)n;
+    return res;
 }

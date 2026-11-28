@@ -8,7 +8,7 @@
  *            6*26^n - 36*18^n + 36*14^n + 11*9^n - 22*6^n + 6*3^n) / 24
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 10, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 511 (2026-11-01)
+ * Validated: full, pass, 521 terms through n = 520 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

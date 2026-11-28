@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 13, u16 n <= 42, u32 n <= 118, u64 n <= 432,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 71 terms through n = 1255 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -66,7 +66,8 @@ static void ensure_g(idx_t k)
         new_arr[0] = 0;          /* dummy, never used */
         if (new_cap >= 1) new_arr[1] = (seq_t)3;
         if (new_cap >= 2) new_arr[2] = (seq_t)16;
-    } else {
+    }
+    {
         /* We already have new_arr[1] (and maybe new_arr[2]) */
         /* If new_cap reaches 2 and we haven't set it yet, do so */
         if (g_cap < 2 && new_cap >= 2)

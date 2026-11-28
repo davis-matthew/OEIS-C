@@ -7,7 +7,7 @@
  * Formula:   a(n) = Fibonacci(n) - 2^(floor(n/2))
  * Range:     i8 n <= 12, i16 n <= 23, i32 n <= 46, i64 n <= 92, i128 n <= 184,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 945 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

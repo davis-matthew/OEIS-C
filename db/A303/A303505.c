@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=2}^{ceil(n/2)-1} binomial(n,2*k+1)*(2*k)!/2
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

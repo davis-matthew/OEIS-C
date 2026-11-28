@@ -10,9 +10,9 @@
  *            popcount n in increasing order using the classic algorithm to
  *            obtain the next integer with the same number of 1‑bits. It stops
  *            when a composite value is found
- * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 128,
+ * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 3254 (2026-11-03)
+ * Validated: full, pass, 3318 terms through n = 3318 (2026-11-20)
  * Helpers:   is_prime_u64, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            a(n)=7*a(n-1)-12*a(n-2)-6 for n>1
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 181 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

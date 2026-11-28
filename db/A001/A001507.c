@@ -12,7 +12,7 @@
  *            a(1)=a(2)=a(3)=0
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 21, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 203 terms through n = 203 (2026-11-20)
  * Helpers:   binomial_idx_to_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

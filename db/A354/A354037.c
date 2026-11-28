@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if σ(n) - n is a multiple of 4, otherwise 0
  * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 141 terms through n = 9512 (2026-11-03)
+ *            u128 n <= 65537, big n <= 50617
+ * Validated: full, timeout, 50617 terms through n = 50617 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            if n odd * * Sequence A265720: Binary representation of the n-th
  *            iteration of * Rule 1 elementary cellular automaton starting
  *            with a single ON cell
- * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
+ * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

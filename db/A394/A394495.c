@@ -7,7 +7,7 @@
  * Formula:   a(n) = product_{k=1}^{n-1} (6*n + 1 - 5*k), with a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 287 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

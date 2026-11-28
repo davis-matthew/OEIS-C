@@ -12,7 +12,7 @@
  *            evaluated iteratively in O(n)
  * Range:     i8 n <= 59049, i16 n <= 59049, i32 n <= 59049, i64 n <= 59049,
  *            i128 n <= 59049, big any n
- * Validated: standard, pass, 98 terms through n = 9212 (2026-11-03)
+ * Validated: full, pass, 59006 terms through n = 59049 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

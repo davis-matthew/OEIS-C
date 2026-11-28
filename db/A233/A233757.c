@@ -10,7 +10,7 @@
  *            (1-indexed). This implements the OEIS definition of A233757
  * Range:     u8 n <= 7, u16 n <= 44, u32 n <= 152, u64 n <= 560,
  *            u128 n <= 2144, big any n
- * Validated: standard, pass, 64 terms through n = 4793 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

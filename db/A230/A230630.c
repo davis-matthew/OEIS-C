@@ -8,7 +8,7 @@
  *            = (1 + a(floor(n/2))) mod 3
  * Range:     u8 n <= 32768, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 121 terms through n = 9627 (2026-11-01)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

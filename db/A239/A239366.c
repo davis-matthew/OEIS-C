@@ -12,7 +12,7 @@
  *            // two outer 1's add two ones For each k0=0..inner:...
  * Range:     u8 n <= 254, u16 n <= 746, u32 n <= 2639, u64 n <= 9343,
  *            u128 n <= 10010, big any n
- * Validated: standard, pass, 121 terms through n = 9480 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,6 +36,12 @@ static void ensure_T(idx_t limit)
         T = (seq_t **)calloc((size_t)(limit + 1), sizeof(seq_t *));
     } else {
         T = (seq_t **)realloc(T, (size_t)(limit + 1) * sizeof(seq_t *));
+    }
+
+    /* Row 0 first: the rows below read it. */
+    if (max_T == 0 && T[0] == NULL) {
+        T[0] = mem_new(seq_t, 1);
+        T[0][0] = (seq_t)1;
     }
 
     /* Compute new rows sequentially. */

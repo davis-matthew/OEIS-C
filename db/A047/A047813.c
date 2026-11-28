@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy, base, nice, look
  * Formula:   not stated
- * Range:     u8 n <= 260, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 8948 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -60,6 +60,10 @@ seq_t a(idx_t n)
                 --jj;
             }
             if (!pal)
+                continue;
+            /* a substring with a leading zero is not a number of its own
+               (1020: "020" does not count, so a(1020) = 2) */
+            if (digits[i] == '0' && j > i)
                 continue;
 
             /* Compute the numeric value of digits[i..j]. */

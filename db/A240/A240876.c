@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..min(11,n)} 2^k * binomial(11,k) * binomial(n,k)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 17, u64 n <= 137, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

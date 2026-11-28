@@ -12,9 +12,9 @@
  *            Sum_{d|n, d|k} (phi(d)*binomial(n/d,k/d)) / (2*n) * * The
  *            function below follows this formula directly, using the *
  *            prov...
- * Range:     u8 n <= 59, u16 n <= 334, u32 n <= 722, u64 n <= 1274,
+ * Range:     u8 n <= 59, u16 n <= 197, u32 n <= 646, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 187 terms through n = 1232 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

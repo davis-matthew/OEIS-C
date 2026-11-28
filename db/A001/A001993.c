@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor((6*n^5 + 225*n^4 + 3160*n^3 + 20475*n^2 + 58629*n +
  *            103680)/103680 + (-1)^n*(n^2+15*n)/256 + ((2*n^2+1) mod 3)*n/27)
- * Range:     u8 none, u16 none, u32 n <= 123, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 none, u32 n <= 51, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 64 terms through n = 891 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            result is correct for all n up to the known 131 terms
  * Range:     u8 n <= 5, u16 n <= 131, u32 n <= 131, u64 n <= 131,
  *            u128 n <= 131, big any n
- * Validated: standard, pass, 64 terms through n = 127 (2026-11-03)
+ * Validated: full, pass, 131 terms through n = 131 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

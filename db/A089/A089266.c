@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, nice
  * Formula:   a(n) = (phi(2n+1) + 2^omega(2n+1))/2
- * Range:     u8 n <= 145, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 127, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 962 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   omega, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

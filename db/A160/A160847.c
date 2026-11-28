@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1/2 * (f(7,n,1) - f(7,n,2)), where f(m,n,k) =
  *            Σ_{-n<k*x<n, -m<k*y<m, gcd(|x|,|y|)=1} (n-|k*x|)*(m-|k*y|)
- * Range:     u8 n <= 2, u16 n <= 51, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 47, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 58 terms through n = 841 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

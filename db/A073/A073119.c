@@ -8,8 +8,8 @@
  * Formula:   a(n) = Σ_{s=2^i , i≥1} Σ_{t=1}^{⌊n/s⌋} p(n – t·s) where p(m) is
  *            the partition function A000041
  * Range:     u8 n <= 14, u16 n <= 36, u32 n <= 111, u64 n <= 375,
- *            u128 n <= 1360, big any n
- * Validated: standard, pass, 59 terms through n = 9606 (2026-11-03)
+ *            u128 n <= 1360, big n <= 5201
+ * Validated: full, timeout, 5201 terms through n = 5201 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

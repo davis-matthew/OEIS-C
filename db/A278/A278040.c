@@ -12,7 +12,7 @@
  *            T_{i+2} * * over all indices i where the represent...
  * Range:     u8 n <= 75, u16 n <= 19371, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 86 terms through n = 9582 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = sum_{k>=1} k if n - 3*k*(k-1)/2 > 0 and (n - 3*k*(k-1)/2)
  *            % k == 0 (otherwise the term contributes 0). This is the direct
  *            combinatorial interpretation of the OEIS definition
- * Range:     u8 n <= 1278, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 236, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9867 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

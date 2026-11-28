@@ -8,7 +8,7 @@
  *            a(1)=-1, a(2)=2, a(3)=1 Recurrence is valid for n ≥ 4
  * Range:     i8 n <= 10, i16 n <= 18, i32 n <= 34, i64 n <= 66, i128 n <= 130,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

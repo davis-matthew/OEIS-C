@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of integer solutions to a1² + 2·a2² + … + 10·a10²
  *            = n (coefficients of the quadratic form are 1,2,…,10)
  * Range:     u8 n <= 14, u16 n <= 56, u32 n <= 888, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9819 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6569
+ * Validated: full, timeout, 6570 terms through n = 6569 (2026-11-20)
  * Helpers:   isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=col}^{row} M[row][k] * M[k][col]
  * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 48, u64 n <= 121,
  *            u128 n <= 329, big any n
- * Validated: standard, pass, 52 terms through n = 935 (2026-11-03)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

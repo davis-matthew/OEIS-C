@@ -9,9 +9,9 @@
  *            indices. For each factor p of n (with multiplicity * exp) the
  *            odd indices are accumulated: sum += idx(p)*exp. Only * primes up
  *            to 10000 are required because the intended dom...
- * Range:     u8 n <= 84, u16 n <= 84, u32 n <= 84, u64 n <= 84, u128 n <= 84,
- *            big any n
- * Validated: partial, pass, 84 terms through n = 84 (2026-11-01)
+ * Range:     u8 n <= 1620, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

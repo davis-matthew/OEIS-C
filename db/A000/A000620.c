@@ -12,7 +12,7 @@
  *            (A000621); T(0) = N(0) = 1
  * Range:     u8 n <= 9, u16 n <= 14, u32 n <= 24, u64 n <= 43, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1808 (2026-11-03)
+ * Validated: full, pass, 1930 terms through n = 1930 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

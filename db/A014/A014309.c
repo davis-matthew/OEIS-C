@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, easy
  * Formula:   a(n) = (n+2)*(n+1)*(n^2 + 7*n - 12)/24
- * Range:     i8 n <= 2, i16 n <= 11, i32 n <= 220, i64 n <= 725,
+ * Range:     i8 n <= 2, i16 n <= 11, i32 n <= 212, i64 n <= 725,
  *            i128 n <= 725, big any n
- * Validated: standard, pass, 50 terms through n = 676 (2026-11-01)
+ * Validated: full, pass, 725 terms through n = 725 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

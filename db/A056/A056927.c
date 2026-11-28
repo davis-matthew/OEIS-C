@@ -5,9 +5,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = n^2 - largest prime < n^2 (offset 2)
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 9821 (2026-11-01)
+ * Range:     u8 n <= 8945, u16 n <= 8672, u32 n <= 8790, u64 n <= 8939,
+ *            u128 n <= 8957, big n <= 9151
+ * Validated: full, timeout, 9150 terms through n = 9151 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

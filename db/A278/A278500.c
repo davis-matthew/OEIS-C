@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest k such that n+i = i * p_i for all 1 ≤ i ≤ k,
  *            where each p_i is prime
- * Range:     u8 n <= 6467, u16 n <= 21000, u32 n <= 21000, u64 n <= 21000,
+ * Range:     u8 n <= 255, u16 n <= 21000, u32 n <= 21000, u64 n <= 21000,
  *            u128 n <= 21000, big any n
- * Validated: standard, pass, 136 terms through n = 9951 (2026-11-01)
+ * Validated: full, pass, 21000 terms through n = 21000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

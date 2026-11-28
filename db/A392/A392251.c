@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} (k+1)*binomial(k,2*(n-2*k))
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 65, u64 n <= 134,
  *            u128 n <= 275, big any n
- * Validated: standard, pass, 62 terms through n = 929 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A064097(n) - A003313(n); A064097 by smallest-prime-factor
  *            sieve (a(1)=0, a(p)=1+a(p-1), a(nm)=a(n)+a(m)); A003313 by
  *            iterative-deepening addition-chain search
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 145 terms through n = 9969 (2026-11-07)
+ * Range:     u8 n <= 7596, u16 n <= 7614, u32 n <= 7546, u64 n <= 7662,
+ *            u128 n <= 7542, big n <= 7658
+ * Validated: full, timeout, 7658 terms through n = 7658 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

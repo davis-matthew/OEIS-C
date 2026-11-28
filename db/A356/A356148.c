@@ -9,9 +9,9 @@
  * Formula:   a(n) is the number of distinct positive integers whose binary *
  *            representation occurs as a substring of n or of its bitwise
  *            complement * (with the same bit-length, leading zeros ignored)
- * Range:     u8 n <= 311, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 256, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 89 terms through n = 7837 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

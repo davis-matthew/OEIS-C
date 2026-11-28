@@ -8,9 +8,9 @@
  * Formula:   a(n) = ⌈ binomial(row,k)*2 / (4 + (k - ⌊row/2⌋)^2) ⌉, where row
  *            and k are obtained from the index n by the triangular-number
  *            transformation
- * Range:     u8 n <= 58, u16 n <= 217, u32 n <= 495, u64 n <= 495,
+ * Range:     u8 n <= 58, u16 n <= 178, u32 n <= 495, u64 n <= 495,
  *            u128 n <= 495, big any n
- * Validated: standard, pass, 82 terms through n = 485 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

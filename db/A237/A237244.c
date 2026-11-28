@@ -14,7 +14,7 @@
  *            a(12)=32666380795904
  * Range:     u8 none, u16 n <= 2, u32 n <= 7, u64 n <= 18, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 210 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -57,11 +57,11 @@ seq_t a(idx_t n)
 
     if (n >= len) {
         /* Extend cache to accommodate n. */
-        idx_t new_cap = (cap * 2 > n + 1) ? cap * 2 : n + 1;
-        seq_t *new_cache = mem_resize(seq_t, cache, new_cap);
-        if (!new_cache) return (seq_t)0;   /* out‑of‑memory fallback */
-        cache = new_cache;
-        cap = new_cap;
+        if (n >= cap) {                     /* grow only when needed */
+            idx_t new_cap = (cap * 2 > n + 1) ? cap * 2 : n + 1;
+            cache = mem_resize(seq_t, cache, new_cap);
+            cap = new_cap;
+        }
 
         const seq_t coeff1 = (seq_t)11576;
         const seq_t coeff2 = (seq_t)33493888;

@@ -12,7 +12,7 @@
  *            equals T(n,k)
  * Range:     u8 n <= 144, u16 n <= 498, u32 n <= 2111, u64 n <= 9918,
  *            u128 n <= 9918, big any n
- * Validated: standard, pass, 108 terms through n = 8863 (2026-11-03)
+ * Validated: full, pass, 9919 terms through n = 9918 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            middle of the row (k ≤ r/2) to avoid double counting. A small
  *            binary search is used for every k (2 ≤ k ≤ 60) to find a row
  *            with that k; the row with k=1 (C(n,1)=n) is counted i...
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 275, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9663 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

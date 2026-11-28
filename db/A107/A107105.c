@@ -12,7 +12,7 @@
  *            coefficient is obtained with the provided binom() helper
  * Range:     u8 n <= 30, u16 n <= 70, u32 n <= 217, u64 n <= 681,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 946 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

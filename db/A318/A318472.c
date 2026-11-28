@@ -8,7 +8,7 @@
  *            number (Fib(0)=0, Fib(1)=1)
  * Range:     u8 n <= 63, u16 n <= 255, u32 n <= 511, u64 n <= 2047,
  *            u128 n <= 4095, big any n
- * Validated: standard, pass, 121 terms through n = 9367 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

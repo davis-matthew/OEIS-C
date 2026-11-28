@@ -8,9 +8,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = minimal m ≥ 1 such that cophi_m(n) divides n (cophi_m(n)
  *            = repeated application of x → x – φ(x) )
- * Range:     u8 n <= 2317, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
+ * Range:     u8 n <= 257, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 121 terms through n = 9627 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16385 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

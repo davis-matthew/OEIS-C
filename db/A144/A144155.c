@@ -8,7 +8,7 @@
  *            and c = n - r*(r+1)/2
  * Range:     u8 n <= 27, u16 n <= 54, u32 n <= 135, u64 n <= 350,
  *            u128 n <= 945, big any n
- * Validated: standard, pass, 71 terms through n = 8801 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

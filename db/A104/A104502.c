@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into parts none divisible by 9.
  *            (⇑ a(0)=1, a(1)=1, a(2)=2, a(3)=3, a(4)=5, … from OEIS A104502)
  * Range:     u8 n <= 16, u16 n <= 44, u32 n <= 135, u64 n <= 448,
- *            u128 n <= 1592, big any n
- * Validated: standard, pass, 63 terms through n = 9578 (2026-11-03)
+ *            u128 n <= 1592, big n <= 5618
+ * Validated: full, timeout, 5619 terms through n = 5618 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

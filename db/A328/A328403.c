@@ -8,7 +8,7 @@
  * Formula:   a(n) = A276086(A276086(A276086(n)))
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 11, u64 n <= 17, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 134 (2026-11-01)
+ * Validated: full, pass, 135 terms through n = 134 (2026-11-20)
  * Helpers:   build_primes_upto, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

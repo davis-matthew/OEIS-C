@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn, tabf
  * Formula:   a(n) = offset within the concatenation of rows of numbers
  *            1..(prime(i)-1) where rows are indexed by i starting from 1
- * Range:     u8 n <= 1168, u16 n <= 10123, u32 n <= 10123, u64 n <= 10123,
+ * Range:     u8 n <= 225, u16 n <= 10123, u32 n <= 10123, u64 n <= 10123,
  *            u128 n <= 10123, big any n
- * Validated: standard, pass, 105 terms through n = 9696 (2026-11-03)
+ * Validated: full, pass, 10123 terms through n = 10123 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

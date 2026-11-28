@@ -9,7 +9,7 @@
  *            such that (10^k - 1)/9 is the n-th repunit prime
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 1, u64 n <= 2, u128 n <= 3,
  *            big any n
- * Validated: standard, pass, 5 terms through n = 5 (2026-11-01)
+ * Validated: full, pass, 5 terms through n = 5 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

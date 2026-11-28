@@ -11,7 +11,7 @@
  *            Removing the zero columns shows that matrices with al...
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 25, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 910 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

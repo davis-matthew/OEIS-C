@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = sum of base‑3 digits of 5^n
- * Range:     u8 n <= 162, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9986 (2026-11-01)
+ * Range:     u8 n <= 162, u16 n <= 6990, u32 n <= 6995, u64 n <= 6981,
+ *            u128 n <= 6995, big n <= 6967
+ * Validated: full, timeout, 6968 terms through n = 6967 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

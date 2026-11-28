@@ -10,7 +10,7 @@
  *            (2*n-1)*C(n-1,(n-1)/2))
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 28, u64 n <= 59, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 3149 (2026-11-01)
+ * Validated: full, pass, 3312 terms through n = 3311 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

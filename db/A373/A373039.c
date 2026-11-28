@@ -4,70 +4,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = (A372966(n) - 1)/240
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 16, u64 n <= 508,
+ * Formula:   a(n) = (A372966(n) - 1)/240, A372966(n) = Prod_{p^e||n} (p^(8e+4)+1)/(p^4+1);
+ *            formed exactly in a bignum before the division by 240
+ * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 31, u64 n <= 508,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 46 terms through n = 9873 (2026-11-01)
- * Helpers:   factor_u64
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Compute A372966 by its multiplicative definition: for n=∏pᵉ,
-   A372966(n)=∏f(pᵉ) with  f(pᵉ) = (1 - p⁴)·∑_{m=0}^{e-1}p^{8m} + p^{8e} .   */
-
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/factor_u64.h"
+#include "../utils/bignum.h"
 
-/* multiplicative factor for a prime power */
-static seq_t f_of_prime_power(uint64_t p, idx_t exp)
-{
-    if (exp == 0)
-        return (seq_t)1;
-
-    seq_t P  = (seq_t)p;
-    seq_t p4 = P * P * P * P;      /* p⁴      */
-    seq_t p8 = p4 * p4;            /* p⁸      */
-
-    seq_t sum  = 0;                /* Σ p^{8m}   */
-    seq_t term = 1;                /* current p^{8m} */
-    for (idx_t i = 0; i < exp; ++i) {
-        sum  += term;
-        term *= p8;
-    }
-    /* term is now p^{8·exp} */
-
-    /* f(pᵉ) = term – (p⁴ – 1)·sum  */
-    seq_t prod = sum * (p4 - (seq_t)1);
-    return term - prod;
-}
-
-/* main sequence function */
 seq_t a(idx_t n)
 {
-    if (n <= 1)
-        return 0;                 /* a(1) = 0 */
-
-    /* factor the index n */
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t   cnt = 0;
-    factor_u64((uint64_t)n, primes, exps, &cnt);
-
-    /* compute the product of the prime‑power factors.
-       Use 128‑bit arithmetic in the intermediate,
-       since the final result fits in seq_t for the values that
-       are tested in the 64‑bit build.                */
-    unsigned __int128 fp = 1;
-    for (size_t i = 0; i < cnt; ++i) {
-        seq_t fpi = f_of_prime_power(primes[i], (idx_t)exps[i]);
-        fp *= (unsigned __int128)fpi;
+    uint64_t m = (uint64_t)n;
+    bn X = {0}, t = {0}, d = {0}, q = {0}, r = {0}, s = {0};
+    bn_set_u64(&X, 1);
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        unsigned e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        bn_pow_u64(&t, p, 8 * (uint64_t)e + 4); bn_add_u64(&t, 1);
+        bn_pow_u64(&d, p, 4); bn_add_u64(&d, 1);
+        bn_divmod(&q, &r, &t, &d);
+        bn_mul(&s, &X, &q); bn_copy(&X, &s);
     }
-
-    seq_t result = (seq_t)((fp - (unsigned __int128)1)
-                          / ((unsigned __int128)240));
-    return result;
+    bn_sub_u64(&X, 1);
+    bn_divmod_u32(&X, 240);
+    seq_t res = bn_to_seq(&X);
+    bn_free(&X); bn_free(&t); bn_free(&d); bn_free(&q); bn_free(&r); bn_free(&s);
+    return res;
 }

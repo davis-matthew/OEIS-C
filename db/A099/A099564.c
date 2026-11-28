@@ -11,9 +11,9 @@
  *            floor(floor(n/F3)/F4), floor(.../F5), … * where Fi is the
  *            Fibonacci sequence with F0=0, F1=1. * a(0) = 0, a(n>0) computed
  *            by successive integer divisions
- * Range:     u8 n <= 437, u16 n <= 3120, u32 n <= 3120, u64 n <= 3120,
+ * Range:     u8 n <= 255, u16 n <= 3120, u32 n <= 3120, u64 n <= 3120,
  *            u128 n <= 3120, big any n
- * Validated: standard, pass, 122 terms through n = 2900 (2026-11-01)
+ * Validated: full, pass, 3121 terms through n = 3120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

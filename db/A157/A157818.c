@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(2n) * ∏{p odd prime | (p-1) divides n} p
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 11, u64 n <= 27, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 231 (2026-11-01)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   build_primes_upto, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

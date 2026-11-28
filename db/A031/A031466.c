@@ -7,8 +7,8 @@
  * Formula:   a(n) = the n‑th integer whose base‑4 representation contains one
  *            more 3 than 0. Equivalently, count_4(n,3) = count_4(n,0)+1
  * Range:     u8 n <= 69, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 8800 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7762
+ * Validated: full, timeout, 7762 terms through n = 7762 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

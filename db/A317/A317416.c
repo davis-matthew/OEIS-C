@@ -13,7 +13,7 @@
  *            chooses the reachable square with the lowest spiral num...
  * Range:     u8 none, u16 none, u32 n <= 13103, u64 n <= 13103,
  *            u128 n <= 13103, big any n
- * Validated: full, pass, 13103 terms through n = 13103 (2026-11-03)
+ * Validated: full, pass, 13103 terms through n = 13103 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

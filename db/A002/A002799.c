@@ -11,7 +11,7 @@
  *            n*a(n) = Sum_{k=1..n} b(k)*a(n-k), where b(k) = Sum_{d|k} d*c(d)
  * Range:     u8 n <= 9, u16 n <= 21, u32 n <= 55, u64 n <= 157, u128 n <= 489,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 9473 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

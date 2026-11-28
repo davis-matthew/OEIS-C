@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least k such that fr^[k](n) < 2n+1, where fr(x) =
  *            (3*x+1)/2^{v2(3*x+1)} and v2 is the 2‑adic valuation. a(0) := 0
- * Range:     u8 n <= 12, u16 n <= 5078, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 350, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9602 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n+1) = a(n) + sum_of_digits(base 3 of a(n)), a(0) = 1
  * Range:     u8 n <= 54, u16 n <= 6742, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9837 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

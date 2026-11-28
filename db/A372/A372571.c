@@ -9,9 +9,9 @@
  * Formula:   a(n) = RGS transform of the pair [A324198(n), A342671(n)]: a(n)
  *            = index (from 1) of the first k with the same pair, numbered in
  *            order of first appearance
- * Range:     u8 n <= 53, u16 n <= 4351, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 53, u16 n <= 1535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 120 terms through n = 9854 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

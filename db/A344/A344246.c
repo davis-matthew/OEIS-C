@@ -8,8 +8,8 @@
  *            computed by dynamic programming over the list of semiprimes up
  *            to n
  * Range:     u8 n <= 90, u16 n <= 313, u32 n <= 3483, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9565 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5069
+ * Validated: full, timeout, 5046 terms through n = 5069 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            Sum_{i<j} f(a_i,a_j), where w(a) = (a-1)/2...
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 8, u64 n <= 12, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 50 (2026-11-01)
+ * Validated: full, pass, 50 terms through n = 50 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            binom(r-j,k) * C(2,j)
  * Range:     u8 n <= 38, u16 n <= 125, u32 n <= 477, u64 n <= 1917,
  *            u128 n <= 7684, big any n
- * Validated: standard, pass, 82 terms through n = 9308 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

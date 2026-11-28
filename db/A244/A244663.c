@@ -8,7 +8,7 @@
  *            digits are the bits of that integer in binary
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 9, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 415 (2026-11-01)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   bit_length, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

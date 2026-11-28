@@ -8,7 +8,7 @@
  *            a(n)=2^(n-2) for 2<=n<=15
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 34, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 3187 (2026-11-03)
+ * Validated: full, pass, 3320 terms through n = 3320 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

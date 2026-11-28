@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = [sigma(n) >= 2*n-1]
- * Range:     u8 n <= 107, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 144 terms through n = 9731 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

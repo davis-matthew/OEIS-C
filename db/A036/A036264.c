@@ -7,7 +7,7 @@
  * Formula:   a(n) = -prime(n) + 3*prime(n+1) - 3*prime(n+2) + prime(n+3)
  * Range:     i8 n <= 3383, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9501 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

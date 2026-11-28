@@ -7,9 +7,9 @@
  * Formula:   a(n) = (m)*(m+1)*(4*m-1)/6 where m = 2*n-1 if n is odd, and m =
  *            2*n-2 if n is even (i.e. a(n) is the nth odd value of the
  *            hexagonal pyramidal numbers)
- * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 625, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 512, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

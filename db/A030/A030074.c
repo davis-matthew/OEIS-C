@@ -9,7 +9,7 @@
  *            a(3)=4, a(4)=9, …
  * Range:     u8 n <= 5, u16 n <= 13, u32 n <= 37, u64 n <= 57, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 57 (2026-11-03)
+ * Validated: full, pass, 57 terms through n = 57 (2026-11-20)
  * Helpers:   is_palindrome_base, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

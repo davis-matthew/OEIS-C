@@ -11,7 +11,7 @@
  *            T(n-1,j) * T(j,k)
  * Range:     u8 n <= 20, u16 n <= 44, u32 n <= 119, u64 n <= 324,
  *            u128 n <= 350, big any n
- * Validated: standard, pass, 82 terms through n = 290 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -53,10 +53,10 @@ ensure_rows(idx_t up_to)
         return;
 
     /* Grow the rows array itself if necessary.  */
-    if (rows_used + 1 > rows_cap) {
+    if (up_to + 1 > rows_cap) {
         size_t new_cap = rows_cap ? rows_cap * 2 : 16;
-        if (new_cap <= rows_used)
-            new_cap = rows_used + 1;
+        if (new_cap <= up_to)
+            new_cap = up_to + 1;
         seq_t **tmp = (seq_t **)realloc(rows, new_cap * sizeof(seq_t *));
         if (!tmp)
             return;   /* memory exhaustion – keep old data (caller will fail) */

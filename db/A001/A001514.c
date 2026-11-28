@@ -8,7 +8,7 @@
  *            computed via t(1) = n(n+1)/2, t(k+1) = t(k)*(n+k+1)*(n-k)/(2k)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 375 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            rightmost digit of k is dropped and the reversed string of k *
  *            (with leading zeros removed) is appended; the resulting number
  *            is * a prime. For example, * k = 124 → rev(k) = 4...
- * Range:     u8 n <= 9, u16 n <= 524, u32 n <= 5493, u64 n <= 5493,
+ * Range:     u8 n <= 9, u16 n <= 66, u32 n <= 5493, u64 n <= 5493,
  *            u128 n <= 5493, big any n
- * Validated: standard, pass, 73 terms through n = 5386 (2026-11-03)
+ * Validated: full, pass, 5493 terms through n = 5493 (2026-11-20)
  * Helpers:   is_prime_u64, mem, num_digits, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

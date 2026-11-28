@@ -11,7 +11,7 @@
  *            {1,-1,0,1,2,3,0,1,-1,2,0,0,...}
  * Range:     u8 n <= 8, u16 n <= 34, u32 n <= 528, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 978 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,7 +40,7 @@ seq_t a(idx_t n)
 
         /* store base values */
         for (idx_t i = 0; i < 8; ++i) seq_cache[i] = base[i];
-        cache_len = init_len;
+        cache_len = 8;                 /* the block below computes the rest */
     }
 
     /* grow cache to at least n+1 */

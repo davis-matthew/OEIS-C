@@ -7,9 +7,9 @@
  * Formula:   a(n) is the least prime of the form k*n + t² * where t is the
  *            largest integer with t² < k*n. * Computation by a
  *            straightforward search over k
- * Range:     u8 n <= 7, u16 n <= 815, u32 n <= 9682, u64 n <= 9682,
- *            u128 n <= 9682, big any n
- * Validated: standard, pass, 79 terms through n = 9692 (2026-11-03)
+ * Range:     u8 n <= 7, u16 n <= 392, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-22)
  * Helpers:   ipow_i32, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

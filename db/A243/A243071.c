@@ -8,7 +8,7 @@
  * Formula:   a(1)=0, a(2)=1, a(2n)=2*a(n), a(2n+1)=1+2*a(A064989(2n+1))
  * Range:     u8 n <= 22, u16 n <= 58, u32 n <= 136, u64 n <= 312,
  *            u128 n <= 726, big any n
- * Validated: standard, pass, 75 terms through n = 983 (2026-11-07)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            classifying primorial-base digit vectors via a hash table
  * Range:     u8 n <= 509, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 112 terms through n = 9311 (2026-11-08)
+ * Validated: full, pass, 32769 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

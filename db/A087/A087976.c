@@ -8,9 +8,9 @@
  * Formula:   a(n) = A001221(A025586(n)) – the number of distinct prime
  *            divisors of the maximum value reached in the Collatz sequence
  *            starting at n
- * Range:     u8 n <= 62, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 62, u16 n <= 702, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 121 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   omega_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

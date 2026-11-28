@@ -10,7 +10,7 @@
  *            Computed by simulating b with multi-limb arithmetic
  * Range:     u8 n <= 53, u16 n <= 198, u32 n <= 198, u64 n <= 198,
  *            u128 n <= 198, big any n
- * Validated: standard, pass, 72 terms through n = 198 (2026-11-07)
+ * Validated: full, pass, 198 terms through n = 198 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

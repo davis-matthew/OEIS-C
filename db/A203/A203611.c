@@ -8,8 +8,8 @@
  * Formula:   a(n) = Sum_{k=0..n} binomial(k-1,2*k-1-n)*binomial(k,2*k-n),
  *            with a(0) = 1. See OEIS A203611
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 25, u64 n <= 49, u128 n <= 95,
- *            big any n
- * Validated: standard, pass, 48 terms through n = 2302 (2026-11-01)
+ *            big n <= 2283
+ * Validated: full, timeout, 2284 terms through n = 2283 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

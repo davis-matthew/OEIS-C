@@ -8,9 +8,9 @@
  * Formula:   a(n) = phi(n)/ord(5,s), where n = 5^e * s, gcd(5,s)=1, phi is
  *            Euler's totient and ord(5,s) is the multiplicative order of 5
  *            modulo s
- * Range:     u8 n <= 623, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9857 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

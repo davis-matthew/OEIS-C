@@ -7,7 +7,7 @@
  * Formula:   a(n) = Fibonacci(n) written in base 6, interpreted as decimal
  * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 38, u64 n <= 73, u128 n <= 145,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 874 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

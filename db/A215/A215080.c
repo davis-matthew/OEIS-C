@@ -9,7 +9,7 @@
  *            enumerated row‑major)
  * Range:     u8 n <= 13, u16 n <= 26, u32 n <= 62, u64 n <= 134,
  *            u128 n <= 374, big any n
- * Validated: standard, pass, 82 terms through n = 9521 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

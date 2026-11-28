@@ -8,7 +8,7 @@
  * Formula:   a(0) = 1; a(n) = reverse_decimal(a(n-1)) + 5 for n≥1
  * Range:     u8 n <= 17, u16 n <= 414, u32 n <= 414, u64 n <= 414,
  *            u128 n <= 414, big any n
- * Validated: standard, pass, 75 terms through n = 386 (2026-11-01)
+ * Validated: full, pass, 415 terms through n = 414 (2026-11-20)
  * Helpers:   reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

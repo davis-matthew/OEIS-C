@@ -4,45 +4,45 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
- * Formula:   not stated
+ * Formula:   a(n) = floor(1/(e - (1+1/n)^n)) = floor(-1/(e expm1(v))), v =
+ *            n log(1+1/n) - 1 summed as a series, in long double
  * Range:     u8 n <= 347, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 84 terms through n = 4788 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * Sequence A247784:  a(n) = floor(1/(e - (1 + 1/n)^n)).
- * 
- * The value of a(n) can be expressed very accurately as
- *        a(n) = floor( ((12*n + 11)/6) * (1/e) ).
- * 
- * 1/e is approximated by the rational 36788/100000
- * (error ≈ 5.6·10⁻⁷), which is more than sufficient to
- * guarantee the correct floor for every n up to at least
- * 10 000 (the required range).  The resulting formula
- * requires only integer arithmetic on 64‑bit intermediates.
- *
- * This implementation uses 64‑bit unsigned arithmetic for
- * all multiplications/divisions and casts the final result
- * to seq_t.  The code is valid C11 and C++17 and respects
- * all requirements of the problem statement.
- */
+#include <stdint.h>
+#include <math.h>
+
+/* A247784(k) = floor(1/(e - (1+1/k)^k)) = floor(-1/(e*expm1(v))), v =
+   k*log(1+1/k) - 1 = sum_{j>=1} (-1)^j/((j+1) k^j), summed directly (no
+   cancellation) in long double: absolute error about 1e-19*k. (The closed
+   form floor((12k+11)/(6e)) drops the O(1/k) term and is wrong from k = 574.) */
+static uint64_t A247784_b(uint64_t k)
+{
+    const long double E = 2.718281828459045235360287471352662498L;
+    long double v;
+    if (k == 1) {
+        v = logl(2.0L) - 1.0L;
+    } else {
+        long double x = 1.0L / (long double)k, t = -x, s = 0.0L;
+        int j;
+        for (j = 1; j < 200; j++) {
+            long double term = t / (long double)(j + 1);
+            s += term;
+            if (fabsl(term) < 1e-40L) break;
+            t *= -x;
+        }
+        v = s;
+    }
+    return (uint64_t)floorl(-1.0L / (E * expm1l(v)));
+}
+
 seq_t a(idx_t n)
 {
-    /* 12*n + 11 */
-    unsigned long long t = 12ULL * (unsigned long long)n + 11ULL;
-
-    /* multiply by the numerator of 1/e ≈ 36788/100000 */
-    unsigned long long num = t * 36788ULL;
-
-    /* denominator is 6 * 100000 = 600000 */
-    unsigned long long den = 600000ULL;
-
-    /* compute the floor of the division */
-    unsigned long long res = num / den;
-
-    return (seq_t)res;
+    if (n < 1) return (seq_t)0;
+    return (seq_t)A247784_b((uint64_t)n);
 }

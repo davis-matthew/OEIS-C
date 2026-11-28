@@ -13,7 +13,7 @@
  *            vectors of the rows
  * Range:     u8 none, u16 n <= 1, u32 n <= 5, u64 n <= 14, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 116 (2026-11-03)
+ * Validated: full, pass, 135 terms through n = 135 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

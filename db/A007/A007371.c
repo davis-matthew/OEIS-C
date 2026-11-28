@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   k such that sigma(x) = k has exactly 2 solutions
- * Range:     u8 n <= 21, u16 n <= 2489, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9868 (2026-11-01)
+ * Range:     u8 n <= 21, u16 n <= 2489, u32 n <= 3218, u64 n <= 3215,
+ *            u128 n <= 3257, big n <= 3294
+ * Validated: full, timeout, 3294 terms through n = 3294 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

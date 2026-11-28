@@ -10,7 +10,7 @@
  *            ascending antidiagonals, a(d(d+1)/2 + k) = T(d-k, k)
  * Range:     u8 n <= 396, u16 n <= 5653, u32 n <= 11324, u64 n <= 11324,
  *            u128 n <= 11324, big any n
- * Validated: standard, pass, 107 terms through n = 9248 (2026-11-10)
+ * Validated: full, pass, 11325 terms through n = 11324 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

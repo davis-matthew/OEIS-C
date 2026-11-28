@@ -8,8 +8,8 @@
  *            A002113(n)). Search is performed by generating palindromes in
  *            increasing order until the congruence holds
  * Range:     u8 n <= 12, u16 n <= 42, u32 n <= 137, u64 n <= 208,
- *            u128 n <= 208, big any n
- * Validated: standard, pass, 66 terms through n = 202 (2026-11-01)
+ *            u128 n <= 208, big n <= 165
+ * Validated: full, timeout, 165 terms through n = 165 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

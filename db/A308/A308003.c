@@ -10,7 +10,7 @@
  *            digits in n)(number of odd digits in n)
  * Range:     u8 n <= 199, u16 n <= 28000, u32 n <= 28000, u64 n <= 28000,
  *            u128 n <= 28000, big any n
- * Validated: standard, pass, 71 terms through n = 8543 (2026-11-01)
+ * Validated: full, pass, 28001 terms through n = 28000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = √(4n−3) if √(4n−3) is an odd integer, otherwise 0
- * Range:     u8 n <= 16, u16 n <= 4001, u32 n <= 10101, u64 n <= 10101,
+ * Range:     u8 n <= 16, u16 n <= 4096, u32 n <= 10101, u64 n <= 10101,
  *            u128 n <= 10101, big any n
- * Validated: standard, pass, 108 terms through n = 9973 (2026-11-01)
+ * Validated: full, pass, 10102 terms through n = 10101 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

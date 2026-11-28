@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{k=1..n} binom(n-1,k-1) * (3^k - 2*2^k + 2) * a(n-k)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 11, u64 n <= 18, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 461 (2026-11-03)
+ * Validated: full, pass, 474 terms through n = 473 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -31,7 +31,8 @@ seq_t a(idx_t n)
         cache = mem_new(seq_t, cache_cap);
         cache[0] = (seq_t)1;      /* a(0) = 1 */
         cache_len = 1;
-    } else if (n >= (idx_t)cache_len) {
+    }
+    if (n >= (idx_t)cache_len) {
         /* grow cache to at least n+1 entries */
         size_t new_cap = cache_cap;
         while (new_cap <= (size_t)n) new_cap <<= 1;

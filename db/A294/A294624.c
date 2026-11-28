@@ -10,8 +10,8 @@
  *            approach that rebuilds the table only when a larger n is
  *            requested
  * Range:     u8 n <= 499, u16 n <= 1764, u32 n <= 7751, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 117 terms through n = 9328 (2026-11-03)
+ *            u128 n <= 20000, big n <= 13242
+ * Validated: full, timeout, 13243 terms through n = 13242 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

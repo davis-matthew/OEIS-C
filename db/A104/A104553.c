@@ -8,9 +8,9 @@
  *            2*(8*n^2-15*n+5)*a(n-1) - 2*(14*n^2-28*n+11)*a(n-2) +
  *            2*(8*n^2-17*n+7)*a(n-3) - (n-2)*(2*n-1)*a(n-4) Initial values:
  *            a(1)=1, a(2)=7, a(3)=38, a(4)=198, a(5)=1039
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 26, u128 n <= 42,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 26, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 186 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

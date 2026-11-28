@@ -11,7 +11,7 @@
  *            caching factorials
  * Range:     u8 n <= 21, u16 n <= 36, u32 n <= 78, u64 n <= 171,
  *            u128 n <= 435, big any n
- * Validated: standard, pass, 62 terms through n = 5011 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

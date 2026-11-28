@@ -11,7 +11,7 @@
  *            and return T(r,k)
  * Range:     u8 n <= 18, u16 n <= 42, u32 n <= 89, u64 n <= 228,
  *            u128 n <= 625, big any n
- * Validated: standard, pass, 71 terms through n = 5008 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, nice
  * Formula:   nth Sophie Germain prime p such that both p and 2p+1 are prime
- * Range:     u8 n <= 12, u16 n <= 527, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 12, u16 n <= 475, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 68 terms through n = 9804 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

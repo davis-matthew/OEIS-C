@@ -8,7 +8,7 @@
  *            floor(sqrt(k/4)) divides k
  * Range:     u8 n <= 24, u16 n <= 384, u32 n <= 3200, u64 n <= 3200,
  *            u128 n <= 3200, big any n
- * Validated: standard, pass, 71 terms through n = 3021 (2026-11-03)
+ * Validated: full, pass, 3200 terms through n = 3200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

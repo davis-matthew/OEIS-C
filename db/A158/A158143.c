@@ -12,7 +12,7 @@
  *            function is * memoised across calls, works for any o...
  * Range:     u8 n <= 7, u16 n <= 21, u32 n <= 124, u64 n <= 643,
  *            u128 n <= 643, big any n
- * Validated: standard, pass, 53 terms through n = 596 (2026-11-03)
+ * Validated: full, pass, 643 terms through n = 643 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

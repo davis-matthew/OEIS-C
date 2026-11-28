@@ -5,92 +5,29 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
- * Formula:   a(n) = least k >= 0 such that (2*n-1)*2^k - 1 or (2*n-1)*2^k + 1
- *            is prime; returns -1 if no such k exists
- * Range:     i8 n <= 21, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Formula:   a(n) = least k >= 0 with (2n-1) 2^k - 1 or (2n-1) 2^k + 1 prime (unbounded; exact)
+ * Range:     i8 n <= 1000, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 102 terms through n = 981 (2026-11-03)
- * Helpers:   is_prime_u64
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include <stdlib.h>
 #include <stdint.h>
-#include "../utils/is_prime_u64.h"
-
-/* Miller–Rabin primality test for seq_t (supports 8/16/32/64/128/ arbitrary-precision) */
-/* n fits in uint64_t (n >= 0 here) */
-static bool is_prime_big_fits_u64(seq_t v)
-{
-    if (sizeof(seq_t) <= 8) return true;
-    return !((seq_t)UINT64_MAX < v);
-}
-
-static bool is_prime_big(seq_t n) {
-    if (n < 2) return false;
-    /* exact in 64 bits when n fits: the seq_t products below overflow at
-       u64/i64 once n passes 2^32, and are slow under big */
-    if (is_prime_big_fits_u64(n)) return is_prime_u64((uint64_t)n);
-    if (n == 2 || n == 3) return true;
-    if ((n & 1) == 0) return false;
-
-    /* write n-1 as d * 2^s with d odd */
-    seq_t d = n - 1;
-    unsigned s = 0;
-    while ((d & 1) == 0) {
-        d >>= 1;
-        s++;
-    }
-
-    /* deterministic bases covering 128‑bit values */
-    static const int base_list[] = {2,3,5,7,11,13,17,19,23,29,31,37};
-    const int num_bases = sizeof(base_list)/sizeof(base_list[0]);
-
-    for (int i = 0; i < num_bases; i++) {
-        seq_t a = (seq_t)base_list[i];
-        if (a >= n) continue;
-
-        /* compute a^d mod n */
-        seq_t x = 1;
-        seq_t pow = a % n;
-        seq_t exp = d;
-        while (exp > 0) {
-            if (exp & 1) x = (x * pow) % n;
-            pow = (pow * pow) % n;
-            exp >>= 1;
-        }
-
-        if (x == 1 || x == n-1) continue;
-
-        bool cont = false;
-        for (unsigned r = 1; r < s; r++) {
-            x = (x * x) % n;
-            if (x == n-1) { cont = true; break; }
-        }
-        if (!cont) return false;
-    }
-    return true;
-}
+#include <stdlib.h>
+#include "../utils/bignum_prime.h"
 
 seq_t a(idx_t n)
 {
-    if (n == 0)
-        return -1;                /* sequence defined only for n >= 1 */
-
-    seq_t base = (seq_t)n * 2 - 1;/* 2*n-1 */
-    seq_t pow2 = 1;
-    const int MAX_K = 2000;      /* safety cap to avoid infinite loops */
-
-    for (int k = 0; k <= MAX_K; ++k) {
-        seq_t M = base * pow2;   /* current (2*n-1)*2^k */
-
-        if (is_prime_big(M - 1) || is_prime_big(M + 1))
-            return k;           /* found the least such k */
-
-        pow2 = pow2 * 2;        /* next power of two */
+    bn x = {0}, t = {0};
+    bn_set_u64(&x, 2 * (uint64_t)n - 1);
+    uint64_t k = 0;
+    for (;; k++, bn_shl(&x, 1)) {                 /* x = (2n-1) 2^k */
+        bn_copy(&t, &x); if (bn_cmp_u64(&t, 1) > 0) { bn_sub_u64(&t, 1); if (bn_isprime(&t)) break; }
+        bn_copy(&t, &x); bn_add_u64(&t, 1);
+        if (bn_isprime(&t)) break;
     }
-
-    return -1;                  /* no k found within the search limit */
+    bn_free(&x); bn_free(&t);
+    return (seq_t)k;
 }

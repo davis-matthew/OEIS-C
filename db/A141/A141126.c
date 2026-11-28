@@ -10,7 +10,7 @@
  *            a(n+1) = a(n) + n2
  * Range:     u8 n <= 16, u16 n <= 240, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 69 terms through n = 9728 (2026-11-03)
+ * Validated: full, pass, 50001 terms through n = 50000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

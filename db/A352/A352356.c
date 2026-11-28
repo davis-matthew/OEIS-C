@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of solutions (x,y,z ≥ 0) of 2*x^2 + 5*y^2 + 9*z^2
  *            + x*y*z = 12*n + 5
  * Range:     u8 none, u16 n <= 37, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9748 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6368
+ * Validated: full, timeout, 6369 terms through n = 6368 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

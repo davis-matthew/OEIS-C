@@ -11,7 +11,7 @@
  *            solving r(r+1)/2 ≥ n
  * Range:     u8 n <= 22155, u16 n <= 22155, u32 n <= 22155, u64 n <= 22155,
  *            u128 n <= 22155, big any n
- * Validated: standard, pass, 121 terms through n = 9232 (2026-11-01)
+ * Validated: full, pass, 22155 terms through n = 22155 (2026-11-20)
  * Helpers:   isqrt_u128_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

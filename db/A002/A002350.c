@@ -12,7 +12,7 @@
  *            even, p(2r-1) if r is odd; a(n) = 1 if n is a square
  * Range:     u8 n <= 12, u16 n <= 52, u32 n <= 108, u64 n <= 276,
  *            u128 n <= 1020, big any n
- * Validated: standard, pass, 80 terms through n = 9323 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

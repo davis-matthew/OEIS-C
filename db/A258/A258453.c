@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = Sum_{k>0} x^((k^2 + k)/2) / (1 + x^k)
- * Range:     i8 n <= 161, i16 n <= 5000, i32 n <= 5000, i64 n <= 5000,
+ * Range:     i8 n <= 134, i16 n <= 5000, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 95 terms through n = 4643 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

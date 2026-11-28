@@ -11,7 +11,7 @@
  *            a(p) = p+1
  * Range:     u8 n <= 23, u16 n <= 575, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 94 terms through n = 8934 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of nonzero terms of A233271 that are <= n, where
  *            A233271: b(0)=0, b(k+1) = b(k) + 1 + (number of 0's in binary of
  *            b(k))
- * Range:     u8 n <= 731, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 99 terms through n = 7724 (2026-11-07)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

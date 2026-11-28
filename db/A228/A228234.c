@@ -8,7 +8,7 @@
  * Formula:   a(n) = number of primes p ≤ n² such that p = 2 or p ≡ 1 (mod 4)
  * Range:     u8 n <= 60, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 913 (2026-11-02)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -59,6 +59,14 @@ static inline void set_bit(uint8_t *bits, size_t idx)
 static void extend_sieve(idx_t new_limit)
 {
     if (new_limit <= sieve_limit) return;
+
+    /* the primes up to sqrt(new_limit) must be known before the new range
+     * can be sieved with them; a first call with a large limit finds them first */
+    {
+        idx_t r = 0;
+        while ((r + 1) * (r + 1) <= new_limit) r++;
+        if (r >= 3 && r > sieve_limit && r < new_limit) extend_sieve(r);
+    }
     idx_t old_limit = sieve_limit;
 
     /* Size of bitset for odds: numbers 3,5,7,…,new_limit */

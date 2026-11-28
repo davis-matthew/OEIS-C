@@ -8,7 +8,7 @@
  * Formula:   a(n) = #{(x1,x2,x3) ∈ {0,..,n}^3 | x1 + 16·x2 + 81·x3 = 81·n}
  * Range:     u8 n <= 142, u16 n <= 998, u32 n <= 998, u64 n <= 998,
  *            u128 n <= 998, big any n
- * Validated: standard, pass, 95 terms through n = 998 (2026-11-03)
+ * Validated: full, pass, 998 terms through n = 998 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

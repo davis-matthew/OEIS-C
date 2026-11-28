@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(1)=1, a(2)=2; for n>2, a(n)=largest_prime_factor(∑_{k=1}^{n-1}
  *            a(k))
- * Range:     u8 n <= 31, u16 n <= 518, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 31, u16 n <= 511, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 93 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

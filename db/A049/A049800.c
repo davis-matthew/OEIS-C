@@ -10,7 +10,7 @@
  *            floor((k+1)/2)
  * Range:     u8 n <= 4950, u16 n <= 4950, u32 n <= 4950, u64 n <= 4950,
  *            u128 n <= 4950, big any n
- * Validated: standard, pass, 107 terms through n = 4739 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4950 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

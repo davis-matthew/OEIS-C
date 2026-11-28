@@ -10,9 +10,9 @@
  *            1459 p3(n) = 4*n^2 - 142*n + 1301 p4(n) = 4*n^2 - 140*n + 1877
  *            all yield composite values. The function returns the a(n) for n
  *            ≥ 1. It caches previously found terms so...
- * Range:     u8 none, u16 n <= 2, u32 n <= 8254, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 2, u32 n <= 6776, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9343 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -64,7 +64,8 @@ seq_t a(idx_t n)
         if (!cache) {
             cache_cap = 128;
             cache = mem_new(seq_t, cache_cap);
-        } else if (n > cache_cap) {
+        }
+        if (n > cache_cap) {
             while (n > cache_cap)
                 cache_cap <<= 1;
             cache = mem_resize(seq_t, cache, cache_cap);

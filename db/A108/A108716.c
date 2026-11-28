@@ -9,7 +9,7 @@
  *            roots tan(Pi/14)^2, tan(3Pi/14)^2, tan(5Pi/14)^2
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 694 (2026-11-01)
+ * Validated: full, pass, 701 terms through n = 700 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

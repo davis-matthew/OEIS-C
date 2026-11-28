@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of integer solutions to Sum_{k=1..16} k·a_k^2 = n
  *            (i.e. the coefficient of q^n in ∏_{k=1}^{16} θ₃(q^k))
  * Range:     u8 n <= 13, u16 n <= 39, u32 n <= 194, u64 n <= 4617,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9624 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6138
+ * Validated: full, timeout, 6139 terms through n = 6138 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of proper divisors d of n such that
  *            sigma(A003961(d)) >= 2 * sigma(d)
- * Range:     u8 n <= 33, u16 n <= 4595, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8603 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

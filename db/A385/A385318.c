@@ -7,9 +7,9 @@
  * Formula:   a(n) = ceil(n/2) + #{ odd 0 < s < n | 2·s^s ≡ 0 (mod n) } (If n
  *            ≡ 0 mod 4 the extra set is empty; for n ≡ 2 mod 4 it is
  *            non‑empty when (n/2) | s^s for odd s.)
- * Range:     u8 n <= 484, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9209 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

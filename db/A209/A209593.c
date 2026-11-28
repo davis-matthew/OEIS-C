@@ -12,7 +12,7 @@
  *            equals T(n,k) for the i‑th such pair
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 25, u64 n <= 42, u128 n <= 75,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 208 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

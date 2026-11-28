@@ -8,7 +8,7 @@
  *            sequence A159762
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 5, i64 n <= 10, i128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 389 (2026-11-03)
+ * Validated: full, pass, 391 terms through n = 390 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            direct scan
  * Range:     u8 n <= 18, u16 n <= 1280, u32 n <= 6300, u64 n <= 6300,
  *            u128 n <= 6300, big any n
- * Validated: standard, pass, 67 terms through n = 4728 (2026-11-08)
+ * Validated: full, pass, 6300 terms through n = 6300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            and works for any allowed seq_t/idx_t types
  * Range:     u8 n <= 2055, u16 n <= 2055, u32 n <= 2055, u64 n <= 2055,
  *            u128 n <= 2055, big any n
- * Validated: standard, pass, 137 terms through n = 1788 (2026-11-03)
+ * Validated: full, pass, 2056 terms through n = 2055 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

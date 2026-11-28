@@ -8,7 +8,7 @@
  *            ⌊n / p^k⌋ is the exponent of prime p in n!
  * Range:     u8 n <= 9, u16 n <= 9, u32 n <= 17, u64 n <= 29, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 578 (2026-11-01)
+ * Validated: full, pass, 674 terms through n = 673 (2026-11-20)
  * Helpers:   build_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

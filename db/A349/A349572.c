@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{d|n} d * A323893(n/d), where A323893 is the
  *            Dirichlet inverse of A048673: b(1)=1, b(n) = -Sum_{d|n, d>1}
  *            A048673(d)*b(n/d); computed over the divisors of n
- * Range:     i8 n <= 23, i16 n <= 8117, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 23, i16 n <= 767, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 90 terms through n = 9207 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

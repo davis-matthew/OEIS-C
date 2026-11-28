@@ -7,7 +7,7 @@
  * Formula:   Expansion of Product_{m >= 1} (1-m*q^m)^10
  * Range:     i8 n <= 3, i16 n <= 11, i32 n <= 33, i64 n <= 90, i128 n <= 229,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 982 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

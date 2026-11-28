@@ -8,9 +8,9 @@
  * Formula:   a(n) = largest k such that (A005117(n)-1)+A005117(i) is
  *            squarefree for 1<=i<=k. Implementation: generate squarefree
  *            numbers on demand and test each sum for squarefreeness
- * Range:     u8 n <= 239, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 154, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9008 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

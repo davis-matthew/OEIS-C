@@ -9,7 +9,7 @@
  *            terms: a(1)=1, a(2)=361, a(3)=6241, a(4)=3463321, a(5)=59923081
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 5, u64 n <= 10, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 453 (2026-11-03)
+ * Validated: full, pass, 503 terms through n = 503 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -46,7 +46,8 @@ seq_t a(idx_t n) {
         /* Initialize the cache with the first 5 terms */
         for (size_t i = 0; i < 5; ++i)
             cache[i] = init_vals[i];
-    } else if (target > cache_size) {
+    }
+    if (target > cache_size) {
         /* Grow the cache while it is too small */
         size_t new_size = cache_size;
         while (new_size < target)

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1 if n is a power of an odd prime (p > 2), otherwise 0
  * Range:     u8 n <= 16385, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 121 terms through n = 8597 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

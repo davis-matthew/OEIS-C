@@ -8,7 +8,7 @@
  *            d - 2^floor(log2(d)) and A005187(m) = Sum_{k>=0} floor(m/2^k)
  * Range:     i8 n <= 192, i16 n <= 16384, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 106 terms through n = 8772 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

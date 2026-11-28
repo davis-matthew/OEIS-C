@@ -11,7 +11,7 @@
  *            [x^n] Q) / 2, A000081(n+1) = (1/n) Sum_{k=1..n}...
  * Range:     u8 n <= 9, u16 n <= 14, u32 n <= 25, u64 n <= 46, u128 n <= 87,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 482 (2026-11-03)
+ * Validated: full, pass, 498 terms through n = 500 (2026-11-20)
  * Helpers:   mem, totient_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            2e6
  * Range:     u8 n <= 8, u16 n <= 8, u32 n <= 8, u64 n <= 28, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 241 (2026-11-10)
+ * Validated: full, pass, 248 terms through n = 248 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

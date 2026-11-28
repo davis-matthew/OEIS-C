@@ -10,7 +10,7 @@
  *            T(n,k) = T(n,k-1) * Prod_{j=0..4} (n+1-k+j)/(k+j)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 10, u64 n <= 18, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 669 (2026-11-01)
+ * Validated: full, pass, 682 terms through n = 681 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

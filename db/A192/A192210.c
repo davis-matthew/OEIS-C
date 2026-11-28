@@ -4,105 +4,59 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = sum of absolute values of the coefficients of
- *            (1+x+x^2-x^3)^n This implementation builds the two unsigned
- *            polynomials A and B representing even/odd parity contributions,
- *            then computes the L1 norm
+ * Formula:   a(n) = sum of |coefficients| of (1 + x + x^2 - x^3)^n (exact signed coefficients)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 22, u64 n <= 44, u128 n <= 90,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 244 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/mem.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static seq_t *sum_cache = NULL;          /* cache of a(n) */
-static size_t cache_cap = 0;
-static idx_t cached_max = 0;             /* highest n that has been computed */
+/* coefficients kept as magnitude + sign; the power is built incrementally */
+typedef struct { bn m; int neg; } sbn;
 
-static seq_t *A_prev = NULL;             /* coefficients of even-parity part  */
-static seq_t *B_prev = NULL;             /* coefficients of odd-parity part   */
-static size_t prev_len = 0;              /* length of current coefficient arrays */
-
-/* Ensure sum_cache has capacity at least 'needed' */
-static void grow_cache(size_t needed) {
-    if (needed <= cache_cap) return;
-    size_t new_cap = needed;
-    if (new_cap < 8) new_cap = 8;
-    while (new_cap < needed) new_cap = new_cap + new_cap / 2;
-    sum_cache = mem_resize(seq_t, sum_cache, new_cap);
-    cache_cap = new_cap;
+static void s_addto(sbn *r, const sbn *x, int sub)       /* r += (-1)^sub x */
+{
+    int xn = x->neg ^ sub;
+    bn t = {0};
+    if (r->neg == xn) bn_add(&r->m, &r->m, &x->m);
+    else if (bn_cmp(&r->m, &x->m) >= 0) bn_sub(&r->m, &r->m, &x->m);
+    else { bn_sub(&t, &x->m, &r->m); bn_copy(&r->m, &t); r->neg = xn; }
+    if (bn_is_zero(&r->m)) r->neg = 0;
+    bn_free(&t);
 }
 
-/* Initialise for n = 0 */
-static void init_first(void) {
-    sum_cache = mem_new(seq_t, 1);
-    sum_cache[0] = (seq_t)1;
-    cache_cap = 1;
-    cached_max = 0;
-
-    prev_len = 1;
-    A_prev = mem_new(seq_t, 1);
-    B_prev = mem_new(seq_t, 1);
-    A_prev[0] = (seq_t)1;
-    B_prev[0] = (seq_t)0;
-}
-
-/* Compute values up to index n */
-static void compute_until(idx_t n) {
-    if (sum_cache == NULL) init_first();
-
-    grow_cache((size_t)n + 1);
-
-    for (idx_t cur = cached_max + 1; cur <= n; ++cur) {
-        size_t new_len = 3 * cur + 1;
-        seq_t *newA = mem_new(seq_t, new_len);
-        seq_t *newB = mem_new(seq_t, new_len);
-
-        for (size_t j = 0; j < prev_len; ++j) {
-            seq_t a = A_prev[j];
-            if (a != (seq_t)0) {
-                newA[j]     += a;
-                newA[j + 1] += a;
-                newA[j + 2] += a;
-                newB[j + 3] += a;
-            }
-            seq_t b = B_prev[j];
-            if (b != (seq_t)0) {
-                newB[j]     += b;
-                newB[j + 1] += b;
-                newB[j + 2] += b;
-                newA[j + 3] += b;
-            }
-        }
-
-        /* sum of absolute differences */
-        seq_t total = (seq_t)0;
-        for (size_t i = 0; i < new_len; ++i) {
-            seq_t va = newA[i];
-            seq_t vb = newB[i];
-            if (va >= vb)
-                total += va - vb;
-            else
-                total += vb - va;
-        }
-        sum_cache[cur] = total;
-        cached_max = cur;
-
-        mem_free(A_prev);
-        mem_free(B_prev);
-        A_prev = newA;
-        B_prev = newB;
-        prev_len = new_len;
+seq_t a(idx_t n)
+{
+    static sbn *P = NULL;
+    static uint64_t deg = 0, at = 0;
+    if (!P || (uint64_t)n < at) {
+        free(P);
+        P = (sbn *)calloc(1, sizeof(sbn));
+        bn_set_u64(&P[0].m, 1); P[0].neg = 0; deg = 0; at = 0;
     }
-}
-
-seq_t a(idx_t n) {
-    compute_until(n);
-    return sum_cache[n];
+    while (at < (uint64_t)n) {
+        sbn *Q = (sbn *)calloc(deg + 4, sizeof(sbn));
+        for (uint64_t i = 0; i < deg + 4; i++) bn_set_u64(&Q[i].m, 0);
+        for (uint64_t i = 0; i <= deg; i++) {
+            s_addto(&Q[i], &P[i], 0);
+            s_addto(&Q[i + 1], &P[i], 0);
+            s_addto(&Q[i + 2], &P[i], 0);
+            s_addto(&Q[i + 3], &P[i], 1);
+        }
+        for (uint64_t i = 0; i <= deg; i++) bn_free(&P[i].m);
+        free(P);
+        P = Q; deg += 3; at++;
+    }
+    bn s = {0};
+    bn_set_u64(&s, 0);
+    for (uint64_t i = 0; i <= deg; i++) bn_add(&s, &s, &P[i].m);
+    seq_t v = bn_to_seq(&s);
+    bn_free(&s);
+    return v;
 }

@@ -8,7 +8,7 @@
  * Formula:   a(n) = coefficient of q^n in ∏_{k>0} θ₄(q^(2k-1))
  * Range:     i8 n <= 22, i16 n <= 66, i32 n <= 213, i64 n <= 733,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

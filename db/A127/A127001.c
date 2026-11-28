@@ -10,9 +10,9 @@
  *            d – i + 1, with d the smallest integer such that d(d+1)/2 ≥ n.
  *            The floor of k·√3 is computed exactly as ⌊√(3k²)⌋ using the
  *            integer square‑root routine floor_sqrt
- * Range:     u8 n <= 6, u16 n <= 2627, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 6, u16 n <= 2628, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 120 terms through n = 4811 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

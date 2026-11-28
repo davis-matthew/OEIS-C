@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 286, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9776 (2026-11-01)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

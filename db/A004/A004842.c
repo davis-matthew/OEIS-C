@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   search - merge the sums i^5 + j^5 (0 <= i <= j) in increasing
  *            order, skipping duplicates
- * Range:     u8 n <= 7, u16 n <= 49, u32 n <= 3470, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 44, u32 n <= 3415, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9516 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

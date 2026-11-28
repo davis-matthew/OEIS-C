@@ -7,7 +7,7 @@
  * Formula:   a(n) = smallest prime dividing 12^n + 1
  * Range:     u8 n <= 15, u16 n <= 15, u32 n <= 511, u64 n <= 511,
  *            u128 n <= 511, big any n
- * Validated: standard, pass, 86 terms through n = 499 (2026-11-01)
+ * Validated: full, pass, 512 terms through n = 511 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_seq, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

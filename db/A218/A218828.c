@@ -7,9 +7,9 @@
  * Formula:   a(n) = (t1^2 + 3*t1 + 4)/2 - n1, where t = floor[(-1 + sqrt(8*n
  *            - 7))/2] (largest k with k(k+1)/2 < n) n1 = n - t(t+1)/2 t1 =
  *            floor[(-1 + sqrt(8*n1 - 7))/2] (largest k with k(k+1)/2 < n1)
- * Range:     u8 n <= 8509, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 7380, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 135 terms through n = 9008 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

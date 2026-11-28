@@ -9,7 +9,7 @@
  *            1, a(6) = 2 (Number of compositions of n into parts 3,4,5,6,7)
  * Range:     u8 n <= 20, u16 n <= 36, u32 n <= 68, u64 n <= 132,
  *            u128 n <= 261, big any n
- * Validated: standard, pass, 69 terms through n = 952 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

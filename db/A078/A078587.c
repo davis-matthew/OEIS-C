@@ -9,7 +9,7 @@
  *            2*n on demand
  * Range:     u8 n <= 259, u16 n <= 60000, u32 n <= 60000, u64 n <= 60000,
  *            u128 n <= 60000, big any n
- * Validated: standard, pass, 88 terms through n = 9766 (2026-11-01)
+ * Validated: full, pass, 59997 terms through n = 60000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

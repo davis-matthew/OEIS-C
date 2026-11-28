@@ -8,7 +8,7 @@
  *            a(n-s-1), where w(2)=1 and w(k)=k for k>2
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 23, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 177 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

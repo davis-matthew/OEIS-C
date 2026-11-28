@@ -8,7 +8,7 @@
  *            a(n-2) for n ≥ 3 (Expansion of (1-x-x^2)/(1-3x-x^2))
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 19, u64 n <= 37, u128 n <= 74,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 971 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

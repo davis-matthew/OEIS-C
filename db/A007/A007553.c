@@ -11,7 +11,7 @@
  *            floating-point copy of b(n)/n!, and the m...
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 16, u64 n <= 24, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 298 (2026-11-03)
+ * Validated: full, pass, 340 terms through n = 340 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

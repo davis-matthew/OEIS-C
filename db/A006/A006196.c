@@ -11,7 +11,7 @@
  *            coefficient depends only on earlier coeffici...
  * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 28, u64 n <= 51, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 1991 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

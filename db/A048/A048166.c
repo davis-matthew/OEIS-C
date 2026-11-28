@@ -11,7 +11,7 @@
  *            direct sieve of omega(k) up to a fixed bound
  * Range:     u8 n <= 55, u16 n <= 9158, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9992 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

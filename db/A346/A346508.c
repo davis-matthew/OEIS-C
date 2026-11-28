@@ -8,9 +8,9 @@
  * Formula:   a(n) = n-th integer k such that 10*k+1 is a product of two
  *            integers >1 ending with 1. The function searches for the
  *            required k
- * Range:     u8 none, u16 n <= 55, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 8373 (2026-11-01)
+ * Range:     u8 none, u16 n <= 377, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5257
+ * Validated: full, timeout, 5257 terms through n = 5257 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 29, u16 n <= 949, u32 n <= 949, u64 n <= 949,
  *            u128 n <= 949, big any n
- * Validated: standard, pass, 66 terms through n = 909 (2026-11-03)
+ * Validated: full, pass, 949 terms through n = 949 (2026-11-20)
  * Helpers:   bit_length, is_prime_seq, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

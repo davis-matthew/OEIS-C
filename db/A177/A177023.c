@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = 4^n mod (2*n+1)
- * Range:     u8 n <= 128, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 127, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 103 terms through n = 9899 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

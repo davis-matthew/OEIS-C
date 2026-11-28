@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k odd 1..n} binomial(n,k) * ((k-2)!!)² * n^(n-k)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 380 (2026-11-01)
+ * Validated: full, pass, 385 terms through n = 384 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

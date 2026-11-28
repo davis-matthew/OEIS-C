@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, base
  * Formula:   a(n) = largest_prime_factor of the n-th base-10 palindrome for n
  *            > 1, with a(1)=a(2)=1 (palindrome 0 and 1)
- * Range:     u8 n <= 35, u16 n <= 800, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 754, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9680 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

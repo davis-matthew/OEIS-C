@@ -12,7 +12,7 @@
  *            works with any build where seq_t is an unsigned integer typ...
  * Range:     u8 n <= 8, u16 n <= 22, u32 n <= 51, u64 n <= 109, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 205 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

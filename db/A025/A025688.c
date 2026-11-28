@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = exponent of 10 in the n‑th smallest number of the form
  *            6^i·10^j
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9834 (2026-11-01)
+ * Range:     u8 n <= 8323, u16 n <= 8292, u32 n <= 8307, u64 n <= 8336,
+ *            u128 n <= 8312, big n <= 8295
+ * Validated: full, timeout, 8295 terms through n = 8295 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

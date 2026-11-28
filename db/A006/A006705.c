@@ -11,7 +11,7 @@
  *            of x^2 - n y^2 = +-1; n == 0 (mod 4): y of x^2 - (n/4)...
  * Range:     u8 n <= 30, u16 n <= 93, u32 n <= 210, u64 n <= 630,
  *            u128 n <= 2010, big any n
- * Validated: standard, pass, 105 terms through n = 8317 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

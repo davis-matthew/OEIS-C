@@ -10,7 +10,7 @@
  *            (r+c-1)*(r+c-2)/2 + r; array read by antidiagonals
  * Range:     u8 n <= 47, u16 n <= 718, u32 n <= 10585, u64 n <= 10585,
  *            u128 n <= 10585, big any n
- * Validated: standard, pass, 107 terms through n = 9153 (2026-11-08)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

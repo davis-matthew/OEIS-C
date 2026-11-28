@@ -11,7 +11,7 @@
  *            and d is the smallest integer with (d-1)*d/2 >= n
  * Range:     u8 n <= 28, u16 n <= 120, u32 n <= 496, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 75 terms through n = 1825 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

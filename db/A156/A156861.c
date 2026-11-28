@@ -10,7 +10,7 @@
  *            Indexing starts at n = 0
  * Range:     i8 n <= 34, i16 n <= 134, i32 n <= 526, i64 n <= 2078,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 82 terms through n = 4804 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5*binomial(n, 6) = 5*n*(n-1)*(n-2)*(n-3)*(n-4)*(n-5)/720
  * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 94, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

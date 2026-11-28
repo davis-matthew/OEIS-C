@@ -6,74 +6,38 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = denominator of sum_{j=0..n}
- *            binomial(n,j)*Bernoulli(n-j)*Bernoulli(j)
- * Range:     u8 n <= 11, u16 n <= 35, u32 n <= 179, u64 n <= 719,
+ * Formula:   B^(2)(n) = (1-n) B_n - n B_{n-1} (B_1 = -1/2); for n >= 3 one term vanishes and
+ *            a(n) = Prod {p prime : (p-1) | m, p not dividing c}, (m, c) = (n, n-1) for even n,
+ *            (n-1, n) for odd n (von Staudt-Clausen); a(0..2) = 1, 1, 6
+ * Range:     u8 n <= 11, u16 n <= 59, u32 n <= 179, u64 n <= 719,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 989 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include "../utils/gcd.h"
+#include <stdint.h>
 
-/* Greatest common divisor for seq_t, works for built‑in and arbitrary‑precision types. */
-
-/* Precomputation of denominators of B_{2m}.  For 0 ≤ m ≤ 10000 this array
-   holds D[2m] = Π{p prime | (p‑1) | 2m} p.  The denominator of an odd
-   n > 1 is D[n‑1]; the denominator of an even n ≥ 4 is D[n], then both
-   are divided by a gcd with n or n‑1 respectively. */
-#define MAXN 20000          /* enough for n up to 10000 */
-static seq_t denom_arr[MAXN + 1];
-static bool initialized = false;
-
-static void compute_denoms(void) {
-    static bool sieve[MAXN + 2];
-    static bool sieve_done = false;
-    if (!sieve_done) {
-        for (int i = 0; i <= MAXN + 1; ++i) sieve[i] = true;
-        sieve[0] = sieve[1] = false;
-        int lim = MAXN + 1;
-        for (int i = 2; i * i <= lim; ++i) {
-            if (sieve[i]) {
-                for (int j = i * i; j <= lim; j += i) sieve[j] = false;
-            }
-        }
-        sieve_done = true;
-    }
-
-    /* initialise denominators to 1 */
-    for (int i = 0; i <= MAXN; ++i) denom_arr[i] = (seq_t)1;
-
-    /* for each prime p, multiply its value into all multiples of p‑1 */
-    for (int p = 2; p <= MAXN + 1; ++p) {
-        if (!sieve[p]) continue;
-        int q = p - 1;          /* q > 0 for all primes p≥2 */
-        for (int e = q; e <= MAXN; e += q) {
-            denom_arr[e] *= (seq_t)p;
+/* den(B_m) = Prod_{(p-1) | m} p is squarefree and coprime to num(B_m), so the
+   denominator of c B_m is den(B_m) without the primes dividing c.  Products
+   only: exact mod 2^w in fixed widths. */
+seq_t a(idx_t n)
+{
+    uint64_t N = (uint64_t)n;
+    if (N <= 1) return 1;
+    if (N == 2) return 6;
+    uint64_t m = (N & 1) ? N - 1 : N, c = (N & 1) ? N : N - 1;
+    seq_t r = 1;
+    for (uint64_t d = 1; d * d <= m; d++) {
+        if (m % d) continue;
+        uint64_t ds[2] = {d, m / d};
+        for (int t = 0; t < (d * d == m ? 1 : 2); t++) {
+            uint64_t p = ds[t] + 1;
+            int pr = 1;
+            for (uint64_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; }
+            if (pr && c % p) r *= (seq_t)p;
         }
     }
-
-    initialized = true;
-}
-
-/* Main function returning the sequence value at index n. */
-seq_t a(idx_t n) {
-    if (!initialized) compute_denoms();
-
-    if (n == 0) return (seq_t)1;          /* B0 = 1 */
-    if (n == 1) return (seq_t)1;          /* S1 = –1 → |den| = 1 */
-    if (n == 2) return (seq_t)6;          /* special case: 5/6 → denom 6 */
-
-    if ((n & 1) == 1) {                  /* odd n > 1 */
-        seq_t d = denom_arr[(int)(n - 1)];          /* denom of B_{n-1} */
-        seq_t g = gcd(d, (seq_t)n);           /* simplify by factor n */
-        return d / g;
-    } else {                              /* even n ≥ 4 */
-        seq_t d = denom_arr[(int)n];              /* denom of B_n */
-        seq_t g = gcd(d, (seq_t)(n - 1));      /* simplify by factor n‑1 */
-        return d / g;
-    }
+    return r;
 }

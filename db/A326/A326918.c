@@ -11,7 +11,7 @@
  * Formula:   a(n) = A007376(A326916(n))
  * Range:     u8 n <= 1069, u16 n <= 1069, u32 n <= 1069, u64 n <= 1069,
  *            u128 n <= 1069, big any n
- * Validated: full, pass, 1070 terms through n = 1069 (2026-11-02)
+ * Validated: full, pass, 1070 terms through n = 1069 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

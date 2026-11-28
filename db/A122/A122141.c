@@ -10,7 +10,7 @@
  *            ascending antidiagonals
  * Range:     u8 n <= 48, u16 n <= 177, u32 n <= 573, u64 n <= 2103,
  *            u128 n <= 7923, big any n
- * Validated: standard, pass, 94 terms through n = 7927 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 9, u16 n <= 340, u32 n <= 5676, u64 n <= 5676,
+ * Range:     u8 n <= 9, u16 n <= 105, u32 n <= 5676, u64 n <= 5676,
  *            u128 n <= 5676, big any n
- * Validated: standard, pass, 74 terms through n = 4993 (2026-11-03)
+ * Validated: full, pass, 5676 terms through n = 5676 (2026-11-20)
  * Helpers:   is_prime_u64, mem, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

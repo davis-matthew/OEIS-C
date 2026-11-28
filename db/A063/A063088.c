@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..n} phi(k) - Sum_{k=1..n} d(k)
  * Range:     i8 n <= 26, i16 n <= 337, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 85 terms through n = 897 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_divisors, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

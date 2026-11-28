@@ -12,9 +12,9 @@
  *            p having the same residue (i.e., the next prime ≡ 2 (mod 3));
  *            otherwise keep p unchanged. For a composite, A354091(n) = ∏
  *            q_i^e_i (q_i = mapped prime). Then a(n) = σ(A35...
- * Range:     u8 n <= 7, u16 n <= 63, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 63, u32 n <= 8191, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9568 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

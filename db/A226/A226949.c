@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = # { 1 <= k <= n | both k*n-1 and k*n+1 are prime }
- * Range:     u8 n <= 2729, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9591 (2026-11-03)
+ * Range:     u8 n <= 2729, u16 n <= 6690, u32 n <= 6834, u64 n <= 6743,
+ *            u128 n <= 6697, big n <= 6918
+ * Validated: full, timeout, 6918 terms through n = 6918 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -54,7 +54,7 @@ static void build_prime_bits(idx_t limit)
     if (limit >= 1) new_bits[0] &= ~(1 << 1);    /* 1 is composite. */
 
     for (idx_t p = 2; p * p <= limit; ++p) {
-        if (is_prime_bit(p)) {
+        if ((new_bits[p >> 3] >> (p & 7)) & 1) {   /* the new sieve, not the old one */
             for (idx_t m = p * p; m <= limit; m += p)
                 new_bits[m >> 3] &= ~(1u << (m & 7));
         }

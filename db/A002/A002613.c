@@ -11,7 +11,7 @@
  *            a(n) = [q^n] (theta^14*F + 16*theta^10*F^2 - 256*theta^6*F^3...
  * Range:     i8 n <= 2, i16 n <= 10, i32 n <= 147, i64 n <= 500,
  *            i128 n <= 500, big any n
- * Validated: standard, pass, 47 terms through n = 484 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

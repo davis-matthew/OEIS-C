@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n-1} lcm(k,n-k)
  * Range:     u8 n <= 12, u16 n <= 78, u32 n <= 2956, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9848 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

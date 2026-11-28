@@ -8,7 +8,7 @@
  * Formula:   a(n) = {1, 0, 3, 3, 3^n - 3*n*2^(n-1) + 3*n*(n-1) for n>3}
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 20, u64 n <= 40, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

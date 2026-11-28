@@ -8,7 +8,7 @@
  *            * 7^(i-j); Locate row i and column j from the linear index n
  * Range:     u8 n <= 5, u16 n <= 20, u32 n <= 77, u64 n <= 275, u128 n <= 992,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 4551 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

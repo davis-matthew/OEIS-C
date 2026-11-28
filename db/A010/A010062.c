@@ -8,7 +8,7 @@
  * Formula:   a(0)=1; a(n+1)=a(n)+popcount(a(n))
  * Range:     u8 n <= 70, u16 n <= 8492, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9883 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -47,13 +47,12 @@ seq_t a(idx_t n) {
 
     /* Grow the cache if needed */
     if ((size_t)n + 1 > cache_len) {
-        size_t new_len = (size_t)n + 1;
-        /* allocate a new array, copy old values, keep old (leak is harmless) */
-        seq_t *new_cache = mem_new(seq_t, new_len);
-        for (size_t i = 0; i < cache_len; ++i) {
-            new_cache[i] = cache[i];
-        }
-        cache = new_cache;
+        /* doubling mem_resize: the old code copied into a fresh array per call
+           and leaked the old one, O(n^2) memory (out of memory at n = 9435) */
+        size_t new_len = 2 * cache_len;
+        if (new_len < (size_t)n + 1) new_len = (size_t)n + 1;
+        cache = mem_resize(seq_t, cache, new_len);
+        if (!cache) abort();
         cache_len = new_len;
     }
 

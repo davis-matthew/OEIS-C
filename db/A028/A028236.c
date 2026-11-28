@@ -8,9 +8,9 @@
  *            in the factorization of n; a(1) = 1. The numerator can be
  *            computed as Σ (n / p^k), i.e., sum of n divided by each prime
  *            power
- * Range:     u8 n <= 317, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9720 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

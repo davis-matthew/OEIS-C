@@ -10,7 +10,7 @@
  *            divisors)
  * Range:     u8 n <= 7, u16 n <= 23, u32 n <= 59, u64 n <= 179, u128 n <= 719,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 9041 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

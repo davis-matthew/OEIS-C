@@ -10,7 +10,7 @@
  *            popcnt(m) + 2} (m ≥ 1) c(2m+1) = 3 · c(2m) (m ≥ 1)
  * Range:     u8 n <= 7, u16 n <= 75, u32 n <= 128, u64 n <= 128,
  *            u128 n <= 128, big any n
- * Validated: standard, pass, 61 terms through n = 119 (2026-11-01)
+ * Validated: full, pass, 129 terms through n = 128 (2026-11-20)
  * Helpers:   popcount_idx_to_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

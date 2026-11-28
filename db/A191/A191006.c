@@ -8,7 +8,7 @@
  * Formula:   a(n) = product_{k=1..n} sum_{i=0..⌊(k+1)/3⌋} binomial(k+1-2i, i)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 10, u64 n <= 15, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 49 (2026-11-03)
+ * Validated: full, pass, 49 terms through n = 49 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

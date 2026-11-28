@@ -8,9 +8,9 @@
  * Formula:   a(n) = k/5 for the n-th k with A345992(k) = 5; found by search,
  *            testing gcd(5j, m) = 5 with m = A344005(5j) (CRT over
  *            prime-power residues 0 or -1)
- * Range:     u8 n <= 52, u16 n <= 6239, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9863 (2026-11-10)
+ * Range:     u8 n <= 52, u16 n <= 6239, u32 n <= 8462, u64 n <= 8355,
+ *            u128 n <= 8204, big n <= 8487
+ * Validated: full, timeout, 8487 terms through n = 8487 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            multiplicity); otherwise a(n) = 0. * * The function computes n'
  *            by factoring n: * n' = n * Σ(e/p) over all prime powers p^e | n.
  *            * It then tests the two congruence condit...
- * Range:     u8 n <= 4896, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 263, u16 n <= 39608, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 146 terms through n = 9381 (2026-11-01)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   bigomega_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

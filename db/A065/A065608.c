@@ -8,7 +8,7 @@
  *            d(n)=number of divisors
  * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 85 terms through n = 9709 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

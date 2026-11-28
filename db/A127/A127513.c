@@ -9,7 +9,7 @@
  *            distinct prime factors. a(0)=0
  * Range:     i8 n <= 9, i16 n <= 16, i32 n <= 32, i64 n <= 64, i128 n <= 128,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 910 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

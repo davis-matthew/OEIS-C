@@ -9,9 +9,9 @@
  * Formula:   a(n) = the n‑th smallest integer k such that A001222(σ(k)) <
  *            A001222(k), where σ is the sum‑of‑divisors function and A001222
  *            counts prime factors with multiplicity
- * Range:     u8 n <= 16, u16 n <= 1168, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 16, u16 n <= 755, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 84 terms through n = 9934 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   bigomega, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

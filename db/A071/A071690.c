@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = number of quadruples (x,y,z,t) with 1 ≤ x ≤ y ≤ z ≤ t ≤ n
  *            and n = xyz*t/(x+y+z+t)
- * Range:     u8 n <= 17, u16 n <= 744, u32 n <= 9999, u64 n <= 9999,
- *            u128 n <= 9999, big any n
- * Validated: standard, pass, 110 terms through n = 8264 (2026-11-01)
+ * Range:     u8 n <= 17, u16 n <= 311, u32 n <= 9999, u64 n <= 9999,
+ *            u128 n <= 9999, big n <= 6398
+ * Validated: full, timeout, 6399 terms through n = 6398 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

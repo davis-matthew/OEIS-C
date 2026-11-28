@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! / 6!
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 15, u64 n <= 22, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 300 (2026-11-01)
+ * Validated: full, pass, 295 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

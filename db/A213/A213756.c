@@ -12,7 +12,7 @@
  *            with c(h) = 2·n−3+2·h (h≥1)
  * Range:     u8 n <= 15, u16 n <= 91, u32 n <= 435, u64 n <= 820,
  *            u128 n <= 820, big any n
- * Validated: standard, pass, 70 terms through n = 813 (2026-11-01)
+ * Validated: full, pass, 820 terms through n = 820 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

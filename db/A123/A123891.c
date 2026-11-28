@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=3, a(2)=6, a(3)=18; for n>=4, a(n)=3*a(n-1)-a(n-3)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 21, u64 n <= 42, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -31,7 +31,7 @@ seq_t a(idx_t n)
         if (cache == NULL)
             return (seq_t)0;        /* allocation failed; fallback */
     }
-    else if (n + 1 > cache_cap)
+    if (n + 1 > cache_cap)
     {
         idx_t new_cap = cache_cap * 2;
         if (new_cap < n + 1)

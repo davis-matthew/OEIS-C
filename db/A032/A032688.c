@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 n <= 12, u32 n <= 1381, u64 n <= 1381,
  *            u128 n <= 1381, big any n
- * Validated: standard, pass, 70 terms through n = 1205 (2026-11-03)
+ * Validated: full, pass, 1381 terms through n = 1381 (2026-11-20)
  * Helpers:   mem, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

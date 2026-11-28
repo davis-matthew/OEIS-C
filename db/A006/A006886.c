@@ -12,8 +12,8 @@
  *            d*(d^-1 mod (10^m-1)/d) (CRT: x == 0 mod d, x == 1 mod
  *            (10^m-1)/d). 10^m-1 is factored incrementally: pri...
  * Range:     u8 n <= 5, u16 n <= 20, u32 n <= 110, u64 n <= 810,
- *            u128 n <= 18082, big any n
- * Validated: standard, pass, 55 terms through n = 9396 (2026-11-01)
+ *            u128 n <= 16766, big any n
+ * Validated: full, pass, 51514 terms through n = 51514 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -23,6 +23,175 @@
 #include <stdint.h>
 #include <stdbool.h>
 
+#ifdef __cplusplus
+/* ---- arbitrary precision (big) -------------------------------------------
+ * The same construction as below, in seq_t, for numbers past 128 bits.  The
+ * factorizations of 10^m-1 come from those of the cyclotomic values
+ * Phi_d(10), d | m, tabulated here for d <= KAPB_MAXD (computed with SymPy's
+ * factorint, every factor a BPSW prime; the table is checked at first use:
+ * its product over d | m must be 10^m-1 for every m).  Pollard rho, as the
+ * fixed widths use, cannot split these: Phi_59(10), for one, has a 46-digit
+ * cofactor.
+ *
+ * A Kaprekar number from the split at m digits is at least 10^(m/2), so the
+ * splits m <= KAPB_MAXD give every Kaprekar number below 10^32.5; larger
+ * ones from longer splits are rare (the first is a(16767), from a split past
+ * 38 digits, which the fixed widths cannot reach), and with splits up to 64
+ * the list agrees with all 51514 terms of the b-file (to 50 digits). */
+#include <vector>
+#include <algorithm>
+
+#define KAPB_MAXD 64
+
+static const struct { int d; const char *factors; } kapb_cyc[] = {
+    { 1, "3^2"},
+    { 2, "11"},
+    { 3, "3 37"},
+    { 4, "101"},
+    { 5, "41 271"},
+    { 6, "7 13"},
+    { 7, "239 4649"},
+    { 8, "73 137"},
+    { 9, "3 333667"},
+    {10, "9091"},
+    {11, "21649 513239"},
+    {12, "9901"},
+    {13, "53 79 265371653"},
+    {14, "909091"},
+    {15, "31 2906161"},
+    {16, "17 5882353"},
+    {17, "2071723 5363222357"},
+    {18, "19 52579"},
+    {19, "1111111111111111111"},
+    {20, "3541 27961"},
+    {21, "43 1933 10838689"},
+    {22, "11 23 4093 8779"},
+    {23, "11111111111111111111111"},
+    {24, "99990001"},
+    {25, "21401 25601 182521213001"},
+    {26, "859 1058313049"},
+    {27, "3 757 440334654777631"},
+    {28, "29 281 121499449"},
+    {29, "3191 16763 43037 62003 77843839397"},
+    {30, "211 241 2161"},
+    {31, "2791 6943319 57336415063790604359"},
+    {32, "353 449 641 1409 69857"},
+    {33, "67 1344628210313298373"},
+    {34, "103 4013 21993833369"},
+    {35, "71 123551 102598800232111471"},
+    {36, "999999000001"},
+    {37, "2028119 247629013 2212394296770203368013"},
+    {38, "909090909090909091"},
+    {39, "900900900900990990990991"},
+    {40, "1676321 5964848081"},
+    {41, "83 1231 538987 201763709900322803748657942361"},
+    {42, "7 127 2689 459691"},
+    {43, "173 1527791 1963506722254397 2140992015395526641"},
+    {44, "89 1052788969 1056689261"},
+    {45, "238681 4185502830133110721"},
+    {46, "47 139 2531 549797184491917"},
+    {47, "35121409 316362908763458525001406154038726382279"},
+    {48, "9999999900000001"},
+    {49, "505885997 1976730144598190963568023014679333"},
+    {50, "251 5051 78875943472201"},
+    {51, "613 210631 52986961 13168164561429877"},
+    {52, "521 1900381976777332243781"},
+    {53, "107 1659431 1325815267337711173 47198858799491425660200071"},
+    {54, "70541929 14175966169"},
+    {55, "1321 62921 83251631 1300635692678058358830121"},
+    {56, "7841 127522001020150503761"},
+    {57, "21319 10749631 3931123022305129377976519"},
+    {58, "59 154083204930662557781201849"},
+    {59, "2559647034361 4340876285657460212144534289928559826755746751"},
+    {60, "61 4188901 39526741"},
+    {61, "733 4637 329401 974293 1360682471 106007173861643 7061709990156159479"},
+    {62, "909090909090909090909090909091"},
+    {63, "10837 23311 45613 45121231 1921436048294281"},
+    {64, "19841 976193 6187457 834427406578561"},
+};
+
+static seq_t kapb_dec(const char *s, const char **end)
+{
+    seq_t v = 0;
+    while (*s >= '0' && *s <= '9') v = v * (seq_t)10 + (seq_t)(*s++ - '0');
+    *end = s;
+    return v;
+}
+
+/* x^-1 mod m (gcd(x, m) = 1, m > 1) */
+static seq_t kapb_modinv(seq_t x, seq_t m)
+{
+    seq_t r0 = m, r1 = x % m, s0 = 0, s1 = 1;
+    while (r1 != 0) {
+        seq_t q = r0 / r1, t;
+        t = r0 - q * r1; r0 = r1; r1 = t;
+        t = s0 - q * s1; s0 = s1; s1 = t;
+    }
+    s0 %= m;
+    if (s0 < 0) s0 += m;
+    return s0;
+}
+
+static std::vector<seq_t> kapb_list;
+
+static void kapb_build(void)
+{
+    std::vector<seq_t> cand;
+    for (int m = 1; m <= KAPB_MAXD; ++m) {
+        /* the prime powers exactly dividing 10^m-1: Phi_d(10) for d | m */
+        std::vector<seq_t> primes;
+        std::vector<int> exps;
+        for (const auto &row : kapb_cyc) {
+            if (m % row.d != 0) continue;
+            const char *s = row.factors;
+            while (*s) {
+                seq_t p = kapb_dec(s, &s);
+                int e = 1;
+                if (*s == '^') { const char *t; e = (int)(long)kapb_dec(s + 1, &t); s = t; }
+                while (*s == ' ') ++s;
+                size_t i = 0;
+                while (i < primes.size() && primes[i] != p) ++i;
+                if (i == primes.size()) { primes.push_back(p); exps.push_back(0); }
+                exps[i] += e;
+            }
+        }
+        seq_t B = 1;
+        for (int i = 0; i < m; ++i) B *= (seq_t)10;
+        B -= 1;
+        std::vector<seq_t> pp;
+        seq_t check = 1;
+        for (size_t i = 0; i < primes.size(); ++i) {
+            seq_t q = 1;
+            for (int e = 0; e < exps[i]; ++e) q *= primes[i];
+            pp.push_back(q);
+            check *= q;
+        }
+        if (check != B) abort();              /* the table is wrong */
+        /* each unitary divisor D: x == 0 mod D, x == 1 mod B/D */
+        size_t k = pp.size();
+        for (unsigned long mask = 0; mask < (1UL << k); ++mask) {
+            seq_t D = 1;
+            for (size_t i = 0; i < k; ++i)
+                if (mask >> i & 1UL) D *= pp[i];
+            seq_t E = B / D;
+            seq_t inv = (E == 1) ? (seq_t)1 : kapb_modinv(D % E, E);
+            cand.push_back(D * inv);
+        }
+    }
+    std::sort(cand.begin(), cand.end());
+    cand.erase(std::unique(cand.begin(), cand.end()), cand.end());
+    kapb_list.swap(cand);
+}
+
+seq_t a(idx_t n)
+{
+    if (kapb_list.empty()) kapb_build();
+    if (n < 1 || (size_t)(n - 1) >= kapb_list.size()) return (seq_t)0;
+    return kapb_list[(size_t)(n - 1)];
+}
+
+#else
+/* ---- fixed widths (values below 2^128) ----------------------------------- */
 static seq_t u128_to_seq(unsigned __int128 u)
 {
     seq_t r = 0;
@@ -210,3 +379,5 @@ seq_t a(idx_t n) {
     if (n < 1 || (size_t)(n - 1) >= kap_count) return (seq_t)0;
     return u128_to_seq(kap_list[n - 1]);
 }
+
+#endif

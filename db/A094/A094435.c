@@ -11,7 +11,7 @@
  *            triangular array * read by rows. (See A094435.)
  * Range:     u8 n <= 32, u16 n <= 99, u32 n <= 339, u64 n <= 1251,
  *            u128 n <= 4615, big any n
- * Validated: standard, pass, 82 terms through n = 4826 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

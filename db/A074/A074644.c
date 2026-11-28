@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A074639(n^2) - A074639(n)) mod n, where A074639(m) =
  *            Sum_{h in [1,m], (h,m)=1} (h*h' - 1)/m with h*h' == 1 (mod m);
  *            computed by direct summation modulo n
- * Range:     u8 n <= 383, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
- *            u128 n <= 2500, big any n
- * Validated: standard, pass, 118 terms through n = 2429 (2026-11-07)
+ * Range:     u8 n <= 383, u16 n <= 2140, u32 n <= 2140, u64 n <= 2136,
+ *            u128 n <= 2147, big n <= 2136
+ * Validated: full, timeout, 2136 terms through n = 2136 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

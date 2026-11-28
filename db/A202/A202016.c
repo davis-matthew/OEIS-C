@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k with exactly one occurrence in A063882
  *            (A132157(k)=1); A063882: b(n)=b(n-b(n-1))+b(n-b(n-4)),
  *            b(1..4)=1; computed by generating b and counting values
- * Range:     u8 n <= 18, u16 n <= 3251, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9578 (2026-11-07)
+ * Range:     u8 n <= 18, u16 n <= 4087, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4931
+ * Validated: full, timeout, 4931 terms through n = 4931 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

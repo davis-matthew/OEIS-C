@@ -12,7 +12,7 @@
  *            1, C(m) = Sum_{k=1..m} r(k)*C(m-k)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 17, u64 n <= 37, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 632 (2026-11-03)
+ * Validated: full, pass, 648 terms through n = 650 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

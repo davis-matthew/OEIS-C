@@ -11,7 +11,7 @@
  *            S(n-1) + Sum_{k=0..n-1} S(k)*S(n-1-k) instead)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 28, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 966 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

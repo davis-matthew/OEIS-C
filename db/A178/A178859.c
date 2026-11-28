@@ -7,7 +7,7 @@
  * Formula:   a(n) = n-th divisor of 7560 in ascending order, 1‑based
  * Range:     u8 n <= 12, u16 n <= 64, u32 n <= 64, u64 n <= 64, u128 n <= 64,
  *            big any n
- * Validated: full, pass, 64 terms through n = 64 (2026-11-03)
+ * Validated: full, pass, 64 terms through n = 64 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

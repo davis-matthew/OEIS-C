@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = #{ (x,y) in ℤ² : x² + x·y + 6·y² = n }
- * Range:     u8 n <= 15, u16 n <= 3854, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 15, u16 n <= 4095, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 115 terms through n = 4524 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

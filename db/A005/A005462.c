@@ -8,7 +8,7 @@
  *            C(m,5) + 25*C(m,6) + 105*C(m,7) + 105*C(m,8) with m = n+2
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 17, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 136 (2026-11-01)
+ * Validated: full, pass, 136 terms through n = 138 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

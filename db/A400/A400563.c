@@ -13,7 +13,7 @@
  *            is evaluated by the OEIS formula
  * Range:     u8 n <= 38, u16 n <= 638, u32 n <= 16382, u64 n <= 16382,
  *            u128 n <= 16382, big any n
- * Validated: standard, pass, 77 terms through n = 9492 (2026-11-01)
+ * Validated: full, pass, 16381 terms through n = 16382 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

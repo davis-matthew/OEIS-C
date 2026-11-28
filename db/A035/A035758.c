@@ -8,7 +8,7 @@
  *            a(n) = sum_{i=0}^{min(21,2n)} C(21,i) * C(20+2n-i,20)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 4, u64 n <= 17, u128 n <= 169,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 9439 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

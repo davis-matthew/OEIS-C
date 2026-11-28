@@ -11,8 +11,8 @@
  *            appearing with even multiplicity. Generating function:
  *            (1-x^4)*∏_{i≥1}(1+x^{2i})/(1-x^{2i-1})^2
  * Range:     u8 n <= 11, u16 n <= 32, u32 n <= 99, u64 n <= 330,
- *            u128 n <= 1168, big any n
- * Validated: standard, pass, 57 terms through n = 9901 (2026-11-03)
+ *            u128 n <= 1168, big n <= 4222
+ * Validated: full, timeout, 4223 terms through n = 4222 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

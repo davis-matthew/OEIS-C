@@ -7,7 +7,7 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(2k-1) = 8*(10^(13k)-1)/79, a(2k) = 9*(10^(13k)-1)/79
  * Range:     u8 none, u16 none, u32 none, u64 n <= 2, u128 n <= 4, big any n
- * Validated: standard, pass, 23 terms through n = 152 (2026-11-01)
+ * Validated: full, pass, 152 terms through n = 152 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

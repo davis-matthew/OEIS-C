@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} binomial(n,k) * (1 + 3^k)^(n-k) * 2^k
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 87 (2026-11-01)
+ * Validated: full, pass, 90 terms through n = 89 (2026-11-20)
  * Helpers:   binomial, ipow_i32, ipow_u64_idx, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            p(k) are the probabilities (H(10)-H(k))/10
  * Range:     u8 n <= 25200, u16 n <= 25200, u32 n <= 25200, u64 n <= 25200,
  *            u128 n <= 25200, big any n
- * Validated: standard, pass, 103 terms through n = 9167 (2026-11-03)
+ * Validated: full, pass, 25200 terms through n = 25200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

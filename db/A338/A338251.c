@@ -9,7 +9,7 @@
  *            A317050(m) is the Gray code of m read as a negabinary number
  * Range:     u8 n <= 213, u16 n <= 5461, u32 n <= 5461, u64 n <= 5461,
  *            u128 n <= 5461, big any n
- * Validated: standard, pass, 84 terms through n = 5452 (2026-11-08)
+ * Validated: full, pass, 5462 terms through n = 5461 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

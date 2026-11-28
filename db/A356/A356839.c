@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = R(2n) + R(2n+1), where R = A005132 (Recaman): R(0)=0,
  *            R(k) = R(k-1)-k if >=0 and not already seen, else R(k-1)+k
- * Range:     u8 n <= 0, u16 n <= 4777, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 0, u16 n <= 3838, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 75 terms through n = 9901 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

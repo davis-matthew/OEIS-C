@@ -12,7 +12,7 @@
  *            its row (odd d) or of its column (even d) over the te...
  * Range:     u8 n <= 30, u16 n <= 57, u32 n <= 123, u64 n <= 302,
  *            u128 n <= 760, big any n
- * Validated: standard, pass, 72 terms through n = 1263 (2026-11-07)
+ * Validated: full, pass, 1326 terms through n = 1326 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

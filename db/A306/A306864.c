@@ -14,7 +14,7 @@
  *            the natural numbers
  * Range:     u8 n <= 1, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 75 terms through n = 9959 (2026-11-03)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   factor_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = nth prime of the form 3*m^2 - 2
  * Range:     u8 n <= 2, u16 n <= 23, u32 n <= 2970, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 50 terms through n = 4818 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

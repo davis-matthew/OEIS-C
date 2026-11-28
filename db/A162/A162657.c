@@ -8,9 +8,9 @@
  * Formula:   a(n) = least positive integer m such that n is the denominator
  *            of σ_{‑1}(m) (i.e. σ(m)/m in lowest terms). Implemented by
  *            searching for the smallest k with m = n·k and gcd(m,σ(m)) = k
- * Range:     u8 n <= 17, u16 n <= 89, u32 n <= 2309, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9907 (2026-11-01)
+ * Range:     u8 n <= 17, u16 n <= 65, u32 n <= 329, u64 n <= 9569,
+ *            u128 n <= 9569, big n <= 9554
+ * Validated: full, timeout, 9554 terms through n = 9554 (2026-11-20)
  * Helpers:   gcd, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

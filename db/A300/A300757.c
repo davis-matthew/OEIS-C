@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2^(n^2) - Σ_{i=0}^n (-1)^i * C(n,i) * (2^(n-i)-1)^n
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 5, u64 n <= 8, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 57 (2026-11-01)
+ * Validated: full, pass, 59 terms through n = 58 (2026-11-20)
  * Helpers:   binomial, ipow_i32, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

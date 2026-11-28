@@ -9,7 +9,7 @@
  *            = 1, where c(k) = Sum_{d|k} d*A034448(d)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 41, u64 n <= 104, u128 n <= 276,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 9612 (2026-11-08)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

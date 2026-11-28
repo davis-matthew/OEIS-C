@@ -7,7 +7,7 @@
  * Formula:   a(n) = (L(3 n + 2) + 1)/2 (Lucas numbers)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 30, u128 n <= 60,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1309 (2026-11-01)
+ * Validated: full, pass, 1594 terms through n = 1593 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

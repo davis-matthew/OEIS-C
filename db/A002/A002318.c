@@ -9,7 +9,7 @@
  *            pbar(m)/2 for m >= 1: a(n) = h(n) + Sum_{i=1..n-1} h(i)*h(n-i)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 48, u64 n <= 151, u128 n <= 511,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 999 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

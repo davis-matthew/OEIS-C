@@ -13,7 +13,7 @@
  *            traversal of the triangle. The function computes * a(...
  * Range:     i8 n <= 76, i16 n <= 159, i32 n <= 159, i64 n <= 159,
  *            i128 n <= 159, big any n
- * Validated: standard, pass, 104 terms through n = 150 (2026-11-01)
+ * Validated: full, pass, 160 terms through n = 159 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

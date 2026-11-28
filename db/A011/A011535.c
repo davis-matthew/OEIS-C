@@ -8,7 +8,7 @@
  *            contains a digit 5
  * Range:     u8 n <= 49, u16 n <= 3439, u32 n <= 3439, u64 n <= 3439,
  *            u128 n <= 3439, big any n
- * Validated: standard, pass, 69 terms through n = 3306 (2026-11-01)
+ * Validated: full, pass, 3439 terms through n = 3439 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

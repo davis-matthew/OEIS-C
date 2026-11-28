@@ -9,7 +9,7 @@
  *            Catalan (A000108) and C(x) = 0 for noninteger x
  * Range:     u8 n <= 11, u16 n <= 15, u32 n <= 24, u64 n <= 41, u128 n <= 74,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 914 (2026-11-01)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

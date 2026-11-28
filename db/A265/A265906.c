@@ -9,7 +9,7 @@
  *            d_k*(k+1)!, d_k = factorial-base digits of x
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 11, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 109 (2026-11-07)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

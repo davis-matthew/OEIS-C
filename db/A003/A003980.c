@@ -8,7 +8,7 @@
  *            Fib(pi(p)+2)
  * Range:     u8 n <= 36, u16 n <= 82, u32 n <= 198, u64 n <= 478,
  *            u128 n <= 1102, big any n
- * Validated: standard, pass, 84 terms through n = 9209 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   fibonacci
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

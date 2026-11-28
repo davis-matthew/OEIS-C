@@ -9,7 +9,7 @@
  * Formula:   a(0) = 1; a(n) = -Sum_{k=0..floor((n-1)/8)} a(k)*a(n-8*k-1)
  * Range:     i8 n <= 35, i16 n <= 70, i32 n <= 147, i64 n <= 287,
  *            i128 n <= 579, big any n
- * Validated: standard, pass, 83 terms through n = 950 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

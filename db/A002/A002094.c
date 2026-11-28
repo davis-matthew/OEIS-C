@@ -13,7 +13,7 @@
  *            4*n*C(n) ) / (4*n), where P(x) = x*C'(x)/(1-C(x)) and T(...
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 25, u64 n <= 47, u128 n <= 91,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 399 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

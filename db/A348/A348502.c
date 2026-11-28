@@ -9,7 +9,7 @@
  *            rad(m)/p_i) / (2 if every E_i is even else 1), a(0) = 0
  * Range:     u8 n <= 40, u16 n <= 2578, u32 n <= 11550, u64 n <= 11550,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 95 terms through n = 7776 (2026-11-10)
+ * Validated: full, pass, 11551 terms through n = 11550 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

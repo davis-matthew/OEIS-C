@@ -11,7 +11,7 @@
  *            obtained by finding the row r such that r*(r+1)/2 ≤ n < (...
  * Range:     i8 n <= 24, i16 n <= 72, i32 n <= 245, i64 n <= 891,
  *            i128 n <= 3463, big any n
- * Validated: standard, pass, 71 terms through n = 5006 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            increasing order
  * Range:     u8 n <= 106, u16 n <= 1897, u32 n <= 1897, u64 n <= 1897,
  *            u128 n <= 1897, big any n
- * Validated: standard, pass, 81 terms through n = 1855 (2026-11-07)
+ * Validated: full, pass, 1897 terms through n = 1897 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

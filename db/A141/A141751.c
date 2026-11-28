@@ -13,7 +13,7 @@
  *            // t = r+1 r = t-1; c = n - r*(r+1)/2;
  * Range:     u8 n <= 35, u16 n <= 90, u32 n <= 324, u64 n <= 1080,
  *            u128 n <= 1080, big any n
- * Validated: standard, pass, 82 terms through n = 1027 (2026-11-01)
+ * Validated: full, pass, 1081 terms through n = 1080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (1-3x^2+x^3)/((1-x)(1-4x^2))
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 1971 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, base, look
  * Formula:   a(n) = prime(n) - binary_reverse(prime(n)) (OEIS A265326)
- * Range:     i8 n <= 31, i16 n <= 3632, i32 n <= 23000, i64 n <= 23000,
+ * Range:     i8 n <= 31, i16 n <= 3512, i32 n <= 23000, i64 n <= 23000,
  *            i128 n <= 23000, big any n
- * Validated: standard, pass, 75 terms through n = 9620 (2026-11-01)
+ * Validated: full, pass, 23000 terms through n = 23000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

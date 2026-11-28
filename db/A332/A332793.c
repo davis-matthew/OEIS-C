@@ -7,7 +7,7 @@
  * Formula:   a(n) = n * Sum_{d|n, d < n} (-1)^(n/d) * a(d)/d with a(1) = 1
  * Range:     i8 n <= 15, i16 n <= 255, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 8711 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

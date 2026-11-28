@@ -8,7 +8,7 @@
  * Formula:   a(n) = floor(phi*n) - 2*floor(phi*n/2) (phi = (1+sqrt(5))/2)
  * Range:     u8 n <= 10946, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 121 terms through n = 8898 (2026-11-01)
+ * Validated: full, pass, 10946 terms through n = 10946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

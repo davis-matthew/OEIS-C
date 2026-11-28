@@ -5,51 +5,39 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) is the row‑major flattening of the triangle T(r,k) =
- *            binomial(r,k) * [r choose k]_q evaluated at q = 2, where [r
- *            choose k]_q is the Gaussian binomial coefficient
+ * Formula:   T(n,k) = C(n,k) * [n,k]_q, both triangles built by their Pascal rules
  * Range:     u8 n <= 16, u16 n <= 30, u32 n <= 58, u64 n <= 125,
  *            u128 n <= 240, big any n
- * Validated: standard, pass, 65 terms through n = 1177 (2026-11-01)
- * Helpers:   binomial, pow2
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/binomial.h"
-#include "../utils/pow2.h"
+#include "../utils/mem.h"
 
-/* Find the row index r such that r*(r+1)/2 <= n < (r+1)*(r+2)/2. */
-static inline idx_t row_of(idx_t n)
-{
-    idx_t r = 0;
-    /* The loop runs O(sqrt(n)) times; for n ≤ 10000 r ≤ 141. */
-    while ((r + 1) * (r + 2) / 2 <= n)
-    {
-        r++;
-    }
-    return r;
-}
-
+/* Row r of the q-Pascal triangle from [i,k] = [i-1,k-1] + q^k [i-1,k]
+   (additions and multiplications only: exact mod 2^w in fixed widths, exact
+   in the big build). B holds the ordinary binomials, built alike. */
 seq_t a(idx_t n)
 {
-    idx_t r   = row_of(n);
-    idx_t start = r * (r + 1) / 2;
-    idx_t k   = n - start;          /* column index */
-
-    seq_t bin = binomial(r, k);     /* ordinary binomial coefficient */
-
-    /* Gaussian (q‑binomial) coefficient at q = 2 */
-    seq_t qb = (seq_t)1;
-    for (idx_t i = 1; i <= k; ++i)
-    {
-        seq_t num = pow2(r - k + i) - (seq_t)1;
-        seq_t den = pow2(i) - (seq_t)1;   /* den > 0 */
-        qb = (qb * num) / den;           /* exact division */
+    const int64_t Q = 2;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2;
+    seq_t *T = mem_new(seq_t, r + 1), *B = NULL, *qp = mem_new(seq_t, r + 1);
+    B = mem_new(seq_t, r + 1);
+    qp[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) qp[i] = qp[i - 1] * (seq_t)Q;
+    T[0] = 1; if (B) B[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) {
+        T[i] = 1;
+        for (uint64_t j = i - 1; j >= 1; j--) T[j] = T[j - 1] + qp[j] * T[j];
+        for (uint64_t j = i; j >= 1; j--) B[j] = B[j] + B[j - 1];
     }
-
-    return bin * qb;
+    seq_t v = T[k] * B[k];
+    mem_free(T); mem_free(qp);
+    mem_free(B);
+    return v;
 }

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = greatest Lucas number that divides n and is less than n;
  *            a(1) = a(2) = 1
- * Range:     u8 n <= 446, u16 n <= 15127, u32 n <= 15127, u64 n <= 15127,
+ * Range:     u8 n <= 206, u16 n <= 15127, u32 n <= 15127, u64 n <= 15127,
  *            u128 n <= 15127, big any n
- * Validated: standard, pass, 131 terms through n = 9767 (2026-11-03)
+ * Validated: full, pass, 15127 terms through n = 15127 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            - (L(n)-1)*(2*L(n)-1) as follows: if R < 2*L-1 and R is odd: P =
  *            2*L - 2 - R if R < 2*L-1 and R is even: P = 2*L - R if R =
  *            2*L-1: P = 2*L if R = 2*L: P = R - 1 if R > 2*L and R is odd:...
- * Range:     u8 n <= 7, u16 n <= 1363, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 71 terms through n = 9797 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

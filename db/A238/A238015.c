@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^max(0, popcount(2*n+1) - 4)
  * Range:     u8 n <= 2000, u16 n <= 2000, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 117 terms through n = 1996 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            the morphism sigma: 0->0202, 1->110, 2->11
  * Range:     u8 n <= 92, u16 n <= 12224, u32 n <= 12224, u64 n <= 12224,
  *            u128 n <= 12224, big any n
- * Validated: standard, pass, 75 terms through n = 9985 (2026-11-01)
+ * Validated: full, pass, 12224 terms through n = 12224 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

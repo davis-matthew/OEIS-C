@@ -11,7 +11,7 @@
  *            for n = 3*2^j, j >= 2: a(n) = (13*A006190(n/6)^2 + 1)/2
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 22, u64 n <= 40, u128 n <= 78,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1677 (2026-11-08)
+ * Validated: full, pass, 1930 terms through n = 1930 (2026-11-20)
  * Helpers:   mem, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            number of zeros; computed by direct enumeration of those numbers
  * Range:     u8 n <= 255, u16 n <= 10241, u32 n <= 10241, u64 n <= 10241,
  *            u128 n <= 10241, big any n
- * Validated: standard, pass, 96 terms through n = 8798 (2026-11-07)
+ * Validated: full, pass, 10241 terms through n = 10241 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

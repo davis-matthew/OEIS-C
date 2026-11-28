@@ -8,7 +8,7 @@
  * Formula:   a(n) = n XOR (1 << (floor(log2(n))-1)) for n>=2; a(0)=0, a(1)=1
  * Range:     u8 n <= 255, u16 n <= 32767, u32 n <= 32767, u64 n <= 32767,
  *            u128 n <= 32767, big any n
- * Validated: standard, pass, 87 terms through n = 9759 (2026-11-01)
+ * Validated: full, pass, 32768 terms through n = 32767 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

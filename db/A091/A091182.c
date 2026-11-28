@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, nice
  * Formula:   not stated
- * Range:     u8 n <= 34, u16 n <= 846, u32 n <= 50000, u64 n <= 50000,
- *            u128 n <= 50000, big any n
- * Validated: standard, pass, 103 terms through n = 9733 (2026-11-01)
+ * Range:     u8 n <= 34, u16 n <= 513, u32 n <= 50000, u64 n <= 50000,
+ *            u128 n <= 50000, big n <= 36901
+ * Validated: full, timeout, 36901 terms through n = 36901 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

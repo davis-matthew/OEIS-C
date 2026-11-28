@@ -7,7 +7,7 @@
  * Formula:   A(n, k) = k^n, read by antidiagonals
  * Range:     u8 n <= 39, u16 n <= 81, u32 n <= 194, u64 n <= 471,
  *            u128 n <= 1187, big any n
- * Validated: standard, pass, 94 terms through n = 1304 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

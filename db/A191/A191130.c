@@ -9,9 +9,9 @@
  *            a. This function computes a(n) by iteratively merging the two
  *            generating sequences using a simple cache. It works for any
  *            build-defined seq_t and idx_t
- * Range:     u8 n <= 26, u16 n <= 588, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 587, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9440 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

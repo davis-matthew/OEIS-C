@@ -10,9 +10,9 @@
  *            forwards from n+1, testing primes and the resulting
  *            concatenation * with the helper functions is_prime,
  *            concat_parts, and is_prime_big
- * Range:     u8 n <= 7, u16 n <= 64, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 64, u32 n <= 802, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 8866 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (3/32)*(5280 + 697*2^n + 1840*n + 208*n^2) for n>4
  *            a(1)=907, a(2)=1775, a(3)=1709, a(4)=2543
- * Range:     u8 none, u16 n <= 9, u32 n <= 25, u64 n <= 57, u128 n <= 73,
+ * Range:     u8 none, u16 n <= 9, u32 n <= 25, u64 n <= 57, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 209 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

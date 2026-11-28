@@ -7,8 +7,8 @@
  * Keywords:  nonn, tabf, changed
  * Formula:   not stated
  * Range:     u8 n <= 99, u16 n <= 393, u32 n <= 1835, u64 n <= 9919,
- *            u128 n <= 9919, big any n
- * Validated: standard, pass, 109 terms through n = 8587 (2026-11-03)
+ *            u128 n <= 9919, big n <= 6700
+ * Validated: full, timeout, 6701 terms through n = 6700 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

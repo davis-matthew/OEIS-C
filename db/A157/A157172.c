@@ -11,7 +11,7 @@
  *            * (0 ≤ k ≤ n). a(0)=1
  * Range:     i8 n <= 7, i16 n <= 111, i32 n <= 418, i64 n <= 1737,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 82 terms through n = 5059 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

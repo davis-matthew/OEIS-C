@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(n+1)=∑_{i=0..n} (-5)^i * a(i) * a(n-i)
  * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 5, i64 n <= 7, i128 n <= 10,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 51 (2026-11-03)
+ * Validated: full, pass, 54 terms through n = 53 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

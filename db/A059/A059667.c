@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 n <= 22, u32 n <= 76, u64 n <= 76, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 69 (2026-11-03)
+ * Validated: full, pass, 76 terms through n = 76 (2026-11-20)
  * Helpers:   is_prime, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,7 +41,7 @@ static void ensure_seq(idx_t n)
     if (cache_len >= (size_t)n) return;          /* already computed */
 
     /* Grow cache if necessary. */
-    if (cache_cap < cache_len + 1) {
+    while (cache_cap < (size_t)n) {               /* room for all n terms */
         size_t new_cap = cache_cap == 0 ? 8 : cache_cap * 2;
         seq_t *tmp = mem_resize(seq_t, cache, new_cap);
         if (tmp == NULL) exit(EXIT_FAILURE);     /* allocation failure */

@@ -9,9 +9,9 @@
  * Keywords:  sign
  * Formula:   a(n) = (-1)^(A056239(n)-Omega(n)) * A056239(n) * (Omega(n)-1)! /
  *            ∏_p (exp_p!) (p runs over prime factors of n)
- * Range:     i8 n <= 47, i16 n <= 9999, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 47, i16 n <= 383, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 8482 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of triples (x,y,z) of non‑negative integers
  *            satisfying n = x*(x+1)/2 + y*(3*y+1)/2 + z*(3*z-1)/2
- * Range:     u8 n <= 2, u16 n <= 70, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 682, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 8665 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            f = floor(j*(i+1)/2), α = j*i*(i+1)/2 - i*f
  * Range:     u8 n <= 11, u16 n <= 22, u32 n <= 56, u64 n <= 70, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 70 terms through n = 70 (2026-11-01)
+ * Validated: full, pass, 70 terms through n = 70 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

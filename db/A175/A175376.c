@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = # integer triples (x,y,z) with x^4+y^4+z^4 <= n and -n <=
  *            x, y, z <= n. (Based on a(0)=1, a(1)=7, a(2)=19, ….)
- * Range:     u8 n <= 111, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 80, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9936 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

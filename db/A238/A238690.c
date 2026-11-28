@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of m (1 ≤ m ≤ n) whose descending prime-factor
  *            list is componentwise ≤ that of n
- * Range:     u8 n <= 1328, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9803 (2026-11-03)
+ * Range:     u8 n <= 1328, u16 n <= 6061, u32 n <= 6037, u64 n <= 6077,
+ *            u128 n <= 5952, big n <= 5758
+ * Validated: full, timeout, 5758 terms through n = 5758 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

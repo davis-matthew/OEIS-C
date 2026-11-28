@@ -5,69 +5,55 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = A328620(A276086(n)): write n in primorial base, set m =
- *            prod prime(k+1)^d_k, then count the zeros in the primorial base
- *            expansion of m, excluding leading zeros
- * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 1569, u64 n <= 32768,
+ * Formula:   number of nonleading zeros in the primorial base expansion of A276086(n) (exact)
+ * Range:     u8 n <= 32768, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 122 terms through n = 9693 (2026-11-08)
- * Helpers:   none
+ * Validated: full, pass, 32769 terms through n = 32768 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static uint32_t A328766_pr[64];
-static int A328766_init = 0;
-
-static void A328766_setup(void)
+static uint64_t nth_prime_small(uint64_t i)      /* prime(i), i >= 1 */
 {
-    if (A328766_init) return;
-    int cnt = 0;
-    uint32_t c = 2;
-    while (cnt < 64) {
-        bool ok = true;
-        for (int i = 0; i < cnt; ++i) {
-            if (A328766_pr[i] * A328766_pr[i] > c) break;
-            if (c % A328766_pr[i] == 0) { ok = false; break; }
-        }
-        if (ok) A328766_pr[cnt++] = c;
-        c++;
+    uint64_t c = 0, p = 1;
+    while (c < i) { p++; int pr = 1; for (uint64_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; } c += pr; }
+    return p;
+}
+
+/* x = A276086(n) = Prod prime(i+1)^(d_i), d_i the primorial base digits of n (exact) */
+static void a276086(bn *x, uint64_t n)
+{
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; n; i++) {
+        uint64_t p = nth_prime_small(i), d = n % p;
+        n /= p;
+        for (uint64_t e = 0; e < d; e++) bn_mul_u64(x, nth_prime_small(i));
     }
-    A328766_init = 1;
+}
+
+/* primorial base digits of a multi-limb x (least significant first); returns count */
+static int primorial_digits(const bn *x, uint32_t *dig, int maxd)
+{
+    bn t = {0};
+    bn_copy(&t, x);
+    int c = 0;
+    for (uint64_t i = 1; !bn_is_zero(&t) && c < maxd; i++) dig[c++] = bn_divmod_u32(&t, (uint32_t)nth_prime_small(i));
+    bn_free(&t);
+    return c;
 }
 
 seq_t a(idx_t n)
 {
-    A328766_setup();
-    seq_t m = 1;
-    idx_t r = n;
-    int k = 0;
-    while (r > 0) {
-        uint32_t p = A328766_pr[k];
-        idx_t d = r % p;
-        r /= p;
-        for (idx_t j = 0; j < d; ++j) m = m * (seq_t)p;
-        ++k;
-    }
-
-    /* primorial base digits of m, low to high */
-    seq_t zeros = 0;
-    seq_t pending = 0; /* zeros seen since last nonzero digit */
-    int i = 0;
-    while (m > 0 && i < 64) {
-        uint32_t p = A328766_pr[i];
-        seq_t d = m % (seq_t)p;
-        m = m / (seq_t)p;
-        if (d == 0) {
-            pending++;
-        } else {
-            zeros += pending;
-            pending = 0;
-        }
-        ++i;
-    }
-    return zeros;
+    bn x = {0};
+    a276086(&x, (uint64_t)n);
+    uint32_t *dig = (uint32_t *)malloc(sizeof(uint32_t) * (size_t)(32 * x.n + 64));
+    int c = primorial_digits(&x, dig, 32 * x.n + 64), z = 0;
+    for (int i = 0; i < c; i++) if (dig[i] == 0) z++;   /* the top digit is nonzero */
+    free(dig); bn_free(&x);
+    return (seq_t)z;
 }

@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(1) = 0; a(n) = (A003309(n+1) - A000959(n))/2, computed by
  *            sieving (Ludic and Lucky sieves)
- * Range:     i8 n <= 27, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 27, i16 n <= 2918, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 9488 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

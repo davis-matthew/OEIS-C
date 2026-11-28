@@ -12,7 +12,7 @@
  *            with memoized block jumps: for each (level k,...
  * Range:     u8 n <= 16, u16 n <= 34, u32 n <= 64, u64 n <= 86, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 86 (2026-11-07)
+ * Validated: full, pass, 86 terms through n = 86 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

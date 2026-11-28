@@ -11,7 +11,7 @@
  *            with gcd(s, (10^k-1)/g) = 1, and takes A a...
  * Range:     u8 none, u16 n <= 21, u32 n <= 1325, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 50 terms through n = 1917 (2026-11-07)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

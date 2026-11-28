@@ -9,7 +9,7 @@
  *            cases for n <= 15
  * Range:     u8 n <= 18, u16 n <= 30, u32 n <= 54, u64 n <= 102,
  *            u128 n <= 198, big any n
- * Validated: standard, pass, 58 terms through n = 882 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = Sum_{d|n, d<n} A025147(d-1) (number of partitions of n
  *            into distinct parts >1 with a part dividing all others)
  * Range:     u8 n <= 65, u16 n <= 173, u32 n <= 501, u64 n <= 1629,
- *            u128 n <= 5727, big any n
- * Validated: standard, pass, 96 terms through n = 9967 (2026-11-03)
+ *            u128 n <= 5727, big n <= 5605
+ * Validated: full, timeout, 5605 terms through n = 5605 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

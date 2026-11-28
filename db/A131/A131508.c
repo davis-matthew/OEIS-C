@@ -10,7 +10,7 @@
  *            hard‑coded; recurrence builds later terms)
  * Range:     u8 n <= 510, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 97 terms through n = 4925 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

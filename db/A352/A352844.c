@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 24, u16 n <= 1138, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9581 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -29,7 +29,9 @@
 #include <stdbool.h>
 #include "../utils/mem.h"
 
-static size_t const LIMIT = 600000;                     /* pre‑compute up to this limit – enough for n ≤ 100 000 */
+/* the b-file needs k up to 947435 (the old 600000 gave -1 at n = 6507);
+   -1 means "no k found below LIMIT" */
+static size_t const LIMIT = 4000000;
 static uint32_t *spf = NULL;                            /* smallest prime factor array */
 static seq_t    *sop = NULL;                            /* sopfr array */
 static uint32_t *tau_arr = NULL;                        /* divisor count array */

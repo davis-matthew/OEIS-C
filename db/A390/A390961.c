@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = sum of the noninfinitary divisors of the n‑th integer
  *            whose number of divisors is not a power of 2
- * Range:     u8 n <= 13, u16 n <= 298, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 318, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 7066 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx, is_pow2, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

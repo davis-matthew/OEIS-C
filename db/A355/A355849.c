@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least k > 1 such that k*n is the average of two
  *            consecutive primes
- * Range:     u8 none, u16 n <= 961, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 525, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 9723 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

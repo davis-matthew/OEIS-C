@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} phi(gcd(k,n))^3
  * Range:     u8 n <= 10, u16 n <= 42, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9567 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            = Catalan(k)^2*(k+1)! (INVERT transform)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 11, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 126 (2026-11-07)
+ * Validated: full, pass, 150 terms through n = 150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            n. (Pascal rule)
  * Range:     u8 n <= 38, u16 n <= 159, u32 n <= 575, u64 n <= 2239,
  *            u128 n <= 8575, big any n
- * Validated: standard, pass, 82 terms through n = 9614 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

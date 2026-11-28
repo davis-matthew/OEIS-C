@@ -10,7 +10,7 @@
  *            This is the row‑major flattening of that triangle
  * Range:     u8 n <= 23, u16 n <= 48, u32 n <= 110, u64 n <= 284,
  *            u128 n <= 791, big any n
- * Validated: standard, pass, 75 terms through n = 9377 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

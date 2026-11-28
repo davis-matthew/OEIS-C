@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Product_{p^e || sigma(n)} p^(e*[p | A003961(n) and
  *            p^(1+e) does not divide A003961(n)])
- * Range:     u8 n <= 102, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 119, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 118 terms through n = 8911 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

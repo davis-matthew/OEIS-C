@@ -9,7 +9,7 @@
  *            totatives of n (numbers 1≤k≤n with gcd(k,n)=1)
  * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 568, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9973 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = denominator of the nth convergent to sqrt(684)
  * Range:     u8 none, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

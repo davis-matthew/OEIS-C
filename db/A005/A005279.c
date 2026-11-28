@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   Numbers with divisors d, e such that d < e < 2*d
  * Range:     u8 n <= 92, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 8530 (2026-11-01)
+ *            u128 n <= 10000, big n <= 3810
+ * Validated: full, timeout, 3810 terms through n = 3810 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

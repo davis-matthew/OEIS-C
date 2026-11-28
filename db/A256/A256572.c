@@ -13,7 +13,7 @@
  *            3, so the method is fast enough for n up to ~1...
  * Range:     u8 n <= 9592, u16 n <= 9592, u32 n <= 9592, u64 n <= 9592,
  *            u128 n <= 9592, big any n
- * Validated: standard, pass, 184 terms through n = 8324 (2026-11-03)
+ * Validated: full, pass, 9592 terms through n = 9592 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

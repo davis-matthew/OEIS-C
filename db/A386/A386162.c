@@ -9,8 +9,8 @@
  *            by enumerating numbers that end in 7 (except for the first
  *            one‑digit primes 2,5,7)
  * Range:     u8 n <= 4, u16 n <= 55, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9645 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6685
+ * Validated: full, timeout, 6685 terms through n = 6685 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

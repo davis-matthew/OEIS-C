@@ -7,9 +7,9 @@
  * Formula:   a(n) = least prime p such that 2*prime(n) - p is prime. Search
  *            over all primes p ≤ prime(n); the first one for which 2*prime(n)
  *            - p is also prime is returned
- * Range:     u8 n <= 31, u16 n <= 5151, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 31, u16 n <= 3513, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 9841 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

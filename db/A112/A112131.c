@@ -8,7 +8,7 @@
  * Formula:   a(n) = concat_{k=Harshad(n)}^{Harshad(n+1)} k
  * Range:     u8 n <= 8, u16 n <= 9, u32 n <= 10, u64 n <= 31, u128 n <= 101,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 964 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

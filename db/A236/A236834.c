@@ -11,7 +11,7 @@
  *            A234741
  * Range:     u8 n <= 27, u16 n <= 2525, u32 n <= 2525, u64 n <= 2525,
  *            u128 n <= 2525, big any n
- * Validated: standard, pass, 71 terms through n = 2454 (2026-11-07)
+ * Validated: full, pass, 2525 terms through n = 2525 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 0^n + 5^n - 1
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 27, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 376 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            14) with initial values a(1)=0, a(2)=0, a(3)=0, a(4)=0, a(5)=1,
  *            a(6)=0, a(7)=6, a(8)=0, a(9)=0, a(10)=0, a(11)=2, a(12)=0,
  *            a(13)=11
- * Range:     u8 n <= 306, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 162, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9486 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

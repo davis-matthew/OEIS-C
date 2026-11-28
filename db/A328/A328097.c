@@ -11,7 +11,7 @@
  *            prime(k+1)^d_k, where d_k are the primorial-base digits of m
  * Range:     u8 n <= 19, u16 n <= 47, u32 n <= 255, u64 n <= 1728,
  *            u128 n <= 1728, big any n
- * Validated: standard, pass, 97 terms through n = 1703 (2026-11-08)
+ * Validated: full, pass, 1728 terms through n = 1728 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

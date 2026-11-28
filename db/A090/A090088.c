@@ -9,7 +9,7 @@
  *            (mod x)
  * Range:     u8 n <= 1, u16 n <= 16520, u32 n <= 16520, u64 n <= 16520,
  *            u128 n <= 16520, big any n
- * Validated: standard, pass, 102 terms through n = 9443 (2026-11-01)
+ * Validated: full, pass, 16520 terms through n = 16520 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

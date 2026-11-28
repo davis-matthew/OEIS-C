@@ -8,7 +8,7 @@
  * Formula:   a(n) = A048675(2n-1)/2 = Sum_{p^e || 2n-1} e*2^(PrimePi(p)-2)
  * Range:     u8 n <= 14, u16 n <= 30, u32 n <= 69, u64 n <= 158,
  *            u128 n <= 366, big any n
- * Validated: standard, pass, 79 terms through n = 993 (2026-11-08)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   factor_u64, pow2, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

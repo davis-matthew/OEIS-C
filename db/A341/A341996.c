@@ -9,9 +9,9 @@
  * Formula:   a(n) = 1 if ∃ prime p with p^p | A003415(n) (arithmetic
  *            derivative of n), else 0. For n=0,1 the function returns 0 by
  *            convention
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 161, u16 n <= 21869, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 122 terms through n = 9555 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

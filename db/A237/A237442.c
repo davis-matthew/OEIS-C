@@ -9,9 +9,9 @@
  *            implementation uses a bottom‑up dynamic programming algorithm.
  *            For every n it keeps a memoised DP array `minv` that stores the
  *            minimal number of 3‑smooth addends for all...
- * Range:     u8 n <= 1033, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 117, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9834 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

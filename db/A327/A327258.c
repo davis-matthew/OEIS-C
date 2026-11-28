@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with A327256(k) = 1, where A327256(k) =
  *            floor(2*k*sqrt(8)) - 2*floor(k*sqrt(8)); computed by a linear
  *            scan over k
- * Range:     u8 n <= 2, u16 n <= 23, u32 n <= 6651, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9618 (2026-11-08)
+ * Range:     u8 n <= 2, u16 n <= 23, u32 n <= 5701, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5752
+ * Validated: full, timeout, 5752 terms through n = 5752 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

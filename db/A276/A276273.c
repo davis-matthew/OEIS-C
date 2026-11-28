@@ -8,9 +8,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = A000120(A064706(n-1)) + 1, where A064706(m) = m XOR
  *            floor(m/4)
- * Range:     u8 n <= 563, u16 n <= 10004, u32 n <= 10004, u64 n <= 10004,
+ * Range:     u8 n <= 256, u16 n <= 10004, u32 n <= 10004, u64 n <= 10004,
  *            u128 n <= 10004, big any n
- * Validated: standard, pass, 147 terms through n = 8952 (2026-11-08)
+ * Validated: full, pass, 10004 terms through n = 10004 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

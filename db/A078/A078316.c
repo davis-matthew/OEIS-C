@@ -10,9 +10,9 @@
  *            n. The function uses simple trial division and works for all n
  *            >= 1 that fit within the limits of a 64‑bit integer. For larger
  *            builds the seq_t type is assumed to hold arbitrary pr...
- * Range:     u8 n <= 22, u16 n <= 847, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9942 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

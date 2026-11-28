@@ -12,7 +12,7 @@
  *            building the even‑part product and accumulati...
  * Range:     u8 n <= 27, u16 n <= 61, u32 n <= 160, u64 n <= 481,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 970 (2026-11-03)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

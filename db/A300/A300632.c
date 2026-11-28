@@ -8,7 +8,7 @@
  *            and for k≥2, b(k)=prime(k-1) (A008578) a(0)=1
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 22, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 510 (2026-11-03)
+ * Validated: full, pass, 535 terms through n = 534 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -96,13 +96,13 @@ static void grow_cache(idx_t n)
 /* ---- main sequence function ------------------------------------------ */
 seq_t a(idx_t n)
 {
-    if (n == (idx_t)0) {            /* initial value */
+    if (n == (idx_t)0 || cache_len == 0) {   /* initial value */
         if (cache_len == 0) {
             grow_cache(0);
             cache[0] = (seq_t)1;
             cache_len = 1;
         }
-        return cache[0];
+        if (n == 0) return cache[0];
     }
 
     if ((size_t)n < cache_len)      /* value already cached */

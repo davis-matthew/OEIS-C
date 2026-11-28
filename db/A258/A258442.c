@@ -10,7 +10,7 @@
  *            5696462668411740751524 (Sequence A258442)
  * Range:     u8 none, u16 n <= 1, u32 n <= 1, u64 n <= 2, u128 n <= 4,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 108 (2026-11-03)
+ * Validated: full, pass, 109 terms through n = 109 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

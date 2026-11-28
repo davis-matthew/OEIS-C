@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = rad(((p_n + 1)*(p_{n+1} + 1))/4) where p_k is the k‑th
  *            prime
- * Range:     u8 n <= 6, u16 n <= 97, u32 n <= 6563, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 54, u32 n <= 6542, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9644 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

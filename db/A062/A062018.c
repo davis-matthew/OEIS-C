@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^n written backwards
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 191 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_u64_idx, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            start(n) = 1 + (n-2)(n-1)/2. Thus a(1)=1, a(2)=12, a(3)=234, …
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 5, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 194 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

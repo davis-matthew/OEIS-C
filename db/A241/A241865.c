@@ -12,7 +12,7 @@
  *            n-5s must be split into * parts strictly larger than s....
  * Range:     u8 n <= 11, u16 n <= 19, u32 n <= 37, u64 n <= 76, u128 n <= 161,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 1470 (2026-11-01)
+ * Validated: full, pass, 1496 terms through n = 1500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

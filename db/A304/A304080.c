@@ -10,7 +10,7 @@
  *            The index n counts through the rows left‑to‑right, row by row
  * Range:     i8 n <= 831, i16 n <= 8525, i32 n <= 9950, i64 n <= 9950,
  *            i128 n <= 9950, big any n
- * Validated: standard, pass, 92 terms through n = 8498 (2026-11-03)
+ * Validated: full, pass, 9951 terms through n = 9950 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

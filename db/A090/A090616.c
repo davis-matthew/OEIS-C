@@ -8,9 +8,9 @@
  *            number of 1‑bits in the binary representation of n. This follows
  *            from Legendre’s formula for v₂(n!) = n - popcount(n) and the
  *            relation v₄ = ⌊v₂/2⌋
- * Range:     u8 n <= 512, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 257, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 8485 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

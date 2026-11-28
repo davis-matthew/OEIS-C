@@ -10,7 +10,7 @@
  *            count
  * Range:     u8 n <= 63, u16 n <= 4095, u32 n <= 4095, u64 n <= 4095,
  *            u128 n <= 4095, big any n
- * Validated: standard, pass, 81 terms through n = 4016 (2026-11-07)
+ * Validated: full, pass, 4095 terms through n = 4095 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

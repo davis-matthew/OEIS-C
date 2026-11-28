@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A360121(n) mod 2, where A360121(n) = Sum_{d|n}
  *            A342001(d)*A342002(n/d)
- * Range:     u8 n <= 2753, u16 n <= 30030, u32 n <= 30030, u64 n <= 30030,
+ * Range:     u8 n <= 264, u16 n <= 30030, u32 n <= 30030, u64 n <= 30030,
  *            u128 n <= 30030, big any n
- * Validated: standard, pass, 137 terms through n = 9665 (2026-11-10)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

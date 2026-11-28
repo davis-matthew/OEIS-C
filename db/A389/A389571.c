@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n-1)*(n-3)*(5*n-1)/48 for odd n; a(n) =
  *            n*(n-2)*(5*n-11)/48 + floor((n+4)/8) for even n
- * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 1423, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 951, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 8143 (2026-11-01)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

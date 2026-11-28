@@ -11,7 +11,7 @@
  *            intermediate exceeds about a(n)
  * Range:     u8 n <= 14, u16 n <= 33, u32 n <= 72, u64 n <= 149,
  *            u128 n <= 303, big any n
- * Validated: standard, pass, 73 terms through n = 975 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

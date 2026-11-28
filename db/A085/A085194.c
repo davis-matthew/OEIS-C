@@ -11,7 +11,7 @@
  *            block with Catalan(m) > n+1
  * Range:     u8 n <= 12, u16 n <= 1428, u32 n <= 1429, u64 n <= 1429,
  *            u128 n <= 1429, big any n
- * Validated: standard, pass, 118 terms through n = 1382 (2026-11-07)
+ * Validated: full, pass, 1430 terms through n = 1429 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

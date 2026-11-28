@@ -8,9 +8,9 @@
  *            whose sigma(m)/m has denominator n; found by searching m = n*k
  *            for the smallest k with gcd(m,sigma(m)) = k, so a(n) =
  *            sigma(m)/k
- * Range:     u8 n <= 17, u16 n <= 101, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 17, u16 n <= 65, u32 n <= 329, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 910 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

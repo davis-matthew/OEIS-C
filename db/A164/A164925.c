@@ -10,7 +10,7 @@
  *            k) = (-1)^k * binom(m + k - 1, k)
  * Range:     i8 n <= 122, i16 n <= 383, i32 n <= 1287, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 107 terms through n = 1316 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

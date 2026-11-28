@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{k=1..n} σ(k) (σ(k) = sum of positive divisors of k)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 11, u64 n <= 18, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 276 (2026-11-03)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = ceiling(n * phi^10), where phi = (1+sqrt(5))/2
- * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 773, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 532, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 9693 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

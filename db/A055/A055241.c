@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest base b≥2 such that for every digit d in the
  *            base‑b representation of n, if d≠0 then n mod d ≠ 0; return 0 if
  *            no such base exists
- * Range:     u8 n <= 425, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9240 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

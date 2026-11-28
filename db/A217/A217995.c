@@ -10,7 +10,7 @@
  *            3*a(n-6), a(1)=3, a(2)=9, a(3)=25, a(4)=81, a(5)=241, a(6)=719
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 40, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 208 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

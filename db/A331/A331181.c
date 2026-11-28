@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of k, 1 <= k <= n, with A033879(k) = A033879(n)
  *            where A033879(n) = deficiency(n) = 2n - sigma(n)
- * Range:     u8 n <= 2433, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 125, u16 n <= 20399, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9552 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

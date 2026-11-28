@@ -9,7 +9,7 @@
  *            inverse of A005169)
  * Range:     i8 n <= 20, i16 n <= 36, i32 n <= 68, i64 n <= 131,
  *            i128 n <= 257, big any n
- * Validated: standard, pass, 60 terms through n = 995 (2026-11-08)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

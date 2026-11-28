@@ -8,7 +8,7 @@
  *            1 (n ≥ 2) Recurrence derived from the e.g.f. log(1+4*x)*exp(x)/4
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 9, i64 n <= 14, i128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 347 (2026-11-03)
+ * Validated: full, pass, 367 terms through n = 366 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = f^(n/f) where f is the smallest prime factor of n
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 62, u64 n <= 122,
  *            u128 n <= 242, big any n
- * Validated: standard, pass, 63 terms through n = 929 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = p_n^2 * 2^p_n * where p_n is the n-th prime (p_1 = 2)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 15, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 430 (2026-11-01)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

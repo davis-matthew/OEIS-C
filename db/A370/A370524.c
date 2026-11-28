@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/2)-1} (-1)^k * (n-k-1)! / k!
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 398 (2026-11-01)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

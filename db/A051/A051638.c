@@ -8,9 +8,9 @@
  *            3 with r digits equal to 1 and s digits equal to 2, then a(n) =
  *            2^{r-1} * (3^{s+1} - 1) (interpreted as integer division by 2
  *            when r=0)
- * Range:     u8 n <= 240, u16 n <= 6561, u32 n <= 6561, u64 n <= 6561,
+ * Range:     u8 n <= 133, u16 n <= 6561, u32 n <= 6561, u64 n <= 6561,
  *            u128 n <= 6561, big any n
- * Validated: standard, pass, 89 terms through n = 6516 (2026-11-01)
+ * Validated: full, pass, 6562 terms through n = 6561 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

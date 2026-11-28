@@ -8,7 +8,7 @@
  *            that smallest_prime_factor(n) ≤ p ≤ largest_prime_factor(n)
  * Range:     u8 n <= 21, u16 n <= 33, u32 n <= 57, u64 n <= 105,
  *            u128 n <= 205, big any n
- * Validated: standard, pass, 71 terms through n = 790 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, factorize
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            triangular(r-1), and return a(n) = fib(k) if r % k == 0 else 0
  * Range:     u8 n <= 104, u16 n <= 324, u32 n <= 1175, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 107 terms through n = 1243 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

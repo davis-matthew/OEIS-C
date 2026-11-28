@@ -11,7 +11,7 @@
  *            Count vertex-rooted valid trees V, and subtract unorde...
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 29, u64 n <= 51, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 945 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_idx, mem, triangular_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

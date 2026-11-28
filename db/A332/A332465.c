@@ -11,7 +11,7 @@
  *            such M and tests each one directly. When t...
  * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 113, u64 n <= 113,
  *            u128 n <= 113, big any n
- * Validated: standard, pass, 59 terms through n = 113 (2026-11-08)
+ * Validated: full, pass, 113 terms through n = 113 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            number in base 9, and outputs that * number in base 10
  * Range:     u8 n <= 28, u16 n <= 44, u32 n <= 57, u64 n <= 71, u128 n <= 83,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 140 (2026-11-01)
+ * Validated: full, pass, 143 terms through n = 143 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

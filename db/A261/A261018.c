@@ -8,9 +8,9 @@
  *            A260273(m) + A261461(A260273(m)); A261461(x) = smallest positive
  *            integer whose binary form is not a substring of x's (direct
  *            simulation)
- * Range:     u8 n <= 63, u16 n <= 9877, u32 n <= 19999, u64 n <= 19999,
+ * Range:     u8 n <= 63, u16 n <= 9074, u32 n <= 19999, u64 n <= 19999,
  *            u128 n <= 19999, big any n
- * Validated: standard, pass, 105 terms through n = 9888 (2026-11-07)
+ * Validated: full, pass, 19999 terms through n = 19999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

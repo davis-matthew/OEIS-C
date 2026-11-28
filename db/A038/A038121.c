@@ -7,7 +7,7 @@
  * Formula:   a(n) = ((n+3)*(2*n+5)/n) * a(n-1) , a(0)=1
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 188 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

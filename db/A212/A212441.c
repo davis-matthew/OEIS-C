@@ -9,8 +9,8 @@
  *            an odd curling number. The implementation enumerates integers
  *            sequentially, computing their curling number parity directly
  * Range:     u8 n <= 129, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9855 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6756
+ * Validated: full, timeout, 6756 terms through n = 6756 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

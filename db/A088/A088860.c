@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2 * ∏_{i=1..n} p_i (p_i = i‑th prime)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 9, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 332 (2026-11-03)
+ * Validated: full, pass, 345 terms through n = 345 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

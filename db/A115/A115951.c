@@ -11,7 +11,7 @@
  *            overall index n we find the unique row r and...
  * Range:     u8 n <= 18, u16 n <= 51, u32 n <= 165, u64 n <= 520,
  *            u128 n <= 1877, big any n
- * Validated: standard, pass, 82 terms through n = 4755 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

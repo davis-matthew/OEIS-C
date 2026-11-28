@@ -7,7 +7,7 @@
  * Formula:   a(n) = -Sum_{i=0}^{n-1} a(i) * C(n+1,i), a(0)=1
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 9, i64 n <= 14, i128 n <= 22,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 245 (2026-11-03)
+ * Validated: full, pass, 269 terms through n = 268 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

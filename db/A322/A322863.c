@@ -11,7 +11,7 @@
  *            A005940(1+m) is read off the binary expansion of m
  * Range:     u8 n <= 33, u16 n <= 113, u32 n <= 582, u64 n <= 2076,
  *            u128 n <= 10540, big any n
- * Validated: standard, pass, 96 terms through n = 9792 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

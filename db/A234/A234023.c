@@ -7,8 +7,8 @@
  * Formula:   a(n) = n-th k >= 0 with |A000120(A193231(k)) -
  *            A000120(A193231(k+1))| > 1; found by linear search over k
  * Range:     u8 n <= 12, u16 n <= 3168, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9494 (2026-11-07)
+ *            u128 n <= 10000, big n <= 2752
+ * Validated: full, timeout, 2752 terms through n = 2752 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

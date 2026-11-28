@@ -11,7 +11,7 @@
  *            * edge and diagonal differences equal to 18
  * Range:     u8 none, u16 n <= 2, u32 n <= 9, u64 n <= 21, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 140 (2026-11-03)
+ * Validated: full, pass, 152 terms through n = 152 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

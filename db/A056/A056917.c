@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = n-th integer m such that sigma(m) - phi(m) is a perfect
  *            square
- * Range:     u8 n <= 2, u16 n <= 51, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 116, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 884 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32, mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

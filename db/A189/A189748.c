@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5*a(n-1) + 4*a(n-2) * Initial values: a(1) = 5, a(2) = 4
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 26, u128 n <= 51,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 97 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,7 +40,8 @@ seq_t a(idx_t n)
             cache[0] = 5;            /* a(1) */
             if (n > 1) cache[1] = 4;  /* a(2) */
             cache_len = (n > 1) ? 2 : 1;
-        } else {
+        }
+        {
             /* Compute from cache_len to n */
             /* Ensure we have at least two base cases */
             if (cache_len == 1) {

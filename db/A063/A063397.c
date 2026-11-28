@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = (6*(-4+27*2^n)+191*2^n*n+15*2^(1+n)*n^2+2^n*n^3)/24 for
  *            n>0 a(0) = 1
- * Range:     u8 n <= 0, u16 n <= 8, u32 n <= 21, u64 n <= 50, u128 n <= 110,
+ * Range:     u8 n <= 0, u16 n <= 8, u32 n <= 21, u64 n <= 50, u128 n <= 107,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

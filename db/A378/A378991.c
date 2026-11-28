@@ -9,8 +9,8 @@
  *            f(n)=2*n - popcount(n). a(1)=1, for n>1 a(n) = -∑_{d|n, d<n}
  *            g(n/d) * a(d), where g(k)=∑_{d|k} μ(d)*f(k/d)
  * Range:     i8 n <= 41, i16 n <= 1429, i32 n <= 20020, i64 n <= 20020,
- *            i128 n <= 20020, big any n
- * Validated: standard, pass, 87 terms through n = 7029 (2026-11-01)
+ *            i128 n <= 20020, big n <= 14421
+ * Validated: full, timeout, 14421 terms through n = 14421 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            are the unsigned Stirling numbers of the first kind, computed
  *            mod n by c(i,k) = c(i-1,k-1) + (i-1)*c(i-1,k), c(0,0) = 1; a(0)
  *            = 1
- * Range:     u8 n <= 507, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9946 (2026-11-01)
+ * Range:     u8 n <= 507, u16 n <= 7719, u32 n <= 7723, u64 n <= 7695,
+ *            u128 n <= 7746, big n <= 7738
+ * Validated: full, timeout, 7739 terms through n = 7738 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            generation‑by‑generation, records the gaps, and memoises them
  * Range:     u8 n <= 6305, u16 n <= 154474, u32 n <= 154474, u64 n <= 154474,
  *            u128 n <= 154474, big any n
- * Validated: standard, pass, 144 terms through n = 9920 (2026-11-03)
+ * Validated: full, pass, 154474 terms through n = 154474 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

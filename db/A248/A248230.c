@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor( (12*n^3 + 18*n^2 + 15*n + 4) / 4 ), equivalent to
  *            a(n) = floor(3*n^3 + 9*n^2/2 + 7*n/2 + n/4 + 1) with integer
  *            arithmetic
- * Range:     u8 n <= 2, u16 n <= 17, u32 n <= 729, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 17, u32 n <= 709, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 963 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

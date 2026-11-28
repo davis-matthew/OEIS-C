@@ -11,7 +11,7 @@
  *            dynamic programming * over row patterns
  * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 31, u64 n <= 61, u128 n <= 121,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 207 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

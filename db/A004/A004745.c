@@ -7,8 +7,8 @@
  * Formula:   a(n) = the n-th non-negative integer whose binary representation
  *            does not contain the substring "001"
  * Range:     u8 n <= 134, u16 n <= 6747, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9541 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6993
+ * Validated: full, timeout, 6993 terms through n = 6993 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

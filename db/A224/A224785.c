@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (11*3^(n/2)-9)/2 if n even, (11*3^((n-1)/2)-3)/2 if n odd
  *            with a(0)=1, a(1)=4, a(2)=12, a(3)=15
- * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 37, u64 n <= 77, u128 n <= 158,
+ * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 37, u64 n <= 77, u128 n <= 157,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

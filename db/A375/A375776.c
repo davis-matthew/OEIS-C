@@ -7,10 +7,10 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look, base
  * Formula:   a(n) = smallest k such that for all i < n with a(i)=k, n & i = 0
- * Range:     u8 n <= 404, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 319, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 91 terms through n = 9335 (2026-11-02)
- * Helpers:   none
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-24)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -22,34 +22,19 @@
    seq_t classes. */
 #include <stdlib.h>
 #include <stddef.h>
-#ifdef __cplusplus
-# include <new>
-# include <cstring>
-#endif
+#include "../utils/mem.h"
 
-/*reallocate an array of seq_t, handling construction for C++ */
-#ifdef __cplusplus
+/* grow an array of seq_t to new_sz zeroed elements (mem_resize; the old C++
+   version freed the old block without destroying its big values, and the
+   cache grew by exactly n per call: O(n^2) leak, out of memory at 11562) */
 static seq_t* reallocate_seq(seq_t *old, size_t old_sz, size_t new_sz)
 {
-    seq_t *new_arr = static_cast<seq_t*>(::operator new[](new_sz * sizeof(seq_t)));
-    for (size_t i = 0; i < old_sz; ++i)
-        new(&new_arr[i]) seq_t(old[i]);          /* copy */
-    for (size_t i = old_sz; i < new_sz; ++i)
-        new(&new_arr[i]) seq_t();                /* default */
-    ::operator delete[](old);                    /* destroy old */
-    return new_arr;
+    size_t i;
+    seq_t *r = mem_resize(seq_t, old, new_sz);
+    if (!r) return NULL;
+    for (i = old_sz; i < new_sz; ++i) r[i] = (seq_t)0;
+    return r;
 }
-#else
-static seq_t* reallocate_seq(seq_t *old, size_t old_sz, size_t new_sz)
-{
-    seq_t *new_arr = (seq_t*)malloc(new_sz * sizeof(seq_t));
-    if (!new_arr) return NULL;                    /* allocation failure */
-    memset(new_arr, 0, new_sz * sizeof(seq_t));   /* zero init */
-    memcpy(new_arr, old, old_sz * sizeof(seq_t));
-    free(old);
-    return new_arr;
-}
-#endif
 
 seq_t a(idx_t n)
 {
@@ -66,7 +51,8 @@ seq_t a(idx_t n)
 
     /* enlarge cache if needed */
     if ((size_t)n > cache_size) {
-        size_t new_size = (size_t)n;
+        size_t new_size = 2 * cache_size;
+        if (new_size < (size_t)n) new_size = (size_t)n;
         seq_t *tmp = reallocate_seq(cache, cache_size, new_size);
         if (!tmp) return 0;                    /* allocation failure */
         cache = tmp;

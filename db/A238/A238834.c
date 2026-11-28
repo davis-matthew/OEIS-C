@@ -12,7 +12,7 @@
  *            2, 2, 5, 4, 13, 6, 30, 11,…)
  * Range:     u8 n <= 14, u16 n <= 30, u32 n <= 62, u64 n <= 126,
  *            u128 n <= 254, big any n
- * Validated: standard, pass, 66 terms through n = 5882 (2026-11-03)
+ * Validated: full, pass, 6001 terms through n = 6000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

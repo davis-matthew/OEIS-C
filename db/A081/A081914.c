@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^n*(n^3 - 3*n^2 + 2*n + 162)/162
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 17, u64 n <= 35, u128 n <= 73,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 150 (2026-11-03)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

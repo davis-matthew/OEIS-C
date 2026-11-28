@@ -9,9 +9,9 @@
  *            (1 - x)(1 - x^2)... . Equivalently, a(n) = 0 unless n is a
  *            generalized pentagonal number n = k(3k∓1)/2 (k>0); then a(n) =
  *            (-1)^{k+1}
- * Range:     i8 n <= 3078, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 126, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9510 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

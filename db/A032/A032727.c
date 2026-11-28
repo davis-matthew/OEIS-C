@@ -8,9 +8,9 @@
  * Formula:   a(n) = nth integer k such that the integer formed by prefixing
  *            '2' and suffixing '9' to k is prime. That integer is
  *            2*10^{digits(k)+1} + k*10 + 9
- * Range:     u8 n <= 2, u16 n <= 295, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 246, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 870 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

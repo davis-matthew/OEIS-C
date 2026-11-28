@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = floor( Sum_{k=1..n} (k*r) ) for r = sqrt(6)
- * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 364, u64 n <= 5000,
+ * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 163, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 89 terms through n = 4786 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

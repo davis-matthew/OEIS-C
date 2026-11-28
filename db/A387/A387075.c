@@ -6,9 +6,9 @@
  * Keywords:  sign
  * Formula:   a(n) = A386482(n+1) - A386482(n); A386482 is computed by greedy
  *            search with memoisation
- * Range:     i8 n <= 66, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 75, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9695 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

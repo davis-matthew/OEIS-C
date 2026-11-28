@@ -7,7 +7,7 @@
  * Formula:   a(n) = A000045(A001602(n))
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 16, u64 n <= 26, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 644 (2026-11-01)
+ * Validated: full, pass, 650 terms through n = 650 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

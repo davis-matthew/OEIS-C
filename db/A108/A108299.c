@@ -10,7 +10,7 @@
  *            (-1)^floor((k+1)/2)
  * Range:     i8 n <= 110, i16 n <= 362, i32 n <= 1250, i64 n <= 4705,
  *            i128 n <= 11475, big any n
- * Validated: standard, pass, 103 terms through n = 9126 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

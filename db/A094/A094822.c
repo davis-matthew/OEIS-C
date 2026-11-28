@@ -8,7 +8,7 @@
  *            9*(n-1)*a(n-2) (n ≥ 2)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 360 (2026-11-03)
+ * Validated: full, pass, 376 terms through n = 375 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

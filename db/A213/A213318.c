@@ -7,8 +7,8 @@
  * Keywords:  nonn, base, fini
  * Formula:   not stated
  * Range:     u8 none, u16 n <= 10643, u32 n <= 32869, u64 n <= 32869,
- *            u128 n <= 32869, big any n
- * Validated: standard, pass, 48 terms through n = 9449 (2026-11-01)
+ *            u128 n <= 32869, big n <= 32868
+ * Validated: full, timeout, 32868 terms through n = 32868 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

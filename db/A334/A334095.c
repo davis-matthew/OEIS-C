@@ -11,7 +11,7 @@
  *            m odd and A329697(m) = 4, sorts them, and d...
  * Range:     u8 n <= 10, u16 n <= 329, u32 n <= 1454, u64 n <= 1454,
  *            u128 n <= 1454, big any n
- * Validated: standard, pass, 78 terms through n = 1444 (2026-11-08)
+ * Validated: full, pass, 1454 terms through n = 1454 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

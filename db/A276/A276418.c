@@ -9,7 +9,7 @@
  *            n - j(j+1)/2, and T(j,k) = 2^k * C(2j-k, j-k)
  * Range:     u8 n <= 20, u16 n <= 54, u32 n <= 170, u64 n <= 594,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1135 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

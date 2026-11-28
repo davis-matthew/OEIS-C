@@ -7,7 +7,7 @@
  * Formula:   a(n) = Kronecker symbol (6/n)
  * Range:     i8 n <= 65543, i16 n <= 65543, i32 n <= 65543, i64 n <= 65543,
  *            i128 n <= 65543, big any n
- * Validated: standard, pass, 101 terms through n = 9127 (2026-11-01)
+ * Validated: full, pass, 65544 terms through n = 65543 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

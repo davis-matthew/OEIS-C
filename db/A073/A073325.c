@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = least k > 0 such that prime(k) == n (mod k)
- * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 353, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 7980 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 329, u64 n <= 329,
+ *            u128 n <= 329, big n <= 329
+ * Validated: full, timeout, 330 terms through n = 329 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

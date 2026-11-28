@@ -9,9 +9,9 @@
  *            n > 51 the known linear recurrence a(n) = 2*a(n-1) - 2*a(n-3) +
  *            a(n-4) is used. In both cases the sequence is stored in a static
  *            cache so that calls in any order are efficient
- * Range:     u8 n <= 2, u16 n <= 53, u32 n <= 200, u64 n <= 200,
+ * Range:     u8 n <= 2, u16 n <= 42, u32 n <= 200, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 58 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = Sum_{d|n} (-1)^d * binomial(d+2,4)
- * Range:     i8 n <= 7, i16 n <= 29, i32 n <= 466, i64 n <= 10000,
+ * Range:     i8 n <= 7, i16 n <= 29, i32 n <= 214, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 56 terms through n = 9230 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A036991(n)-1)/2; computed by search over odd k whose
  *            binary expansion, read from the low bit up, never has more 0's
  *            than 1's
- * Range:     u8 n <= 106, u16 n <= 13496, u32 n <= 13496, u64 n <= 13496,
+ * Range:     u8 n <= 79, u16 n <= 13496, u32 n <= 13496, u64 n <= 13496,
  *            u128 n <= 13496, big any n
- * Validated: standard, pass, 94 terms through n = 8931 (2026-11-10)
+ * Validated: full, pass, 13495 terms through n = 13496 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

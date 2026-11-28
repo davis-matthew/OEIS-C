@@ -10,7 +10,7 @@
  *            T(r,0)=0^r by convention (T(0,0)=1)
  * Range:     i8 n <= 10, i16 n <= 21, i32 n <= 47, i64 n <= 123,
  *            i128 n <= 333, big any n
- * Validated: standard, pass, 61 terms through n = 4760 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

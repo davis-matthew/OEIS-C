@@ -11,7 +11,7 @@
  *            n (bitwise implication) row‑by‑row
  * Range:     u8 n <= 32895, u16 n <= 32895, u32 n <= 32895, u64 n <= 32895,
  *            u128 n <= 32895, big any n
- * Validated: standard, pass, 91 terms through n = 8945 (2026-11-01)
+ * Validated: full, pass, 32896 terms through n = 32895 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

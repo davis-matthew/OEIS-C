@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..(n-2)/2} a(k) * a(n-1-k), a(0)=a(1)=1
  * Range:     u8 n <= 11, u16 n <= 18, u32 n <= 33, u64 n <= 60, u128 n <= 113,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -33,7 +33,11 @@ ensure_cache(idx_t n)
         if (cap < 8)          /* minimal initial size */
             cap = 8;
         /* round up to next power of two for future growth */
-        while ((cap & (cap - 1)) != 0) cap <<= 1;
+        {
+            size_t p = 8;
+            while (p < cap) p <<= 1;
+            cap = p;
+        }
         cache = mem_new(seq_t, cap);
         if (cache == NULL) {
             /* If allocation fails, the program cannot continue */

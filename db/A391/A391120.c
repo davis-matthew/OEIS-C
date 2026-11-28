@@ -5,43 +5,32 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, base
- * Formula:   a(n) = least k for which n^k contains decimal digit 9; return -1
- *            if no such k. Property a(10*k)=a(k) is exploited by dropping
- *            trailing zeros from n
- * Range:     i8 n <= 1, i16 n <= 4, i32 n <= 31, i64 n <= 10000,
+ * Formula:   a(n) = least k with a decimal digit 9 in n^k (a(10m) = a(m)); -1 exactly when n is a power
+ *            of 10 (all powers are 10^j); n^k is kept exactly as a decimal digit array
+ * Range:     i8 n <= 10000, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 9714 (2026-11-01)
- * Helpers:   digit_frequencies
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-26)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include "../utils/digit_frequencies.h"
+#include <stdint.h>
+#include <stdlib.h>
 
 seq_t a(idx_t n)
 {
-    /* strip trailing zeros: a(10*k)=a(k) */
-    while ((n % (idx_t)10) == 0)
-        n /= 10;
-
-    seq_t base = (seq_t)n;          /* store base as seq_t for arithmetic */
-    unsigned int freq[10];
-
-    /* check if n itself already contains a 9 */
-    digit_frequencies(base, freq);
-    if (freq[9])
-        return (seq_t)1;
-
-    seq_t val = base;               /* current power: base^k, starts at k=1 */
-    const int MAX_K = 20;           /* safe upper bound; conjecture says <=12 */
-
-    for (int k = 2; k <= MAX_K; ++k) {
-        val *= base;                /* advance to next power */
-        digit_frequencies(val, freq);
-        if (freq[9])
-            return (seq_t)k;
+    uint64_t b = (uint64_t)n;
+    while (b % 10 == 0) b /= 10;
+    if (b == 1) return (seq_t)-1;
+    size_t cap = 64, len = 1;
+    uint32_t *d = (uint32_t *)calloc(cap, 4);          /* base 10^9, little-endian */
+    d[0] = 1;
+    for (seq_t k = 1;; k++) {
+        unsigned __int128 c = 0;
+        for (size_t i = 0; i < len; i++) { c += (unsigned __int128)d[i] * b; d[i] = (uint32_t)(c % 1000000000u); c /= 1000000000u; }
+        while (c) { if (len == cap) { cap *= 2; d = (uint32_t *)realloc(d, cap * 4); } d[len++] = (uint32_t)(c % 1000000000u); c /= 1000000000u; }
+        for (size_t i = 0; i < len; i++)
+            for (uint32_t v = d[i]; v; v /= 10) if (v % 10 == 9) { free(d); return k; }
     }
-
-    return (seq_t)-1;               /* no 9 digit found within bound */
 }

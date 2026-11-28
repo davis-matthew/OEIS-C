@@ -10,7 +10,7 @@
  *            * rad(d)∤k/d and rad(k/d)∤d, where k = A375055(n)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9717 (2026-11-03)
+ * Validated: full, pass, 9931 terms through n = 10000 (2026-11-22)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

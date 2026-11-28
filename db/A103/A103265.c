@@ -8,8 +8,8 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1+x^{k^2})/(1-x^{k^2})
  * Range:     u8 n <= 35, u16 n <= 129, u32 n <= 577, u64 n <= 3026,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9615 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7616
+ * Validated: full, timeout, 7617 terms through n = 7616 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

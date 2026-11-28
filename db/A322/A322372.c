@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest positive integer c such that c * prime(n) is
  *            practical
- * Range:     u8 n <= 54, u16 n <= 6809, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9307 (2026-11-02)
+ * Range:     u8 n <= 54, u16 n <= 6275, u32 n <= 6711, u64 n <= 6694,
+ *            u128 n <= 6739, big n <= 6638
+ * Validated: full, timeout, 6638 terms through n = 6638 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

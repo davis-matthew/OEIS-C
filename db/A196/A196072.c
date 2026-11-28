@@ -10,7 +10,7 @@
  *            a(2)=1, a(3)=2, a(4)=0, a(5)=6 Recurrence valid for n≥6
  * Range:     u8 n <= 16, u16 n <= 29, u32 n <= 56, u64 n <= 111,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 58 terms through n = 198 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

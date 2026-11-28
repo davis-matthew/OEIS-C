@@ -12,7 +12,7 @@
  *            (b(n/2)^2 + b(n/2))/2. (Fixed-width builds compute b...
  * Range:     u8 n <= 12, u16 n <= 21, u32 n <= 34, u64 n <= 60, u128 n <= 110,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 990 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

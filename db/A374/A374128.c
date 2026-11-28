@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if gcd(A075255(n), A374127(n)) = |A374127(n)|, else 0;
  *            A075255(n) = n - sopfr(n), A374127(n) = sigma(n) - sopfr(n) - n
- * Range:     u8 n <= 1556, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 203, u16 n <= 33899, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 139 terms through n = 9871 (2026-11-10)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

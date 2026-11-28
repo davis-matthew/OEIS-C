@@ -7,7 +7,7 @@
  * Formula:   a(1)=1; a(n+1)=Σ_{d|n} φ(d)*a(d) (OEIS A332791)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 16, u64 n <= 25, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 472 (2026-11-03)
+ * Validated: full, pass, 495 terms through n = 495 (2026-11-20)
  * Helpers:   mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

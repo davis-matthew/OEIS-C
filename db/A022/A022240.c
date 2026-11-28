@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{i=1..11} (7^(n-i+1)-1)/(7^i-1)
  * Range:     u8 n <= 11, u16 n <= 11, u32 n <= 12, u64 n <= 13, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 111 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 111 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

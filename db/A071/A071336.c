@@ -7,7 +7,7 @@
  * Formula:   a(n) = 10*A003136(n+1) + 2
  * Range:     u8 n <= 11, u16 n <= 1200, u32 n <= 1200, u64 n <= 1200,
  *            u128 n <= 1200, big any n
- * Validated: standard, pass, 66 terms through n = 1072 (2026-11-03)
+ * Validated: full, pass, 1200 terms through n = 1200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = A238824(n-1) + A238825(n) (OEIS A238828)
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 26, u64 n <= 51, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 962 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

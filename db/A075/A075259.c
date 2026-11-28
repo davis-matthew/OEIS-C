@@ -7,9 +7,9 @@
  * Keywords:  nice, nonn
  * Formula:   a(n) = number of solutions (x,y,z) to 3/(2n+1) = 1/x + 1/y + 1/z
  *            with 0 < x < y < z and odd x, y, z
- * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 275, u64 n <= 499,
+ * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 236, u64 n <= 499,
  *            u128 n <= 499, big any n
- * Validated: standard, pass, 99 terms through n = 462 (2026-11-01)
+ * Validated: full, pass, 499 terms through n = 499 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

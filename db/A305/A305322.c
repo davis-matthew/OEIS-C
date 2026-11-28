@@ -9,9 +9,9 @@
  *            : length = 3*block + 1, * digit = 3*offset (3, 6, 9) * else if
  *            offset ≤ 6 : length = 3*block + 2, * digit = 3*(offset-3) (3, 6,
  *            9) * else : length = 3*block + 3, * digit...
- * Range:     u8 n <= 7, u16 n <= 19, u32 n <= 46, u64 n <= 94, u128 n <= 189,
+ * Range:     u8 n <= 7, u16 n <= 19, u32 n <= 46, u64 n <= 94, u128 n <= 187,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 4217 (2026-11-01)
+ * Validated: full, pass, 4996 terms through n = 4996 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

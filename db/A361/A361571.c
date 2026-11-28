@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Σ_{k=0..⌊n/3⌋} binomial(3k, n-3k)/k!
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 11, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 423 (2026-11-03)
+ * Validated: full, pass, 477 terms through n = 476 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,7 +28,8 @@ seq_t a(idx_t n)
         if (!fac) return (seq_t)0;    /* OOM guard                      */
         fac[0] = 1;
         fac_size = 1;
-    } else if (fac_size <= n) {       /* Grow factorial array if needed   */
+    }
+    if (fac_size <= n) {              /* Grow factorial array if needed   */
         fac = mem_resize(seq_t, fac, (n + 1));
         if (!fac) return (seq_t)0;    /* OOM guard                      */
         for (idx_t i = fac_size; i <= n; ++i)

@@ -10,7 +10,7 @@
  *            index n in that ordering
  * Range:     u8 n <= 196, u16 n <= 644, u32 n <= 2376, u64 n <= 8973,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 82 terms through n = 9372 (2026-11-03)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

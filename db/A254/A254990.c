@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 124 terms through n = 9612 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -70,6 +70,10 @@ ensure_lengths(uint64_t n)
 
     /* generate further lengths until we exceed n */
     while (len_cache[len_used - 1] <= n) {
+        if (len_used >= len_cap) {         /* a cold call may need many lengths */
+            len_cap *= 2;
+            len_cache = (uint64_t *)realloc(len_cache, len_cap * sizeof(uint64_t));
+        }
         unsigned __int128 sum =
             (unsigned __int128)len_cache[len_used - 1] +
             (unsigned __int128)len_cache[len_used - 2] +

@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if the arithmetic derivative of n is congruent to 3
  *            (mod 4), otherwise a(n) = 0. The arithmetic derivative is
  *            defined by d(n) = Σ e·n/p for each prime power p^e dividing n
- * Range:     u8 n <= 342, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 260, u16 n <= 65540, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 122 terms through n = 9203 (2026-11-01)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

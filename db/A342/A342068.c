@@ -9,9 +9,9 @@
  * Formula:   a(n) = smallest k > 1 such that prime_count((k-1)*n+1 .. k*n) >
  *            prime_count((k-2)*n+1 .. (k-1)*n) (prime_count(x..y) = π(y) -
  *            π(x-1), with π(0)=0)
- * Range:     u8 n <= 1865, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9837 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

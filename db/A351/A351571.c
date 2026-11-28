@@ -10,9 +10,9 @@
  *            number. * "Exponentially odd" means that every prime exponent in
  *            its factorization * is odd. The largest such unitary divisor is
  *            the product of all prime * powers of n whose...
- * Range:     u8 n <= 16, u16 n <= 1038, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 96 terms through n = 9458 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

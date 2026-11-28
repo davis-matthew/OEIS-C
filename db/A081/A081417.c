@@ -10,9 +10,9 @@
  *            and primepi uses the combinatorial (Lucy / min_25)
  *            prime-counting method, which takes O(x^(3/4)/log x) time and
  *            O(sqrt x) memory
- * Range:     u8 n <= 96, u16 n <= 285, u32 n <= 837, u64 n <= 1325,
- *            u128 n <= 1325, big any n
- * Validated: standard, pass, 103 terms through n = 1323 (2026-11-07)
+ * Range:     u8 n <= 96, u16 n <= 285, u32 n <= 837, u64 n <= 1240,
+ *            u128 n <= 1199, big n <= 1199
+ * Validated: full, timeout, 1200 terms through n = 1199 (2026-11-20)
  * Helpers:   isqrt_u64, prime_pi_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  *            the sum of a prime number and a Fibonacci number (0 is
  *            considered a * Fibonacci number)
  * Range:     u8 n <= 9, u16 n <= 5743, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9001 (2026-11-03)
+ *            u128 n <= 10000, big n <= 4943
+ * Validated: full, timeout, 4943 terms through n = 4943 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

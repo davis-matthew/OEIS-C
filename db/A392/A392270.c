@@ -9,7 +9,7 @@
  *            binomial(k,2*n-5*k)
  * Range:     u8 n <= 15, u16 n <= 32, u32 n <= 70, u64 n <= 152,
  *            u128 n <= 322, big any n
- * Validated: standard, pass, 61 terms through n = 906 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

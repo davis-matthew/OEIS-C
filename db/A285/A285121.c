@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = Min(|d(k+1-i) - d(i)|, for i = 1..k), where d(1)..d(k)
  *            are the divisors of n*(n+1)*(n+2)/6
- * Range:     u8 n <= 10, u16 n <= 639, u32 n <= 2150, u64 n <= 9998,
+ * Range:     u8 n <= 10, u16 n <= 72, u32 n <= 1624, u64 n <= 9998,
  *            u128 n <= 9998, big any n
- * Validated: standard, pass, 84 terms through n = 8418 (2026-11-03)
+ * Validated: full, pass, 9998 terms through n = 9998 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

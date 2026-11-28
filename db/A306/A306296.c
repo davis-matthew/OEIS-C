@@ -9,7 +9,7 @@
  *            implementation searches sequentially and memoizes results
  * Range:     u8 n <= 33, u16 n <= 1356, u32 n <= 1356, u64 n <= 1356,
  *            u128 n <= 1356, big any n
- * Validated: standard, pass, 78 terms through n = 1268 (2026-11-03)
+ * Validated: full, pass, 1356 terms through n = 1356 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

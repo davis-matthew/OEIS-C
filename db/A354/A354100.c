@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = v₃(σ(n)) (the 3‑adic valuation of the sum‑of‑divisors
  *            function)
- * Range:     u8 n <= 1121, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 7855 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

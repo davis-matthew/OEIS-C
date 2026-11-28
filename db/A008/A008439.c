@@ -9,8 +9,8 @@
  *            Computed by 5 successive convolutions of the
  *            triangular‑indicator
  * Range:     u8 n <= 21, u16 n <= 852, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 8847 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6172
+ * Validated: full, timeout, 6173 terms through n = 6172 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

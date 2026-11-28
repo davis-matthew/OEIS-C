@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..⌊n/2⌋} binomial(2*n-3*k-1, k) * Catalan(n-2*k)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 18, u64 n <= 33, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1298 (2026-11-01)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   binomial, catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

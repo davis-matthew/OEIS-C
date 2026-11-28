@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, look
  * Formula:   a(n) = 2*A036956(n) (semiprimes whose decimal digits are all
  *            even)
- * Range:     u8 n <= 11, u16 n <= 254, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9438 (2026-11-01)
+ * Range:     u8 n <= 11, u16 n <= 254, u32 n <= 8244, u64 n <= 8278,
+ *            u128 n <= 8257, big n <= 8171
+ * Validated: full, timeout, 8171 terms through n = 8171 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

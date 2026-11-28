@@ -8,7 +8,7 @@
  *            (-1)^(n-k)*(n-2-k)!*binomial(n-1,k)*a(k), a(0) = 1
  * Range:     i8 n <= 7, i16 n <= 9, i32 n <= 14, i64 n <= 22, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 397 (2026-11-03)
+ * Validated: full, pass, 452 terms through n = 451 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = smallest m > n such that concatenation of n and m is
  *            prime
- * Range:     u8 n <= 8, u16 n <= 866, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 83, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 8415 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

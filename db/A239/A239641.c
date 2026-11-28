@@ -9,7 +9,7 @@
  *            a(n/d) = ε(n), with ε(1)=1 and ε(n)=0 for n>1
  * Range:     i8 n <= 90, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 848 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

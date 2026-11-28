@@ -6,9 +6,9 @@
  * Keywords:  base, easy, nice, nonn
  * Formula:   a(n) = least k>0 such that (2*n-1)*k is a base-2 palindrome, k
  *            odd
- * Range:     u8 n <= 9, u16 n <= 342, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 98, u32 n <= 1968, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9927 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_palindrome_base
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            these rows in order and reading the entries fro...
  * Range:     u8 n <= 3294, u16 n <= 11167, u32 n <= 11167, u64 n <= 11167,
  *            u128 n <= 11167, big any n
- * Validated: standard, pass, 76 terms through n = 9658 (2026-11-03)
+ * Validated: full, pass, 11166 terms through n = 11167 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            for each x in S, add x+1, 3x-1, 3x+1 if not already in S
  * Range:     u8 n <= 98, u16 n <= 4000, u32 n <= 4000, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 81 terms through n = 3569 (2026-11-03)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

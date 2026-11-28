@@ -8,9 +8,9 @@
  *            A259429(1)=1 and A259429(k) is the smallest unused value with
  *            (A259429(k-1)+A259429(k))/2 a cube; computed by generating
  *            A259429 (search)
- * Range:     u8 n <= 1, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 4732, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9233 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

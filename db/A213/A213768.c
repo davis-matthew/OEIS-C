@@ -11,7 +11,7 @@
  *            n,k = row,column with 1 ≤ n,k
  * Range:     u8 n <= 36, u16 n <= 190, u32 n <= 903, u64 n <= 3240,
  *            u128 n <= 3240, big any n
- * Validated: standard, pass, 71 terms through n = 3188 (2026-11-01)
+ * Validated: full, pass, 3240 terms through n = 3240 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

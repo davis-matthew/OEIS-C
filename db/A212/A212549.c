@@ -9,7 +9,7 @@
  *            of partitions of x whose parts are ≤ k
  * Range:     u8 n <= 24, u16 n <= 50, u32 n <= 142, u64 n <= 456,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 63 terms through n = 976 (2026-11-03)
+ * Validated: full, pass, 992 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

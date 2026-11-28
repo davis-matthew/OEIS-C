@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = pi[(n+1)*210] - pi[n*210] where pi(x) is the
  *            prime-counting function
- * Range:     u8 n <= 0, u16 n <= 483, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 0, u16 n <= 311, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 85 terms through n = 1833 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

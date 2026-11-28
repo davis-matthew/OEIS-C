@@ -8,7 +8,7 @@
  *            minus number of proper divisors of n!)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 20, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 476 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

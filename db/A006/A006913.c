@@ -10,7 +10,7 @@
  *            A and u = C/4 = Sum_{i,j>=0} q^(((2i+1)^2+(2j+1)^2)/2))
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 47, u64 n <= 4001,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 45 terms through n = 8825 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

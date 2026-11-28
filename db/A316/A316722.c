@@ -8,7 +8,7 @@
  *            1,3,5,…,19 and unlimited even parts 2,4,6,…,20
  * Range:     u8 n <= 22, u16 n <= 61, u32 n <= 253, u64 n <= 3065,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 8025 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

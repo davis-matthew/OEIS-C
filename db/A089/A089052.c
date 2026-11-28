@@ -12,7 +12,7 @@
  *            where r and c satisfy * r*(r+1)/2 <= n < (r...
  * Range:     u8 n <= 5279, u16 n <= 20300, u32 n <= 20300, u64 n <= 20300,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 121 terms through n = 9736 (2026-11-03)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

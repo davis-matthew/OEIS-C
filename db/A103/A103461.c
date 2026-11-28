@@ -8,7 +8,7 @@
  *            For n > 0, 0^n = 0, so a(n) = (-10)^n + 1
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 9, i64 n <= 18, i128 n <= 38,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 841 (2026-11-01)
+ * Validated: full, pass, 901 terms through n = 900 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

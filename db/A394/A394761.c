@@ -8,9 +8,9 @@
  *            addition steps between consecutive division steps of A381466
  *            (A381466(0)=4; step k: if g=gcd(prev,k)=1 add k, else k/g).
  *            Computed by direct simulation
- * Range:     u8 n <= 28, u16 n <= 6943, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 28, u16 n <= 6899, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 103 terms through n = 8274 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            >= 2 (Goldman + Rota, 1969)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 8, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 58 (2026-11-01)
+ * Validated: full, pass, 61 terms through n = 60 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

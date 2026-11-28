@@ -11,7 +11,7 @@
  *            + a(m - k*(3*k+1)/2)), a(0) = 1
  * Range:     i8 n <= 32, i16 n <= 109, i32 n <= 384, i64 n <= 1399,
  *            i128 n <= 5258, big any n
- * Validated: standard, pass, 76 terms through n = 9197 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

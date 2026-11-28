@@ -5,9 +5,9 @@
  * Offset:    7    (a(7) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = max{ d | d divides n and d <= n/7 } (for n >= 7)
- * Range:     u8 n <= 319, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 255, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 106 terms through n = 4588 (2026-11-01)
+ * Validated: full, pass, 4994 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

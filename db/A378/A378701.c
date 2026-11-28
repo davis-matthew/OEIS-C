@@ -8,7 +8,7 @@
  *            4*a(n-1)+a(n-2)-12*a(n-3)-15*a(n-4)+24*a(n-5)+49*a(n-6)+6*a(n-7)-73*a(n-8)-76*a(n-9)+5*a(n-10)+80*a(n-11)+72*a(n-12)+14*a(n-13)-30*a(n-14)-34*a(n-15)-19*a(n-16)-6*a(n-17)-a(n-18)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 21, u64 n <= 45, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 2148 (2026-11-03)
+ * Validated: full, pass, 2461 terms through n = 2461 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

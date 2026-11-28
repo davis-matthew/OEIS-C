@@ -8,9 +8,9 @@
  * Formula:   a(n) = -7 * b(n), where b(n) is multiplicative; b(7^e) = 1,
  *            ((p^2)^(e+1)-1)/(p^2-1) if p ≡ 1,2,4 (mod 7),
  *            (-(-p^2)^(e+1)+1)/(p^2+1) if p ≡ 3,5,6 (mod 7)
- * Range:     i8 n <= 3, i16 n <= 16, i32 n <= 2845, i64 n <= 10000,
+ * Range:     i8 n <= 3, i16 n <= 16, i32 n <= 222, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9325 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

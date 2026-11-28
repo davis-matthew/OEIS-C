@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = bigomega( Σ_{k=1}^{n} composite_k ) (prime factor count
  *            with multiplicity of the sum of the first n composite numbers)
- * Range:     u8 n <= 16, u16 n <= 1766, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 319, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9856 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega_seq, is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = least k such that 7*n*k+1 is prime
- * Range:     u8 n <= 10, u16 n <= 1572, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 10, u16 n <= 576, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 100 terms through n = 4989 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

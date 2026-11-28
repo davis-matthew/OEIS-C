@@ -9,7 +9,7 @@
  *            A322026(d)*b(n/d). Computed by a divisor sieve
  * Range:     i8 n <= 1295, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 8715 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

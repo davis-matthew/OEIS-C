@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of integer solutions to n = sum_{i} p_i, p_i ∈
  *            {3,5,6,9,10,…}
  * Range:     u8 n <= 44, u16 n <= 107, u32 n <= 297, u64 n <= 933,
- *            u128 n <= 3199, big any n
- * Validated: standard, pass, 78 terms through n = 9986 (2026-11-03)
+ *            u128 n <= 3199, big n <= 7133
+ * Validated: full, timeout, 7134 terms through n = 7133 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

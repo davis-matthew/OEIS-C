@@ -8,9 +8,9 @@
  * Formula:   a(n) = ((prime(n+1)+prime(n+2))/2) -
  *            sopfr((prime(n+1)+prime(n+2))/2) where sopfr(x) is the sum of
  *            prime factors of x counted with multiplicity
- * Range:     u8 n <= 52, u16 n <= 6556, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 52, u16 n <= 6540, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 72 terms through n = 9896 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd_u64, is_prime_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            r(r+1)/2≤n<(r+1)(r+2)/2 and k=n−r(r+1)/2
  * Range:     i8 n <= 81, i16 n <= 264, i32 n <= 965, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 101 terms through n = 1301 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

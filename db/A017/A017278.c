@@ -7,7 +7,7 @@
  * Formula:   a(n) = (10*n)^10
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 0, u64 n <= 8, u128 n <= 500,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 444 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

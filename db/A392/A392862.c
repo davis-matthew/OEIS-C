@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (A143293(n)+14) mod prime(n+1)
- * Range:     u8 n <= 53, u16 n <= 4910, u32 n <= 7979, u64 n <= 12000,
+ * Range:     u8 n <= 53, u16 n <= 4804, u32 n <= 6553, u64 n <= 12000,
  *            u128 n <= 12000, big any n
- * Validated: standard, pass, 91 terms through n = 9048 (2026-11-01)
+ * Validated: full, pass, 12001 terms through n = 12000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

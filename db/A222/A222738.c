@@ -11,7 +11,7 @@
  *            It uses only integer arithmetic and works for all pro...
  * Range:     u8 n <= 31, u16 n <= 60, u32 n <= 145, u64 n <= 429,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 986 (2026-11-03)
+ * Validated: full, pass, 991 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

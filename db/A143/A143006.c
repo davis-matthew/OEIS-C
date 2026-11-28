@@ -8,7 +8,7 @@
  *            n^6*a(n-1)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 8, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 178 (2026-11-03)
+ * Validated: full, pass, 180 terms through n = 179 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,7 +28,7 @@ seq_t a(idx_t n)
     if (n >= cache_cap) {
         idx_t new_cap = (n + 1);
         if (cache_cap == 0) {
-            new_cap = 2; /* minimal capacity for base cases */
+            if (new_cap < 2) new_cap = 2; /* minimal capacity for base cases */
         } else {
             /* grow roughly twice as much to keep amortized linear time */
             if (new_cap < cache_cap * 2)

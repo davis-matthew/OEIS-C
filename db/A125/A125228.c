@@ -8,9 +8,9 @@
  *            * Using integer arithmetic: * floor(2*sqrt(x)) = floor(sqrt(4x))
  *            * 4x = 4n² - (2k+1)² * Thus a(n) = 2*∑_{k=1}^{n-1}
  *            floor_sqrt(4*n² - (2k+1)²) + 2*n - 1
- * Range:     u8 n <= 4, u16 n <= 47, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 64, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9019 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

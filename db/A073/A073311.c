@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{k=1..n, gcd(n,k)=1} mu(k)^2 where mu(k) is the
  *            Möbius function (mu(k)=0 if k is not squarefree)
- * Range:     u8 n <= 276, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 8773 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

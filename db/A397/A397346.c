@@ -9,7 +9,7 @@
  *            ((2*(k+1)^2-1)/(k+1)) * a(k+1)*a(n-k-1) (n > 1)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 514 (2026-11-01)
+ * Validated: full, pass, 521 terms through n = 520 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

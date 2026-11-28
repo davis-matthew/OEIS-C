@@ -7,9 +7,9 @@
  * Formula:   a(n) = A247681(n+1) - A247681(n), where A247681 lists the odd
  *            nonprimes == 1 (mod 9), i.e. nonprimes of the form 18k+1 (found
  *            by search with trial division)
- * Range:     u8 n <= 6, u16 n <= 7430, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 6, u16 n <= 2561, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 96 terms through n = 9588 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,148 +5,74 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = smallest k>0 such that prime signature of n*k equals the
- *            prime signature of n+k. Return 0 if no such k exists. The
- *            signature is the multiset of exponents in the prime
- *            factorisation, regardless of which primes occur
+ * Formula:   a(n) = least k >= 1 with sig(n+k) = sig(n*k), sig = sorted exponent
+ *            multiset (unbounded search)
  * Range:     u8 n <= 11, u16 n <= 179, u32 n <= 3000, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 85 terms through n = 2726 (2026-11-01)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
 #include <stdlib.h>
 
-/* ---------- Trial division factorisation ----------------------------------- */
-static void _factor_u64(uint64_t n, uint64_t *pr, uint64_t *exp, size_t *cnt)
+/* growing smallest-prime-factor table sp[0..L] */
+static uint32_t *sp = NULL;
+static uint64_t L = 0;
+
+static void need(uint64_t x)
 {
-    *cnt = 0;
-    if (n < 2) return;
-    /* factor 2 separately */
-    if ((n & 1ULL) == 0) {
-        pr[*cnt] = 2ULL;
-        exp[*cnt] = 0;
-        while ((n & 1ULL) == 0) {
-            n >>= 1;
-            exp[*cnt] += 1;
-        }
-        (*cnt)++;
-    }
-    /* odd primes */
-    for (uint64_t d = 3ULL; d * d <= n; d += 2ULL) {
-        if (n % d == 0) {
-            pr[*cnt] = d;
-            exp[*cnt] = 0;
-            while (n % d == 0) {
-                n /= d;
-                exp[*cnt] += 1;
-            }
-            (*cnt)++;
-        }
-    }
-    if (n > 1) {
-        pr[*cnt] = n;
-        exp[*cnt] = 1;
-        (*cnt)++;
-    }
+    if (x <= L) return;
+    uint64_t NL = L ? L : 4096;
+    while (NL < x) NL *= 2;
+    free(sp);
+    sp = (uint32_t *)calloc(NL + 1, sizeof(uint32_t));
+    for (uint64_t i = 2; i <= NL; i++)
+        if (!sp[i])
+            for (uint64_t j = i; j <= NL; j += i) if (!sp[j]) sp[j] = (uint32_t)i;
+    L = NL;
 }
 
-/* combine exponents of n and k into val[], returning number of exponents.
-   n's and k's primes and exponents are given. */
-static size_t combine_exponents(const uint64_t pr_n[],
-                                const uint64_t exp_n[], size_t cn,
-                                const uint64_t pr_k[],
-                                const uint64_t exp_k[], size_t ck,
-                                uint64_t val[])
+/* sorted exponent list of the product of the given numbers (merging equal primes) */
+static int sig(const uint64_t *xs, int nx, uint32_t *out)
 {
-    size_t cnt = 0;
-    /* copy n's exponents */
-    for (size_t i = 0; i < cn; ++i)
-        val[cnt++] = exp_n[i];
-
-    /* add k's exponents, merging with existing primes */
-    for (size_t i = 0; i < ck; ++i) {
-        uint64_t p = pr_k[i];
-        bool merged = false;
-        /* search if prime appears among n's primes */
-        for (size_t j = 0; j < cn; ++j) {
-            if (pr_n[j] == p) {
-                val[j] += exp_k[i];
-                merged = true;
-                break;
-            }
+    uint64_t pr[64];
+    uint32_t ex[64];
+    int c = 0;
+    for (int t = 0; t < nx; t++) {
+        uint64_t x = xs[t];
+        while (x > 1) {
+            uint64_t p = sp[x];
+            uint32_t e = 0;
+            while (x % p == 0) { x /= p; e++; }
+            int i = 0;
+            while (i < c && pr[i] != p) i++;
+            if (i == c) { pr[c] = p; ex[c] = 0; c++; }
+            ex[i] += e;
         }
-        if (!merged)
-            val[cnt++] = exp_k[i];
     }
-    return cnt;
-}
-
-static int cmp_uint64(const void *a, const void *b)
-{
-    uint64_t va = *(const uint64_t *)a;
-    uint64_t vb = *(const uint64_t *)b;
-    return (va > vb) - (va < vb);
+    for (int i = 1; i < c; i++) {          /* insertion sort */
+        uint32_t v = ex[i];
+        int j = i - 1;
+        while (j >= 0 && ex[j] > v) { ex[j + 1] = ex[j]; j--; }
+        ex[j + 1] = v;
+    }
+    for (int i = 0; i < c; i++) out[i] = ex[i];
+    return c;
 }
 
 seq_t a(idx_t n)
 {
-    if (n < 1)
-        return (seq_t)0;
-
-    /* factor n once */
-    uint64_t pr_n[64], exp_n[64];
-    size_t cn;
-    _factor_u64((uint64_t)n, pr_n, exp_n, &cn);
-
-    /* buffers for factorising k and n+k */
-    uint64_t pr_k[64], exp_k[64];
-    uint64_t pr_sum[64], exp_sum[64];
-    uint64_t exps_prod[128];
-
-    /* search for smallest k */
-    for (uint64_t k = 1;; ++k) {
-        uint64_t np = (uint64_t)n + k;
-
-        /* factor n+k */
-        size_t cs;
-        _factor_u64(np, pr_sum, exp_sum, &cs);
-
-        /* factor k */
-        size_t ck;
-        _factor_u64(k, pr_k, exp_k, &ck);
-
-        /* exponent multiset of n*k */
-        size_t cp = combine_exponents(pr_n, exp_n, cn, pr_k, exp_k, ck,
-                                      exps_prod);
-
-        /* sort both exponent lists */
-        qsort(exp_sum, cs, sizeof(uint64_t), cmp_uint64);
-        qsort(exps_prod, cp, sizeof(uint64_t), cmp_uint64);
-
-        /* compare */
-        if (cp == cs) {
-            bool equal = true;
-            for (size_t i = 0; i < cp; ++i) {
-                if (exps_prod[i] != exp_sum[i]) {
-                    equal = false;
-                    break;
-                }
-            }
-            if (equal)
-                return (seq_t)k;
-        }
-
-        /* safeguard against infinite loops */
-        /* the sequence data suggests k rarely exceeds a few million for n≤10000 */
-        if (k > 10000000ULL)
-            break;
+    uint64_t N = (uint64_t)n;
+    uint32_t s1[64], s2[64];
+    need(N);
+    for (uint64_t k = 1;; k++) {
+        need(N + k);
+        uint64_t one[1] = {N + k}, two[2] = {N, k};
+        int c1 = sig(one, 1, s1), c2 = sig(two, 2, s2), eq = (c1 == c2);
+        for (int i = 0; eq && i < c1; i++) eq = (s1[i] == s2[i]);
+        if (eq) return (seq_t)k;
     }
-
-    return (seq_t)0;
 }

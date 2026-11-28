@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = ⌊(2n+4)φ⌋ – ⌊(n+4)φ⌋ – ⌊nφ⌋
- * Range:     u8 none, u16 n <= 26, u32 n <= 6703, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 26, u32 n <= 7325, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8549 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

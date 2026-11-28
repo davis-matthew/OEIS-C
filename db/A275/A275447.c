@@ -13,7 +13,7 @@
  *            g(z)=2*z^3*(1-z^2)/((1+z^2)*(1-z-2*z^2+z^4)^2)
  * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 32, u64 n <= 66, u128 n <= 133,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 865 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

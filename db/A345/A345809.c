@@ -11,7 +11,7 @@
  *            requested number * of terms has not yet been...
  * Range:     u8 none, u16 n <= 78, u32 n <= 78, u64 n <= 78, u128 n <= 78,
  *            big any n
- * Validated: standard, pass, 68 terms through n = 75 (2026-11-03)
+ * Validated: full, pass, 78 terms through n = 78 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

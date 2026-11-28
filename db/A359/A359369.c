@@ -10,7 +10,7 @@
  *            number of 1-bits in binary representation)
  * Range:     u8 n <= 230, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 93 terms through n = 9751 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

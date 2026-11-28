@@ -6,63 +6,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,k) where (r,k) is the position of the nth term in the
- *            triangle defined in OEIS A338797: T(n,k) = LCM(n,k) / g if
- *            gcd(gcd(n,k), n/gcd(n,k)) == 1 LCM(n,k) otherwise
+ * Formula:   T(n,k) = least reduced denominator of x/n + y/k over x, y prime
+ *            to n, k (adding integers does not change it, so x < n, y < k)
  * Range:     u8 n <= 151, u16 n <= 10011, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 82 terms through n = 9763 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <math.h>
 
-/* Find the smallest r such that r*(r+1)/2 >= n */
-static inline idx_t row_of_term(idx_t n)
+static uint64_t A338797_gcd(uint64_t a, uint64_t b) { while (b) { uint64_t t = a % b; a = b; b = t; } return a; }
+
+/* (The old code was wrong from a(72) = T(12,6) = 4 on.) */
+seq_t a(idx_t idx)
 {
-    /* Use double and correct with a loop – safe for n up to very large values */
-    long double val = sqrt((long double)8 * n + 1) - 1;
-    idx_t r = (idx_t)(val / 2);
-
-    while ((unsigned __int128)r * (r + 1) / 2 < n) ++r;
-    while (r > 0 && (unsigned __int128)(r - 1) * r / 2 >= n) --r;
-    return r;
-}
-
-/* Compute gcd of two unsigned integers (idx_t) */
-static inline idx_t gcd_idx(idx_t a, idx_t b)
-{
-    while (b != 0) {
-        idx_t t = a % b;
-        a = b;
-        b = t;
+    uint64_t i = (uint64_t)idx, n = 1, k, x, y, best = 0;
+    if (i < 1) return (seq_t)0;
+    while (n * (n + 1) / 2 < i) n++;
+    k = i - (n - 1) * n / 2;
+    for (x = 1; x <= n; x++) {
+        if (A338797_gcd(x, n) != 1) continue;
+        for (y = 1; y <= k; y++) {
+            uint64_t num, den, g;
+            if (A338797_gcd(y, k) != 1) continue;
+            num = x * k + y * n; den = n * k;      /* x/n + y/k */
+            g = A338797_gcd(num, den);
+            den /= g;
+            if (best == 0 || den < best) best = den;
+        }
     }
-    return a;
-}
-
-seq_t a(idx_t n)
-{
-    /* Determine (row, col) in the triangle */
-    idx_t r   = row_of_term(n);                 /* row number (1‑based) */
-    idx_t prev_tri = (unsigned __int128)(r - 1) * r / 2; /* terms before this row */
-    idx_t k = n - prev_tri;                     /* column 1‑based */
-
-    /* Compute T(r,k) */
-    idx_t d      = gcd_idx(r, k);               /* gcd(r,k) */
-    idx_t nprime = r / d;                       /* r/d */
-    idx_t kprime = k / d;                       /* k/d */
-
-    /* lcm = r / d * k (computed in seq_t to avoid overflow) */
-    seq_t lcm = ((seq_t)r / (seq_t)d) * (seq_t)k;
-
-    /* Check if d is coprime to both n' and k' */
-    if (gcd_idx(d, nprime) == 1 && gcd_idx(d, kprime) == 1) {
-        /* Reduce lcm by d */
-        return lcm / (seq_t)d;
-    } else {
-        return lcm;
-    }
+    return (seq_t)best;
 }

@@ -7,7 +7,7 @@
  * Formula:   a(n) = product of cumulative sums of divisors of n
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 35, u64 n <= 119, u128 n <= 359,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 9480 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = sqrt(A077347(n)), where A077347(n) is the n-th square
  *            whose decimal representation starts with the digits of n (found
  *            by counting squares in each digit-length range)
- * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 50, u64 n <= 500, u128 n <= 500,
+ * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 106, u64 n <= 500, u128 n <= 500,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 454 (2026-11-07)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

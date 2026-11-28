@@ -9,7 +9,7 @@
  *            from the rational generating function in the OEIS entry)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 35, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 1659 (2026-11-03)
+ * Validated: full, pass, 1792 terms through n = 1791 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

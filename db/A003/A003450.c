@@ -12,7 +12,7 @@
  *            binomial(2k-2, k-1), k = n/5 (fixed by rotations of...
  * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 21, u64 n <= 37, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 188 (2026-11-01)
+ * Validated: full, pass, 196 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

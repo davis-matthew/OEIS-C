@@ -7,9 +7,9 @@
  * Formula:   a(n) = smallest prime factor of the n‑th odd triangular number
  *            (a(1) = 1). The odd triangular numbers are T_m for m ≡ 1 or 2
  *            (mod 4)
- * Range:     u8 n <= 12, u16 n <= 2078, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 181, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9812 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

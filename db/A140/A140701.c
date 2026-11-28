@@ -8,7 +8,7 @@
  *            equivalently a(n) = ∏_{k=1}^{n} (1 + 3*(k-1)*k/2)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 12, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 243 (2026-11-01)
+ * Validated: full, pass, 245 terms through n = 244 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            a growing table
  * Range:     u8 n <= 33, u16 n <= 1024, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 95 terms through n = 911 (2026-11-08)
+ * Validated: full, pass, 1025 terms through n = 1024 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

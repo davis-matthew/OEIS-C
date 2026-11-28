@@ -10,7 +10,7 @@
  *            B(i,j)=abs(B(i,j-1)-B(i+1,j)), for i>j, B(i,j)=B(i-1,j)+B(i,j+1)
  * Range:     i8 n <= 149, i16 n <= 999, i32 n <= 999, i64 n <= 999,
  *            i128 n <= 999, big any n
- * Validated: standard, pass, 65 terms through n = 947 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   mem, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

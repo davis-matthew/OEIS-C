@@ -11,7 +11,7 @@
  *            a_k = periodic sequence {1,5,1,1,4,1,1,5,1,44}
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 19, u64 n <= 39, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 181 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

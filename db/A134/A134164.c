@@ -7,7 +7,7 @@
  * Formula:   a(n) = 8*(6*n^2-37*n+60)*n^(n-7)*(2*n-7)!/(n-4)!
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 8, u64 n <= 12, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 99 (2026-11-01)
+ * Validated: full, pass, 97 terms through n = 100 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

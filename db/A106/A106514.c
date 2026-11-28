@@ -8,7 +8,7 @@
  *            2*Pell(n-1)+Pell(n-2), Pell(0)=0, Pell(1)=1)
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 23, u64 n <= 49, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 947 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

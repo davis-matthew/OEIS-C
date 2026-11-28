@@ -12,7 +12,7 @@
  *            * `phi` and `big_pow`
  * Range:     u8 n <= 39, u16 n <= 84, u32 n <= 200, u64 n <= 482,
  *            u128 n <= 1207, big any n
- * Validated: standard, pass, 82 terms through n = 9783 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   ipow, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

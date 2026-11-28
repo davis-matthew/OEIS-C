@@ -7,7 +7,7 @@
  * Formula:   a(n) = least positive k such that n² + k(k+1)/2 is a square
  * Range:     u8 n <= 2, u16 n <= 45, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 82 terms through n = 4149 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

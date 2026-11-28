@@ -7,8 +7,8 @@
  * Formula:   G.f. = Phi(x)^6, where Phi(x) = Sum_{x,y in Z} q^(2x^2+xy+3y^2)
  *            is the g.f. of A028930; coefficients by direct convolution
  * Range:     u8 n <= 5, u16 n <= 17, u32 n <= 159, u64 n <= 5000,
- *            u128 n <= 5000, big any n
- * Validated: standard, pass, 52 terms through n = 4940 (2026-11-08)
+ *            u128 n <= 5000, big n <= 3011
+ * Validated: full, timeout, 3012 terms through n = 3011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

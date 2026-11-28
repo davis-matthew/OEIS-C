@@ -8,9 +8,9 @@
  *            (unordered, allowing repeats). The function builds a cache of
  *            all primes and prime powers up to the largest n seen and uses it
  *            to count the triples
- * Range:     u8 n <= 189, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 127, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 97 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

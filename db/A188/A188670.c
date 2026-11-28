@@ -7,7 +7,7 @@
  * Formula:   a(3n) = 3, a(3n+1) = 6, a(3n+2) = Fib(n+5)
  * Range:     u8 n <= 28, u16 n <= 61, u32 n <= 130, u64 n <= 268,
  *            u128 n <= 547, big any n
- * Validated: standard, pass, 86 terms through n = 831 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

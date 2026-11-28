@@ -9,7 +9,7 @@
  *            perfect power (including 1 as 1^e)
  * Range:     u8 n <= 17, u16 n <= 1669, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 70 terms through n = 2392 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

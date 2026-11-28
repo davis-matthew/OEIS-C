@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest divisor d of n with A048720(A065621(d), n/d) = n;
  *            found by scanning divisors downward
- * Range:     u8 n <= 255, u16 n <= 16383, u32 n <= 16383, u64 n <= 16383,
+ * Range:     u8 n <= 128, u16 n <= 16383, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 121 terms through n = 9939 (2026-11-03)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if the numerator of sigma(n)/n in lowest terms is a
  *            power of 2, otherwise 0. sigma(n) = sum of positive divisors of
  *            n
- * Range:     u8 n <= 2188, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 107, u16 n <= 19319, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 6991 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   gcd, is_pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            = T(n,k) with idx = row_start[n] + k
  * Range:     u8 n <= 36, u16 n <= 87, u32 n <= 293, u64 n <= 1335,
  *            u128 n <= 5469, big any n
- * Validated: standard, pass, 80 terms through n = 9388 (2026-11-03)
+ * Validated: full, pass, 20876 terms through n = 20875 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

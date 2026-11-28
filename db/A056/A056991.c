@@ -8,7 +8,7 @@
  *            Equivalent closed form: a(n) = base[(n-1)%4] + 9*floor((n-1)/4)
  * Range:     u8 n <= 113, u16 n <= 22222, u32 n <= 22222, u64 n <= 22222,
  *            u128 n <= 22222, big any n
- * Validated: standard, pass, 79 terms through n = 9619 (2026-11-01)
+ * Validated: full, pass, 22222 terms through n = 22222 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

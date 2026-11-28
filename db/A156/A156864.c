@@ -5,43 +5,41 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, tabl
- * Formula:   a(n) is T(r,k) where r is the row with a(1)=0, T(n,k) = 2^k -
- *            binomial(n+1,k+1) - ((2*k-n)/(k+1)) * binomial(n+1,k)
- * Range:     i8 n <= 25, i16 n <= 135, i32 n <= 527, i64 n <= 2079,
+ * Formula:   T(n,k) = 2^k - C(n+1,k+1) - (2k-n) C(n+1,k)/(k+1), rows n >= 1, k = 1..n (exact)
+ * Range:     i8 n <= 35, i16 n <= 135, i32 n <= 527, i64 n <= 2079,
  *            i128 n <= 5050, big any n
- * Validated: standard, pass, 71 terms through n = 4394 (2026-11-01)
- * Helpers:   binomial, pow2
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/binomial.h"
-#include "../utils/pow2.h"
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    /* Find row r such that r*(r+1)/2 >= n (rows start at 1). */
-    idx_t r = 1;
-    idx_t tri = 1;                     /* current triangular number */
-    while (tri < n)
-    {
-        ++r;
-        tri += r;
-    }
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
+}
 
-    idx_t offset = (r - 1) * r / 2;     /* first index of row r */
-    idx_t k = n - offset;              /* column index within the row (1‑based) */
-
-    seq_t pow2k  = pow2(k);
-    seq_t binom1 = binomial(r + 1, k + 1); /* binomial(n+1, k+1) */
-    seq_t binom2 = binomial(r + 1, k);     /* binomial(n+1, k)   */
-
-    /* Compute ((2*k-n)/(k+1)) * binomial(n+1,k) exactly. */
-    seq_t term_num = binom2 * (((seq_t)2 * (seq_t)k) - (seq_t)r);
-    seq_t term_den = (seq_t)(k + 1);
-    seq_t part3 = term_num / term_den;
-
-    return pow2k - binom1 - part3;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 1;
+    while (n * (n + 1) / 2 < N) n++;
+    uint64_t k = N - n * (n - 1) / 2;              /* row n >= 1, k = 1..n */
+    bn p = {0}, b1 = {0}, x = {0};
+    bn_pow_u64(&p, 2, k);
+    binom(&b1, n + 1, k + 1);
+    binom(&x, n + 1, k);
+    int neg = 2 * k < n;                                    /* sign of (2k - n) */
+    bn_mul_u64(&x, neg ? n - 2 * k : 2 * k - n);
+    bn_divmod_u32(&x, (uint32_t)(k + 1));
+    seq_t v = bn_to_seq(&p) - bn_to_seq(&b1);
+    v = neg ? v + bn_to_seq(&x) : v - bn_to_seq(&x);
+    bn_free(&p); bn_free(&b1); bn_free(&x);
+    return v;
 }

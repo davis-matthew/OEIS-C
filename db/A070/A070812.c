@@ -6,9 +6,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = phi(gpf(n)) - gpf(phi(n)) (for n ≥ 3)
- * Range:     i8 n <= 145, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 127, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 9418 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   largest_prime_factor, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

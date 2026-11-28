@@ -9,7 +9,7 @@
  *            = 2^Sum_{i, j, k>=1} (i*j*k*s_i*s_j*s_k/lcm(i, j, k))
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 3, u64 n <= 4, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 15 terms through n = 15 (2026-11-01)
+ * Validated: full, pass, 15 terms through n = 15 (2026-11-20)
  * Helpers:   gcd_i64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

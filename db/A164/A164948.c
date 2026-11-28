@@ -9,7 +9,7 @@
  *            (-1)^(c-1)*C(r-1,c-1)*3^(r-c), with T(0,0)=1
  * Range:     i8 n <= 15, i16 n <= 46, i32 n <= 172, i64 n <= 600,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1255 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

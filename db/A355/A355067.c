@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 3*floor((n-1)/4) + cos((n*Pi)/2) for n > 7 * a(3)=0,
  *            a(4)=1, a(5)=3, a(6)=3, a(7)=4
- * Range:     u8 n <= 273, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 256, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 74 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

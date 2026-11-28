@@ -7,9 +7,9 @@
  * Formula:   a(n) = (4*(2*n-5)*a(n-2) + 4*(n-1)*a(n-3) - 16*(n-4)*a(n-4) -
  *            16*(n-4)*a(n-5))/(n-1) with initial values a(0)=1, a(1)=0,
  *            a(2)=2, a(3)=2, a(4)=8 (valid for all n ≥ 0)
- * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 27, u64 n <= 52, u128 n <= 103,
+ * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 27, u64 n <= 52, u128 n <= 98,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 978 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

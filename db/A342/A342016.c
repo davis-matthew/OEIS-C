@@ -9,7 +9,7 @@
  * Formula:   a(n) = A168036(A276086(n)) = A327860(n) - A276086(n)
  * Range:     i8 n <= 14, i16 n <= 57, i32 n <= 208, i64 n <= 2278,
  *            i128 n <= 2310, big any n
- * Validated: standard, pass, 81 terms through n = 2221 (2026-11-01)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

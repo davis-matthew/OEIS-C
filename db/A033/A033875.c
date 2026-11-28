@@ -8,7 +8,7 @@
  *            is prime
  * Range:     u8 n <= 18, u16 n <= 21, u32 n <= 21, u64 n <= 21, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 23 (2026-11-03)
+ * Validated: full, pass, 23 terms through n = 23 (2026-11-20)
  * Helpers:   is_prime_u64, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

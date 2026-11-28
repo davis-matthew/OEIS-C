@@ -8,8 +8,8 @@
  * Formula:   a(n) = the n-th prime that equals reverse( reverse(m²) |
  *            reverse((m+1)²) ), for m = 1,2,3,…
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 18, u64 n <= 1915,
- *            u128 n <= 1400, big any n
- * Validated: standard, pass, 41 terms through n = 7774 (2026-11-03)
+ *            u128 n <= 1915, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

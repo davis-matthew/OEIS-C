@@ -9,7 +9,7 @@
  *            contains exactly three 0's and one 1 (leading digit non‑zero)
  * Range:     u8 n <= 1, u16 n <= 3577, u32 n <= 4300, u64 n <= 4300,
  *            u128 n <= 4300, big any n
- * Validated: standard, pass, 57 terms through n = 4042 (2026-11-01)
+ * Validated: full, pass, 4300 terms through n = 4300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

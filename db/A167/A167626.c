@@ -8,7 +8,7 @@
  *            ending in 101
  * Range:     u8 n <= 1, u16 n <= 17, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 49 terms through n = 1904 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

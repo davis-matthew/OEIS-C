@@ -10,7 +10,7 @@
  *            2n+1) starting at x = 1 (k = A179382(n+1)); by direct simulation
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 25, u64 n <= 40, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 958 (2026-11-08)
+ * Validated: full, pass, 1024 terms through n = 1023 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

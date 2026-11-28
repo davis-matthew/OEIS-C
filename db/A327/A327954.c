@@ -6,9 +6,9 @@
  * Keywords:  sign
  * Formula:   a(n) = A327953(n+1) - A327953(n), where A327953(n) =
  *            Sum_{m=2..n+1} ( floor(((n+1)^2-1)/m^2) - floor(n^2/m^2) )
- * Range:     i8 n <= 9, i16 n <= 81, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 9, i16 n <= 179, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9900 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

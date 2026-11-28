@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{k>=0} number of subsets of {1..3k} that sum to (n-k)
  * Range:     u8 n <= 21, u16 n <= 63, u32 n <= 206, u64 n <= 723,
  *            u128 n <= 2669, big any n
- * Validated: standard, pass, 69 terms through n = 4148 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

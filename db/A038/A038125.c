@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (k-n)^k
  * Range:     i8 n <= 10, i16 n <= 14, i32 n <= 22, i64 n <= 32, i128 n <= 51,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 491 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

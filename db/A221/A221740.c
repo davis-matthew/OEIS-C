@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = -4*((n-1)*(n+1)^(n+1)+1)/(((-1)^n-3)*n^3)
- * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 9, u64 n <= 16, u128 n <= 26,
+ * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 9, u64 n <= 16, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 375 (2026-11-01)
+ * Validated: full, pass, 385 terms through n = 385 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

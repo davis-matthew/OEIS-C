@@ -7,7 +7,7 @@
  * Formula:   a(0) = 2, a(n) = Lucas(phi(n)) for n > 0 (Lucas: L0=2, L1=1)
  * Range:     u8 n <= 12, u16 n <= 28, u32 n <= 52, u64 n <= 96, u128 n <= 190,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 187 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

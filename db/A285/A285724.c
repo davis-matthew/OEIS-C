@@ -11,9 +11,9 @@
  *            descending antidiagonals. A(n,k) = T(lcm(n,k),gcd(n,k)) if n>k,
  *            otherwise A(n,k) = T(gcd(n,k),lcm(n,k)), where T is Cantor's
  *            pairing function T(x,y) = (x + y - 1)*(x + y - 2)/2 + x
- * Range:     u8 n <= 31, u16 n <= 718, u32 n <= 10585, u64 n <= 10585,
+ * Range:     u8 n <= 31, u16 n <= 508, u32 n <= 10585, u64 n <= 10585,
  *            u128 n <= 10585, big any n
- * Validated: standard, pass, 107 terms through n = 9899 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

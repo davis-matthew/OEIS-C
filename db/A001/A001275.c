@@ -12,7 +12,7 @@
  *            2/1 equals exactly 2, which is not greater than 2, so...
  * Range:     u8 n <= 6, u16 n <= 52, u32 n <= 650, u64 n <= 650,
  *            u128 n <= 650, big any n
- * Validated: standard, pass, 56 terms through n = 617 (2026-11-01)
+ * Validated: full, pass, 650 terms through n = 650 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

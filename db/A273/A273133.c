@@ -5,101 +5,42 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
- * Formula:   a(n) = n - A187202(n) (the bottom of the difference table of the
- *            divisors of n)
+ * Formula:   a(n) = n - (bottom of the difference table of the divisors d_0 < ... < d_m of n)
+ *            = n - Sum_i (-1)^(m-i) C(m,i) d_i (exact, signed)
  * Range:     i8 n <= 47, i16 n <= 179, i32 n <= 1259, i64 n <= 7559,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9829 (2026-11-03)
- * Helpers:   factor_u64, mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-#include "../utils/factor_u64.h"
-#include "../utils/mem.h"
-
-/* Local comparator for qsort on seq_t values. */
-static int seq_cmp(const void *a, const void *b)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    seq_t va = *(const seq_t *)a;
-    seq_t vb = *(const seq_t *)b;
-    if (va < vb) return -1;
-    if (va > vb) return 1;
-    return 0;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-/* Compute a(n) as specified. */
 seq_t a(idx_t n)
 {
-    if (n < 1) return (seq_t)0;   /* undefined for n < 1, guard against underflow */
-
-    /* 1. Factor n into prime powers. */
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t prime_cnt = 0;
-
-    factor_u64((uint64_t)n, primes, exps, &prime_cnt);
-
-    /* 2. Compute the divisor count. */
-    size_t divisor_cnt = 1;
-    for (size_t i = 0; i < prime_cnt; ++i)
-        divisor_cnt *= (size_t)(exps[i] + 1);
-
-    /* 3. Allocate array for divisors. */
-    seq_t *divs = mem_new(seq_t, divisor_cnt);
-    if (!divs) return (seq_t)0;    /* allocation failure – fallback */
-
-    /* 4. Generate all divisors (sorted later). */
-    divs[0] = (seq_t)1;
-    size_t used = 1;
-
-    for (size_t pi = 0; pi < prime_cnt; ++pi) {
-        uint64_t p = primes[pi];
-        uint64_t e = exps[pi];
-
-        size_t prev_used = used;
-        seq_t power = (seq_t)1;
-        for (uint64_t exp = 1; exp <= e; ++exp) {
-            power = power * (seq_t)p;
-            for (size_t j = 0; j < prev_used; ++j)
-                divs[used++] = divs[j] * power;
-        }
+    uint64_t N = (uint64_t)n, dv[4096], c = 0;
+    for (uint64_t d = 1; d <= N; d++) if (N % d == 0) dv[c++] = d;
+    uint64_t m = c - 1;
+    bn pos = {0}, neg = {0}, t = {0};
+    bn_set_u64(&pos, N); bn_set_u64(&neg, 0);           /* n - bottom */
+    for (uint64_t i = 0; i <= m; i++) {
+        binom(&t, m, i); bn_mul_u64(&t, dv[i]);
+        if ((m - i) & 1) bn_add(&pos, &pos, &t); else bn_add(&neg, &neg, &t);
     }
-
-    /* 5. Sort divisors ascending. */
-    mem_qsort(divs, divisor_cnt, sizeof(seq_t), seq_cmp);
-
-    /* 6. Compute the bottom entry of the difference table. */
-    size_t m = divisor_cnt;
-    idx_t k = (idx_t)(m > 0 ? m - 1 : 0);   /* k = m-1 */
-
-    seq_t coeff = (seq_t)1;  /* C(k,0) */
-    seq_t bottom = (seq_t)0;
-
-    for (size_t i = 0; i < m; ++i) {
-        /* Sign = (-1)^(k-i) */
-        int sign = (((k - (idx_t)i) & 1) == 0) ? 1 : -1;
-
-        seq_t term = coeff * divs[i];
-        if (sign > 0)
-            bottom += term;
-        else
-            bottom -= term;
-
-        /* Update binomial coefficient for next i, only if i < k. */
-        if (i < (size_t)k) {
-            seq_t num = (seq_t)(k - (idx_t)i);
-            seq_t den = (seq_t)((idx_t)i + 1);
-            coeff = coeff * num / den;
-        }
-    }
-
-    mem_free(divs);
-
-    /* 7. Return a(n) = n - bottom. */
-    return (seq_t)n - bottom;
+    int sg = bn_cmp(&pos, &neg) < 0;
+    if (sg) bn_sub(&t, &neg, &pos); else bn_sub(&t, &pos, &neg);
+    seq_t v = bn_to_seq(&t);
+    bn_free(&pos); bn_free(&neg); bn_free(&t);
+    return sg ? (seq_t)0 - v : v;
 }

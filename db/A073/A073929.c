@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest unused integer such that * the n-th partial sum
  *            is divisible by n+1. (see OEIS A073929)
- * Range:     u8 n <= 21, u16 n <= 1968, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 21, u16 n <= 326, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9773 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

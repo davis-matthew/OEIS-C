@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) is the n-th odd integer that cannot be expressed as p +
  *            q*(q+1) where p and q are primes
- * Range:     u8 n <= 17, u16 n <= 137, u32 n <= 167, u64 n <= 167,
+ * Range:     u8 n <= 17, u16 n <= 136, u32 n <= 167, u64 n <= 167,
  *            u128 n <= 167, big any n
- * Validated: standard, pass, 68 terms through n = 163 (2026-11-03)
+ * Validated: full, pass, 167 terms through n = 167 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

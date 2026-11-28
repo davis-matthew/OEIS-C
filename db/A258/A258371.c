@@ -6,39 +6,43 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,k) where r and k are obtained from the index n by
- *            solving n = r(r-1)/2 + k (1 ≤ k ≤ r). T(r,k) = binomial(r,k) *
- *            Σ_{e=0..k} (-1)^e * binomial(k,e) * binomial((k-e)*r, r)
+ * Formula:   T(r,k) = C(r,k) Sum_{e=0..k} (-1)^e C(k,e) C((k-e) r, r); rows r >= 1, k = 1..r (exact)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 39, u64 n <= 97, u128 n <= 264,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1827 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <math.h>
 #include <stdint.h>
-#include "../utils/binomial.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
+static void binom(bn *x, uint64_t m, uint64_t k)
+{
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
+}
 
 seq_t a(idx_t idx)
 {
-    /* determine r (row) and k (column) from idx */
-    idx_t r = (idx_t)((sqrt((double)8 * idx + 1.0) - 1.0) / 2.0);
-    while (r * (r + 1) / 2 < idx) r++;          /* ensure r satisfies the inequality */
-    idx_t k = idx - (r - 1) * r / 2;            /* k in 1..r */
-
-    /* compute S = Σ_{e=0..k} (-1)^e * C(k,e) * C((k-e)*r, r) */
-    seq_t S = 0;
-    for (idx_t e = 0; e <= k; ++e)
-    {
-        seq_t term = binomial(k, e) * binomial((k - e) * r, r);
-        if (e & 1U)
-            S -= term;
-        else
-            S += term;
+    uint64_t N = (uint64_t)idx, r = 1;
+    while (r * (r + 1) / 2 < N) r++;
+    uint64_t k = N - (r - 1) * r / 2;
+    bn pos = {0}, neg = {0}, t = {0}, u = {0};
+    bn_set_u64(&pos, 0); bn_set_u64(&neg, 0);
+    for (uint64_t e = 0; e <= k; e++) {
+        binom(&t, k, e); binom(&u, (k - e) * r, r);
+        bn_mul(&t, &t, &u);
+        if (e & 1) bn_add(&neg, &neg, &t); else bn_add(&pos, &pos, &t);
     }
-
-    /* final value */
-    return binomial(r, k) * S;
+    bn_sub(&pos, &pos, &neg);
+    binom(&t, r, k);
+    bn_mul(&pos, &pos, &t);
+    seq_t v = bn_to_seq(&pos);
+    bn_free(&pos); bn_free(&neg); bn_free(&t); bn_free(&u);
+    return v;
 }

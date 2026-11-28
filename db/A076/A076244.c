@@ -9,7 +9,7 @@
  *            values returned (record sequence)
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 15, u64 n <= 23, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 303 (2026-11-03)
+ * Validated: full, pass, 365 terms through n = 365 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

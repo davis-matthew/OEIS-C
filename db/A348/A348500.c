@@ -7,9 +7,9 @@
  * Formula:   a(n) = A348494(A276086(n)) = gcd(D,P), where m = A276086(n) =
  *            prod p_i^e_i, D = sum e_i * (rad(m)/p_i), P = prod ((e_i+1)*p_i
  *            - e_i). The value m is never formed
- * Range:     u8 n <= 26, u16 n <= 3794, u32 n <= 11550, u64 n <= 11550,
+ * Range:     u8 n <= 26, u16 n <= 268, u32 n <= 11550, u64 n <= 11550,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 122 terms through n = 8893 (2026-11-10)
+ * Validated: full, pass, 11551 terms through n = 11550 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

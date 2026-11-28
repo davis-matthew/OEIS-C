@@ -8,9 +8,9 @@
  *            computed by simulating the EKG sequence with a sieve;
  *            A064413(1)=1, A064413(2)=2, then smallest unused number sharing
  *            a factor with the previous term
- * Range:     u8 n <= 31, u16 n <= 2458, u32 n <= 16384, u64 n <= 16384,
- *            u128 n <= 16384, big any n
- * Validated: standard, pass, 70 terms through n = 9146 (2026-11-07)
+ * Range:     u8 n <= 31, u16 n <= 2458, u32 n <= 15786, u64 n <= 15730,
+ *            u128 n <= 15794, big n <= 15554
+ * Validated: full, timeout, 15554 terms through n = 15554 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

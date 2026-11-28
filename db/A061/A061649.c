@@ -8,9 +8,9 @@
  * Formula:   * a(n) = | L - R * round(L / R) | with * L = max(n, rev(n)), R =
  *            min(n, rev(n)), * round(x) = nearest integer to x (ties rounded
  *            up). * If n == 0 return 0
- * Range:     u8 n <= 142, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 102, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 110 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

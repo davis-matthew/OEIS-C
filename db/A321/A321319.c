@@ -10,9 +10,9 @@
  *            function enumerates all 2^(L-1) possible cuts for an L‑bit
  *            number (n <= 10000 => L <= 14, so < 8192 partitions). For each
  *            partition it computes the sum of the block values and...
- * Range:     u8 n <= 5626, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9955 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            / (x^8+x^6-x^5+x^4-2*x^3-x+1))
  * Range:     u8 n <= 8, u16 n <= 20, u32 n <= 44, u64 n <= 94, u128 n <= 192,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 932 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

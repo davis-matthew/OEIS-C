@@ -12,7 +12,7 @@
  *            2^((7n-1)/2-1) * ( 2^((7n-1)/2) + 2^((n-1)/2) + 9 )
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 9, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 380 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

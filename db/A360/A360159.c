@@ -7,9 +7,9 @@
  * Formula:   a(n) = sum of divisors of n that are odd squares (equivalently,
  *            product over odd primes p|n of (p^(2(f+1))−1)/(p^2−1), where f =
  *            floor(e_p(n)/2).)
- * Range:     u8 n <= 24, u16 n <= 1443, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 24, u16 n <= 288, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 99 terms through n = 9968 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            + [12|n]49n/2 + [18|n]32n + [24|n]19n - [30|n]36n - [42|n]50n -
  *            [60|n]190n - [84|n]78n - [90|n]48n - [120|n]78n - [210|n]48n,
  *            for n >= 3; a(1)=1, a(2)=2
- * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 429, u64 n <= 1000,
+ * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 402, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 893 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

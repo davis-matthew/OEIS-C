@@ -10,7 +10,7 @@
  *            s(s+1)/2 ≤ n < (s+1)(s+2)/2. Indices are read by anti‑diagonals
  * Range:     u8 n <= 712, u16 n <= 10584, u32 n <= 10584, u64 n <= 10584,
  *            u128 n <= 10584, big any n
- * Validated: standard, pass, 121 terms through n = 8338 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10584 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

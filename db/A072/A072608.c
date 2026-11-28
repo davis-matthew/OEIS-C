@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nice, nonn, easy
  * Formula:   a(n) = Mod( Mod( prime(n), n), 2 )
- * Range:     u8 n <= 66, u16 n <= 7446, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 66, u16 n <= 7194, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 8828 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

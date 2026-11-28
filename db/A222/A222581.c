@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 19770, u16 n <= 19770, u32 n <= 19770, u64 n <= 19770,
  *            u128 n <= 19770, big any n
- * Validated: full, pass, 19770 terms through n = 19770 (2026-11-03)
+ * Validated: full, pass, 19770 terms through n = 19770 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) is multiplicative. For a prime power p^e the value is
  *            a(2^e) = 2^e, a(p^e) for p≡1 (mod4) = (p^(e+1)-1)/(p-1), a(p^e)
  *            for p≡3 (mod4) = (p^(e+1)+(-1)^e)/(p+1)
- * Range:     u8 n <= 16, u16 n <= 2390, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9858 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

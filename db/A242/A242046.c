@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least integer k > n + 1 such that n^2 + (n + 1)^2 + k^2
  *            is prime
- * Range:     u8 n <= 3, u16 n <= 979, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 129, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 8689 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

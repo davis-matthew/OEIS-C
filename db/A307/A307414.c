@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th k such that gcd(A007504(k), A014285(k)) = 1; found
  *            by incremental search with running prefix sums
- * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 1259, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 727, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9249 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

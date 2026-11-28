@@ -6,9 +6,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = multiplicative with a(p^e) = p^(2e - 4) * (p^4 +
  *            e*(p^2-1)^2 - 1)
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 481, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 222, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9795 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

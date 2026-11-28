@@ -10,7 +10,7 @@
  *            a(4)=58, a(5)=293, a(6)=1481
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 28, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 100 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,6 +41,16 @@ seq_t a(idx_t n) {
 
     /* Return cached value if available. */
     if (cache[n] != (seq_t)0) return cache[n];
+
+    /* the initial values, which a first call with n > 6 has not set */
+    if (n > 6) {
+        cache[1] = (seq_t)1;
+        cache[2] = (seq_t)3;
+        cache[3] = (seq_t)12;
+        cache[4] = (seq_t)58;
+        cache[5] = (seq_t)293;
+        cache[6] = (seq_t)1481;
+    }
 
     /* Compute base cases explicitly. */
     if (n == 1) { cache[1] = (seq_t)1; return cache[1]; }

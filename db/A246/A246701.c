@@ -7,9 +7,9 @@
  * Formula:   a(n) = A246520(n+1) - A246520(n), where A246520(n) =
  *            max_{0<=k<=n} (binary concatenation of (n-k) and (n+k));
  *            computed by direct search over k
- * Range:     u8 n <= 10, u16 n <= 387, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 10, u16 n <= 190, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 955 (2026-11-07)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

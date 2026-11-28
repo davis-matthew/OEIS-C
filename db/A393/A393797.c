@@ -9,7 +9,7 @@
  *            2*(sum of zero positions)
  * Range:     u8 n <= 22, u16 n <= 106, u32 n <= 466, u64 n <= 1954,
  *            u128 n <= 8002, big any n
- * Validated: standard, pass, 71 terms through n = 9648 (2026-11-10)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

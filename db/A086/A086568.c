@@ -9,7 +9,7 @@
  *            bigomega(n) primes
  * Range:     u8 n <= 31, u16 n <= 127, u32 n <= 1023, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 95 terms through n = 2270 (2026-11-01)
+ * Validated: full, pass, 2310 terms through n = 2310 (2026-11-20)
  * Helpers:   bigomega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

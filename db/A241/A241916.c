@@ -12,7 +12,7 @@
  *            p_k^((e_1)+1)
  * Range:     u8 n <= 27, u16 n <= 135, u32 n <= 1311, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 80 terms through n = 7525 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            Uses Rabin's test for polynomial irreducibility (over GF(2)):
  *            For a polynomial f(x) of degree d, let g = x. For i = 0 ..
  *            ⌊d/2⌋−1 : g ← g² mod f if gcd(f, g − x) ≠ 1 then f r...
- * Range:     u8 n <= 2, u16 n <= 36, u32 n <= 6995, u64 n <= 48410,
+ * Range:     u8 n <= 2, u16 n <= 36, u32 n <= 6898, u64 n <= 48410,
  *            u128 n <= 48410, big any n
- * Validated: standard, pass, 68 terms through n = 9542 (2026-11-03)
+ * Validated: full, pass, 48410 terms through n = 48410 (2026-11-20)
  * Helpers:   bit_length, is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

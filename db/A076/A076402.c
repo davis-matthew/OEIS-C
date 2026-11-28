@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A000010(A001597(n)) (Euler's totient of the n‑th perfect
  *            power)
- * Range:     u8 n <= 1, u16 n <= 298, u32 n <= 2373, u64 n <= 10000,
- *            u128 none, big any n
- * Validated: standard, pass, 72 terms through n = 9599 (2026-11-03)
+ * Range:     u8 n <= 1, u16 n <= 76, u32 n <= 2165, u64 n <= 10000, u128 none,
+ *            big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

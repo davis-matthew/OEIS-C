@@ -9,7 +9,7 @@
  * Formula:   a(n) = 6*A006046(n) = 6 * sum_{i=0}^{n-1} 2^{popcount(i)}
  * Range:     u8 n <= 11, u16 n <= 383, u32 n <= 16386, u64 n <= 16386,
  *            u128 n <= 16386, big any n
- * Validated: standard, pass, 81 terms through n = 9356 (2026-11-01)
+ * Validated: full, pass, 16387 terms through n = 16386 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

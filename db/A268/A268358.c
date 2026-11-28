@@ -9,7 +9,7 @@
  *            (valid for all n >= 5; returns 0 for n < 5)
  * Range:     u8 none, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 995 terms through n = 999 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

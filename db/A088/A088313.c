@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = Sum_{k=1..floor((n+1)/2)} n!/(2*k-1)! * binomial(n-1,
  *            2*k-2)
- * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 19, u128 n <= 31,
+ * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 19, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 389 (2026-11-01)
+ * Validated: full, pass, 445 terms through n = 444 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(1) = 0; for n > 1, a(n) = (2 + (x+y)^2 - x - 3*y)/2 with x =
  *            A032742(n), y = A001511(n+1)
- * Range:     u8 n <= 31, u16 n <= 661, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 31, u16 n <= 511, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9786 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabf, look
  * Formula:   not stated
- * Range:     u8 n <= 19, u16 n <= 1206, u32 n <= 14002, u64 n <= 14002,
+ * Range:     u8 n <= 19, u16 n <= 338, u32 n <= 14002, u64 n <= 14002,
  *            u128 n <= 14002, big any n
- * Validated: standard, pass, 118 terms through n = 8333 (2026-11-01)
+ * Validated: full, pass, 14002 terms through n = 14002 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

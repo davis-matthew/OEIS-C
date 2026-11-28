@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 29422, u64 n <= 29422,
  *            u128 n <= 29422, big any n
- * Validated: standard, pass, 38 terms through n = 9566 (2026-11-01)
+ * Validated: full, pass, 29422 terms through n = 29422 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -18,6 +18,7 @@
 #include <stdlib.h>
 #include <stdbool.h>
 #include <string.h>
+#include "../utils/mem.h"
 
 /* --------------------------------------------------------------- */
 /* generic capacity helper                                         */
@@ -76,8 +77,13 @@ static size_t heap_cnt = 0, heap_cap = 0;
 
 static void heap_push(struct Node node)
 {
-    heap = (struct Node *)ensure_capacity(heap, sizeof(struct Node),
-                                          &heap_cap, heap_cnt + 1);
+    /* mem_resize, not realloc: a Node holds a seq_t, which at big is a class */
+    if (heap_cnt + 1 > heap_cap) {
+        size_t c = heap_cap ? heap_cap << 1 : 256;
+        heap = mem_resize(struct Node, heap, c);
+        if (!heap) exit(EXIT_FAILURE);
+        heap_cap = c;
+    }
     size_t i = heap_cnt++;
     heap[i] = node;
     while (i > 0) {
@@ -156,10 +162,6 @@ static void init_static(void)
     heap_cap = 0;
     heap_push(root);
 
-    visited = NULL;
-    visited_cnt = 0;
-    visited_cap = 0;
-    visited_add(prod);
 
     cache = NULL;
     cache_cnt = 0;
@@ -180,31 +182,37 @@ seq_t a(idx_t n)
 
     while (cache_cnt < target) {
         struct Node cur = heap_pop();
-        cache = (seq_t *)ensure_capacity(cache, sizeof(seq_t),
-                                         &cache_cap, cache_cnt + 1);
+        /* a set of 8 primes is reached from each of its parents, so it can
+           come off the heap more than once; its copies are equal, so they
+           come off together and the repeats are skipped (and not expanded) */
+        if (cache_cnt > 0 && cur.prod == cache[cache_cnt - 1])
+            continue;
+        if (cache_cnt + 1 > cache_cap) {
+            size_t c = cache_cap ? cache_cap << 1 : 256;
+            cache = mem_resize(seq_t, cache, c);
+            if (!cache) exit(EXIT_FAILURE);
+            cache_cap = c;
+        }
         cache[cache_cnt++] = cur.prod;
 
-        /* generate successors */
+        /* successors: move one prime index up by one, keeping the indices
+           strictly increasing, so every child's product exceeds its
+           parent's and the heap gives the products in increasing order
+           (resetting the later indices, as this did, can make a child
+           smaller than its parent; it needed a slow list of every product
+           seen, kept by realloc, which is undefined for a class seq_t) */
         for (size_t pos = 0; pos < 8; ++pos) {
-            uint16_t old = cur.idx[pos];
-            if (old + 1 + (7 - pos) >= prime_count) continue;
+            uint16_t next = cur.idx[pos] + 1;
+            if (pos < 7 ? next >= cur.idx[pos + 1] : next >= prime_count) continue;
 
-            struct Node child;
-            for (size_t i = 0; i < pos; ++i)
-                child.idx[i] = cur.idx[i];
-            child.idx[pos] = old + 1;
-            for (size_t j = pos + 1; j < 8; ++j)
-                child.idx[j] = child.idx[j - 1] + 1;
+            struct Node child = cur;
+            child.idx[pos] = next;
 
             seq_t prod = 1;
             for (size_t t = 0; t < 8; ++t)
                 prod *= (seq_t)primes[child.idx[t]];
             child.prod = prod;
-
-            if (!visited_contains(child.prod)) {
-                visited_add(child.prod);
-                heap_push(child);
-            }
+            heap_push(child);
         }
     }
 

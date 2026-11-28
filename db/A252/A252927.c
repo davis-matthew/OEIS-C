@@ -12,7 +12,7 @@
  *            * (coefficient of x^j in 1-2x+224x²+…+4x²⁰)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 11, u64 n <= 43, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

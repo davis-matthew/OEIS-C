@@ -11,7 +11,7 @@
  *            O(log) time; S(1) = 1, S(2) = 2
  * Range:     u8 n <= 69, u16 n <= 161, u32 n <= 260, u64 n <= 260,
  *            u128 n <= 260, big any n
- * Validated: standard, pass, 89 terms through n = 255 (2026-11-10)
+ * Validated: full, pass, 260 terms through n = 260 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

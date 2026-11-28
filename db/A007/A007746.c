@@ -10,7 +10,7 @@
  *            with P(n) = n^4+20*n^3+107*n^2-107*n+15
  * Range:     u8 none, u16 n <= 7, u32 n <= 13, u64 n <= 28, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 49 (2026-11-01)
+ * Validated: full, pass, 47 terms through n = 50 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

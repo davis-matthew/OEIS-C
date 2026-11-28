@@ -10,7 +10,7 @@
  *            prime(k+1)^e_k
  * Range:     u8 n <= 8, u16 n <= 43, u32 n <= 266, u64 n <= 1544,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 78 terms through n = 2022 (2026-11-08)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

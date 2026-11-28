@@ -10,7 +10,7 @@
  *            of n written in primorial base. a(0) = 1
  * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 416, u64 n <= 2308,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 90 terms through n = 2304 (2026-11-01)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

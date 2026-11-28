@@ -8,7 +8,7 @@
  *            the k‑th prime (OEIS A000040)
  * Range:     u8 n <= 2, u16 n <= 30, u32 n <= 3511, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9345 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

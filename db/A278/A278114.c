@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = number of primes <= 2*n^2
- * Range:     u8 n <= 28, u16 n <= 640, u32 n <= 5000, u64 n <= 5000,
- *            u128 n <= 5000, big any n
- * Validated: standard, pass, 74 terms through n = 4816 (2026-11-01)
+ * Range:     u8 n <= 28, u16 n <= 640, u32 n <= 4524, u64 n <= 4497,
+ *            u128 n <= 4231, big n <= 4164
+ * Validated: full, timeout, 4164 terms through n = 4164 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

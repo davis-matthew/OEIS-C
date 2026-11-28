@@ -7,7 +7,7 @@
  * Formula:   a(n) = A001358(n) - 1 (semiprime of index n, minus 1)
  * Range:     u8 n <= 82, u16 n <= 1366, u32 n <= 1366, u64 n <= 1366,
  *            u128 n <= 1366, big any n
- * Validated: standard, pass, 78 terms through n = 1111 (2026-11-03)
+ * Validated: full, pass, 1366 terms through n = 1366 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

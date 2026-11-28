@@ -13,7 +13,7 @@
  *            in the Eisenstein integer
  * Range:     i8 n <= 16806, i16 n <= 16806, i32 n <= 16806, i64 n <= 16806,
  *            i128 n <= 16806, big any n
- * Validated: standard, pass, 96 terms through n = 8733 (2026-11-01)
+ * Validated: full, pass, 16807 terms through n = 16806 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

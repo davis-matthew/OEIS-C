@@ -7,8 +7,8 @@
  * Formula:   a(n) = (k)^2 where k is the n-th positive integer that is not a
  *            perfect power
  * Range:     u8 n <= 11, u16 n <= 233, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9487 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6505
+ * Validated: full, timeout, 6505 terms through n = 6505 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

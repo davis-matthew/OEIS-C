@@ -8,7 +8,7 @@
  * Formula:   a(1) = 9, a(2) = 192, a(n) = 22*a(n-1) - 16*a(n-2) for n ≥ 3
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 196 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            multiplicative with a(prime(k)) = prime(k+1)
  * Range:     i8 n <= 31, i16 n <= 1023, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9799 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

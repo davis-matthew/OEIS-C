@@ -7,8 +7,8 @@
  * Keywords:  sign
  * Formula:   not stated
  * Range:     i8 n <= 546, i16 n <= 2500, i32 n <= 2500, i64 n <= 2500,
- *            i128 n <= 2500, big any n
- * Validated: standard, pass, 79 terms through n = 1637 (2026-11-03)
+ *            i128 n <= 2500, big n <= 2251
+ * Validated: full, timeout, 2252 terms through n = 2251 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

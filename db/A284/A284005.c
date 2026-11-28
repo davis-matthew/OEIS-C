@@ -10,7 +10,7 @@
  *            seq_t types
  * Range:     u8 n <= 25, u16 n <= 189, u32 n <= 4086, u64 n <= 8191,
  *            u128 n <= 3, big any n
- * Validated: standard, pass, 77 terms through n = 7074 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   mem, popcount_idx_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

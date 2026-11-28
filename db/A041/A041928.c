@@ -9,7 +9,7 @@
  *            continued fraction of sqrt(487).)
  * Range:     u8 n <= 0, u16 n <= 7, u32 n <= 18, u64 n <= 36, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 188 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

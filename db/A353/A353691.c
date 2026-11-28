@@ -6,12 +6,12 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = least k > n such that h(k)/h(n) is an integer, where h(m)
- *            = m·d(m)/σ(m) is the harmonic mean of the divisors of m. d(m) =
- *            number of divisors, σ(m) = sum of divisors
- * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 31, u64 n <= 639, u128 n <= 639,
- *            big any n
- * Validated: standard, pass, 65 terms through n = 628 (2026-11-01)
+ * Formula:   a(n) = least k > n such that h(k)/h(n) is an integer, h(m) =
+ *            m d(m)/sigma(m) the harmonic mean of the divisors: n d(n) sigma(k)
+ *            divides k d(k) sigma(n)
+ * Range:     u8 n <= 5, u16 n <= 31, u32 n <= 255, u64 n <= 255,
+ *            u128 n <= 255, big n <= 255
+ * Validated: full, timeout, 255 terms through n = 255 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -20,109 +20,87 @@
 #include <stdint.h>
 #include <stdlib.h>
 
-/* Smallest prime factor table */
-static uint32_t *spf = NULL;
-static uint32_t spf_limit = 0;
+/* k runs through blocks [L, L + B), each factored by the primes up to
+   sqrt(L + B) to give d(k) and sigma(k); the test is exact in 128 bits.
+   (The old code sieved smallest prime factors up to 2k and aborted when
+   a(64) = 523100160 asked for a 4 GB table.) */
+#define A353691_B 65536
 
-/* Initialise or resize the spf table up to 'limit' (inclusive).  */
-static void init_spf(uint32_t limit)
+static uint32_t *A353691_pr = NULL;
+static size_t A353691_np = 0;
+static uint64_t A353691_plim = 0;
+
+static void A353691_primes(uint64_t lim)          /* all primes <= lim */
 {
-    /* free old table if present */
-    if (spf != NULL) {
-        free(spf);
+    uint64_t i, j;
+    unsigned char *c;
+    if (lim <= A353691_plim) return;
+    lim = lim < 2 * A353691_plim ? 2 * A353691_plim : lim;
+    c = (unsigned char *)calloc(lim + 1, 1);
+    free(A353691_pr);
+    A353691_pr = (uint32_t *)malloc((lim / 2 + 2) * sizeof(uint32_t));
+    if (!c || !A353691_pr) exit(EXIT_FAILURE);
+    A353691_np = 0;
+    for (i = 2; i <= lim; i++) {
+        if (c[i]) continue;
+        A353691_pr[A353691_np++] = (uint32_t)i;
+        for (j = i * i; j <= lim; j += i) c[j] = 1;
     }
-    spf = (uint32_t *)malloc((size_t)(limit + 1u) * sizeof(uint32_t));
-    if (spf == NULL) abort();
-    spf_limit = limit;
-
-    /* initialise */
-    for (uint32_t i = 0; i <= limit; ++i) {
-        spf[i] = i;
-    }
-
-    /* sieve */
-    for (uint32_t i = 2; (uint64_t)i * i <= limit; ++i) {
-        if (spf[i] == i) {                     /* i is prime */
-            for (uint32_t j = i * i; j <= limit; j += i) {
-                if (spf[j] == j) spf[j] = i;
-            }
-        }
-    }
+    free(c);
+    A353691_plim = lim;
 }
 
-/* Factor 'n' (uint32_t) into its divisors count d and divisor sum σ.
-   The results are returned in *d_out and *sigma_out as seq_t. */
-static void factor_sigma_d(uint32_t n, seq_t *sigma_out, seq_t *d_out)
+static void A353691_dsig(uint64_t m, uint64_t *d, uint64_t *s)
 {
-    seq_t d_acc = 1;
-    seq_t sigma_acc = 1;
-    uint32_t nn = n;
-
-    while (nn > 1) {
-        uint32_t p = spf[nn];
-        uint32_t exp = 0;
-        while (nn % p == 0) {
-            nn /= p;
-            ++exp;
-        }
-
-        /* Compute σ(p^exp) = 1 + p + ... + p^exp */
-        seq_t term = 1;
-        seq_t power = 1;
-        for (uint32_t k = 0; k < exp; ++k) {
-            power *= (seq_t)p;
-            term += power;
-        }
-
-        sigma_acc *= term;
-        d_acc *= (uint64_t)(exp + 1);
+    uint64_t p, dd = 1, ss = 1;
+    for (p = 2; p * p <= m; p++) {
+        uint64_t e = 0, q = 1, t = 1;
+        while (m % p == 0) { m /= p; e++; q *= p; t += q; }
+        if (e) { dd *= e + 1; ss *= t; }
     }
+    if (m > 1) { dd *= 2; ss *= m + 1; }
+    *d = dd; *s = ss;
+}
 
-    *sigma_out = sigma_acc;
-    *d_out      = d_acc;
+static unsigned __int128 A353691_gcd(unsigned __int128 x, unsigned __int128 y)
+{
+    while (y) { unsigned __int128 t = x % y; x = y; y = t; }
+    return x;
 }
 
 seq_t a(idx_t n)
 {
-    /* Initialise spf table on first call. */
-    static int init_done = 0;
-    if (!init_done) {
-        init_spf(5000000u);        /* enough for n ≤ 10 000 and typical searches */
-        init_done = 1;
-    }
-
-    /* Ensure n is within the spf table */
-    if ((uint32_t)n > spf_limit) {
-        init_spf((uint32_t)(n * 2u + 1u));
-    }
-
-    seq_t sigma_n, d_n;
-    factor_sigma_d((uint32_t)n, &sigma_n, &d_n);
-
-    uint64_t k = (uint64_t)n + 1ul;
-    for (;;) {
-        /* Extend spf table if needed */
-        if (k > spf_limit) {
-            init_spf((uint32_t)(k * 2u + 1u));
+    static uint64_t rem[A353691_B], dk[A353691_B], sk[A353691_B];
+    uint64_t N = (uint64_t)n, dn, sn, L;
+    unsigned __int128 num, den, g;
+    A353691_dsig(N, &dn, &sn);
+    num = (unsigned __int128)sn;                  /* h(k)/h(n) = k d(k) sn / (N dn s(k)) */
+    den = (unsigned __int128)N * dn;
+    g = A353691_gcd(num, den); num /= g; den /= g;
+    for (L = N + 1;; L += A353691_B) {
+        uint64_t H = L + A353691_B, j;               /* block [L, H) */
+        size_t i;
+        uint64_t r = 1;
+        while ((r + 1) * (r + 1) < H) r++;
+        A353691_primes(r + 1);
+        for (j = 0; j < A353691_B; j++) { rem[j] = L + j; dk[j] = 1; sk[j] = 1; }
+        for (i = 0; i < A353691_np; i++) {
+            uint64_t p = A353691_pr[i], m;
+            if (p * p >= H) break;
+            for (m = (L + p - 1) / p * p; m < H; m += p) {
+                uint64_t e = 0, q = 1, t = 1;
+                j = m - L;
+                while (rem[j] % p == 0) { rem[j] /= p; e++; q *= p; t += q; }
+                dk[j] *= e + 1; sk[j] *= t;
+            }
         }
-
-        seq_t sigma_k, d_k;
-        factor_sigma_d((uint32_t)k, &sigma_k, &d_k);
-
-        /* numerator = k * d_k * sigma_n */
-        /* denominator = n * d_n * sigma_k */
-        seq_t num = (seq_t)k * d_k;
-        num *= sigma_n;
-        seq_t den = (seq_t)n * d_n;
-        den *= sigma_k;
-
-        if (num % den == (seq_t)0) {
-            return (seq_t)k;
+        for (j = 0; j < A353691_B; j++) {
+            unsigned __int128 lhs;
+            if (rem[j] > 1) { dk[j] *= 2; sk[j] *= rem[j] + 1; }
+            /* integer iff den s(k) | k d(k) num */
+            lhs = (unsigned __int128)(L + j) * dk[j] % ((unsigned __int128)den * sk[j]);
+            lhs = lhs * num % ((unsigned __int128)den * sk[j]);
+            if (lhs == 0) return (seq_t)(L + j);
         }
-
-        ++k;
     }
-
-    /* Unreachable, but some compilers need a return */
-    return (seq_t)-1;
 }

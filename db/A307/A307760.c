@@ -9,7 +9,7 @@
  *            sigma_5(k) q^k)
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 0, u64 n <= 1, u128 n <= 2,
  *            big any n
- * Validated: standard, pass, 22 terms through n = 72 (2026-11-08)
+ * Validated: full, pass, 74 terms through n = 73 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

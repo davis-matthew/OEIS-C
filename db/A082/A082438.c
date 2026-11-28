@@ -9,7 +9,7 @@
  *            middle digit 2 and testing each for primality
  * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 140, u64 n <= 140, u128 n <= 140,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 139 (2026-11-03)
+ * Validated: full, pass, 140 terms through n = 140 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

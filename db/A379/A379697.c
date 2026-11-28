@@ -7,9 +7,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = smallest k >= 0 such that (k+1)*(2*n + k)/2 is a
  *            triangular number
- * Range:     u8 n <= 3, u16 n <= 16, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 105 terms through n = 9714 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 16, u32 n <= 256, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8191
+ * Validated: full, timeout, 8189 terms through n = 8191 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

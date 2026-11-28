@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(A005940(n), A324106(n)), where A324106 is
  *            multiplicative with A324106(p^e) = A005940(p^e)
- * Range:     u8 n <= 56, u16 n <= 508, u32 n <= 16272, u64 n <= 16384,
+ * Range:     u8 n <= 56, u16 n <= 484, u32 n <= 15856, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 99 terms through n = 9843 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

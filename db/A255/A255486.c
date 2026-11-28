@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of odd coefficients in (1+x+x^3+x^4)^n
  * Range:     u8 n <= 126, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 77 terms through n = 6756 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -65,7 +65,7 @@ seq_t a(idx_t n)
         poly_cur[0] = 1ULL;                  /* coefficient of x^0 is 1 */
 
         cache[0] = 1;                         /* a(0) = 1 */
-        return cache[0];
+        if (n == 0) return cache[0];
     }
 
     /* return cached value -------------------------------------------- */

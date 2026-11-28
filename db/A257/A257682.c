@@ -9,7 +9,7 @@
  *            factorial base representation of k contains a digit 1, else 0
  * Range:     u8 n <= 284, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 90 terms through n = 9542 (2026-11-07)
+ * Validated: full, pass, 10081 terms through n = 10080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

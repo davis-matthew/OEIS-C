@@ -10,8 +10,8 @@
  *            That is equivalent to numbers with even number of 0's and odd
  *            number of 1's
  * Range:     u8 n <= 43, u16 n <= 10923, u32 n <= 50000, u64 n <= 50000,
- *            u128 n <= 50000, big any n
- * Validated: standard, pass, 75 terms through n = 9233 (2026-11-01)
+ *            u128 n <= 50000, big n <= 10229
+ * Validated: full, timeout, 10229 terms through n = 10229 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

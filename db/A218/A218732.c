@@ -7,7 +7,7 @@
  * Formula:   a(n) = (29^n - 1)/28
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 586 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

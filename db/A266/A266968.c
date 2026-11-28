@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of ordered quadruples (x, y, z, w) such that * x⁵
  *            + y⁴ + z³ + w·(w+1)/2 = n, * with x, y, w ≥ 0 and z > 0, w > 0
- * Range:     u8 n <= 32, u16 n <= 9064, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 32, u16 n <= 8192, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9922 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

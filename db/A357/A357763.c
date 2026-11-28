@@ -11,7 +11,7 @@
  *            in the dyadic blocks (X/2, X] by a depth-first sear...
  * Range:     u8 n <= 9, u16 n <= 20, u32 n <= 48, u64 n <= 48, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 48 (2026-11-10)
+ * Validated: full, pass, 48 terms through n = 48 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

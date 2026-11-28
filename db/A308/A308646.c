@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..2*n} (-1)^k*Stirling2(2*n,k)
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 9, i64 n <= 14, i128 n <= 24,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 292 (2026-11-03)
+ * Validated: full, pass, 298 terms through n = 297 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

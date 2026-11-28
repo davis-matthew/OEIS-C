@@ -12,7 +12,7 @@
  *            three conditions using polynomial arithmetic over GF(2)
  * Range:     u8 n <= 24, u16 n <= 11665, u32 n <= 11665, u64 n <= 11665,
  *            u128 n <= 11665, big any n
- * Validated: standard, pass, 74 terms through n = 9726 (2026-11-03)
+ * Validated: full, pass, 11665 terms through n = 11665 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

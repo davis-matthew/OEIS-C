@@ -11,7 +11,7 @@
  *            primes[i] – 1
  * Range:     u8 n <= 8275, u16 n <= 8275, u32 n <= 8275, u64 n <= 8275,
  *            u128 n <= 8275, big any n
- * Validated: standard, pass, 116 terms through n = 8177 (2026-11-01)
+ * Validated: full, pass, 8275 terms through n = 8275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

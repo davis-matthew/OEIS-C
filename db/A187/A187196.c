@@ -9,7 +9,7 @@
  *            (eta(q)*eta(q^3)/(eta(q^4)*eta(q^12)))^2
  * Range:     i8 n <= 18, i16 n <= 60, i32 n <= 208, i64 n <= 738,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 967 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

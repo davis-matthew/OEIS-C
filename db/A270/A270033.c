@@ -9,9 +9,9 @@
  *            representation of n contains at least one digit 7; return 0 if
  *            no such base exists. This is equivalent to searching all bases
  *            from 8 up to n (or n+1 for n<8) and testing the digits
- * Range:     u8 n <= 808, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9994 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = ceil(sqrt(prime(n))) for n ≥ 2; a(1) = 0
- * Range:     u8 n <= 18, u16 n <= 1763, u32 n <= 78498, u64 n <= 78498,
+ * Range:     u8 n <= 18, u16 n <= 1900, u32 n <= 78498, u64 n <= 78498,
  *            u128 n <= 78498, big any n
- * Validated: standard, pass, 93 terms through n = 9958 (2026-11-01)
+ * Validated: full, pass, 78498 terms through n = 78498 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

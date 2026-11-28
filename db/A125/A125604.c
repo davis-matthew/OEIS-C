@@ -7,9 +7,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = min{ lpf(n-1), lpf(n), lpf(n+1) } where lpf is the
  *            largest prime factor
- * Range:     u8 n <= 877, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 9995 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

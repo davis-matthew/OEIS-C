@@ -10,7 +10,7 @@
  *            = 2^(2n-1) + (n+1)·2^m - 1 where m = n-1 - popcount(n)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 16, u64 n <= 32, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1558 (2026-11-01)
+ * Validated: full, pass, 1661 terms through n = 1661 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

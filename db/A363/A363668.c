@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} (n/d)^d * binomial(d+n-1,d)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 34, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1602 (2026-11-01)
+ * Validated: full, pass, 1656 terms through n = 1656 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

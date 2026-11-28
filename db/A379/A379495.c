@@ -9,7 +9,7 @@
  *            A019565(m) = Product_{k in binary set bits of m} prime(k+1)
  * Range:     u8 n <= 27, u16 n <= 71, u32 n <= 839, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 93 terms through n = 9158 (2026-11-10)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            = 5562 * a(10) = 10484
  * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 29, u64 n <= 58, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 58 (2026-11-03)
+ * Validated: full, pass, 58 terms through n = 58 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

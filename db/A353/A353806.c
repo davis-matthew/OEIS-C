@@ -10,9 +10,9 @@
  *            = sigma(sigma(n)) A353802(n) = Π_{p^e||n} sigma(sigma(p^e)) with
  *            sigma_of(m) = sum of divisors of m and gcd(a,b) is the greatest
  *            common divisor
- * Range:     u8 n <= 29, u16 n <= 2529, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 29, u16 n <= 1847, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 111 terms through n = 9403 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

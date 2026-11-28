@@ -12,7 +12,7 @@
  *            by dynamic programming: for each admissibl...
  * Range:     u8 n <= 15, u16 n <= 37, u32 n <= 110, u64 n <= 357,
  *            u128 n <= 1254, big any n
- * Validated: standard, pass, 61 terms through n = 2396 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

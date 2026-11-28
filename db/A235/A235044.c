@@ -10,7 +10,7 @@
  *            sieve-like scan with memoized prefix counts
  * Range:     u8 n <= 4118, u16 n <= 4119, u32 n <= 4119, u64 n <= 4119,
  *            u128 n <= 4119, big any n
- * Validated: standard, pass, 108 terms through n = 3896 (2026-11-07)
+ * Validated: full, pass, 4120 terms through n = 4119 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

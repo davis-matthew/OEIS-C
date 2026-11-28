@@ -9,7 +9,7 @@
  *            a(2k+1)=a(2k)+a(2k-1)
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 23, u64 n <= 37, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 832 (2026-11-03)
+ * Validated: full, pass, 897 terms through n = 896 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

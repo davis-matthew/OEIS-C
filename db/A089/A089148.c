@@ -7,7 +7,7 @@
  * Formula:   a(n) = -\sum_{k=2}^{n}\binom{n}{k}\,a(n-k), a(0)=1, a(1)=0
  * Range:     i8 n <= 6, i16 n <= 9, i32 n <= 15, i64 n <= 22, i128 n <= 37,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

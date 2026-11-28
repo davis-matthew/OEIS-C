@@ -7,7 +7,7 @@
  * Formula:   a(n) = -(-3)^(n-1) * (n+1)^n
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 7, i64 n <= 12, i128 n <= 21,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 245 (2026-11-01)
+ * Validated: full, pass, 250 terms through n = 250 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

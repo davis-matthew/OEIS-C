@@ -7,9 +7,9 @@
  * Formula:   a(n) is the nth element of the increasing union of powers of two
  *            and prime numbers whose index in the sequence of primes is also
  *            prime. I.e., a(n) = sort( A000079 ∪ A006450 )
- * Range:     u8 n <= 19, u16 n <= 558, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 19, u16 n <= 506, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 999 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

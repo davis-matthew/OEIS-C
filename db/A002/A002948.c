@@ -11,7 +11,7 @@
  *            - 5. a(n) = floor(x_n) is the largest t with P...
  * Range:     u8 n <= 17, u16 n <= 19999, u32 n <= 19999, u64 n <= 19999,
  *            u128 n <= 19999, big any n
- * Validated: standard, pass, 97 terms through n = 9641 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 19999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

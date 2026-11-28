@@ -10,9 +10,9 @@
  *            (A381336(n), A381336(n) + n, c) has integer area. A381336(n) is
  *            the smallest integer a such that there exists c >= a + n with
  *            integer area
- * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 840, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9828 (2026-11-01)
+ * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 330, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4294
+ * Validated: full, timeout, 4294 terms through n = 4294 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

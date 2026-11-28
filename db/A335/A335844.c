@@ -13,7 +13,7 @@
  *            the * length of the walk the function returns 0
  * Range:     u8 n <= 38, u16 n <= 529, u32 n <= 529, u64 n <= 529,
  *            u128 n <= 529, big any n
- * Validated: full, pass, 529 terms through n = 529 (2026-11-02)
+ * Validated: full, pass, 529 terms through n = 529 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

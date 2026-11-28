@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2*floor(n/4) + floor((n+1)/4) + 1
  * Range:     u8 n <= 339, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

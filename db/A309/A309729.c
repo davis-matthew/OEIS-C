@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/3) * sum_{d|n} (2^d - (-1)^d)
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 967 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

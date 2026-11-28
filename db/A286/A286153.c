@@ -13,7 +13,7 @@
  *            A(n,k) read by descending antidiagonals, n,k >= 1
  * Range:     u8 n <= 97, u16 n <= 10585, u32 n <= 10585, u64 n <= 10585,
  *            u128 n <= 10585, big any n
- * Validated: standard, pass, 107 terms through n = 9720 (2026-11-08)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   isqrt_u128_to_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

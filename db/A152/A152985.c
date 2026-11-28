@@ -7,9 +7,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = σ(n^2) – n^2 – τ(n^2) + 1 where σ is the sum of divisors
  *            and τ the divisor count
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 5637, u64 n <= 50000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1626, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 72 terms through n = 9873 (2026-11-01)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

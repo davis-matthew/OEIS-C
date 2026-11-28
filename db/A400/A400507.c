@@ -9,7 +9,7 @@
  *            A(n,k) read by antidiagonals
  * Range:     u8 n <= 18, u16 n <= 50, u32 n <= 130, u64 n <= 368,
  *            u128 n <= 1022, big any n
- * Validated: standard, pass, 71 terms through n = 9996 (2026-11-02)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

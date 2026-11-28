@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = φ(x) / gcd(x‑1 , φ(x)) where x = ∏ next_prime(p)^e over
  *            the prime factorization p^e of n
- * Range:     u8 n <= 55, u16 n <= 3455, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 55, u16 n <= 1791, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 104 terms through n = 7437 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

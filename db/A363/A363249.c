@@ -8,9 +8,9 @@
  *            part of n·log10(9)}) ) Computation is performed with integer
  *            arithmetic only; no floating point or <math.h> functions are
  *            used
- * Range:     u8 n <= 5, u16 n <= 24, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 24, u32 n <= 3282, u64 n <= 10000,
  *            u128 n <= 44, big any n
- * Validated: standard, pass, 117 terms through n = 8624 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

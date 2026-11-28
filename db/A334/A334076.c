@@ -6,9 +6,9 @@
  * Keywords:  nonn, look, base
  * Formula:   a(n) = bitwise NOR of n and 2*n, computed as ~(n | (n << 1))
  *            masked to the bit‑length of 2n
- * Range:     u8 n <= 511, u16 n <= 32767, u32 n <= 32767, u64 n <= 32767,
+ * Range:     u8 n <= 255, u16 n <= 32767, u32 n <= 32767, u64 n <= 32767,
  *            u128 n <= 32767, big any n
- * Validated: standard, pass, 95 terms through n = 9935 (2026-11-01)
+ * Validated: full, pass, 32768 terms through n = 32767 (2026-11-20)
  * Helpers:   bit_length_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

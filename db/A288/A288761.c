@@ -7,13 +7,10 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(0)=1, a(1)=1, a(2)=100, a(3)=111, a(4)=11000, a(5)=11111. For
- *            n>5: if n is even: a(n)=11*10^(n-1) if n is odd :
- *            a(n)=(10^n-10)/90 The pow10 utility (@../utils/pow10.h) is used
- *            to compute 10^k
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 38,
+ * Formula:   a(0..5) = 1, 1, 100, 111, 11000, 11111; even n >= 6: 11 * 10^(n-1); odd n >= 7: repunit(n-1)
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 117 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -21,37 +18,15 @@
 
 #include <stdint.h>
 
-/* Compute 10^e for a non‑negative integer exponent e */
-static seq_t pow10(idx_t e) {
-    seq_t res = 1;
-    while (e) {
-        res *= 10;
-        e--;
-    }
-    return res;
-}
+/* products and sums only (exact mod 2^w in fixed widths) */
+static seq_t p10(uint64_t e) { seq_t r = 1; for (uint64_t i = 0; i < e; i++) r *= (seq_t)10; return r; }
+static seq_t rep(uint64_t m) { seq_t r = 0; for (uint64_t i = 0; i < m; i++) r = r * (seq_t)10 + (seq_t)1; return r; }  /* m ones */
 
 seq_t a(idx_t n)
 {
-    /* Handle the small base cases directly */
-    if (n == 0) return 1;
-    if (n == 1) return 1;
-    if (n == 2) return 100;
-    if (n == 3) return 111;
-    if (n == 4) return 11000;
-    if (n == 5) return 11111;
-
-    /* For n > 5 use the closed formulas */
-    if ((n & 1ULL) == 0)            /* even n */
-    {
-        /* a(n) = 11 * 10^(n-1) */
-        return 11 * pow10(n - 1);
-    }
-    else                            /* odd n */
-    {
-        /* a(n) = (10^n - 10) / 90 */
-        seq_t tmp = pow10(n);
-        tmp -= 10;
-        return tmp / 90;
-    }
+    static const uint64_t s[6] = {1, 1, 100, 111, 11000, 11111};
+    uint64_t N = (uint64_t)n;
+    if (N <= 5) return (seq_t)s[N];
+    if ((N & 1) == 0) return (seq_t)11 * p10(N - 1);
+    return rep(N - 1);
 }

@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 2079, u16 n <= 2079, u32 n <= 2079, u64 n <= 2079,
  *            u128 n <= 2079, big any n
- * Validated: standard, pass, 107 terms through n = 2031 (2026-11-01)
+ * Validated: full, pass, 2080 terms through n = 2079 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n <= 13) ? 10^(n-1) : ((10^13 - 1) / 9) * 10^(n-14)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 21, u128 n <= 26,
  *            big any n
- * Validated: full, pass, 26 terms through n = 26 (2026-11-02)
+ * Validated: full, pass, 26 terms through n = 26 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n! - floor((n!)^(1/3))^3 * (OEIS A226973)
- * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 16, u64 n <= 27, u128 n <= 27,
+ * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 16, u64 n <= 27, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 425 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-22)
  * Helpers:   ipow_i32, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -55,13 +55,15 @@ seq_t a(idx_t n)
         for (idx_t i = 2; i <= n; ++i)
             fact *= (unsigned __int128)i;
 
-        /* binary search for floor(cuberoot(fact)) */
-        unsigned __int128 lo = 0, hi = fact;
+        /* binary search for floor(cuberoot(fact)): fact < 2^128, so the
+           root is below 2^43; test mid^3 <= fact as mid^2 <= fact / mid so
+           nothing overflows (the old search started at hi = fact and its
+           mid^3 overflowed at n = 33, 34) */
+        unsigned __int128 lo = 0, hi = (unsigned __int128)1 << 43;
         while (lo < hi) {
             unsigned __int128 mid = (lo + hi + 1) >> 1;
-            unsigned __int128 cube = mid * mid * mid;
-            if (cube <= fact) lo = mid;
-            else               hi = mid - 1;
+            if (mid * mid <= fact / mid) lo = mid;
+            else                          hi = mid - 1;
         }
         unsigned __int128 m   = lo;
         unsigned __int128 cube = m * m * m;

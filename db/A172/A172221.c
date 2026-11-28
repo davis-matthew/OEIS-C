@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (9*n^3 - 21*n^2 + 50*n - 48)/2 for n >= 6, with a(1)=1,
  *            a(2)=20, a(3)=84, a(4)=200, a(5)=403
- * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 873, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 782, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 56 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

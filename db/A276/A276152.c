@@ -10,7 +10,7 @@
  *            dividing n
  * Range:     u8 n <= 209, u16 n <= 2310, u32 n <= 2310, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 126 terms through n = 2301 (2026-11-01)
+ * Validated: full, pass, 2310 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

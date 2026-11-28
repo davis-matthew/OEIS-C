@@ -8,8 +8,8 @@
  * Formula:   a(n) = the n-th integer m ≥ 1 such that gcd(m, F(m)) = 1 (F(m)
  *            is the m-th Fibonacci number)
  * Range:     u8 n <= 164, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9838 (2026-11-01)
+ *            u128 n <= 10000, big n <= 3764
+ * Validated: full, timeout, 3764 terms through n = 3764 (2026-11-20)
  * Helpers:   addmod, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

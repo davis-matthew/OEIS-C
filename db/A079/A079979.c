@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 if n mod 6 == 0, otherwise 0
  * Range:     u8 n <= 65538, u16 n <= 65538, u32 n <= 65538, u64 n <= 65538,
  *            u128 n <= 65538, big any n
- * Validated: standard, pass, 137 terms through n = 9200 (2026-11-01)
+ * Validated: full, pass, 65539 terms through n = 65538 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = ∑_{d|n} A055615(n/d) * A252463(d)
  * Range:     i8 n <= 840, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 109 terms through n = 9951 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

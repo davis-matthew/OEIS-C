@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of partitions of n into parts k^k for k>0
  * Range:     u8 n <= 26, u16 n <= 2073, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9913 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

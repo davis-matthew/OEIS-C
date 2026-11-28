@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1/(n+1) * sum_{k=0..floor(n/2)} C(n+1,k) * C(n+2*k+1,
  *            n-2*k)
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 32, u128 n <= 61,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 32, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 428 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

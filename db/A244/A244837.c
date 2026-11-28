@@ -12,7 +12,7 @@
  *            becomes: * 3·(2·Sk – k·n)² ≤ 4·k·n·(n+2). * * The function...
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 40, u64 n <= 207, u128 n <= 207,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 201 (2026-11-03)
+ * Validated: full, pass, 207 terms through n = 207 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            A276085(k); found by scanning k and caching terms
  * Range:     u8 n <= 27, u16 n <= 409, u32 n <= 28447, u64 n <= 28447,
  *            u128 n <= 28447, big any n
- * Validated: standard, pass, 81 terms through n = 9412 (2026-11-10)
+ * Validated: full, pass, 28447 terms through n = 28447 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

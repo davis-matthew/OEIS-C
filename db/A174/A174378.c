@@ -12,7 +12,7 @@
  *            satisfies * * r(r+1)/2 <= n < (r+1)(r+2)...
  * Range:     u8 n <= 16, u16 n <= 39, u32 n <= 96, u64 n <= 263,
  *            u128 n <= 759, big any n
- * Validated: standard, pass, 82 terms through n = 1248 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

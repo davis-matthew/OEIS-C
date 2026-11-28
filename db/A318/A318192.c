@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} (1/(2*k+1)) *
  *            binomial(n,2*k)*(n^2-1)^k*n^(n-2*k)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 6, u64 n <= 14, u128 n <= 22,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 6, u64 n <= 14, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 352 (2026-11-01)
+ * Validated: full, pass, 353 terms through n = 352 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

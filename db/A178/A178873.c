@@ -8,7 +8,7 @@
  *            a(n) = 5*a(n-1) + a(n-6) - 5*a(n-7) for n>6
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 14, u64 n <= 28, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 160 (2026-11-03)
+ * Validated: full, pass, 161 terms through n = 160 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

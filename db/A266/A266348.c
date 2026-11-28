@@ -7,9 +7,9 @@
  * Formula:   a(1) = 1; for n > 1, a(n) = A004001(n+1) - 2^(floor(log2(n))-1),
  *            with A004001(1) = A004001(2) = 1, A004001(n) =
  *            A004001(A004001(n-1)) + A004001(n-A004001(n-1))
- * Range:     u8 n <= 1012, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 511, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 108 terms through n = 7742 (2026-11-07)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

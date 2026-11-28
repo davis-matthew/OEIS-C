@@ -11,7 +11,7 @@
  *            128-bit integers, so the step that multiplies by n doe...
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 6, i64 n <= 14, i128 n <= 26,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 668 (2026-11-08)
+ * Validated: full, pass, 695 terms through n = 695 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

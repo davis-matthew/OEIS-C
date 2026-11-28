@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^n · ∑_{k=0}^{⌊n/2⌋} C(n,2k) · C(2k,k)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 327 (2026-11-01)
+ * Validated: full, pass, 334 terms through n = 333 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

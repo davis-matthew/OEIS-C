@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(n+1)*(n+2)/3 * binom(2*n-1, n-1)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 12, u64 n <= 27, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 163 (2026-11-01)
+ * Validated: full, pass, 170 terms through n = 170 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

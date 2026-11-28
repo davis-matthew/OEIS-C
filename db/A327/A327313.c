@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = k-th positive integer k with floor(3*k*sqrt(8)) -
  *            3*floor(k*sqrt(8)) = 2; found by scanning k upward
- * Range:     u8 n <= 1, u16 n <= 10, u32 n <= 1119, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9922 (2026-11-08)
+ * Range:     u8 n <= 1, u16 n <= 10, u32 n <= 1288, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 3932
+ * Validated: full, timeout, 3932 terms through n = 3932 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

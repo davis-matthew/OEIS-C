@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/2)*(2 + ((A001511(n)+A000203(n))^2) - A001511(n) -
  *            3*A000203(n))
- * Range:     u8 n <= 7, u16 n <= 119, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 95, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9632 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

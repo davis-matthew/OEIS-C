@@ -9,7 +9,7 @@
  *            rows)
  * Range:     u8 n <= 11, u16 n <= 30, u32 n <= 95, u64 n <= 309,
  *            u128 n <= 1056, big any n
- * Validated: standard, pass, 71 terms through n = 9418 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial, isqrt_u128_to_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

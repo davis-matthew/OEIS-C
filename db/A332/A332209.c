@@ -8,9 +8,9 @@
  * Formula:   a(n) = total stopping time of the Collatz sequence starting at
  *            σ(n), the sum of the divisors of n. a(1) = 0, a(2) = 7, a(3) =
  *            2, …
- * Range:     u8 n <= 48, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 48, u16 n <= 1680, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 105 terms through n = 7078 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

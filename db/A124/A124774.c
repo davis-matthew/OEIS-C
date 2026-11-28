@@ -8,7 +8,7 @@
  *            standard order (A066099)
  * Range:     u8 n <= 46, u16 n <= 350, u32 n <= 8190, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 86 terms through n = 9428 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   binomial, ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

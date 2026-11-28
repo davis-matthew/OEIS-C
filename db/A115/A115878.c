@@ -11,7 +11,7 @@
  *            a(n) = (2m – 3) · a(o) + (m – 2)
  * Range:     u8 n <= 18480, u16 n <= 18480, u32 n <= 18480, u64 n <= 18480,
  *            u128 n <= 18480, big any n
- * Validated: standard, pass, 118 terms through n = 9715 (2026-11-01)
+ * Validated: full, pass, 18480 terms through n = 18480 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            antidiagonals upwards
  * Range:     u8 n <= 39, u16 n <= 85, u32 n <= 200, u64 n <= 486,
  *            u128 n <= 1207, big any n
- * Validated: standard, pass, 94 terms through n = 8881 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   isqrt, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

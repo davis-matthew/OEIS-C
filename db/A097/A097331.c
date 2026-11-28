@@ -4,31 +4,29 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
- * Formula:   a(n) = 0^n + Catalan((n-1)/2)(1-(-1)^n)/2 (i.e. a(n) = 0 for
- *            even n > 0, a(0)=1, and a(n)=Catalan((n-1)/2) for odd n)
- * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 32, u64 n <= 74, u128 n <= 140,
+ * Formula:   a(0) = 1, a(2k) = 0 (k > 0), a(2k+1) = Catalan(k) (exact)
+ * Range:     u8 n <= 14, u16 n <= 24, u32 n <= 40, u64 n <= 74, u128 n <= 140,
  *            big any n
- * Validated: standard, pass, 65 terms through n = 3164 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 3341 terms through n = 3340 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-seq_t catalan(idx_t k) {
-    if (k == 0) return (seq_t)1;
-    seq_t res = (seq_t)1;
-    for (idx_t i = 1; i <= k; ++i) {
-        /* multiply by (k + i) then divide by i, exact division */
-        res = res * ((seq_t)k + i);
-        res = res / i;
-    }
-    res = res / ((seq_t)k + 1);   /* divide by (k+1) to get Catalan */
-    return res;
-}
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    if (n == 0) return (seq_t)1;
-    if ((n & 1) == 0) return (seq_t)0;  /* even n > 0 */
-    idx_t k = (n - 1) >> 1;               /* (n-1)/2 */
-    return catalan(k);
+seq_t a(idx_t n)
+{
+    if (n == 0) return 1;
+    if ((n & 1) == 0) return 0;
+    uint64_t k = ((uint64_t)n - 1) / 2;
+    bn c = {0};
+    bn_set_u64(&c, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(&c, k + i); bn_divmod_u32(&c, (uint32_t)i); }
+    bn_divmod_u32(&c, (uint32_t)(k + 1));
+    seq_t v = bn_to_seq(&c);
+    bn_free(&c);
+    return v;
 }

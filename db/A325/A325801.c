@@ -12,7 +12,7 @@
  *            are very small and a simple DP suffices
  * Range:     u8 n <= 20000, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9765 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -53,6 +53,26 @@ static void _a325801_init(void)
     _a325801_inited = true;
 }
 
+/* pi(p), the index of the prime p, from a sieve that grows as needed */
+static int A325801_pi(uint64_t p)
+{
+    static int *pi_tab = NULL;
+    static uint64_t lim = 0;
+    if (p > lim) {
+        uint64_t L = 2 * p + 1000, i, j;
+        unsigned char *c = (unsigned char *)calloc(L + 1, 1);
+        int cnt = 0;
+        pi_tab = (int *)realloc(pi_tab, (L + 1) * sizeof(int));
+        if (!c || !pi_tab) exit(EXIT_FAILURE);
+        for (i = 2; i * i <= L; i++)
+            if (!c[i]) for (j = i * i; j <= L; j += i) c[j] = 1;
+        for (i = 0; i <= L; i++) { if (i >= 2 && !c[i]) cnt++; pi_tab[i] = cnt; }
+        free(c);
+        lim = L;
+    }
+    return pi_tab[p];
+}
+
 seq_t a(idx_t n)
 {
     /* Ensure initialisation (once) */
@@ -65,9 +85,10 @@ seq_t a(idx_t n)
     int  idx_len = 0;
 
     idx_t m = n;
-    for (size_t pi = 0; pi < _a325801_prime_cnt &&
-                       (idx_t)(_a325801_primes[pi]) * (idx_t)(_a325801_primes[pi]) <= m; ++pi) {
-        int p = _a325801_primes[pi];
+    /* trial division by every candidate, and prime indices from a sieve that
+       grows to the largest factor (the old index table stopped at 10000, so
+       a prime factor like 10009 got index -1) */
+    for (idx_t p = 2; p * p <= m; p += (p == 2 ? 1 : 2)) {
         if (m % (idx_t)p == 0) {
             int e = 0;
             while (m % (idx_t)p == 0) {
@@ -75,16 +96,15 @@ seq_t a(idx_t n)
                 ++e;
             }
             tau = tau * (seq_t)(e + 1);
-            int idx = _a325801_prime_idx[p];
+            int idx = A325801_pi((uint64_t)p);
             for (int k = 0; k < e; ++k) {
                 indices[idx_len++] = idx;
             }
         }
     }
     if (m > 1) {  /* remaining prime factor > sqrt(n) */
-        int p = (int)m;
         tau = tau * (seq_t)2;  /* exponent 1 */
-        int idx = _a325801_prime_idx[p];
+        int idx = A325801_pi((uint64_t)m);
         indices[idx_len++] = idx;
     }
 

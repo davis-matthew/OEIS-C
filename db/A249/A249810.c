@@ -8,9 +8,9 @@
  *            <= m with the same least prime factor p as m = phi(m/p, primes <
  *            p), where phi(x,a) counts integers <= x with no prime factor
  *            among the first a primes (Legendre recursion)
- * Range:     u8 n <= 47, u16 n <= 3071, u32 n <= 3071, u64 n <= 3071,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 3071, u64 n <= 3071,
  *            u128 n <= 3071, big any n
- * Validated: standard, pass, 112 terms through n = 3013 (2026-11-07)
+ * Validated: full, pass, 3071 terms through n = 3071 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

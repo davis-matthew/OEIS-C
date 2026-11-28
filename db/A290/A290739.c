@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = 0 unless n = 3*j*j + 2*j or n = 3*j*j + 4*j + 1 (j ≥ 0),
  *            in which case a(n) = (-1)^(j+1)
- * Range:     i8 n <= 4, i16 n <= 1208, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 4, i16 n <= 1364, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9127 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

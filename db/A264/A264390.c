@@ -9,9 +9,9 @@
  *            if k is odd: A000118(k^2) = 8 * σ(k^2) if k is even: k = 2^e * m
  *            (m odd) -> A000118(k^2) = 24 * σ(m^2) where σ(x) is the sum of
  *            divisors of x. The function caches partia...
- * Range:     u8 n <= 4, u16 n <= 29, u32 n <= 150, u64 n <= 150,
- *            u128 n <= 150, big any n
- * Validated: standard, pass, 55 terms through n = 141 (2026-11-03)
+ * Range:     u8 n <= 4, u16 n <= 29, u32 n <= 1208, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

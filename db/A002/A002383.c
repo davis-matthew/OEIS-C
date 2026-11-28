@@ -8,7 +8,7 @@
  *            (deterministic Miller-Rabin test)
  * Range:     u8 n <= 9, u16 n <= 66, u32 n <= 7364, u64 n <= 10751,
  *            u128 n <= 10751, big any n
- * Validated: standard, pass, 61 terms through n = 9531 (2026-11-03)
+ * Validated: full, pass, 10751 terms through n = 10751 (2026-11-20)
  * Helpers:   is_prime_u64, mulmod, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

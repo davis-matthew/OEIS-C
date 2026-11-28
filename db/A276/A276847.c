@@ -7,8 +7,8 @@
  * Keywords:  sign, mult
  * Formula:   not stated
  * Range:     i8 n <= 2322, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9430 (2026-11-03)
+ *            i128 n <= 10000, big n <= 5440
+ * Validated: full, timeout, 5440 terms through n = 5440 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

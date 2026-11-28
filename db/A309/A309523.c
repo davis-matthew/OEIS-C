@@ -9,7 +9,7 @@
  *            a(n-3) + 4*a(n-8) - 4*a(n-9) + 4*a(n-10) - 4*a(n-11) for n>11
  * Range:     u8 n <= 20, u16 n <= 52, u32 n <= 116, u64 n <= 244,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 66 terms through n = 929 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n, smallest_prime_factor(n))
  * Range:     u8 n <= 14, u16 n <= 34, u32 n <= 90, u64 n <= 220,
  *            u128 n <= 528, big any n
- * Validated: standard, pass, 71 terms through n = 9510 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

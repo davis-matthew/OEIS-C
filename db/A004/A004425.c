@@ -7,9 +7,9 @@
  * Formula:   n*a(n) = Sum_{k>=1, k^2<=n} 2*(-23*k^2 - n)*a(n-k^2), a(0) = 1
  *            (J.C.P. Miller power recurrence for theta(x)^(-24), theta(x) = 1
  *            + 2*Sum_{k>=1} x^(k^2))
- * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 8, i64 n <= 21, i128 n <= 62,
+ * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 8, i64 n <= 21, i128 n <= 44,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 9523 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

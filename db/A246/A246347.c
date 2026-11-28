@@ -10,7 +10,7 @@
  *            construct powers of two
  * Range:     u8 n <= 13, u16 n <= 29, u32 n <= 61, u64 n <= 112,
  *            u128 n <= 112, big any n
- * Validated: standard, pass, 61 terms through n = 111 (2026-11-01)
+ * Validated: full, pass, 112 terms through n = 112 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

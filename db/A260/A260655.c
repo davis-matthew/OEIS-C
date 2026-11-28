@@ -8,7 +8,7 @@
  *            Catalan(0)=1)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 611 (2026-11-03)
+ * Validated: full, pass, 639 terms through n = 638 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,7 +40,6 @@ static void ensure_cache(idx_t n)
         cache_len = 1;
         cache = alloc_seq_array(1);
         cache[0] = (seq_t)1;   /* a(0) = 1 */
-        return;
     }
 
     if (n + 1 <= cache_len)

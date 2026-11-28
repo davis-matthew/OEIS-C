@@ -7,7 +7,7 @@
  * Formula:   a(n) = (6*n + 4)^5
  * Range:     u8 none, u16 n <= 0, u32 n <= 13, u64 n <= 1187, u128 n <= 3000,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 2759 (2026-11-01)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

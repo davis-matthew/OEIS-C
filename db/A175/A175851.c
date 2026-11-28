@@ -9,7 +9,7 @@
  *            composite n
  * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 98 terms through n = 9451 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -71,7 +71,14 @@ static void build_sieve(idx_t limit)
 /* Ensure the sieve contains all primes up to at least n. */
 static void ensure_sieve(idx_t n)
 {
-    if (n > sieve_limit) build_sieve(n);
+    /* free the old tables and go to at least twice the old bound (the old
+       code rebuilt from scratch per new n and leaked: abort at 29269) */
+    if (n > sieve_limit) {
+        idx_t lim = n < 2 * sieve_limit ? 2 * sieve_limit : n;
+        free(sieve);
+        free(prime_list);
+        build_sieve(lim);
+    }
 }
 
 /* Return the greatest prime ≤ n. For n < 2 it returns 1 as a sentinel. */

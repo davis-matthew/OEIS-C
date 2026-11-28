@@ -8,7 +8,7 @@
  *            odd, otherwise a(A006068(n)/2)
  * Range:     u8 n <= 4369, u16 n <= 4369, u32 n <= 4369, u64 n <= 4369,
  *            u128 n <= 4369, big any n
- * Validated: standard, pass, 137 terms through n = 4273 (2026-11-07)
+ * Validated: full, pass, 4370 terms through n = 4369 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

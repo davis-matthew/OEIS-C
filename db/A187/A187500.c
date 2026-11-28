@@ -12,7 +12,7 @@
  *            a(0)–a(11) = {1,0,0,1,0,1,2,1,2,4,3,5}
  * Range:     u8 n <= 23, u16 n <= 41, u32 n <= 77, u64 n <= 149,
  *            u128 n <= 292, big any n
- * Validated: standard, pass, 63 terms through n = 971 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

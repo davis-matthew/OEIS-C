@@ -10,7 +10,7 @@
  *            a(n) is obtained by reading the triangle row‑by‑row
  * Range:     u8 n <= 21, u16 n <= 42, u32 n <= 82, u64 n <= 164,
  *            u128 n <= 328, big any n
- * Validated: standard, pass, 69 terms through n = 1976 (2026-11-03)
+ * Validated: full, pass, 2047 terms through n = 2046 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = F(n/2+2)^(n+2) * ∏_{j=1}^{n/2-1} F(j+2)^4
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 58 (2026-11-01)
+ * Validated: full, pass, 60 terms through n = 60 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

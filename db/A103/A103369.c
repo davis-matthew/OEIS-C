@@ -10,9 +10,9 @@
  *            = sum of squares of the decimal digits of x otherwise. a(n) is
  *            the value that first reappears while iterating f from the start
  *            value n. It is found by Floyd’s cycle‑fin...
- * Range:     u8 n <= 456, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9483 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

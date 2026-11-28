@@ -8,7 +8,7 @@
  *            exactly with gcd reduction
  * Range:     u8 n <= 12, u16 n <= 15, u32 n <= 21, u64 n <= 36, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 990 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

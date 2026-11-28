@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest Fibonacci proper divisor of n, i.e. the greatest
  *            Fibonacci number < n that divides n
- * Range:     u8 n <= 753, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
+ * Range:     u8 n <= 255, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 132 terms through n = 8463 (2026-11-01)
+ * Validated: full, pass, 10946 terms through n = 10946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{k=0}^{n-1} (a(k) | a(n-1-k)), a(0) = 1
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 21, u64 n <= 41, u128 n <= 82,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1901 (2026-11-03)
+ * Validated: full, pass, 2098 terms through n = 2097 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

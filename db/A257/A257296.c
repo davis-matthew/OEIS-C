@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, easy, look
  * Formula:   a(n) = ⌊ (A007953(n)/A055642(n))*10^(A055642(n)-1) ⌋ = ⌊
  *            (sum_of_digits(n) * 10^(d-1)) / d ⌋ where d = digit_count(n)
- * Range:     u8 n <= 105, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 101, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 8948 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

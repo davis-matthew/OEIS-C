@@ -7,9 +7,9 @@
  * Formula:   a(n) = A297826(n) - A297826(n-1), where A297826: c(0)=1, c(1)=2,
  *            c(n) = 2*b(n-1) - b(n-2) + n, b = increasing positive integers
  *            not in c
- * Range:     u8 n <= 367, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 130, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9697 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

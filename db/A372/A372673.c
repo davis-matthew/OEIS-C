@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) is the n-th term of the array T where T(n,k) = phi(k*n) /
  *            phi(k) read by antidiagonals downwards
- * Range:     u8 n <= 796, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 480, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 121 terms through n = 9633 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

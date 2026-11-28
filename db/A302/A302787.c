@@ -11,7 +11,7 @@
  *            factorization; trailing zero bits are then removed
  * Range:     u8 n <= 31, u16 n <= 81, u32 n <= 205, u64 n <= 525,
  *            u128 n <= 1281, big any n
- * Validated: standard, pass, 107 terms through n = 8121 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

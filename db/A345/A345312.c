@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{p|n} (n/p)^gcd(p,n/p)
  * Range:     u8 n <= 24, u16 n <= 48, u32 n <= 120, u64 n <= 288,
  *            u128 n <= 840, big any n
- * Validated: standard, pass, 83 terms through n = 8899 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

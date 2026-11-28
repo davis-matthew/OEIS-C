@@ -8,7 +8,7 @@
  *            Catalan(k-1)*(4k-2)/(k+1), Catalan(0) = 1
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 18, u64 n <= 35, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1547 (2026-11-01)
+ * Validated: full, pass, 1657 terms through n = 1657 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

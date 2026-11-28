@@ -9,7 +9,7 @@
  *            factor before each multiplication
  * Range:     u8 n <= 13, u16 n <= 15, u32 n <= 19, u64 n <= 28, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 92 (2026-11-01)
+ * Validated: full, pass, 89 terms through n = 100 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, frac
  * Formula:   a(n) = denominator( Σ_{k=2..n} 1 / A051903(k) )
- * Range:     u8 n <= 23, u16 n <= 482, u32 n <= 9295, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 131, u32 n <= 8223, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9521 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   build_spf, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

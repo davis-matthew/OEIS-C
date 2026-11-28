@@ -10,7 +10,7 @@
  *            all terms ≤ 1875902 have been precomputed by a sieve
  * Range:     u8 n <= 38, u16 n <= 343, u32 n <= 436, u64 n <= 436,
  *            u128 n <= 436, big any n
- * Validated: standard, pass, 71 terms through n = 363 (2026-11-03)
+ * Validated: full, pass, 436 terms through n = 436 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

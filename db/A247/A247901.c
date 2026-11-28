@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A247682(n+1) - A247682(n), where A247682 lists the
  *            composite numbers 18k+5 (search)
- * Range:     u8 n <= 4, u16 n <= 3140, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 2547, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9970 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look
  * Formula:   a(n) = gcd( sum_{k=1..n} prime(k), product_{j=1..n} prime(j) )
- * Range:     u8 n <= 13, u16 n <= 158, u32 n <= 2006, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 157, u32 n <= 570, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9916 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,38 +4,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(1) = 12; a(i+1) = f(a(i)), f the A006369 map: 2x/3 if 3 | x, (4x-1)/3 if x == 1, (4x+1)/3 if x == 2 (mod 3)
+ *            (the terms 12, 8, 11, 15, 10, 13, ... follow A006369, the inverse of A006368)
  * Range:     u8 n <= 23, u16 n <= 71, u32 n <= 358, u64 n <= 683,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 70 terms through n = 970 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- *  Sequence A094332: iterate map from A006368 starting at 12.
- *  The map f is defined as follows:
- *      If n is divisible by 3:          f(n) = n - n/3   // i.e. 2n/3
- *      Otherwise:                       f(n) = n + ( (n+2)/3 - δ )
- *          where δ = 1 if n≡1 or 4 (mod 6), otherwise δ = 0.
- *  The sequence a satisfies a(1) = 12, a(n+1) = f(a(n)).
- */
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    seq_t val = (seq_t)12;      /* a(1) */
-    for (idx_t i = 1; i < n; ++i) {
-        if ((val % (seq_t)3) == 0)
-            /* n divisible by 3: subtract n/3 */
-            val = val - val / (seq_t)3;
-        else {
-            /* n not divisible by 3: add ceil(n/3) with a possible -1 */
-            seq_t inc = (val + (seq_t)2) / (seq_t)3;     /* ceil(n/3) */
-            seq_t r6 = val % (seq_t)6;
-            if (r6 == (seq_t)1 || r6 == (seq_t)4)
-                inc -= (seq_t)1;
-            val += inc;
-        }
-    }
-    return val;
+/* The trajectory is followed exactly in multi-limb arithmetic (terms can
+   exceed 128 bits and come back down) and each term is folded into seq_t
+   (exact in the big build, mod 2^w where it does not fit). */
+static void step(bn *x)
+{
+    uint32_t r = bn_mod_u32(x, 3);
+    if (r == 0) { bn_mul_u32(x, 2); bn_divmod_u32(x, 3); }
+    else { bn_mul_u32(x, 4); if (r == 1) bn_sub_u64(x, 1); else bn_add_u64(x, 1); bn_divmod_u32(x, 3); }
+}
+
+seq_t a(idx_t n)
+{
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    uint64_t N = (uint64_t)n;
+    if (!started || N < at) { bn_set_u64(&x, 12); at = 1; started = 1; }
+    while (at < N) { step(&x); at++; }
+    return bn_to_seq(&x);
 }

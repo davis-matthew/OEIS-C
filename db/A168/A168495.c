@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^floor(n^2/3)
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 77 (2026-11-01)
+ * Validated: full, pass, 80 terms through n = 79 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

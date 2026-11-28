@@ -10,7 +10,7 @@
  *            n=2 with k from 1 to n‑1
  * Range:     u8 n <= 19901, u16 n <= 19901, u32 n <= 19901, u64 n <= 19901,
  *            u128 n <= 19901, big any n
- * Validated: standard, pass, 95 terms through n = 9737 (2026-11-01)
+ * Validated: full, pass, 19900 terms through n = 19901 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

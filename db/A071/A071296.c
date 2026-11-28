@@ -11,9 +11,9 @@
  *            (F(1)=1, F(2)=1) and x = (F(n+1)+1)/2. The implementation uses
  *            the helper fib_pair(n, &Fn, &Fn1) which returns F(n) and F(n+1).
  *            For integral seq_t types 128‑bit intermediates are...
- * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 26, u64 n <= 48, u128 n <= 95,
+ * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 26, u64 n <= 48, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 480 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   fib_pair
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

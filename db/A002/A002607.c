@@ -10,7 +10,7 @@
  *            2*Re((x+i*y)^8), p = x^2+y^2, x even
  * Range:     i8 n <= 3, i16 n <= 15, i32 n <= 193, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9426 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

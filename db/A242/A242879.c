@@ -11,9 +11,9 @@
  *            prime(n-k)) for some prime q < prime(n-k). * If no such k
  *            exists, a(n) = 0. * This implementation precomputes prime
  *            numbers up to the n‑th prime * using a simple sieve and tests...
- * Range:     u8 n <= 59, u16 n <= 7976, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 59, u16 n <= 6929, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9789 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

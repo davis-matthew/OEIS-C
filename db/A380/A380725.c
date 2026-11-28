@@ -12,7 +12,7 @@
  *            required digit sum
  * Range:     u8 n <= 20, u16 n <= 3617, u32 n <= 74583, u64 n <= 74583,
  *            u128 n <= 74583, big any n
- * Validated: full, pass, 74583 terms through n = 74583 (2026-11-02)
+ * Validated: full, pass, 74583 terms through n = 74583 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

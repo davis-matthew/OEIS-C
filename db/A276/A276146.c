@@ -9,7 +9,7 @@
  *            d_k). a(0)=0
  * Range:     u8 n <= 40320, u16 n <= 40320, u32 n <= 40320, u64 n <= 40320,
  *            u128 n <= 40320, big any n
- * Validated: standard, pass, 137 terms through n = 8143 (2026-11-08)
+ * Validated: full, pass, 40321 terms through n = 40320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

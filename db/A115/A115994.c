@@ -10,7 +10,7 @@
  *            P_exact(m,k) = number of partitions of m into exactly k parts
  * Range:     u8 n <= 51, u16 n <= 200, u32 n <= 1017, u64 n <= 5900,
  *            u128 n <= 20615, big any n
- * Validated: standard, pass, 87 terms through n = 9463 (2026-11-03)
+ * Validated: full, pass, 20615 terms through n = 20615 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

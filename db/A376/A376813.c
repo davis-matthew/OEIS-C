@@ -8,7 +8,7 @@
  *            Prod_{j=1..k} (1 + x^j)^2
  * Range:     u8 n <= 62, u16 n <= 176, u32 n <= 548, u64 n <= 1874,
  *            u128 n <= 6812, big any n
- * Validated: standard, pass, 84 terms through n = 9882 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   A227932 – Evil numbers that can be written as a product of two
  *            odious numbers
- * Range:     u8 none, u16 n <= 1040, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9639 (2026-11-01)
+ * Range:     u8 none, u16 n <= 2058, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4927
+ * Validated: full, timeout, 4927 terms through n = 4927 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  base, easy, sign
  * Formula:   a(n) = Σ_{k≥0} b_k * (-1)^k, where n = Σ b_k (-2)^k and
  *            b_k∈{0,1}
- * Range:     i8 n <= 291, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 127, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 124 terms through n = 9314 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

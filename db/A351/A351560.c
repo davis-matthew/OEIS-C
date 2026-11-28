@@ -11,7 +11,7 @@
  *            σ(n)
  * Range:     u8 n <= 15, u16 n <= 63, u32 n <= 276, u64 n <= 660,
  *            u128 n <= 728, big any n
- * Validated: standard, pass, 102 terms through n = 7832 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

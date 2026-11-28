@@ -12,7 +12,7 @@
  *            sequence a(n) is the concatenation of all such rows
  * Range:     u8 n <= 151, u16 n <= 5996, u32 n <= 5996, u64 n <= 5996,
  *            u128 n <= 5996, big any n
- * Validated: standard, pass, 92 terms through n = 5947 (2026-11-03)
+ * Validated: full, pass, 5996 terms through n = 5996 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

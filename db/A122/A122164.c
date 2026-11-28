@@ -6,49 +6,34 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(0) = 0, a(1) = 1; if a(n-1) is even and s = 0: a(n) = a(n-1)/2, s = 1;
+ *            otherwise a(n) = a(n-1) + a(n-2), s = 0 (exact)
  * Range:     u8 n <= 25, u16 n <= 50, u32 n <= 100, u64 n <= 202,
  *            u128 n <= 404, big any n
- * Validated: standard, pass, 69 terms through n = 874 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Recurrence: 
-   a(0) = 0, a(1) = 1.
-   For n ≥ 2, let s be 0 initially.
-   If a(n‑1) is even and s == 0 then a(n) = a(n‑1)/2, s = 1;
-   otherwise a(n) = a(n‑1)+a(n‑2), s = 0. */
-
-#include <stdbool.h>
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    /* Handle the first two terms directly. */
+    static bn x = {0}, y = {0};                /* a(at-1), a(at) */
+    static uint64_t at = 0;
+    static int s = 0;
+    if (!at || (uint64_t)n < at) { bn_set_u64(&x, 0); bn_set_u64(&y, 1); at = 1; s = 0; }
     if (n == 0) return 0;
-    if (n == 1) return 1;
-
-    /* a(n‑2) and a(n‑1) for the recurrence. */
-    seq_t prev2 = 0;   /* a(0)          */
-    seq_t prev1 = 1;   /* a(1)          */
-
-    /* The flag s (0 = allow division, 1 = already divided). */
-    bool s = 0;
-
-    seq_t curr;
-    for (idx_t i = 2; i <= n; ++i) {
-        /* Even test: (prev1 & 1) == 0 checks if the least significant
-           bit is 0, i.e., prev1 is even. */
-        if (((prev1 & 1) == 0) && !s) {
-            curr = prev1 / 2;
-            s = true;
-        } else {
-            curr = prev1 + prev2;
-            s = false;
-        }
-        prev2 = prev1;
-        prev1 = curr;
+    while (at < (uint64_t)n) {
+        bn z = {0};
+        if (!bn_is_odd(&y) && !s) { bn_copy(&z, &y); bn_shr(&z, 1); s = 1; }
+        else { bn_add(&z, &x, &y); s = 0; }
+        bn_copy(&x, &y); bn_copy(&y, &z);
+        bn_free(&z);
+        at++;
     }
-    return prev1;
+    return bn_to_seq(&y);
 }

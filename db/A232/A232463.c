@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ways to write n = p + q - pi(q), where p and q
  *            are odd primes not exceeding n, and pi(q) is the number of
  *            primes <= q
- * Range:     u8 n <= 945, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9644 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

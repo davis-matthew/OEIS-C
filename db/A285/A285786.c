@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 859, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8247 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -86,6 +86,13 @@ static void ensure_sieve(idx_t need)
 {
     if (need <= max_limit)
         return;
+
+    /* the primes up to sqrt(need) must be known before the new range can
+     * be sieved with them; a first call with a large bound finds them first */
+    {
+        idx_t r = isqrt_u64(need);
+        if (r > max_limit && r < need) ensure_sieve(r);
+    }
 
     /* extend the bit‑set storage */
     size_t new_bytes = (need >> 3) + 1;

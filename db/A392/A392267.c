@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..⌊2n/3⌋} (k+1) * binomial(k, 2n-3k)
  * Range:     u8 n <= 11, u16 n <= 24, u32 n <= 50, u64 n <= 103,
  *            u128 n <= 213, big any n
- * Validated: standard, pass, 56 terms through n = 963 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

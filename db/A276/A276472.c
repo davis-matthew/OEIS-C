@@ -13,7 +13,7 @@
  *            T(2,1)=1. The sequence enumerates the triangle r...
  * Range:     u8 n <= 28, u16 n <= 90, u32 n <= 300, u64 n <= 1128,
  *            u128 n <= 4371, big any n
- * Validated: standard, pass, 71 terms through n = 5046 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

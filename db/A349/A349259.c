@@ -11,7 +11,7 @@
  *            1. m(v) is found by a knapsack DP over the first...
  * Range:     u8 none, u16 n <= 12, u32 n <= 20, u64 n <= 35, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 74 (2026-11-10)
+ * Validated: full, pass, 75 terms through n = 75 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

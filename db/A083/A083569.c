@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest m not occurring earlier such that m + n is
  *            prime. The sequence is a self‑inverse permutation: a(a(n)) = n
- * Range:     u8 n <= 131, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 129, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 863 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

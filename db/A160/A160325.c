@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = |{<x,y,z>: x,y,z=0,1,2,… & x(x+1)/2 + 4y² + (3z²−z)/2 =
  *            n}|
- * Range:     u8 n <= 11, u16 n <= 3785, u32 n <= 60000, u64 n <= 60000,
- *            u128 n <= 60000, big any n
- * Validated: standard, pass, 121 terms through n = 9504 (2026-11-01)
+ * Range:     u8 n <= 11, u16 n <= 2751, u32 n <= 60000, u64 n <= 60000,
+ *            u128 n <= 60000, big n <= 15065
+ * Validated: full, timeout, 15066 terms through n = 15065 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

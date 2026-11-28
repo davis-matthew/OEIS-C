@@ -9,7 +9,7 @@
  * Formula:   a(n) = least m≥1 such that (m+n) divides σ(m²)+σ(n²)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 44, u64 n <= 3190,
  *            u128 n <= 3190, big any n
- * Validated: standard, pass, 76 terms through n = 3034 (2026-11-01)
+ * Validated: full, pass, 3190 terms through n = 3190 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

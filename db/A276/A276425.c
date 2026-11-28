@@ -12,7 +12,7 @@
  *            memoised, so repeated calls share the partition...
  * Range:     u8 n <= 12, u16 n <= 32, u32 n <= 99, u64 n <= 346,
  *            u128 n <= 1290, big any n
- * Validated: standard, pass, 60 terms through n = 1847 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  * Formula:   a(n) = number of steps needed to reach (n^2)-1 from ((n+1)^2)-1
  *            * under the map k -> k - A002828(k), where A002828(k) is the
  *            minimal number * of integer squares summing to k
- * Range:     u8 n <= 7, u16 n <= 95, u32 n <= 1024, u64 n <= 1024,
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 111 terms through n = 1015 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

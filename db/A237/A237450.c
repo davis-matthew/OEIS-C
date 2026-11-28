@@ -13,7 +13,7 @@
  *            element in the lexicographically sorted list of all permutations
  * Range:     u8 n <= 16, u16 n <= 37, u32 n <= 86, u64 n <= 217,
  *            u128 n <= 596, big any n
- * Validated: standard, pass, 71 terms through n = 960 (2026-11-01)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            sufficient for n up to 10 000 (and thus for all tests)
  * Range:     u8 n <= 100023, u16 n <= 100023, u32 n <= 100023,
  *            u64 n <= 100023, u128 n <= 100023, big any n
- * Validated: standard, pass, 137 terms through n = 9442 (2026-11-01)
+ * Validated: full, pass, 100023 terms through n = 100023 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

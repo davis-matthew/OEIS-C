@@ -9,9 +9,9 @@
  * Formula:   a(n) = A080374(n) / A001223(n) where A080374(n) is the least
  *            common multiple of the first n prime gaps and A001223(n) is the
  *            nth prime gap (difference between the (n+1)th and nth primes)
- * Range:     u8 n <= 34, u16 n <= 217, u32 n <= 3644, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9907 (2026-11-01)
+ * Range:     u8 n <= 34, u16 n <= 217, u32 n <= 3644, u64 n <= 6698,
+ *            u128 n <= 6883, big n <= 6407
+ * Validated: full, timeout, 6407 terms through n = 6407 (2026-11-20)
  * Helpers:   ipow_idx, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

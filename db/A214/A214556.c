@@ -8,7 +8,7 @@
  * Formula:   a(n) = (190*100^(n+1) - 47*10^(n+1) - 8)/3
  * Range:     u8 none, u16 n <= 0, u32 n <= 2, u64 n <= 7, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 225 (2026-11-01)
+ * Validated: full, pass, 249 terms through n = 248 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

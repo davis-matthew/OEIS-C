@@ -11,9 +11,9 @@
  *            Hence the multiplicative formula * a(p^e) = (p^e) *
  *            (q^(e+1)-1)/(q-1), * where q = 1 for p=2, and q = prevprime(p)
  *            for odd primes. * This function implements that formula
- * Range:     u8 n <= 18, u16 n <= 262, u32 n <= 7296, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 262, u32 n <= 1636, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9786 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

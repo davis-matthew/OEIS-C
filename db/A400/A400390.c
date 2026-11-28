@@ -10,9 +10,9 @@
  *            table row n contains τ(n) entries, where τ(n) is the number of *
  *            positive divisors of n. The sequence a(n) is the nth element *
  *            in this row‑by‑row listing (offset 1)
- * Range:     u8 n <= 10032, u16 n <= 10032, u32 n <= 10032, u64 n <= 10032,
+ * Range:     u8 n <= 5213, u16 n <= 10032, u32 n <= 10032, u64 n <= 10032,
  *            u128 n <= 10032, big any n
- * Validated: standard, pass, 107 terms through n = 9077 (2026-11-01)
+ * Validated: full, pass, 10032 terms through n = 10032 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

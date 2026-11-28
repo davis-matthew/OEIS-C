@@ -12,7 +12,7 @@
  *            a(n)=0 if no such prime exists
  * Range:     u8 none, u16 none, u32 n <= 9, u64 n <= 10000, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 9214 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -165,8 +165,16 @@ static seq_t best_prime_from(seq_t cur)
     return best;
 }
 
+/* at least one digit must be appended: a(53) = 0, since 530..539 has no
+   prime (the old code returned 53 itself) */
 seq_t a(idx_t n)
 {
-    seq_t start = (seq_t)n;
-    return best_prime_from(start);
+    seq_t start = (seq_t)n, best = 0;
+    for (int d = 0; d < 10; ++d) {
+        seq_t nxt = start * 10 + (seq_t)d;
+        if (!seq_is_prime(nxt)) continue;
+        seq_t cand = best_prime_from(nxt);
+        if (cand > best) best = cand;
+    }
+    return best;
 }

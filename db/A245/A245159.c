@@ -8,9 +8,9 @@
  * Formula:   a(n) = (-3375 - 525*2^(4+n) - 1300*3^n + 3*5^n * +
  *            100*(297+9*2^(2+n)+2*3^n)*n) / 43200 * with a(1) = 1 (formula
  *            holds for n≥2)
- * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 19, u64 n <= 33, u128 n <= 60,
+ * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 19, u64 n <= 33, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 204 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

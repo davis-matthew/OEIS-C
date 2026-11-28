@@ -9,7 +9,7 @@
  *            is even, add 0 when n is odd
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 46, u64 n <= 92, u128 n <= 184,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 4738 (2026-11-03)
+ * Validated: full, pass, 4786 terms through n = 4785 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

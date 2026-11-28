@@ -7,9 +7,9 @@
  * Formula:   a(0) = 0; a(n) = A117966(A132141(n)) for n > 0, where A132141(n)
  *            = n + (3^floor(log_3(2n)) - 1)/2 and A117966 reads ternary
  *            digits with 2 -> -1
- * Range:     u8 n <= 133, u16 n <= 9841, u32 n <= 9841, u64 n <= 9841,
+ * Range:     u8 n <= 127, u16 n <= 9841, u32 n <= 9841, u64 n <= 9841,
  *            u128 n <= 9841, big any n
- * Validated: standard, pass, 84 terms through n = 9326 (2026-11-08)
+ * Validated: full, pass, 9842 terms through n = 9841 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

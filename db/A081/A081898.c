@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^n*(n^4 + 42*n^3 + 515*n^2 + 2034*n + 1944)/1944
  * Range:     u8 none, u16 n <= 3, u32 n <= 15, u64 n <= 33, u128 n <= 71,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

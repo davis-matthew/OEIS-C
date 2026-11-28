@@ -9,7 +9,7 @@
  *            2*a(n-5) - a(n-6) + 2*a(n-7) - a(n-8) for n >= 8
  * Range:     u8 n <= 9, u16 n <= 60, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 58 terms through n = 996 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

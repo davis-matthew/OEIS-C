@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{d|n, d+1 is prime} prime(1 + A286561(n, d+1))
  * Range:     u8 n <= 35, u16 n <= 359, u32 n <= 7559, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 105 terms through n = 9709 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

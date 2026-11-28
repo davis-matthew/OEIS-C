@@ -9,9 +9,9 @@
  * Formula:   a(n) equals the n‑th prime p such that p, shift2(p), and
  *            shift2(shift2(p)) are all prime, where shift2 increments every
  *            decimal digit of a number by 2 modulo 10 (ignoring carries)
- * Range:     u8 n <= 6, u16 n <= 127, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 6, u16 n <= 107, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 63 terms through n = 966 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

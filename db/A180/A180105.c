@@ -12,7 +12,7 @@
  *            decimal
  * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 48, u64 n <= 998,
  *            u128 n <= 3999, big any n
- * Validated: standard, pass, 52 terms through n = 3810 (2026-11-01)
+ * Validated: full, pass, 3999 terms through n = 3999 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

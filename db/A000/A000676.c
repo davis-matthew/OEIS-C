@@ -9,9 +9,9 @@
  *            h (T_0 = x), E_h = Euler transform of T_h (multisets; E_{-1} =
  *            1), T_{h+1} = x*E_h, D_h = T_h - T_{h-1}. A rooted tree is
  *            centered at its root iff the maximal child heig...
- * Range:     u8 n <= 11, u16 n <= 18, u32 n <= 29, u64 n <= 51, u128 n <= 92,
+ * Range:     u8 n <= 11, u16 n <= 18, u32 n <= 29, u64 n <= 51, u128 n <= 87,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 190 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            (1375*n^3-4475*n^2+4146*n-1008)*a(n-2) +
  *            2*(n-3)*(2*n-3)*(55*n-14)*a(n-3). Initial values: a(0)=1,
  *            a(1)=2, a(2)=11
- * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 11, u64 n <= 21, u128 n <= 39,
+ * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 11, u64 n <= 21, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 785 (2026-11-01)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

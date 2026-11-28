@@ -12,7 +12,7 @@
  *            condition
  * Range:     u8 n <= 7, u16 n <= 772, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9810 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length_u64, mem, mulmod, popcount
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

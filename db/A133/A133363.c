@@ -7,9 +7,9 @@
  * Formula:   m such that 1 + 3*m*(m+1)/2 is prime. a(n) returns the nth such
  *            m (a(1)=3). The function uses a static cache; it is fast for n
  *            up to about 20000
- * Range:     u8 n <= 4, u16 n <= 47, u32 n <= 5643, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 47, u32 n <= 5140, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9997 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

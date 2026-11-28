@@ -11,7 +11,7 @@
  *            N(2)=-2, N(3)= 5, N(4)=-1, N(5)=-1, N(6)= 1. For n≥7 t...
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 34, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

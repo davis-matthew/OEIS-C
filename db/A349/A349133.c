@@ -11,7 +11,7 @@
  *            A003958(p) = p-1
  * Range:     u8 n <= 47, u16 n <= 2879, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 96 terms through n = 9097 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

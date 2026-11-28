@@ -10,9 +10,9 @@
  *            that b(k) is a term of A160649 (A160649: c(1)=2,
  *            c(j+1)=c(j)+A001222(c(j))), else 0. Computed by a two-pointer
  *            merge of two increasing sequences
- * Range:     u8 n <= 786, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 248, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9374 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

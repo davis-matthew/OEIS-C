@@ -8,9 +8,9 @@
  *            ∏ a(p_i^{e_i}) where a(p^e) = 2*(p^((e+1)/2+1)-1)/(p-1) -
  *            p^((e+1)/2) - 1 if e is odd, a(p^e) = 2*(p^(e/2+1)-1)/(p-1) - 1
  *            if e is even
- * Range:     u8 n <= 12, u16 n <= 4855, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 190, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9778 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

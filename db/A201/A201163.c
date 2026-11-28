@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1)^(n+1) * (n^2 + n - 2) / 2, a(0)=2, a(1)=1
  * Range:     i8 n <= 15, i16 n <= 255, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 80 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

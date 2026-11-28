@@ -12,7 +12,7 @@
  *            O(n) per distinct new index
  * Range:     i8 n <= 494, i16 n <= 30030, i32 n <= 30030, i64 n <= 30030,
  *            i128 n <= 30030, big any n
- * Validated: standard, pass, 103 terms through n = 9745 (2026-11-03)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

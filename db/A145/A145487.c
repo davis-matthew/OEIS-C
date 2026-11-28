@@ -6,8 +6,8 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) = k such that 6k+5 and 12k+5 are both prime (OEIS A145487)
  * Range:     u8 n <= 65, u16 n <= 4760, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 8072, big any n
- * Validated: standard, pass, 79 terms through n = 9885 (2026-11-03)
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

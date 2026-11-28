@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ways to write the n‑th odd number 2*n-1 as 2^k
  *            + p^m * q^h, with k,m,h ≥ 1, p<q, p can be 1 (with m forced to
  *            1); p and q are odd primes
- * Range:     u8 n <= 698, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 128, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9099 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

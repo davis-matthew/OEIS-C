@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, tabl
  * Formula:   a(n) = i*j/gcd(i*j,i+j) where (i,j) satisfy * n =
  *            (i+j-2)*(i+j-1)/2 + i (1 ≤ i,j)
- * Range:     u8 n <= 508, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 480, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 94 terms through n = 4960 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

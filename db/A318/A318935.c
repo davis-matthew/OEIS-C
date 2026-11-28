@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, mult
  * Formula:   a(n) = Sum_{2^m divides n} 2^(3*m) = (8^(v2(n)+1)-1)/7
- * Range:     u8 n <= 3, u16 n <= 31, u32 n <= 2047, u64 n <= 16383,
+ * Range:     u8 n <= 3, u16 n <= 31, u32 n <= 1023, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 96 terms through n = 9472 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

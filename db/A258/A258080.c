@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = ((n concatenated with n+1) + (n+1 concatenated with n))
  *            mod n*(n+1)
- * Range:     u8 n <= 8, u16 n <= 105, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 8, u16 n <= 98, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 70 terms through n = 1978 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

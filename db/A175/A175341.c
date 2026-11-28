@@ -9,9 +9,9 @@
  *            μ(d) * C( floor(n²/d²) ) ) + 4, n > 0 * where μ is the Möbius
  *            function and * C(R) = #{ (x,y) : x,y ≥ 1, x² + y² ≤ R }. * The
  *            complete set of lattice points is obtained by...
- * Range:     u8 n <= 7, u16 n <= 47, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9827 (2026-11-01)
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5948
+ * Validated: full, timeout, 5949 terms through n = 5948 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(n) = (24 + 20*n + 6*n^2 + n^3) / 24 (n even) a(n) = (12 + 17*n
  *            + 6*n^2 + n^3) / 24 (n odd, n mod 4 == 3) a(n) = (17*n + 6*n^2 +
  *            n^3) / 24 (n odd, n mod 4 == 1)
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1649, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1623, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9813 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

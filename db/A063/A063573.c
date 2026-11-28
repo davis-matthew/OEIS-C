@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1)^2 + 2*a(n-1)*sqrt(a(n-1)-1) + a(n-1), a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 5, u64 n <= 6, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 12 terms through n = 11 (2026-11-03)
+ * Validated: full, pass, 12 terms through n = 11 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = ⌊ (4·n·(n-1)) / A002326(2·n·(n-1)) ⌋ Equivalent: a(n) = ⌊
  *            ((2·n−1)²−1) / ord_m ⌋, where ord_m is the multiplicative order
  *            of 2 modulo m = (2·n−1)²
- * Range:     u8 n <= 8, u16 n <= 236, u32 n <= 1560, u64 n <= 1560,
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 1560, u64 n <= 1560,
  *            u128 n <= 1560, big any n
- * Validated: standard, pass, 100 terms through n = 1286 (2026-11-01)
+ * Validated: full, pass, 1560 terms through n = 1560 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_u64_idx, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

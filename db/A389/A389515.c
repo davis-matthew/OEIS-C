@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th non‑negative integer k such that the composition
  *            obtained from k in standard order has every maximal run R
  *            satisfy length(R) > first(R)
- * Range:     u8 n <= 12, u16 n <= 48, u32 n <= 48, u64 n <= 48, u128 n <= 48,
- *            big any n
- * Validated: partial, pass, 48 terms through n = 48 (2026-11-01)
+ * Range:     u8 n <= 12, u16 n <= 138, u32 n <= 1933, u64 n <= 1884,
+ *            u128 n <= 1882, big n <= 1933
+ * Validated: full, timeout, 1933 terms through n = 1933 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

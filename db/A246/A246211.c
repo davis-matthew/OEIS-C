@@ -11,7 +11,7 @@
  *            a(n)=A117967(1+a(-v)), else a(n)=A117968(a(v-1))
  * Range:     u8 n <= 9, u16 n <= 41, u32 n <= 284, u64 n <= 2187,
  *            u128 n <= 2187, big any n
- * Validated: standard, pass, 90 terms through n = 2173 (2026-11-07)
+ * Validated: full, pass, 2188 terms through n = 2187 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

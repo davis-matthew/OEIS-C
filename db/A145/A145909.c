@@ -9,9 +9,9 @@
  *            (k^2-1)/8, so a = 8*(k^2-1)/8 = k^2-1 else: let x = t / 24 (t is
  *            always divisible by 24 when k%3≠0) if x mod 3 == 0: a(n) = (8 *
  *            x) / 3 // A061039 = t/72 in this case else: a(...
- * Range:     u8 n <= 7, u16 n <= 128, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 62 terms through n = 4997 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

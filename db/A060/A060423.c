@@ -6,9 +6,9 @@
  * Keywords:  easy, nice, nonn
  * Formula:   a(n) = n*(n-1)*(n-3)/8 for n odd, * a(n) = n*(n-2)*(n-4)/8 for n
  *            even
- * Range:     u8 n <= 8, u16 n <= 42, u32 n <= 1878, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 42, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 8915 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

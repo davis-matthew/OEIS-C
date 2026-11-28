@@ -10,7 +10,7 @@
  *            hypotenuse A002144(n))
  * Range:     u8 none, u16 n <= 3, u32 n <= 25, u64 n <= 2549, u128 n <= 2549,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 2542 (2026-11-01)
+ * Validated: full, pass, 2549 terms through n = 2549 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

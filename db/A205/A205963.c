@@ -10,7 +10,7 @@
  *            A000118(n) = 8 * sum_{d|n, 4∤d} d
  * Range:     u8 n <= 5, u16 n <= 13, u32 n <= 35, u64 n <= 80, u128 n <= 169,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 809 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

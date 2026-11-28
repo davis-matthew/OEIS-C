@@ -5,81 +5,59 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, sign
- * Formula:   a(n) = floor(3*a(n-1)/2) - floor(3*a(n-2)/2) Initial values:
- *            a(0) = 1, a(1) = 1
+ * Formula:   a(0) = a(1) = 1, a(n) = floor(3 a(n-1)/2) - floor(3 a(n-2)/2) (signed; exact)
  * Range:     i8 n <= 27, i16 n <= 54, i32 n <= 109, i64 n <= 217,
  *            i128 n <= 437, big any n
- * Validated: standard, pass, 68 terms through n = 974 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
 
-/* Floor division of an integer by 2. Works for negative numbers. */
-static inline seq_t floor_div2(seq_t x)
+typedef struct { bn m; int neg; } sbn;
+
+/* floor(3x/2) of a signed value */
+static void f32(sbn *r, const sbn *x)
 {
-    return (x >= 0) ? (x / 2) : ((x - 1) / 2);
+    bn_copy(&r->m, &x->m); bn_mul_u32(&r->m, 3);
+    r->neg = x->neg;
+    if (r->neg && bn_is_odd(&r->m)) bn_add_u64(&r->m, 1);      /* toward -infinity */
+    bn_shr(&r->m, 1);
+    if (bn_is_zero(&r->m)) r->neg = 0;
 }
 
-/* floor(3*x/2) = x + floor(x/2) */
-static inline seq_t floor_mul3_div2(seq_t x)
+static void ssub(sbn *r, const sbn *x, const sbn *y)        /* r = x - y */
 {
-    return x + floor_div2(x);
+    bn t = {0};
+    int yn = !y->neg;
+    if (bn_is_zero(&y->m)) yn = 0;
+    if (x->neg == yn) { bn_add(&t, &x->m, &y->m); r->neg = x->neg; }
+    else if (bn_cmp(&x->m, &y->m) >= 0) { bn_sub(&t, &x->m, &y->m); r->neg = x->neg; }
+    else { bn_sub(&t, &y->m, &x->m); r->neg = yn; }
+    bn_copy(&r->m, &t);
+    if (bn_is_zero(&r->m)) r->neg = 0;
+    bn_free(&t);
 }
 
-/* Memoisation cache */
-static seq_t *cache = NULL;      /* array of computed terms */
-static size_t cache_capacity = 0; /* allocated size of cache */
-static idx_t  max_cached = 1;     /* last index that has been computed */
-
-/* Ensure that the cache can contain terms up to index n. */
-static void ensure_cache(idx_t n)
-{
-    if (n <= max_cached)
-        return;
-
-    size_t new_capacity = (size_t)n + 1;
-    if (new_capacity <= cache_capacity && new_capacity > 0)
-        return;
-
-    if (cache_capacity == 0) {
-        cache = mem_new(seq_t, new_capacity);
-    } else {
-        cache = mem_resize(seq_t, cache, new_capacity);
-    }
-    if (!cache) abort();           /* allocation failed */
-
-    cache_capacity = new_capacity;
-
-    /* Base terms are always 1; set them on the first allocation. */
-    if (cache_capacity >= 2) {
-        cache[0] = 1;
-        cache[1] = 1;
-    }
-}
-
-/* Return the n‑th term of the sequence, any order of calls is supported. */
 seq_t a(idx_t n)
 {
-    if (n <= 1)          /* a(0) = 1; a(1) = 1 */
-        return 1;
-
-    ensure_cache(n);
-
-    if (max_cached >= n) /* term already computed */
-        return cache[n];
-
-    /* Compute missing terms starting from max_cached + 1 up to n. */
-    for (idx_t i = max_cached + 1; i <= n; ++i) {
-        seq_t prev1 = cache[i - 1];
-        seq_t prev2 = cache[i - 2];
-        cache[i] = floor_mul3_div2(prev1) - floor_mul3_div2(prev2);
+    static sbn x, y;                       /* a(at-1), a(at) */
+    static uint64_t at = 0;
+    if (!at || (uint64_t)n < at) { bn_set_u64(&x.m, 1); x.neg = 0; bn_set_u64(&y.m, 1); y.neg = 0; at = 1; }
+    if (n == 0) return 1;
+    while (at < (uint64_t)n) {
+        sbn p = {{0}, 0}, q = {{0}, 0}, z = {{0}, 0};
+        f32(&p, &y); f32(&q, &x);
+        ssub(&z, &p, &q);
+        bn_copy(&x.m, &y.m); x.neg = y.neg;
+        bn_copy(&y.m, &z.m); y.neg = z.neg;
+        bn_free(&p.m); bn_free(&q.m); bn_free(&z.m);
+        at++;
     }
-
-    max_cached = n;
-    return cache[n];
+    seq_t v = bn_to_seq(&y.m);
+    return y.neg ? (seq_t)0 - v : v;
 }

@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{d|n} A342001(d) * A325126(n/d); A325126 is
  *            multiplicative with g(p^k) = -p*(1-p)^(k-1) for k>=1, g(1)=1,
  *            and A342001(d) = Sum_{p^v||d} v*rad(d)/p
- * Range:     i8 n <= 1772, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 128, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9934 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

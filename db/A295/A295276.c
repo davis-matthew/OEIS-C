@@ -8,7 +8,7 @@
  * Formula:   a(n) = #{ k | 0 < k < n and a(k) AND n = 0 } (OEIS A295276)
  * Range:     u8 n <= 319, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 92 terms through n = 8183 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

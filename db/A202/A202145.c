@@ -12,7 +12,7 @@
  *            memory, which is adequate for n up to at least 10 000
  * Range:     i8 n <= 500, i16 n <= 500, i32 n <= 500, i64 n <= 500,
  *            i128 n <= 500, big any n
- * Validated: standard, pass, 94 terms through n = 448 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

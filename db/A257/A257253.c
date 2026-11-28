@@ -12,7 +12,7 @@
  *            read by antidiagonals
  * Range:     u8 n <= 54, u16 n <= 2700, u32 n <= 3321, u64 n <= 3321,
  *            u128 n <= 3321, big any n
- * Validated: standard, pass, 82 terms through n = 3180 (2026-11-07)
+ * Validated: full, pass, 3321 terms through n = 3321 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

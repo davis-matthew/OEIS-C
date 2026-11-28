@@ -7,9 +7,9 @@
  * Keywords:  sign, base, look
  * Formula:   a(n) is the smallest semiprime that ends with the decimal
  *            representation of n, or -1 if no such semiprime exists
- * Range:     i8 n <= 10, i16 n <= 1032, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 10, i16 n <= 1000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9968 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

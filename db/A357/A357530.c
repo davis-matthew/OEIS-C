@@ -11,7 +11,7 @@
  *            strings
  * Range:     u8 n <= 175, u16 n <= 8788, u32 n <= 8788, u64 n <= 8788,
  *            u128 n <= 8788, big any n
- * Validated: standard, pass, 81 terms through n = 8724 (2026-11-10)
+ * Validated: full, pass, 8789 terms through n = 8788 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

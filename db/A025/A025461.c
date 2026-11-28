@@ -7,9 +7,9 @@
  * Formula:   Number of partitions of n into 8 positive cubes * a(n) =
  *            coefficient of x^n in the generating function * a(n) = [x^n]
  *            Product_{k>=1} 1/(1 - x^(k^3)) with exactly 8 parts
- * Range:     u8 n <= 16127, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 124 terms through n = 9572 (2026-11-03)
+ * Range:     u8 n <= 16127, u16 n <= 65536, u32 n <= 65536, u64 n <= 64642,
+ *            u128 n <= 51379, big n <= 17918
+ * Validated: full, timeout, 17919 terms through n = 17918 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

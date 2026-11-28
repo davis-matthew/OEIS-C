@@ -11,7 +11,7 @@
  *            T(r,k) = Σ_{d | gcd(r,k)} d * μ(r/d) (µ = Möbius function)
  * Range:     i8 n <= 8645, i16 n <= 9870, i32 n <= 9870, i64 n <= 9870,
  *            i128 n <= 9870, big any n
- * Validated: standard, pass, 108 terms through n = 9497 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   gcd_idx, mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

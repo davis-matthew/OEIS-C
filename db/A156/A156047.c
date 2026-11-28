@@ -4,83 +4,38 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl, easy
- * Formula:   a(n) = entry T(r,k) of the triangle read by rows, with T(n,k) =
- *            (n+1)*(n+1)! / (k*(n-k+1)). Rows are numbered starting from 1;
- *            a(1)=4, a(2)=9, a(3)=9, a(4)=32, …
+ * Formula:   T(n,k) = (n+1) (n+1)!/(k (n-k+1)), rows n >= 1, k = 1..n (exact)
  * Range:     u8 n <= 10, u16 n <= 28, u32 n <= 66, u64 n <= 190,
  *            u128 n <= 561, big any n
- * Validated: standard, pass, 61 terms through n = 5030 (2026-11-03)
- * Helpers:   gcd, mem
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include "../utils/gcd.h"
-#include "../utils/mem.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static seq_t *fact = NULL;        /* factorial array, fact[i]=i! for i>=0   */
-static size_t fact_cap = 0;        /* number of entries stored in fact[] */
-
-/* Ensure factorials are computed up to index up_to (inclusive) */
-static void ensure_factorial(idx_t up_to)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    if (fact_cap > (size_t)up_to)
-        return;
-
-    size_t new_cap = (size_t)(up_to + 1);
-    seq_t *new_f = mem_resize(seq_t, fact, new_cap);
-    if (!new_f) { /* allocation failure – abort program (must not happen) */
-        abort();
-    }
-    fact = new_f;
-
-    if (fact_cap == 0) {   /* first time: set 0! = 1 */
-        fact[0] = 1;
-        fact_cap = 1;
-    }
-
-    for (idx_t i = (idx_t)fact_cap; i <= up_to; ++i) {
-        fact[i] = fact[i - 1] * ((seq_t)i);
-    }
-    fact_cap = new_cap;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    if (n < 1)              /* OEIS offset starts at 1 – return 0 for n=0 */
-        return (seq_t)0;
-
-    /* Find the row r such that 1+2+…+r >= n.  sum = r*(r+1)/2. */
-    idx_t r = 1;
-    idx_t sum = 1;
-    while (sum < n) {
-        ++r;
-        sum += r;
-    }
-    /* k is the position inside row r (1‑based) */
-    idx_t k = n - (r * (r - 1) / 2);
-
-    /* Prepare factorials up to r+1 */
-    ensure_factorial(r + 1);
-    seq_t num = fact[r + 1];
-    seq_t denom = 1;
-
-    /* Cancel k from numerator */
-    seq_t g1 = gcd(num, (seq_t)k);
-    num /= g1;
-    denom *= ((seq_t)k / g1);
-
-    /* Cancel (r-k+1) from numerator */
-    idx_t rem = r - k + 1;
-    seq_t g2 = gcd(num, (seq_t)rem);
-    num /= g2;
-    denom *= ((seq_t)rem / g2);
-
-    /* Multiply remaining (r+1) */
-    num *= ((seq_t)(r + 1));
-
-    /* Final division – result is an integer */
-    return num / denom;
+    uint64_t N = (uint64_t)idx, n = 1;
+    while (n * (n + 1) / 2 < N) n++;
+    uint64_t k = N - n * (n - 1) / 2;              /* row n >= 1, k = 1..n */
+    bn x = {0}, d = {0}, q = {0};
+    bn_set_u64(&x, n + 1);
+    for (uint64_t i = 2; i <= n + 1; i++) bn_mul_u64(&x, i);
+    bn_set_u64(&d, k); bn_mul_u64(&d, n - k + 1);
+    bn_divmod(&q, NULL, &x, &d);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&x); bn_free(&d); bn_free(&q);
+    return v;
 }

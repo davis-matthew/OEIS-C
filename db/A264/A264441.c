@@ -9,9 +9,9 @@
  *            function and τ(n) is the number of divisors of n. The
  *            implementation factorizes n by trial division, which is fast
  *            enough for n ≤ 10 000
- * Range:     u8 n <= 303, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 87 terms through n = 9623 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

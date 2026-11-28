@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 15, u16 n <= 145, u32 n <= 163, u64 n <= 163,
  *            u128 n <= 163, big any n
- * Validated: full, pass, 163 terms through n = 163 (2026-11-03)
+ * Validated: full, pass, 163 terms through n = 163 (2026-11-20)
  * Helpers:   get_digits, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

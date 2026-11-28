@@ -9,7 +9,7 @@
  *            representation of n
  * Range:     u8 n <= 16170, u16 n <= 16170, u32 n <= 16170, u64 n <= 16170,
  *            u128 n <= 16170, big any n
- * Validated: standard, pass, 122 terms through n = 9854 (2026-11-01)
+ * Validated: full, pass, 16171 terms through n = 16170 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

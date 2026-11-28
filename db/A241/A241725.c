@@ -12,7 +12,7 @@
  *            distinct-part partition into a partition of n'...
  * Range:     u8 n <= 35, u16 n <= 48, u32 n <= 82, u64 n <= 204,
  *            u128 n <= 677, big any n
- * Validated: standard, pass, 54 terms through n = 892 (2026-11-03)
+ * Validated: full, pass, 973 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

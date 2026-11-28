@@ -10,7 +10,7 @@
  *            computed by locating row then counting
  * Range:     u8 n <= 11732, u16 n <= 11732, u32 n <= 11732, u64 n <= 11732,
  *            u128 n <= 11732, big any n
- * Validated: standard, pass, 113 terms through n = 8597 (2026-11-10)
+ * Validated: full, pass, 11732 terms through n = 11732 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

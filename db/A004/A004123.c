@@ -9,7 +9,7 @@
  *            U(0,0) = 1 (e.g.f. of b: 1/(3-2*exp(x)))
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 374 (2026-11-03)
+ * Validated: full, pass, 392 terms through n = 392 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

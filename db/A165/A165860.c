@@ -7,7 +7,7 @@
  * Formula:   a(n) = 39^bigomega(n) (n ≥ 1)
  * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 127, u64 n <= 8191,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 8825 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

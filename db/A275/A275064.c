@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{i=0..8} floor((n+i)/9)!
  * Range:     u8 n <= 16, u16 n <= 22, u32 n <= 31, u64 n <= 45, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 624 (2026-11-01)
+ * Validated: full, pass, 684 terms through n = 683 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

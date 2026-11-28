@@ -8,7 +8,7 @@
  *            a(n-1) + (n*n + 13)/14 (n ≥ 1)
  * Range:     u8 n <= 21, u16 n <= 139, u32 n <= 5649, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9957 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            than spf(n)^2, where spf(n) is the smallest prime factor of n
  * Range:     u8 n <= 10001, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 136 terms through n = 8601 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) is the nth element of the triangle formed by the inferior
  *            divisors of each integer; row r lists all divisors d of r with d
  *            ≤ √r. The sequence is the concatenation of these rows (offset 1)
- * Range:     u8 n <= 199, u16 n <= 3550, u32 n <= 3550, u64 n <= 3550,
+ * Range:     u8 n <= 129, u16 n <= 3550, u32 n <= 3550, u64 n <= 3550,
  *            u128 n <= 3550, big any n
- * Validated: standard, pass, 116 terms through n = 3503 (2026-11-03)
+ * Validated: full, pass, 3550 terms through n = 3550 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

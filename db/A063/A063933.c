@@ -8,9 +8,9 @@
  * Formula:   a(n) = n - (p_prev(n) + p_next(n)) / 2 where p_prev(n) is the
  *            largest prime ≤ n and p_next(n) is the smallest prime ≥ n (a(n)
  *            = 0 when n is prime)
- * Range:     i8 n <= 1000, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 127, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 128 terms through n = 909 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

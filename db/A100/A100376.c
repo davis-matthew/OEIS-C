@@ -8,9 +8,9 @@
  * Formula:   a(n) = length of the longest strictly increasing run of greatest
  *            prime factors starting at n. Computed by sequentially checking
  *            gpf values from n upward
- * Range:     u8 n <= 1205, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9805 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

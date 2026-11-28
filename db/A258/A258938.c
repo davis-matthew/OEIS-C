@@ -9,7 +9,7 @@
  *            L(k)=L(k-1)+L(k-2) in a base-10^9 big integer
  * Range:     u8 n <= 73, u16 n <= 228, u32 n <= 228, u64 n <= 228,
  *            u128 n <= 228, big any n
- * Validated: standard, pass, 76 terms through n = 227 (2026-11-07)
+ * Validated: full, pass, 228 terms through n = 228 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

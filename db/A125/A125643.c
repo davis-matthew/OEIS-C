@@ -7,9 +7,9 @@
  * Formula:   a(n) = the nth element (starting at 1) of the sorted multiset *
  *            consisting of all perfect squares and all perfect cubes, * with
  *            sixth powers counted twice
- * Range:     u8 n <= 22, u16 n <= 296, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 22, u16 n <= 294, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 823 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

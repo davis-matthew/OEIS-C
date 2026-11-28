@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 1 if n is twice a square, otherwise 0
- * Range:     u8 n <= 100352, u16 n <= 100351, u32 n <= 100352,
- *            u64 n <= 100352, u128 n <= 100352, big any n
- * Validated: standard, pass, 145 terms through n = 9818 (2026-11-01)
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 100352, u64 n <= 100352,
+ *            u128 n <= 100352, big any n
+ * Validated: full, pass, 100353 terms through n = 100352 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

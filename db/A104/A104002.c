@@ -11,7 +11,7 @@
  *            reads the triangle T(r,k) = (r-k+1)*k^(r-k) in row-major order
  * Range:     u8 n <= 24, u16 n <= 59, u32 n <= 142, u64 n <= 386,
  *            u128 n <= 1091, big any n
- * Validated: standard, pass, 75 terms through n = 9847 (2026-11-01)
+ * Validated: full, pass, 11175 terms through n = 11176 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

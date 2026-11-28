@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy, nice
  * Formula:   start with n^2, then successively round down to highest multiple
  *            of n-1, n-2, ..., 1
- * Range:     u8 n <= 15, u16 n <= 287, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9233 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

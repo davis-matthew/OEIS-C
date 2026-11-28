@@ -10,7 +10,7 @@
  *            N/(n!*D), reduced by removing the small primes of n!*D from N
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 12, i64 n <= 20, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 425 (2026-11-03)
+ * Validated: full, pass, 446 terms through n = 446 (2026-11-20)
  * Helpers:   bit_length_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

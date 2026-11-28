@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{p|n, p prime} (n / p)!
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 25, u64 n <= 41, u128 n <= 69,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 802 (2026-11-01)
+ * Validated: full, pass, 897 terms through n = 897 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

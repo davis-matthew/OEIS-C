@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*n*(n+1) + 2*Sum_{i=2..n} (n+1-i)*(2*n+2-i)*phi(i)
  * Range:     u8 n <= 4, u16 n <= 20, u32 n <= 343, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9854 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -19,70 +19,34 @@
 #include <stdint.h>
 #include <stdlib.h>
 
-/* Helper allocation for seq_t (arbitrary‑precision or builtin integer) */
-static seq_t* seq_alloc(size_t cap) {
-#ifdef __cplusplus
-    return new seq_t[cap];
-#else
-    return (seq_t*)malloc(cap * sizeof(seq_t));
-#endif
-}
+/* phi(i) for 0 <= i < phi_len, as plain integers, re-sieved into a doubling
+   array (the old code copied into a fresh new[] array each time and leaked
+   the old one, and kept appending to its prime list: out of memory at 9436) */
+static uint64_t *phi_cache = NULL;
+static size_t phi_len = 0;
 
-static seq_t *phi_cache = NULL;           /* phi_cache[i] = φ(i) for 0 <= i < phi_len */
-static size_t phi_len = 0;                /* current length of phi_cache */
-
-/* List of primes discovered during the sieve. */
-static uint64_t *prime_list = NULL;
-static size_t prime_count = 0, prime_cap = 0;
-
-/* Ensure that phi_cache contains φ(i) for all 0 <= i <= n. */
 static void ensure_phi_upto(idx_t n)
 {
-    if ((idx_t)phi_len >= n + 1)
-        return;   /* already up to n */
-
-    /* Allocate a larger cache. */
-    size_t new_len = (size_t)n + 1;
-    seq_t *new_cache = seq_alloc(new_len);
-
-    /* Copy old values. */
-    for (size_t i = 0; i < phi_len; ++i)
-        new_cache[i] = phi_cache[i];
-
-    /* Initialise new entries with the identity value i. */
-    for (size_t i = phi_len; i < new_len; ++i)
-        new_cache[i] = (seq_t)i;
-
-    /* Linear sieve for φ up to new_len-1. */
-    for (size_t i = 2; i < new_len; ++i) {
-        if (new_cache[i] == (seq_t)i) {    /* i is prime */
-            new_cache[i] = (seq_t)(i - 1);
-            if (prime_count == prime_cap) {
-                size_t nc = prime_cap ? prime_cap * 2 : 64;
-                uint64_t *tmp = (uint64_t *)realloc(prime_list, nc * sizeof(uint64_t));
-                if (!tmp) abort();
-                prime_list = tmp;
-                prime_cap = nc;
-            }
-            prime_list[prime_count++] = (uint64_t)i;
-        }
-        for (size_t k = 0; k < prime_count; ++k) {
-            uint64_t p = prime_list[k];
-            size_t v = i * p;
-            if (v >= new_len)
-                break;
-            if (i % p == 0) {
-                new_cache[v] = new_cache[i] * (seq_t)p;
-                break;
-            } else {
-                new_cache[v] = new_cache[i] * (seq_t)(p - 1);
-            }
+    size_t L, i, k, np = 0;
+    uint64_t *pr;
+    if (phi_len >= (size_t)n + 1) return;
+    L = 2 * phi_len;
+    if (L < (size_t)n + 1) L = (size_t)n + 1;
+    free(phi_cache);
+    phi_cache = (uint64_t *)malloc(L * sizeof(uint64_t));
+    pr = (uint64_t *)malloc(L * sizeof(uint64_t));
+    if (!phi_cache || !pr) abort();
+    for (i = 0; i < L; i++) phi_cache[i] = 0;
+    if (L > 1) phi_cache[1] = 1;
+    for (i = 2; i < L; i++) {                  /* linear sieve */
+        if (phi_cache[i] == 0) { phi_cache[i] = i - 1; pr[np++] = i; }
+        for (k = 0; k < np && i * pr[k] < L; k++) {
+            if (i % pr[k] == 0) { phi_cache[i * pr[k]] = phi_cache[i] * pr[k]; break; }
+            phi_cache[i * pr[k]] = phi_cache[i] * (pr[k] - 1);
         }
     }
-
-    /* Replace the old cache.  (Memory leak is acceptable for the lifetime.) */
-    phi_cache = new_cache;
-    phi_len   = new_len;
+    free(pr);
+    phi_len = L;
 }
 
 /* OEIS sequence A344993 */
@@ -96,7 +60,7 @@ seq_t a(idx_t n)
     seq_t sum = 0;
     for (idx_t i = 2; i <= n; ++i) {
         seq_t term = (seq_t)(n + 1 - i) * (seq_t)(2 * n + 2 - i);
-        term *= phi_cache[i];
+        term *= (seq_t)phi_cache[i];
         sum += term;
     }
 

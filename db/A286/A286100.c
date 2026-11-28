@@ -9,7 +9,7 @@
  * Formula:   a(n) = k if n = 2k(k-1)+1 else 0
  * Range:     u8 n <= 10585, u16 n <= 10585, u32 n <= 10585, u64 n <= 10585,
  *            u128 n <= 10585, big any n
- * Validated: standard, pass, 136 terms through n = 9687 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

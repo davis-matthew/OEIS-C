@@ -9,7 +9,7 @@
  *            B(k)=(-1)^(k-1)*(|B(k-1)|+|B(k-2)|) for k≥3
  * Range:     i8 n <= 30, i16 n <= 97, i32 n <= 337, i64 n <= 1202,
  *            i128 n <= 4522, big any n
- * Validated: standard, pass, 71 terms through n = 9586 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

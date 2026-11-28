@@ -9,7 +9,7 @@
  *            sequence is defined for n ≥ 1, with a(1)=5
  * Range:     u8 n <= 7, u16 n <= 580, u32 n <= 11000, u64 n <= 11000,
  *            u128 n <= 11000, big any n
- * Validated: standard, pass, 63 terms through n = 8941 (2026-11-03)
+ * Validated: full, pass, 11000 terms through n = 11000 (2026-11-20)
  * Helpers:   is_prime_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

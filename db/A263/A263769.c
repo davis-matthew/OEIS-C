@@ -7,7 +7,7 @@
  * Formula:   a(n) = smallest prime q such that q ≡ -1 (mod prime(n)-1)
  * Range:     u8 n <= 23, u16 n <= 612, u32 n <= 6000, u64 n <= 6000,
  *            u128 n <= 6000, big any n
- * Validated: standard, pass, 64 terms through n = 5547 (2026-11-03)
+ * Validated: full, pass, 6000 terms through n = 6000 (2026-11-20)
  * Helpers:   gcd, is_prime_u64, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

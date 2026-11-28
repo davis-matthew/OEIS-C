@@ -6,9 +6,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = sum of divisors of n not divisible by 5 (equivalently
  *            a(n) = σ(n) - 5·σ(n/5))
- * Range:     u8 n <= 16, u16 n <= 1237, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8874 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

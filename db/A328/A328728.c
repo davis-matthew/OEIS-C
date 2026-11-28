@@ -9,9 +9,9 @@
  *            no two adjacent nonzero base-3 digits (found by unranking), and
  *            A328749(m) = Sum_{k: t_k>0} (-1)^t_k * 2^k over the ternary
  *            digits t_k of m
- * Range:     i8 n <= 32, i16 n <= 1309, i32 n <= 5461, i64 n <= 5461,
+ * Range:     i8 n <= 32, i16 n <= 1024, i32 n <= 5461, i64 n <= 5461,
  *            i128 n <= 5461, big any n
- * Validated: standard, pass, 76 terms through n = 5446 (2026-11-08)
+ * Validated: full, pass, 5461 terms through n = 5461 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

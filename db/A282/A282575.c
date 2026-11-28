@@ -13,7 +13,7 @@
  *            n>=3 the length is n-1
  * Range:     u8 n <= 12, u16 n <= 23, u32 n <= 49, u64 n <= 98, u128 n <= 201,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 4845 (2026-11-01)
+ * Validated: full, pass, 4952 terms through n = 4951 (2026-11-20)
  * Helpers:   binomial, ipow, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

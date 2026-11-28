@@ -13,7 +13,7 @@
  *            i=0..d-1, j=d-i, (row i, column j) * output T(i,j) in this o...
  * Range:     u8 n <= 12, u16 n <= 34, u32 n <= 61, u64 n <= 134,
  *            u128 n <= 526, big any n
- * Validated: standard, pass, 61 terms through n = 7432 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

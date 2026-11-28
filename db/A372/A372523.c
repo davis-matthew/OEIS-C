@@ -10,7 +10,7 @@
  *            | n, otherwise the concatenation of floor(n/k) and n mod k
  * Range:     u8 n <= 913, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 94 terms through n = 8543 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

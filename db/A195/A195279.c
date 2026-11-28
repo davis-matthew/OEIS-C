@@ -8,9 +8,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (64*n^5 + 160*n^4 + 168*n^3 + 92*n^2 + 26*n + 3) / 3
- * Range:     u8 none, u16 n <= 3, u32 n <= 44, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 36, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 186 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

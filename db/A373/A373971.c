@@ -9,9 +9,9 @@
  *            positive cubes, else 0. a(0) = 0, a(1) = 0, ... * The program
  *            simply checks all possible pairs of cubes up to the * integer
  *            cube root of n
- * Range:     u8 n <= 3255, u16 n <= 100079, u32 n <= 100080, u64 n <= 100080,
+ * Range:     u8 n <= 215, u16 n <= 64039, u32 n <= 100080, u64 n <= 100080,
  *            u128 n <= 100080, big any n
- * Validated: standard, pass, 143 terms through n = 9877 (2026-11-01)
+ * Validated: full, pass, 100081 terms through n = 100080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

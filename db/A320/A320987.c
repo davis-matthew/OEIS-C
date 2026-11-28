@@ -8,7 +8,7 @@
  *            >= 2, where F_k is the k-th Fibonacci number (F_0 = 0, F_1 = 1)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 6, u64 n <= 7, u128 n <= 9,
  *            big any n
- * Validated: standard, pass, 16 terms through n = 15 (2026-11-01)
+ * Validated: full, pass, 16 terms through n = 15 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

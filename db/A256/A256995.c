@@ -12,7 +12,7 @@
  *            antidiagonals starting with A(1,1) as a(2)
  * Range:     u8 n <= 38, u16 n <= 138, u32 n <= 530, u64 n <= 2082,
  *            u128 n <= 8258, big any n
- * Validated: standard, pass, 94 terms through n = 9955 (2026-11-03)
+ * Validated: full, pass, 10440 terms through n = 10441 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

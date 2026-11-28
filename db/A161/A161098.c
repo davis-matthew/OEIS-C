@@ -8,7 +8,7 @@
  * Formula:   G.f.: ∏_{k≥1} (1 + x^(10*k^2)/(1-x^(k^2)))
  * Range:     u8 n <= 242, u16 n <= 747, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 119 terms through n = 953 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

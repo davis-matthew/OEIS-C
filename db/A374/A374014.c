@@ -8,8 +8,8 @@
  *            powers. Computed by 16-fold convolution of the indicator
  *            sequence of fourth powers
  * Range:     u8 n <= 2, u16 n <= 21, u32 n <= 1846, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 64 terms through n = 9915 (2026-11-03)
+ *            u128 n <= 20000, big n <= 18298
+ * Validated: full, timeout, 18299 terms through n = 18298 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

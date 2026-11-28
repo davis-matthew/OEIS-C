@@ -10,9 +10,9 @@
  *            binomial(2k,k) + binomial(2m,m) is a primitive root modulo the *
  *            n‑th prime and the sum is < that prime. The function does a *
  *            direct search over all central binomial coefficients < prime
- * Range:     u8 n <= 54, u16 n <= 5619, u32 n <= 50000, u64 n <= 50000,
+ * Range:     u8 n <= 54, u16 n <= 5471, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 106 terms through n = 9532 (2026-11-01)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   binomial, factorize, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

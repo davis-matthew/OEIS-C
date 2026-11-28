@@ -9,7 +9,7 @@
  *            admissible x_2 is n^2 + k - ceiling(2*n*sqrt(k))
  * Range:     u8 n <= 7, u16 n <= 29, u32 n <= 476, u64 n <= 7032,
  *            u128 n <= 7032, big any n
- * Validated: standard, pass, 54 terms through n = 6789 (2026-11-01)
+ * Validated: full, pass, 7031 terms through n = 7032 (2026-11-20)
  * Helpers:   isqrt_ceil_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

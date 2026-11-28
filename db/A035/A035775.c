@@ -7,7 +7,7 @@
  * Formula:   a(n) = [x^(2n)]((1+x)/(1-x))^38
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 3, u64 n <= 9, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 227 (2026-11-01)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

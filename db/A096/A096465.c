@@ -12,7 +12,7 @@
  *            r*(r+1)/2; then a(n) = T(r,k)
  * Range:     u8 n <= 40, u16 n <= 87, u32 n <= 248, u64 n <= 774,
  *            u128 n <= 2552, big any n
- * Validated: standard, pass, 94 terms through n = 8174 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   mem, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

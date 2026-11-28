@@ -11,7 +11,7 @@
  *            Then a(n)=g when m is odd and a(n)=n/g when m...
  * Range:     u8 n <= 262, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 107 terms through n = 278 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   gcd_u64, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

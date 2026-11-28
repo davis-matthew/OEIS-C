@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = (s(n)+3)/6 where s(n) is the n‑th base‑6 palindrome
  *            starting with 3
- * Range:     u8 n <= 8, u16 n <= 89, u32 n <= 500, u64 n <= 500,
+ * Range:     u8 n <= 8, u16 n <= 86, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 64 terms through n = 499 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

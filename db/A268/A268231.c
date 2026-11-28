@@ -9,7 +9,7 @@
  *            submasks of r; a(n) = r(r+1)/2 + k, found by scanning rows
  * Range:     u8 n <= 113, u16 n <= 9239, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9804 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

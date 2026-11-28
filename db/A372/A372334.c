@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} (3*k)^(k-1) * binomial(n, k)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 13, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 321 (2026-11-01)
+ * Validated: full, pass, 335 terms through n = 334 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

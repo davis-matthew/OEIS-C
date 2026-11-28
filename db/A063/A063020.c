@@ -8,9 +8,9 @@
  *            (n-1)*(1819*n^3-6527*n^2+7350*n-2520)*a(n-1) +
  *            8*(2*n-3)*(4*n-9)*(4*n-7)*(17*n-10)*a(n-2), with a(0)=0, a(1)=1,
  *            a(2)=1
- * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 17, u64 n <= 32, u128 n <= 52,
+ * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 17, u64 n <= 32, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

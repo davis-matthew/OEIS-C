@@ -11,7 +11,7 @@
  *            the rows: a(0)=T(0,0), a(1)=T(1,0), a(2)=T(1,1...
  * Range:     u8 n <= 37, u16 n <= 96, u32 n <= 333, u64 n <= 1148,
  *            u128 n <= 4316, big any n
- * Validated: standard, pass, 82 terms through n = 7318 (2026-11-03)
+ * Validated: full, pass, 7381 terms through n = 7380 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

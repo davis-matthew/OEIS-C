@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = sigma(p^e) where p^e is the n‑th smallest prime power
  *            (i.e. A000961). sigma(p^e) = (p^(e+1) – 1)/(p – 1)
- * Range:     u8 n <= 11, u16 n <= 1218, u32 n <= 7693, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 71, u32 n <= 6636, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9610 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

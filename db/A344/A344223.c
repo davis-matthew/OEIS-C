@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..n} tau(gcd(k,n)^n)
  * Range:     u8 n <= 11, u16 n <= 41, u32 n <= 329, u64 n <= 6929,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 7415 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

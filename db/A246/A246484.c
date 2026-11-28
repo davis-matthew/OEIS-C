@@ -12,7 +12,7 @@
  *            45*a(n-8) + 25*a(n-9) - 39*a(n-10) - 3*a(n-11)...
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 17, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 202 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

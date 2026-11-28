@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/3)} 2^(n-k) * binomial(k, n-3*k)^2
  * Range:     u8 n <= 9, u16 n <= 16, u32 n <= 27, u64 n <= 53, u128 n <= 103,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 1882 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

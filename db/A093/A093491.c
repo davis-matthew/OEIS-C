@@ -8,7 +8,7 @@
  *            signature sieve
  * Range:     u8 n <= 57, u16 n <= 265, u32 n <= 265, u64 n <= 265,
  *            u128 n <= 265, big any n
- * Validated: standard, pass, 76 terms through n = 245 (2026-11-07)
+ * Validated: full, pass, 266 terms through n = 265 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A126760(A007494(n)), A007494(n) = 3*floor(n/2) + 2*(n mod
  *            2); A126760: a(0)=0, a(2n)=a(n), a(3n)=a(n), a(6n+1)=2n+1,
  *            a(6n+5)=2n+2
- * Range:     u8 n <= 509, u16 n <= 19683, u32 n <= 19683, u64 n <= 19683,
+ * Range:     u8 n <= 170, u16 n <= 19683, u32 n <= 19683, u64 n <= 19683,
  *            u128 n <= 19683, big any n
- * Validated: standard, pass, 137 terms through n = 9965 (2026-11-07)
+ * Validated: full, pass, 19684 terms through n = 19683 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

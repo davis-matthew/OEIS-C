@@ -11,7 +11,7 @@
  *            T_0(j)=1, T_1(j)=j, T_m(j)=2*j*T_{m-1}(j)-T_{m-2}(j)
  * Range:     i8 n <= 30, i16 n <= 59, i32 n <= 128, i64 n <= 316,
  *            i128 n <= 847, big any n
- * Validated: standard, pass, 82 terms through n = 9628 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

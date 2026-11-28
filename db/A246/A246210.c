@@ -11,7 +11,7 @@
  *            = n read in base 3 with digit 2 taken as -1
  * Range:     u8 n <= 27, u16 n <= 252, u32 n <= 2187, u64 n <= 2187,
  *            u128 n <= 2187, big any n
- * Validated: standard, pass, 92 terms through n = 2017 (2026-11-07)
+ * Validated: full, pass, 2188 terms through n = 2187 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

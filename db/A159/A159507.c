@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) - 98*(n-1)*a(n-2); a(0) = 1; a(1) = 1;
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 7, i64 n <= 13, i128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 93 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

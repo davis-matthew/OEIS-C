@@ -8,7 +8,7 @@
  *            =(2k-1)*a(2k-1)+(2k-2)*a(2k-3) (k≥1) (OEIS A271217)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 28, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 483 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

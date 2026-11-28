@@ -8,7 +8,7 @@
  *            and d is its last digit
  * Range:     u8 none, u16 n <= 1, u32 n <= 3, u64 n <= 7, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 385 (2026-11-01)
+ * Validated: full, pass, 389 terms through n = 389 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

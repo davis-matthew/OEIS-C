@@ -8,7 +8,7 @@
  *            the EKG sequence (search with per-prime pointers)
  * Range:     u8 n <= 210, u16 n <= 9296, u32 n <= 9296, u64 n <= 9296,
  *            u128 n <= 9296, big any n
- * Validated: standard, pass, 98 terms through n = 9240 (2026-11-10)
+ * Validated: full, pass, 9296 terms through n = 9296 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

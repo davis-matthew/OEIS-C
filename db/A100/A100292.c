@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n‑th distinct integer of the form a^5 + b^2 with
  *            a,b>0 (sorted increasingly)
- * Range:     u8 n <= 28, u16 n <= 1816, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 28, u16 n <= 1764, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 72 terms through n = 4551 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

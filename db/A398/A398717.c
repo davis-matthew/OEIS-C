@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, fini, changed
  * Formula:   not stated
- * Range:     u8 n <= 112, u16 n <= 1051, u32 n <= 1051, u64 n <= 1051,
+ * Range:     u8 n <= 139, u16 n <= 1051, u32 n <= 1051, u64 n <= 1051,
  *            u128 n <= 1051, big any n
- * Validated: standard, pass, 97 terms through n = 952 (2026-11-03)
+ * Validated: full, pass, 1051 terms through n = 1051 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

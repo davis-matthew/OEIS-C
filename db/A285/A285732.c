@@ -13,7 +13,7 @@
  *            (u+v‑2)*(u+v‑1)/2 + u
  * Range:     i8 n <= 152, i16 n <= 10585, i32 n <= 10585, i64 n <= 10585,
  *            i128 n <= 10585, big any n
- * Validated: standard, pass, 107 terms through n = 9699 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

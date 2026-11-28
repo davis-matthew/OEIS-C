@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of unordered pairs (i,j) with i≥1, j≥1 and *
  *            T(i)+T(j)=T(n), where T(k)=k(k+1)/2
- * Range:     u8 n <= 3, u16 n <= 63, u32 n <= 9493, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9493 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 63, u32 n <= 16383, u64 n <= 20000,
+ *            u128 n <= 20000, big n <= 11036
+ * Validated: full, timeout, 11036 terms through n = 11036 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

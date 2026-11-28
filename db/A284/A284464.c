@@ -8,7 +8,7 @@
  * Formula:   a(n) = number of compositions of n into squarefree divisors of n
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 41, u64 n <= 71, u128 n <= 143,
  *            big any n
- * Validated: standard, pass, 65 terms through n = 1955 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

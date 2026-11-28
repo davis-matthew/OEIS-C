@@ -7,8 +7,8 @@
  * Formula:   a(n) = all numbers of the form (k!)^m (k ≥ 1, m ≥ 1), sorted
  *            strictly increasing
  * Range:     u8 n <= 13, u16 n <= 30, u32 n <= 65, u64 n <= 142,
- *            u128 n <= 305, big any n
- * Validated: standard, pass, 57 terms through n = 9026 (2026-11-03)
+ *            u128 n <= 143, big any n
+ * Validated: full, pass, 9660 terms through n = 9660 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

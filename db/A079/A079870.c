@@ -5,44 +5,46 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = 1 (n=1); for n>1 a(n) = ceil(n^(1/Omega(n)))
- * Range:     u8 n <= 23, u16 n <= 59, u32 n <= 1943, u64 n <= 10000,
+ * Formula:   a(n) = ceiling(n^(1/Omega(n))), a(1) = 1
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9161 (2026-11-01)
- * Helpers:   bigomega, ipow
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/bigomega.h"
-#include "../utils/ipow.h"
 
-/* compute floor of k-th root of n: largest x such that x^k <= n */
-static seq_t floor_kthroot(seq_t n, seq_t k)
+/* x^k capped: returns n+1 as soon as the power exceeds n (no overflow) */
+static uint64_t cpow(uint64_t x, uint64_t k, uint64_t n)
 {
-    seq_t low = 1, high = n;
-    while (low < high) {
-        seq_t mid = (low + high + 1) / 2;          /* upper mid */
-        seq_t p = ipow(mid, k);
-        if (p <= n)
-            low = mid;
-        else
-            high = mid - 1;
+    unsigned __int128 r = 1;
+    for (uint64_t i = 0; i < k; i++) { r *= x; if (r > n) return n + 1; }
+    return (uint64_t)r;
+}
+
+/* floor(n^(1/k)) for n >= 1, k >= 1 */
+static uint64_t iroot(uint64_t n, uint64_t k)
+{
+    uint64_t lo = 1, hi = n;
+    while (lo < hi) {
+        uint64_t mid = lo + (hi - lo + 1) / 2;
+        if (cpow(mid, k, n) <= n) lo = mid; else hi = mid - 1;
     }
-    return low;
+    return lo;
+}
+
+static uint64_t bigomega64(uint64_t m)
+{
+    uint64_t c = 0;
+    for (uint64_t p = 2; p * p <= m; p++) while (m % p == 0) { m /= p; c++; }
+    return c + (m > 1);
 }
 
 seq_t a(idx_t n)
 {
-    if (n <= 1)
-        return (seq_t)1;
-
-    seq_t omega = bigomega(n);     /* Ω(n) ≥ 1 for n>1 */
-    seq_t root  = floor_kthroot((seq_t)n, omega);
-    seq_t pow   = ipow(root, omega);
-
-    return (pow == (seq_t)n) ? root : root + 1;
+    if (n <= 1) return 1;
+    uint64_t k = bigomega64((uint64_t)n), r = iroot((uint64_t)n, k);
+    return (seq_t)(cpow(r, k, (uint64_t)n) == (uint64_t)n ? r : r + 1);
 }

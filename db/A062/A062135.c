@@ -12,7 +12,7 @@
  *            (n>=1); for n>=1, m>=1: T(n,m) = T(n-1,m) + Σ_{k=m-1}^{n-...
  * Range:     u8 n <= 48, u16 n <= 125, u32 n <= 387, u64 n <= 1295,
  *            u128 n <= 4791, big any n
- * Validated: standard, pass, 82 terms through n = 9633 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

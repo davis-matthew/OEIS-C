@@ -7,9 +7,9 @@
  * Formula:   a(n) = |prime(k) - m²|, where k = smallest integer with k(k+1)/2
  *            ≥ n, and m = n - k(k-1)/2 - 1. (Row and column indices are
  *            0‑based.)
- * Range:     u8 n <= 188, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 152, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 82 terms through n = 4437 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

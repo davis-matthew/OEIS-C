@@ -9,9 +9,9 @@
  * Formula:   a(n) = the (n‑th) element of the flattened list of primitive
  *            triples (a,b,c) arising from three circles tangent to a line,
  *            sorted by the largest radius a
- * Range:     u8 none, u16 n <= 218, u32 n <= 3000, u64 n <= 3000,
+ * Range:     u8 none, u16 n <= 177, u32 n <= 3000, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 82 terms through n = 2993 (2026-11-03)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

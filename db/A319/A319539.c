@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 25, u16 n <= 60, u32 n <= 130, u64 n <= 317,
  *            u128 n <= 847, big any n
- * Validated: standard, pass, 82 terms through n = 1085 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -72,6 +72,16 @@ static void build_table(idx_t N, idx_t K)
     /* DP computation */
     for (idx_t n = 2; n <= N; ++n) {
         for (idx_t k = 1; k <= K; ++k) {
+            /* in seq_t under big (the old __int128 sum cut values past
+               2^127); 128-bit headroom for the fixed widths */
+#ifdef __cplusplus
+            seq_t sum = 0;
+            for (idx_t j = 1; j < n; ++j)
+                sum += T[j][k] * T[n - j][k];
+            if ((n & 1) == 0)
+                sum += T[n / 2][k];
+            T[n][k] = sum / 2;
+#else
             __int128 sum = 0;
             for (idx_t j = 1; j < n; ++j) {
                 sum += (__int128)T[j][k] * (__int128)T[n - j][k];
@@ -79,6 +89,7 @@ static void build_table(idx_t N, idx_t K)
             if ((n & 1) == 0)
                 sum += (__int128)T[n / 2][k];
             T[n][k] = (seq_t)(sum / 2);
+#endif
         }
     }
 

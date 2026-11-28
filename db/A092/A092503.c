@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^floor(n/2)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 15, u64 n <= 27, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 472 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            values are computed by dynamic programming over triples of rows
  * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 21, u64 n <= 47, u128 n <= 98,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 188 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

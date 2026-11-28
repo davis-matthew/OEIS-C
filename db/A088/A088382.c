@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n-th positive integer m such that m <= lpf(m)^4 (lpf
  *            is the least prime factor of m)
- * Range:     u8 n <= 17, u16 n <= 459, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 82, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9641 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(n,52) (binomial coefficient, n ≥ 52)
  * Range:     u8 n <= 53, u16 n <= 55, u32 n <= 60, u64 n <= 75, u128 n <= 137,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 9840 (2026-11-01)
+ * Validated: full, pass, 9949 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

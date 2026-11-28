@@ -5,41 +5,38 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
- * Formula:   simulate A366585 one leading-digit block at a time. Groups start
- *            at s with step d, where d = first digit of s and p =
- *            10^(len(s)-1). Keep s as d*p + o with 0 <= o < p. The run for
- *            digit d has a(n) = ceil((p - o)/d) terms. After the run, o' = o
- *            + a(n)*d - p and d moves to d+1; after digit 9, p bec...
+ * Formula:   lengths of the runs of equal leading digits in A366585 (the previous digit-group walk,
+ *            with every quantity exact)
  * Range:     u8 n <= 22, u16 n <= 40, u32 n <= 85, u64 n <= 175,
  *            u128 n <= 346, big any n
- * Validated: standard, pass, 72 terms through n = 1948 (2026-11-10)
- * Helpers:   none
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    seq_t p = 1;      /* 10^(k-1) for the current digit length k */
-    seq_t o = 0;      /* offset of the current group start inside block d*p */
-    int d = 1;        /* current leading digit */
-    idx_t i = 0;
-
-    for (;;) {
-        /* skip leading digits whose block contains no group start */
-        while (o >= p) {
-            o -= p;
-            d++;
-            if (d == 10) { p *= 10; d = 1; }
+/* same walk as before: p = 10^(digits-1), o = offset inside the block d*p;
+   count = (p - o + d - 1)/d, o <- o + count*d - p; all multi-limb */
+seq_t a(idx_t n)
+{
+    bn p = {0}, o = {0}, c = {0}, t = {0};
+    bn_set_u64(&p, 1); bn_set_u64(&o, 0);
+    uint32_t d = 1;
+    for (uint64_t i = 1;; i++) {
+        while (bn_cmp(&o, &p) >= 0) {
+            bn_sub(&o, &o, &p);
+            if (++d == 10) { bn_mul_u32(&p, 10); d = 1; }
         }
-        seq_t count = (p - o + (d - 1)) / d;
-        i++;
-        if (i == n) return count;
-        o = o + count * d - p;     /* 0 <= o < d */
-        d++;
-        if (d == 10) { p *= 10; d = 1; }
+        bn_sub(&c, &p, &o); bn_add_u64(&c, d - 1); bn_divmod_u32(&c, d);
+        if (i == (uint64_t)n) break;
+        bn_copy(&t, &c); bn_mul_u32(&t, d); bn_add(&o, &o, &t); bn_sub(&o, &o, &p);
+        if (++d == 10) { bn_mul_u32(&p, 10); d = 1; }
     }
+    seq_t v = bn_to_seq(&c);
+    bn_free(&p); bn_free(&o); bn_free(&c); bn_free(&t);
+    return v;
 }

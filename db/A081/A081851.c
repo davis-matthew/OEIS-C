@@ -6,42 +6,34 @@
  *
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   r = 2n+1, m_0 = ceil(r/4), m_(j+1) = ceil(r m_j / 4); a(n) = r m_j / 4 for the
+ *            first m_j == 0 (mod 4), -1 if m_j becomes stationary first (exact)
  * Range:     u8 n <= 4, u16 n <= 4, u32 n <= 26, u64 n <= 42, u128 n <= 275,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 9932 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Sequence A081851 – first integer reached by the recurrence
-   b₀ = (2n+1)/4
-   bₖ = b₀ * ⌈bₖ₋₁⌉
-   a(n) = first integer in (bₖ) or –1 if none is ever reached.
-   Offset: 2 (a(2) is the first listed term). */
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    /* r = 2n+1 (always odd > 1 for n ≥ 2) */
-    seq_t r = (seq_t)2 * n + (seq_t)1;
-
-    /* first ceil(b₀) = ceil(r/4) = (r+3)/4 */
-    seq_t m = (r + (seq_t)3) / (seq_t)4;
-
-    for (;;)
-    {
-        /* if m is divisible by 4, bₖ = r*m/4 is an integer */
-        if ((m & (seq_t)3) == (seq_t)0)
-            return (r * m) / (seq_t)4;
-
-        /* next m = ceil(r*m/4) = (r*m + 3)/4 */
-        seq_t prev = m;
-        m = (r * m + (seq_t)3) / (seq_t)4;
-
-        /* detect the trivial loop that occurs when r=3 (n=1, below offset) */
-        if (m == prev)
-            return (seq_t)-1;   /* unsigned –1 == max value */
+    uint64_t r = 2 * (uint64_t)n + 1;
+    bn m = {0}, p = {0};
+    bn_set_u64(&m, (r + 3) / 4);
+    seq_t res;
+    for (;;) {
+        bn_copy(&p, &m);
+        bn_mul_u64(&p, r);                      /* r m */
+        if (bn_mod_u32(&m, 4) == 0) { bn_shr(&p, 2); res = bn_to_seq(&p); break; }
+        bn_add_u64(&p, 3); bn_shr(&p, 2);       /* ceil(r m / 4) */
+        if (bn_cmp(&p, &m) == 0) { res = (seq_t)-1; break; }
+        bn_copy(&m, &p);
     }
+    bn_free(&m); bn_free(&p);
+    return res;
 }

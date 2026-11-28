@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum{k=0..floor(n/2)}(n-2k)^9 (OEIS A231308)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 11, u64 n <= 112, u128 n <= 9621,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 9566 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

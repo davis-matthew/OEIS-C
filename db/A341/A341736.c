@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = label of the n-th element of the semigroup S squared,
  *            equivalently a(n) = A341317(n,n) = A341318(n,n)
- * Range:     u8 n <= 10, u16 n <= 189, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 136, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9908 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

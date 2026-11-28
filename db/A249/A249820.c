@@ -12,7 +12,7 @@
  *            * a(1) = 0
  * Range:     i8 n <= 95, i16 n <= 3071, i32 n <= 3071, i64 n <= 3071,
  *            i128 n <= 3071, big any n
- * Validated: standard, pass, 117 terms through n = 2821 (2026-11-01)
+ * Validated: full, pass, 3071 terms through n = 3071 (2026-11-20)
  * Helpers:   build_spf, factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(n, A034448(n), A048250(n)), where A034448(n) =
  *            prod_{p^e||n} (p^e+1) and A048250(n) = prod_{p|n} (p+1)
- * Range:     u8 n <= 3070, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 137, u16 n <= 23729, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9308 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

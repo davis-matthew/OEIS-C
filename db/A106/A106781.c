@@ -8,7 +8,7 @@
  *            (so a(1) is the smallest such prime)
  * Range:     u8 none, u16 none, u32 n <= 1800, u64 n <= 1800, u128 n <= 1800,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 1668 (2026-11-03)
+ * Validated: full, pass, 1800 terms through n = 1800 (2026-11-20)
  * Helpers:   digit_sum_u64, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

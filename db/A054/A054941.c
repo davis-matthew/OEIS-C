@@ -10,7 +10,7 @@
  *            the logarithm of the egf: log( Σ_{n≥0} 3^{C(n,2)} x^n/n! )
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 6, u64 n <= 9, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 63 (2026-11-03)
+ * Validated: full, pass, 65 terms through n = 65 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

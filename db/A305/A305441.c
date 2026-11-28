@@ -9,7 +9,7 @@
  *            by a series expansion up to k = 10316
  * Range:     u8 n <= 99, u16 n <= 227, u32 n <= 227, u64 n <= 227,
  *            u128 n <= 227, big any n
- * Validated: standard, pass, 82 terms through n = 226 (2026-11-08)
+ * Validated: full, pass, 227 terms through n = 227 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

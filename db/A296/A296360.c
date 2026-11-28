@@ -11,7 +11,7 @@
  *            kept as q*W + r so no intermediate value exceeds the...
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 10, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 94 (2026-11-08)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

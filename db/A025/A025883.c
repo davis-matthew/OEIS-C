@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor((n^2+21*n)/630 + ((4*n^2+4*n+2) mod 5)/5 + ((n^2+6)
  *            mod 7)/7)
- * Range:     u8 none, u16 n <= 464, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 none, u16 n <= 244, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 98 terms through n = 4612 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

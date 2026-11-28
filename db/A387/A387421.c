@@ -10,9 +10,9 @@
  *            2*A057521(k). sigma(k) is the sum of the divisors of k.
  *            A057521(k) is the powerful part of k, i.e. the product of all
  *            prime powers pᵉ with e ≥ 2 in the factorization of k
- * Range:     u8 n <= 17, u16 n <= 1432, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 856, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9280 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

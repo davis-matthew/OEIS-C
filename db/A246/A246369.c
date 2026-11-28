@@ -10,7 +10,7 @@
  *            a(n) = 1 + a( n - π(n) - 1 ); π(n) = number of primes ≤ n
  * Range:     u8 n <= 32998, u16 n <= 32998, u32 n <= 32998, u64 n <= 32998,
  *            u128 n <= 32998, big any n
- * Validated: standard, pass, 136 terms through n = 8315 (2026-11-03)
+ * Validated: full, pass, 32998 terms through n = 32998 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

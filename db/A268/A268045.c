@@ -4,77 +4,59 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(n) = least k > 1 with C(n+k, n) squarefree: by Kummer, for
+ *            every prime p the addition n + k in base p has at most one carry
+ *            (only p with p^2 <= n + k can give two)
  * Range:     u8 n <= 46, u16 n <= 214, u32 n <= 477, u64 n <= 477,
  *            u128 n <= 477, big any n
- * Validated: standard, pass, 98 terms through n = 474 (2026-11-01)
+ * Validated: full, pass, 478 terms through n = 477 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Computes a(n) = least k > 1 such that C(n+k,n) is squarefree. */
-/* Uses incremental prime‑factor updates to test squarefreeness without
-   constructing the whole binomial. */
+#include <stdint.h>
 
-#include <stdbool.h>
-#include <string.h>
-#include <stddef.h>
-
-#define MAX_SPF 2000000          /* upper bound for precomputed primes */
-
-static uint32_t spf[MAX_SPF + 1];   /* smallest prime factor */
-static int      exp_cnt[MAX_SPF + 1]; /* current exponent count for each prime */
-static bool init_done = false;
-
-/* linear sieve for smallest prime factors */
-static void init_sieve(void)
+/* The old code factored n + k with a smallest-prime-factor table up to
+   2*10^6 and divided by zero past it (a(241) = 4949505). */
+static int A268045_carries_ok(uint64_t x, uint64_t y, uint64_t p)
 {
-    if (init_done) return;
-    for (size_t i = 0; i <= MAX_SPF; ++i) spf[i] = 0;
-    for (size_t i = 2; i <= MAX_SPF; ++i) {
-        if (spf[i] == 0) {                 /* i is prime */
-            spf[i] = (uint32_t)i;
-            if (i <= MAX_SPF / i)
-                for (size_t j = i * i; j <= MAX_SPF; j += i)
-                    if (spf[j] == 0) spf[j] = (uint32_t)i;
-        }
+    int c = 0, carry = 0;
+    while (x || y || carry) {
+        uint64_t s = x % p + y % p + (uint64_t)carry;
+        carry = s >= p;
+        c += carry;
+        if (c > 1) return 0;
+        x /= p; y /= p;
     }
-    init_done = true;
+    return 1;
 }
 
-/* Update exponent counts for factorization of x with sign (+1 or -1),
-   adjusting bad_count (number of primes with exponent > 1). */
-static void factor_update(idx_t x, int sign, int *exp_cnt, int *bad_count)
+static int A268045_isprime_small(uint64_t p)
 {
-    while (x > 1) {
-        uint32_t p = spf[(size_t)x];
-        int cnt = 0;
-        while (x % p == 0) {
-            x /= p;
-            ++cnt;
-        }
-        int before = exp_cnt[p];
-        int after = before + sign * cnt;
-        exp_cnt[p] = after;
-        if (before <= 1 && after > 1) ++(*bad_count);
-        else if (before > 1 && after <= 1) --(*bad_count);
-    }
+    uint64_t d;
+    if (p < 2) return 0;
+    for (d = 2; d * d <= p; d++) if (p % d == 0) return 0;
+    return 1;
 }
 
 seq_t a(idx_t n)
 {
-    init_sieve();
-    memset(exp_cnt, 0, sizeof(exp_cnt));
-    int bad_count = 0;
-
-    /* Initial product for k = 1: C(n+1,n) = n+1 */
-    factor_update(n + 1, +1, exp_cnt, &bad_count);
-    /* Denominator 1 is skipped */
-
-    for (idx_t k = 2; ; ++k) {
-        factor_update(n + k, +1, exp_cnt, &bad_count);
-        factor_update(k, -1, exp_cnt, &bad_count);
-        if (bad_count == 0) return (seq_t)k;   /* squarefree found */
+    static uint64_t pr[4096];
+    static uint64_t np = 0, top = 1;          /* primes <= top are in pr */
+    uint64_t N = (uint64_t)n, k;
+    for (k = 2;; k++) {
+        uint64_t s = N + k, i;
+        int ok = 1;
+        while ((top + 1) * (top + 1) <= s) {  /* extend to sqrt(s) */
+            top++;
+            if (A268045_isprime_small(top)) {
+                if (np == sizeof pr / sizeof pr[0]) break;
+                pr[np++] = top;
+            }
+        }
+        for (i = 0; i < np && pr[i] * pr[i] <= s; i++)
+            if (!A268045_carries_ok(N, k, pr[i])) { ok = 0; break; }
+        if (ok) return (seq_t)k;
     }
 }

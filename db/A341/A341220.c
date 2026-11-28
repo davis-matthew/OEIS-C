@@ -10,9 +10,9 @@
  *            n, 2*m is in row n+1, and if m is even and > 2, the odd x =
  *            inverse Gray code of m/2 is in row n+1 when x is odd and > 1.
  *            The rows are generated one at a time, sorted and concate...
- * Range:     u8 n <= 25, u16 n <= 508, u32 n <= 11792, u64 n <= 11792,
+ * Range:     u8 n <= 25, u16 n <= 371, u32 n <= 11792, u64 n <= 11792,
  *            u128 n <= 11792, big any n
- * Validated: standard, pass, 89 terms through n = 9858 (2026-11-10)
+ * Validated: full, pass, 11793 terms through n = 11792 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            y that gives a positive denominator d = 4xy – n(x+y). The
  *            largest z for that x is obtained when d is minimal; we search y
  *            in increasing order until we find a y where d d...
- * Range:     u8 n <= 8, u16 n <= 34, u32 n <= 514, u64 n <= 2000,
- *            u128 n <= 2000, big any n
- * Validated: standard, pass, 58 terms through n = 1985 (2026-11-01)
+ * Range:     u8 n <= 8, u16 n <= 34, u32 n <= 514, u64 n <= 48, u128 n <= 48,
+ *            big n <= 48
+ * Validated: full, timeout, 46 terms through n = 48 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

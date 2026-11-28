@@ -13,7 +13,7 @@
  *            so that subsequent calls reuse earlier work
  * Range:     u8 n <= 2463, u16 n <= 12386, u32 n <= 12386, u64 n <= 12386,
  *            u128 n <= 12386, big any n
- * Validated: standard, pass, 111 terms through n = 8949 (2026-11-03)
+ * Validated: full, pass, 12386 terms through n = 12386 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

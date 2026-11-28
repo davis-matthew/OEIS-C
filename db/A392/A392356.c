@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=0..⌊5n/9⌋} binomial(k,5n‑9k)
  * Range:     u8 n <= 20, u16 n <= 35, u32 n <= 67, u64 n <= 127,
  *            u128 n <= 249, big any n
- * Validated: standard, pass, 64 terms through n = 919 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

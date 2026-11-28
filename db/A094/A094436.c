@@ -11,7 +11,7 @@
  *            k) = F(k+1)·C(r, k)
  * Range:     u8 n <= 39, u16 n <= 111, u32 n <= 364, u64 n <= 1252,
  *            u128 n <= 4709, big any n
- * Validated: standard, pass, 82 terms through n = 5136 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

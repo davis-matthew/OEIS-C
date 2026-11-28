@@ -10,7 +10,7 @@
  *            k^(r-k). This is the row‑major flattening of the OEIS triangle
  * Range:     i8 n <= 12, i16 n <= 25, i32 n <= 60, i64 n <= 145,
  *            i128 n <= 370, big any n
- * Validated: standard, pass, 61 terms through n = 1170 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

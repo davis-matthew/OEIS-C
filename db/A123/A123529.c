@@ -6,9 +6,9 @@
  * Keywords:  frac, nonn
  * Formula:   a(n) = Omega(n) / gcd( sum_of_prime_factors(n), Omega(n) )
  *            (Denominator of the reduced average of the prime factors of n)
- * Range:     u8 n <= 5000, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 1027, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 121 terms through n = 4878 (2026-11-01)
+ * Validated: full, pass, 4999 terms through n = 5000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

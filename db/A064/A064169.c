@@ -9,7 +9,7 @@
  *            ... + 1/n and the fraction is reduced to lowest terms
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 24, u64 n <= 46, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 912 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

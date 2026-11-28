@@ -12,7 +12,7 @@
  *            -18*a(n-6)-14*a(n-7)+3*a(n-8)+2*a(n-9) for n>9
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 23, u64 n <= 48, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 55 (2026-11-03)
+ * Validated: full, pass, 55 terms through n = 55 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

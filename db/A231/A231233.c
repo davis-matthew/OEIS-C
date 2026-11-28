@@ -6,9 +6,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = greatest prime factor of r*k+1 where r is the row number
  *            given by n = (r-1)*r/2 + k (1 ≤ k ≤ r)
- * Range:     u8 n <= 22, u16 n <= 4129, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 22, u16 n <= 361, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 94 terms through n = 4865 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

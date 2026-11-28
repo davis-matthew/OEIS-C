@@ -11,7 +11,7 @@
  *            cached
  * Range:     u8 n <= 10, u16 n <= 507, u32 n <= 507, u64 n <= 507,
  *            u128 n <= 507, big any n
- * Validated: standard, pass, 83 terms through n = 502 (2026-11-03)
+ * Validated: full, pass, 507 terms through n = 507 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

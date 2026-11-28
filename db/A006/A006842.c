@@ -11,7 +11,7 @@
  *            + b)/d), starting from 0/1, 1/k
  * Range:     u8 n <= 10563, u16 n <= 10563, u32 n <= 10563, u64 n <= 10563,
  *            u128 n <= 10563, big any n
- * Validated: standard, pass, 128 terms through n = 9934 (2026-11-01)
+ * Validated: full, pass, 10563 terms through n = 10563 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

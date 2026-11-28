@@ -7,9 +7,9 @@
  * Formula:   a(n) = n - A285721(n, sigma(n)), where A285721(n,k) is the
  *            number of subtraction steps of the Euclidean algorithm on (n,k)
  *            until the two values are equal
- * Range:     u8 n <= 263, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 114 terms through n = 9346 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

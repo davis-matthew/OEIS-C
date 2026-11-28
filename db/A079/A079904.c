@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, tabl
  * Formula:   Let r = floor((sqrt(8*n+1)-1)/2). Then a(n) = r * (n -
  *            r*(r+1)/2)
- * Range:     u8 n <= 7, u16 n <= 1655, u32 n <= 11475, u64 n <= 11475,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 11475, u64 n <= 11475,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 94 terms through n = 9888 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

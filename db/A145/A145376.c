@@ -9,9 +9,9 @@
  * Formula:   a(n) = least prime q such that T(q·p_n) – q·p_n is a triangular
  *            number, where T(m) is the smallest triangular number ≥ m and p_n
  *            is the n‑th prime (p_1 = 2)
- * Range:     u8 n <= 54, u16 n <= 6555, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 8891 (2026-11-02)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

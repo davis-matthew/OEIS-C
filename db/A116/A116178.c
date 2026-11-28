@@ -7,7 +7,7 @@
  * Formula:   a(3*n) = 0, a(3*n-1) = 1, a(3*n+1) = a(n)
  * Range:     u8 n <= 19683, u16 n <= 19683, u32 n <= 19683, u64 n <= 19683,
  *            u128 n <= 19683, big any n
- * Validated: standard, pass, 121 terms through n = 9636 (2026-11-01)
+ * Validated: full, pass, 19684 terms through n = 19683 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

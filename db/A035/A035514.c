@@ -10,7 +10,7 @@
  *            expansion of n using Fibonacci numbers 1, 2, 3, 5, 8, …
  * Range:     u8 n <= 11, u16 n <= 50, u32 n <= 372, u64 n <= 4179,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9396 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

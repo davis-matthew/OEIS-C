@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^2 mod p where p is the least prime greater than n
  * Range:     u8 n <= 522, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8450 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,8 +39,10 @@ static uint64_t next_prime_uint64(uint64_t n)
     uint64_t candidate = n + 1;
     while (1) {
         bool is_prime = true;
-        for (size_t i = 0; i < prime_count && prime_cache[i] * prime_cache[i] <= candidate; ++i) {
-            if (candidate % prime_cache[i] == 0) {
+        /* trial division by every d <= sqrt(candidate): the primes cached so
+           far need not reach sqrt(candidate) on a first call */
+        for (uint64_t d = 2; d * d <= candidate; ++d) {
+            if (candidate % d == 0) {
                 is_prime = false;
                 break;
             }

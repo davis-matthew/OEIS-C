@@ -10,7 +10,7 @@
  *            base; computed by incremental scan with memoized A219652 values
  * Range:     u8 n <= 53, u16 n <= 5155, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 74 terms through n = 9783 (2026-11-07)
+ * Validated: full, pass, 10081 terms through n = 10080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

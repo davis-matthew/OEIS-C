@@ -9,9 +9,9 @@
  *            m^2+3m+9 is the n-th prime of that form (m >= -1), and disc(K_m)
  *            = p^2. Analytic class number formula: h*R = p*|L(1,chi)|^2/4,
  *            with chi a cubic character mod p. L(1,chi) i...
- * Range:     u8 n <= 70, u16 n <= 644, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9377 (2026-11-03)
+ * Range:     u8 n <= 70, u16 n <= 644, u32 n <= 3708, u64 n <= 3708,
+ *            u128 n <= 3718, big n <= 3717
+ * Validated: full, timeout, 3717 terms through n = 3717 (2026-11-20)
  * Helpers:   is_prime_u64, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

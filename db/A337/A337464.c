@@ -6,65 +6,51 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, tabl
- * Formula:   not stated
+ * Formula:   T(n,k) = Sum_{j=0..n} (-k)^(n-j) C(2j,j) C(2n+1,2j) (0^0 = 1); antidiagonal s lists T(n, s-n)
  * Range:     i8 n <= 8, i16 n <= 34, i32 n <= 131, i64 n <= 369,
  *            i128 n <= 1066, big any n
- * Validated: standard, pass, 71 terms through n = 9407 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-26)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  OEIS A337464
-    Computed via the antidiagonal reading of the square array T(n,k)
-    defined by:
-          T(n,k) = Σ_{j=0..n} (-k)^(n‑j) * binomial(2*j,j) * binomial(2*n+1,2*j)
-    with T(0,k)=1.  For a given index n, find the diagonal d and row i
-    such that n = d(d+1)/2 + i (0 ≤ i ≤ d), then set k = d – i and evaluate
-    the above sum.  Special‐case k==0 (only the j==n term survives).  */
-/* Uses binomial from ../utils/binomial.h */
+#include <stdint.h>
+#include "../utils/mem.h"
 
-#include <stdlib.h>
-#include "../utils/binomial.h"
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
 
-/* external linkage function required by the test harness */
-seq_t a(idx_t n)
+static seq_t C(int64_t ni, int64_t ki)
 {
-    /* Find diagonal d and row i for index n.
-       cum is the number of terms before diagonal d (i.e. d*(d+1)/2). */
-    idx_t d = 0;
-    idx_t cum = 0;
-    while (cum + (d + 1) <= n) {
-        cum += d + 1;
-        ++d;
+    if (ni < 0 || ki < 0 || ki > ni) return 0;
+    uint64_t n = (uint64_t)ni, k = (uint64_t)ki;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-    idx_t i = n - cum;            /* row index (0 ≤ i ≤ d) */
-    idx_t k = d - i;              /* column index for T(i,k) */
+    return PC[n * (R + 1) + k];
+}
 
-    /* Special case k == 0: only j == i contributes. */
-    if (k == 0) {
-        seq_t bi = binomial(2 * i, i);          /* C(2i,i) */
-        idx_t t   = 2 * i + 1;                  /* 2i+1 */
-        return bi * (seq_t)t;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, s = 0;
+    while ((s + 1) * (s + 2) / 2 <= N) s++;
+    int64_t n = (int64_t)(N - s * (s + 1) / 2), k = (int64_t)s - n;   /* antidiagonal s lists T(n, s-n) */
+    seq_t tot = 0;
+    for (int64_t j = 0; j <= n; j++) {
+        seq_t p = 1;
+        for (int64_t e = 0; e < n - j; e++) p *= (seq_t)k;
+        seq_t t = p * C(2 * j, j) * C(2 * n + 1, 2 * j);
+        if ((n - j) & 1) tot -= t; else tot += t;
     }
-
-    /* General case: compute Σ_{j=0..i} (-k)^(i‑j) * C(2j,j) * C(2i+1,2j). */
-    seq_t base = -(seq_t)k;   /* (-k) as seq_t */
-    seq_t pow  = 1;           /* (-k)^i (will be divided by base each step) */
-
-    /* Compute (-k)^i first */
-    for (idx_t e = 1; e <= i; ++e) {
-        pow *= base;
-    }
-
-    seq_t result = 0;
-    for (idx_t j = 0; j <= i; ++j) {
-        seq_t term = pow;
-        term *= binomial(2 * j, j);
-        term *= binomial(2 * i + 1, 2 * j);
-        result += term;
-        /* Reduce exponent for next j: multiply by 1/(-k) => divide by base */
-        pow /= base;
-    }
-    return result;
+    return tot;
 }

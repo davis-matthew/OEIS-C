@@ -9,7 +9,7 @@
  *            p(n,x)=(x+1)*p(n-1,x)+n*x (OEIS A249756)
  * Range:     u8 n <= 47, u16 n <= 160, u32 n <= 608, u64 n <= 2241,
  *            u128 n <= 5252, big any n
- * Validated: standard, pass, 83 terms through n = 4519 (2026-11-03)
+ * Validated: full, pass, 5253 terms through n = 5252 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

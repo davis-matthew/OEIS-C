@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(8*n, n)*(6*n+1)/(7*n+1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 15, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 227 (2026-11-01)
+ * Validated: full, pass, 236 terms through n = 235 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

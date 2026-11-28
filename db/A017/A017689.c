@@ -4,61 +4,44 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = sigma_13(n) / gcd(sigma_13(n), n^13)
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 30, u128 n <= 920,
+ * Formula:   a(n) = numerator of sigma_13(n)/n^13 in lowest terms
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 6, u64 n <= 30, u128 n <= 920,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 9550 (2026-11-01)
- * Helpers:   factor_u64, ipow
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
 #include <stdlib.h>
-#include "../utils/factor_u64.h"
-#include "../utils/ipow.h"
+#include "../utils/bignum.h"
 
-static seq_t _gcd_seq_t(seq_t a, seq_t b)
-{
-    while (b != (seq_t)0) {
-        seq_t r = a % b;
-        a = b;
-        b = r;
-    }
-    return a;
-}
-
+/* sigma_{-k}(n) = sigma_k(n) / n^k with k = 13; reduced exactly with
+   multi-limb arithmetic, then folded into seq_t (exact mod 2^w). */
 seq_t a(idx_t n)
 {
-    if (n == 0)          /* not used, but guard against zero */
-        return (seq_t)0;
-
-    /* factorize n */
-    uint64_t primes[32];
-    uint64_t exps[32];
-    size_t cnt = 0;
-    factor_u64((uint64_t)n, primes, exps, &cnt);
-
-    seq_t sigma = (seq_t)1;          /* sigma_13(n) */
-    const uint64_t K = 13ULL;        /* exponent used in the sequence */
-
-    for (size_t i = 0; i < cnt; ++i) {
-        /* term contribution: 1 + p^13 + p^26 + ... + p^(13*e) */
-        seq_t term = (seq_t)1;
-        seq_t base_pow = ipow((seq_t)primes[i], (seq_t)K);  /* p^13 */
-        seq_t p_pow = (seq_t)1;
-        for (uint64_t j = 1; j <= exps[i]; ++j) {
-            p_pow *= base_pow;          /* p^(13*j) */
-            term += p_pow;
-        }
-        sigma *= term;
+    const uint64_t K = 13;
+    uint64_t m = (uint64_t)n;
+    bn s = {0}, nk = {0}, g = {0}, q = {0}, t = {0}, pk = {0};
+    bn_set_u64(&s, 1);
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        uint64_t e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        bn_pow_u64(&pk, p, K);                 /* 1 + p^K + ... + p^(eK) */
+        bn_set_u64(&t, 1);
+        bn sum = {0};
+        bn_set_u64(&sum, 1);
+        for (uint64_t j = 1; j <= e; j++) { bn_mul(&t, &t, &pk); bn_add(&sum, &sum, &t); }
+        bn_mul(&s, &s, &sum);
+        bn_free(&sum);
     }
-
-    /* n^13 */
-    seq_t n_pow_13 = ipow((seq_t)n, (seq_t)13ULL);
-
-    /* reduction: a(n) = sigma / gcd(sigma, n^13) */
-    seq_t g = _gcd_seq_t(sigma, n_pow_13);
-    return sigma / g;
+    bn_pow_u64(&nk, (uint64_t)n, K);
+    bn_gcd(&g, &s, &nk);
+    bn_divmod(&q, NULL, &s, &g);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&s); bn_free(&nk); bn_free(&g); bn_free(&q); bn_free(&t); bn_free(&pk);
+    return v;
 }

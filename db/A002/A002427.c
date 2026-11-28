@@ -11,7 +11,7 @@
  *            (2^m - 1)*B_m/m == -2^(m-1) * Sum_{k=1..(p-1)/2} k^((m...
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 13, i64 n <= 17, i128 n <= 29,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 308 (2026-11-03)
+ * Validated: full, pass, 315 terms through n = 314 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

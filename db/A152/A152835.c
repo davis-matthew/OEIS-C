@@ -7,9 +7,9 @@
  * Formula:   a(0) = -22; for n > 0, a(n) = n - a(n-1). Equivalent closed
  *            form: if n is even: a(n) = -22 + n/2 if n is odd : a(n) = 22 +
  *            (n+1)/2
- * Range:     i8 n <= 209, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 127, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 85 terms through n = 856 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

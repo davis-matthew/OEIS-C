@@ -7,7 +7,7 @@
  * Formula:   a(n) = min{k^n | k>=2, first digit of k^n is 2}
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 12, u64 n <= 19, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 688 (2026-11-01)
+ * Validated: full, pass, 703 terms through n = 703 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

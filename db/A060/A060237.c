@@ -8,7 +8,7 @@
  *            a(n‑3) with initial values a(1)=1, a(2)=7, a(3)=85
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 12, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 239 (2026-11-03)
+ * Validated: full, pass, 252 terms through n = 252 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

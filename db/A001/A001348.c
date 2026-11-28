@@ -8,7 +8,7 @@
  *            a sieve
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 11, u64 n <= 18, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 99 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   pow2_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

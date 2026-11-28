@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 1 if n can be written as 9k²+8k for some integer k,
  *            otherwise 0
- * Range:     u8 none, u16 n <= 386, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 none, u16 n <= 453, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 137 terms through n = 954 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

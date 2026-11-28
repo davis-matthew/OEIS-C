@@ -10,7 +10,7 @@
  *            A000040)
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 35, u64 n <= 119, u128 n <= 359,
  *            big any n
- * Validated: standard, pass, 73 terms through n = 7975 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   build_spf
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

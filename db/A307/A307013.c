@@ -12,7 +12,7 @@
  *            hexagonal spiral
  * Range:     i8 n <= 10092, i16 n <= 10092, i32 n <= 10092, i64 n <= 10092,
  *            i128 n <= 10092, big any n
- * Validated: standard, pass, 94 terms through n = 9991 (2026-11-01)
+ * Validated: full, pass, 10093 terms through n = 10092 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

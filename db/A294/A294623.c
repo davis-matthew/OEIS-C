@@ -8,7 +8,7 @@
  * Formula:   Product_{k>=1} (1 + x^{k*(5*k-3)/2})*(1 + x^{k*(5*k+3)/2})
  * Range:     u8 n <= 405, u16 n <= 1437, u32 n <= 6342, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 117 terms through n = 9720 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

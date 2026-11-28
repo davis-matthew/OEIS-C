@@ -10,7 +10,7 @@
  *            a small-prime filter, and each one is checked with Miller-Rabin
  * Range:     u8 n <= 15, u16 n <= 52, u32 n <= 420, u64 n <= 420,
  *            u128 n <= 420, big any n
- * Validated: standard, pass, 63 terms through n = 386 (2026-11-07)
+ * Validated: full, pass, 420 terms through n = 420 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

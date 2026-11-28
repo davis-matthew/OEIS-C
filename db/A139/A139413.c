@@ -8,9 +8,9 @@
  * Formula:   a(n) = digital_root( r * k ), where r = ceil( (sqrt(8n+1)-1)/2 )
  *            and k = n - r(r-1)/2 (x%9)+(x>0)*(x%9==0)*8 = digital_root(x)
  *            for x>0
- * Range:     u8 n <= 3469, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 135, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9383 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

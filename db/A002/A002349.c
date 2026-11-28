@@ -13,7 +13,7 @@
  *            p(k)^2 - n*q(k)^2 = +1); a(n) = 0 if n is a square
  * Range:     u8 n <= 28, u16 n <= 60, u32 n <= 108, u64 n <= 396,
  *            u128 n <= 1020, big any n
- * Validated: standard, pass, 91 terms through n = 9958 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

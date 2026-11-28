@@ -9,7 +9,7 @@
  * Formula:   a(r,k) = r!/(k! (r‑2k)!) (row r, position k, read by rows)
  * Range:     u8 n <= 17, u16 n <= 33, u32 n <= 87, u64 n <= 221,
  *            u128 n <= 621, big any n
- * Validated: standard, pass, 67 terms through n = 2518 (2026-11-01)
+ * Validated: full, pass, 2550 terms through n = 2549 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

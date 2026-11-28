@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = uphi(n) / gcd(n-1, uphi(n)), where * uphi(n) =
  *            product_{p^a || n} (p^a - 1) (p^a prime power divisor)
- * Range:     u8 n <= 327, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 258, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 109 terms through n = 8617 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

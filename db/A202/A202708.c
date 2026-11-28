@@ -7,7 +7,7 @@
  * Formula:   a(n) = digit_sum(n!)/9 for n ≥ 6 (n! is the usual factorial)
  * Range:     u8 n <= 276, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9589 (2026-11-01)
+ * Validated: full, pass, 9995 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

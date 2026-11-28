@@ -7,7 +7,7 @@
  * Formula:   a(n) = 11^n - n^11
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 7, i64 n <= 18, i128 n <= 36,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 285 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor(n*sqrt(8)) - floor((n-1)*sqrt(8))
  * Range:     u8 n <= 2, u16 n <= 45, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9990 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

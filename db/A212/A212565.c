@@ -7,9 +7,9 @@
  * Formula:   a(n) = (14*n^4 - 12*n^3 - 8*n^2 - 6*((-1)^n-1)*n + 3*((-1)^n-1))
  *            / 96 * (Equivalently: a(n) = (14*n^4 - 12*n^3 - 8*n^2 + (n odd ?
  *            12*n-6 : 0)) / 96)
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 191, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 132, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 56 terms through n = 956 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

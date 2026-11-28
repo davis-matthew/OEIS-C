@@ -10,9 +10,9 @@
  *            p^(e-1) + (e-1)p^(e-2) * for p ≡ ±1 (mod 5), e ≥ 1, * a(p^e) = 0
  *            if p ≡ ±2 (mod 5) and e odd, * a(p^e) = p^(e-2)(p^2+1) for p ≡
  *            ±2 (mod 5) and e even, e ≥ 2; * (in all other...
- * Range:     u8 n <= 78, u16 n <= 78, u32 n <= 78, u64 n <= 78, u128 n <= 78,
- *            big any n
- * Validated: partial, pass, 78 terms through n = 78 (2026-11-01)
+ * Range:     u8 n <= 115, u16 n <= 8568, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

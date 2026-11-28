@@ -11,7 +11,7 @@
  *            of set partitions of * {1,…,k*n} into blocks of size at most n
  * Range:     u8 n <= 22, u16 n <= 30, u32 n <= 39, u64 n <= 69, u128 n <= 109,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 489 (2026-11-03)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

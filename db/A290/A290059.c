@@ -8,7 +8,7 @@
  * Formula:   a(n) = binomial(2*prime(n)-1, prime(n)-1)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 259 (2026-11-01)
+ * Validated: full, pass, 261 terms through n = 261 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

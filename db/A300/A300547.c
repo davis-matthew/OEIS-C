@@ -6,8 +6,8 @@
  * Keywords:  sign, look
  * Formula:   a(n) = coefficient of x^n in ∏_{d|n} (1 - x^d)
  * Range:     i8 n <= 629, i16 n <= 3149, i32 n <= 20789, i64 n <= 65537,
- *            i128 n <= 65537, big any n
- * Validated: standard, pass, 102 terms through n = 9205 (2026-11-03)
+ *            i128 n <= 65537, big n <= 63449
+ * Validated: full, timeout, 63450 terms through n = 63449 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

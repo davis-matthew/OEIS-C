@@ -9,7 +9,7 @@
  * Formula:   a(1) = 1; for n > 1, a(n) = Σ_{p|n, p prime} a(n - n/p)
  * Range:     u8 n <= 153, u16 n <= 1644, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 96 terms through n = 8989 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

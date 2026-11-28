@@ -11,7 +11,7 @@
  *            (j==0 ? 1 : 240*sigma_3(j/2)), B(k) = [4|k] * r_A2(k/4...
  * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 123, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 42 terms through n = 9969 (2026-11-01)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

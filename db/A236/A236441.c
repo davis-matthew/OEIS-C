@@ -9,7 +9,7 @@
  *            e(p,q) = exponent of q in p!
  * Range:     i8 n <= 5041, i16 n <= 5041, i32 n <= 5041, i64 n <= 5041,
  *            i128 n <= 5041, big any n
- * Validated: standard, pass, 137 terms through n = 4686 (2026-11-07)
+ * Validated: full, pass, 5041 terms through n = 5041 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

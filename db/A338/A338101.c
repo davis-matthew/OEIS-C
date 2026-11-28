@@ -10,7 +10,7 @@
  *            (2 is prime 1)
  * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9551 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -62,8 +62,8 @@ ensure_primes_up_to(idx_t limit)
             }
         }
         if (is_p) {
-            if (primes_cnt == 16) {        /* grow array if full */
-                primes = (uint64_t *)realloc(primes, sizeof(uint64_t) * 32);
+            if (primes_cnt >= 16 && (primes_cnt & (primes_cnt - 1)) == 0) {   /* full: double it */
+                primes = (uint64_t *)realloc(primes, sizeof(uint64_t) * 2 * primes_cnt);
             }
             primes[primes_cnt++] = cand;
         }

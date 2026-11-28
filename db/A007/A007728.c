@@ -7,7 +7,7 @@
  * Formula:   G.f.: Product_{k>=0} (1 - x^(5*2^k))/(1 - x^(2^k))
  * Range:     u8 n <= 139, u16 n <= 8851, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9949 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

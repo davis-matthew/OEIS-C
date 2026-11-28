@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 14576*n^2 - 77924*n + 99292 for n > 4; a(1) = 0, a(2) =
  *            0, a(3) = 2240, a(4) = 22672
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 31, u64 n <= 31, u128 n <= 31,
- *            big any n
- * Validated: partial, pass, 31 terms through n = 31 (2026-11-01)
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 545, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

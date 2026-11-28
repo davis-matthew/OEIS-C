@@ -10,7 +10,7 @@
  *            260, a(2) = 472
  * Range:     u8 none, u16 n <= 18, u32 n <= 210, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 204 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

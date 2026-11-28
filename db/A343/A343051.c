@@ -13,7 +13,7 @@
  *            binomial and a(n)=16^k. All arithmetic uses seq_t
  * Range:     u8 n <= 2, u16 n <= 7, u32 n <= 17, u64 n <= 41, u128 n <= 114,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 1131 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

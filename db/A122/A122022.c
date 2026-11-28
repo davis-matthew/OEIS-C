@@ -8,7 +8,7 @@
  * Formula:   a(n) = a(n-1) - (n-1)*a(n-4), a(0)=0, a(1)=1, a(2)=2, a(3)=1
  * Range:     i8 n <= 10, i16 n <= 18, i32 n <= 29, i64 n <= 51, i128 n <= 91,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 914 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

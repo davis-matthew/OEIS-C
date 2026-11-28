@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum of proper divisors of n, with a(1) = 1
  * Range:     u8 n <= 143, u16 n <= 4096, u32 n <= 4096, u64 n <= 4096,
  *            u128 n <= 4096, big any n
- * Validated: standard, pass, 96 terms through n = 3961 (2026-11-01)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

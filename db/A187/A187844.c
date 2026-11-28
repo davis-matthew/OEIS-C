@@ -8,9 +8,9 @@
  *            the product of the decimal digits of n; if any digit is zero the
  *            result is zero; otherwise the result equals
  *            (-1)^{number_of_digits(n)} times the product of the digits
- * Range:     i8 n <= 287, i16 n <= 25000, i32 n <= 25000, i64 n <= 25000,
+ * Range:     i8 n <= 127, i16 n <= 25000, i32 n <= 25000, i64 n <= 25000,
  *            i128 n <= 25000, big any n
- * Validated: standard, pass, 105 terms through n = 9917 (2026-11-01)
+ * Validated: full, pass, 25001 terms through n = 25000 (2026-11-20)
  * Helpers:   digit_product, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

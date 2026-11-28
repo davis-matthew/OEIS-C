@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5^n - n^7
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 13, i64 n <= 27, i128 n <= 54,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 480 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

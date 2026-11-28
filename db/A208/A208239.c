@@ -9,7 +9,7 @@
  *            n + k - n/k and k is the m‑th divisor of n
  * Range:     u8 n <= 648, u16 n <= 1098, u32 n <= 1098, u64 n <= 1098,
  *            u128 n <= 1098, big any n
- * Validated: standard, pass, 97 terms through n = 1073 (2026-11-01)
+ * Validated: full, pass, 1098 terms through n = 1098 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

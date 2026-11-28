@@ -10,7 +10,7 @@
  *            a(n-1) - Σ_{k=2}^{n-1} k*a(n-k))
  * Range:     i8 n <= 7, i16 n <= 17, i32 n <= 33, i64 n <= 68, i128 n <= 136,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 970 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

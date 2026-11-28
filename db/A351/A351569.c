@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
  * Formula:   multiplicative: a(p^e) = (p^(e+1)-1)/(p-1) if e odd, else 1
- * Range:     u8 n <= 16, u16 n <= 5929, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 99 terms through n = 9791 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

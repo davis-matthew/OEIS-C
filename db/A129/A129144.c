@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1)=a(2)=1; for n>2: a(n)=s-(floor(sqrt(s)))^2, where
  *            s=sum_{i=1}^{n-1} a(i)
- * Range:     u8 n <= 18, u16 n <= 173, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 18, u16 n <= 255, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 98 terms through n = 1525 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

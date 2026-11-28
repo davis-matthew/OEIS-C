@@ -11,7 +11,7 @@
  *            coefficient, S = Stirling number of the second kind)
  * Range:     u8 n <= 16, u16 n <= 31, u32 n <= 70, u64 n <= 160,
  *            u128 n <= 419, big any n
- * Validated: standard, pass, 61 terms through n = 1956 (2026-11-01)
+ * Validated: full, pass, 2016 terms through n = 2015 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

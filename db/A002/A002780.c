@@ -11,7 +11,7 @@
  *            the OEIS comments. Cubes use decimal digit arrays, s...
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 31, u64 n <= 89, u128 n <= 89,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 87 (2026-11-01)
+ * Validated: full, pass, 89 terms through n = 89 (2026-11-20)
  * Helpers:   is_palindrome_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

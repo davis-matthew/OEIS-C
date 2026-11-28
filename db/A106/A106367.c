@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/n) * Sum_{d|n} phi(n/d) * (4*(-1)^d + 4^d) with a(1) =
  *            5, where phi is Euler's totient function
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 34, u128 n <= 66,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 34, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            downward from isqrt(n)
  * Range:     u8 n <= 511, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 117 terms through n = 9756 (2026-11-07)
+ * Validated: full, pass, 65537 terms through n = 65536 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

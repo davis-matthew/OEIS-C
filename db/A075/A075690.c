@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (11*n^4 + 19*n^3 - 632*n^2 + 2012*n - 1686)/6 for n ≥ 5;
  *            a(1) = 0, a(2) = 0, a(3) = 2, a(4) = 48
- * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 149, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 140, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 50 terms through n = 901 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

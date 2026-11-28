@@ -11,7 +11,7 @@
  *            search over k, cached
  * Range:     u8 none, u16 n <= 140, u32 n <= 11481, u64 n <= 11481,
  *            u128 n <= 11481, big any n
- * Validated: standard, pass, 64 terms through n = 9917 (2026-11-08)
+ * Validated: full, pass, 11481 terms through n = 11481 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k with Sum_{j=1..k} mu_inf(j) = 0, where mu_inf(j) =
  *            (-1)^(sum of popcount of exponents in j); computed by a sieve
  *            with a growing limit
- * Range:     u8 n <= 12, u16 n <= 910, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9850 (2026-11-10)
+ * Range:     u8 n <= 12, u16 n <= 910, u32 n <= 5897, u64 n <= 5842,
+ *            u128 n <= 5884, big n <= 5858
+ * Validated: full, timeout, 5858 terms through n = 5858 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

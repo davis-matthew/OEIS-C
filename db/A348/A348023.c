@@ -7,7 +7,7 @@
  * Formula:   a(n) = [x^n] Π_{k=0}^{2n-1} (x + (-1)^k * k)
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 8, i64 n <= 13, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 293 (2026-11-03)
+ * Validated: full, pass, 352 terms through n = 351 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

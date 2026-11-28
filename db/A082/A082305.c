@@ -7,9 +7,9 @@
  * Formula:   a(n) = (1/n)*Sum_{k=0..n} 7^k*C(n,k)*C(n,k-1) * Recurrence:
  *            (n+1)*a(n) + 8*(1-2*n)*a(n-1) + 36*(n-2)*a(n-2) = 0 * initial
  *            values: a(0) = 1, a(1) = 7
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 35,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 198 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

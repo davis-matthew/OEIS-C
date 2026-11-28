@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 0 for n = 0 or 1; a(n) = floor( sqrt(n^3 - 1) ) - n for n
  *            > 1
- * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 992, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 1024, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9018 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

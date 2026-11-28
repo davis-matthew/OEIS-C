@@ -8,7 +8,7 @@
  * Formula:   a(n) = product of primes dividing n! with even exponent
  * Range:     u8 n <= 23, u16 n <= 44, u32 n <= 77, u64 n <= 151,
  *            u128 n <= 297, big any n
- * Validated: standard, pass, 67 terms through n = 7532 (2026-11-01)
+ * Validated: full, pass, 7586 terms through n = 7585 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

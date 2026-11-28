@@ -11,7 +11,7 @@
  *            offset within that row
  * Range:     u8 n <= 73, u16 n <= 205, u32 n <= 663, u64 n <= 2407,
  *            u128 n <= 8000, big any n
- * Validated: standard, pass, 95 terms through n = 7610 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

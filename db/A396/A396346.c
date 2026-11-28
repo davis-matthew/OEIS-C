@@ -12,7 +12,7 @@
  *            calls reuse the cached * value. Membership te...
  * Range:     u8 n <= 122, u16 n <= 8969, u32 n <= 8969, u64 n <= 8969,
  *            u128 n <= 8969, big any n
- * Validated: standard, pass, 89 terms through n = 7826 (2026-11-03)
+ * Validated: full, pass, 8970 terms through n = 8969 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

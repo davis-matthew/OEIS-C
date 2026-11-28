@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, look
  * Formula:   a(n) = A273670(n) - A256450(n); both terms are computed by a
  *            search (scan integers, test factorial-base digits)
- * Range:     u8 n <= 242, u16 n <= 35279, u32 n <= 35279, u64 n <= 35279,
+ * Range:     u8 n <= 201, u16 n <= 35279, u32 n <= 35279, u64 n <= 35279,
  *            u128 n <= 35279, big any n
- * Validated: standard, pass, 124 terms through n = 9412 (2026-11-08)
+ * Validated: full, pass, 35280 terms through n = 35279 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

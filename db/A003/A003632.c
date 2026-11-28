@@ -7,7 +7,7 @@
  * Formula:   n-th prime p such that p ≡ 5, 11, 13, 15, 17, 23 (mod 28)
  * Range:     u8 n <= 28, u16 n <= 3271, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 72 terms through n = 4990 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

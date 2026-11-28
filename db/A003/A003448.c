@@ -13,7 +13,7 @@
  *            m=n/2: R(n) = (n/2)*( 2 f(2,m-1) + 4 g(4,m) + 4 f(3,m) +...
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 19, u64 n <= 35, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 196 terms through n = 200 (2026-11-20)
  * Helpers:   binomial, gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

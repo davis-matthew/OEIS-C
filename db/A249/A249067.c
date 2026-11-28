@@ -7,9 +7,9 @@
  * Formula:   a(n) = smallest k such that the set of first digits of * j*n for
  *            0 <= j <= k equals {0,1,2,3,4,5,6,7,8,9}. Computed by
  *            brute‑force * search with no precomputation
- * Range:     u8 n <= 11, u16 n <= 1926, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 1111, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9350 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

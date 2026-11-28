@@ -8,7 +8,7 @@
  *            k-1)*a(k)*A003024(n-k) with a(0) = 0
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 50 (2026-11-03)
+ * Validated: full, pass, 51 terms through n = 50 (2026-11-20)
  * Helpers:   binomial, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

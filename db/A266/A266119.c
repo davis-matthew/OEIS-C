@@ -8,7 +8,7 @@
  *            msd of (2m)!/m! in factorial base via logs
  * Range:     u8 n <= 1502, u16 n <= 1502, u32 n <= 1502, u64 n <= 1502,
  *            u128 n <= 1502, big any n
- * Validated: standard, pass, 136 terms through n = 1498 (2026-11-07)
+ * Validated: full, pass, 1502 terms through n = 1502 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

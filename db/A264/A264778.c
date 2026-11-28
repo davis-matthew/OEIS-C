@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = nth odd integer k such that 6k+1, 3k+2 and 6k+7 are all
  *            odd semiprimes
- * Range:     u8 n <= 9, u16 n <= 2529, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9666 (2026-11-01)
+ * Range:     u8 n <= 9, u16 n <= 2529, u32 n <= 7711, u64 n <= 7750,
+ *            u128 n <= 7751, big n <= 7806
+ * Validated: full, timeout, 7806 terms through n = 7806 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

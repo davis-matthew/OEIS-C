@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1 + x^(2k^2-1))
- * Range:     u8 n <= 1423, u16 n <= 5079, u32 n <= 21911, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 103 terms through n = 9361 (2026-11-03)
+ * Range:     u8 n <= 1423, u16 n <= 5079, u32 n <= 21911, u64 n <= 91303,
+ *            u128 n <= 78553, big n <= 15598
+ * Validated: full, timeout, 15599 terms through n = 15598 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

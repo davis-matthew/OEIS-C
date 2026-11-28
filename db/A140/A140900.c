@@ -11,7 +11,7 @@
  *            searches incrementally and caches results
  * Range:     u8 n <= 54, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, reverse_bits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

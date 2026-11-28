@@ -9,7 +9,7 @@
  *            1) * and A323895(n) is the Dirichlet inverse of A003188
  * Range:     i8 n <= 33, i16 n <= 1649, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 100 terms through n = 8744 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

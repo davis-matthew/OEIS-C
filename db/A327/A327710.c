@@ -8,8 +8,8 @@
  * Formula:   a(n) = Sum_{k>=0} k! * p(n - k^2, k) where p(m, k) is the number
  *            of partitions of m into at most k parts
  * Range:     u8 n <= 20, u16 n <= 46, u32 n <= 114, u64 n <= 304,
- *            u128 n <= 854, big any n
- * Validated: standard, pass, 66 terms through n = 8782 (2026-11-03)
+ *            u128 n <= 854, big n <= 7691
+ * Validated: full, timeout, 7692 terms through n = 7691 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

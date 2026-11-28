@@ -8,7 +8,7 @@
  *            0,1,2 (mod 6)
  * Range:     u8 n <= 227, u16 n <= 8889, u32 n <= 8889, u64 n <= 8889,
  *            u128 n <= 8889, big any n
- * Validated: standard, pass, 87 terms through n = 8871 (2026-11-01)
+ * Validated: full, pass, 8889 terms through n = 8889 (2026-11-20)
  * Helpers:   ctz_u64_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

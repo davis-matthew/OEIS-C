@@ -7,9 +7,9 @@
  * Formula:   a(n) = position of the n-th k such that A005940(k+1) < k; found
  *            by scanning k upward, with A005940(k+1) = f(k,1,1), f(m,i,x) = x
  *            if m=0, f(m/2,i+1,x) if m even, f((m-1)/2,i,x*prime(i)) if m odd
- * Range:     u8 n <= 26, u16 n <= 1394, u32 n <= 13175, u64 n <= 13175,
- *            u128 n <= 13175, big any n
- * Validated: standard, pass, 72 terms through n = 9470 (2026-11-10)
+ * Range:     u8 n <= 26, u16 n <= 1394, u32 n <= 8928, u64 n <= 8948,
+ *            u128 n <= 8998, big n <= 8972
+ * Validated: full, timeout, 8972 terms through n = 8972 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

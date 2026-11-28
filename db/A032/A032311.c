@@ -11,7 +11,7 @@
  *            coefficient
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 19, u64 n <= 30, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 694 (2026-11-03)
+ * Validated: full, pass, 699 terms through n = 698 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

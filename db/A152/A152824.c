@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   not stated
- * Range:     u8 n <= 1, u16 n <= 47, u32 n <= 47, u64 n <= 47, u128 n <= 47,
- *            big any n
- * Validated: partial, pass, 47 terms through n = 47 (2026-11-03)
+ * Range:     u8 n <= 1, u16 n <= 356, u32 n <= 2588, u64 n <= 2588,
+ *            u128 n <= 2588, big any n
+ * Validated: full, pass, 2588 terms through n = 2588 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

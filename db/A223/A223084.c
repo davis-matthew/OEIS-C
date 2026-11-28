@@ -4,31 +4,36 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(1)=80. For n>1, a(n) = a(n-1) - a(n-1)/3 if a(n-1)%3==0; a(n)
- *            = a(n-1) + a(n-1)/3 if a(n-1)%3==1; a(n) = a(n-1) + a(n-1)/3 + 1
- *            if a(n-1)%3==2
+ * Formula:   a(1) = 80; a(i+1) = f(a(i)), f the A006369 map: 2x/3 if 3 | x, (4x-1)/3 if x == 1, (4x+1)/3 if x == 2 (mod 3)
  * Range:     u8 n <= 7, u16 n <= 55, u32 n <= 217, u64 n <= 1077,
  *            u128 n <= 1730, big any n
- * Validated: standard, pass, 63 terms through n = 9885 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
+/* The trajectory is followed exactly in multi-limb arithmetic (terms can
+   exceed 128 bits and come back down) and each term is folded into seq_t
+   (exact in the big build, mod 2^w where it does not fit). */
+static void step(bn *x)
+{
+    uint32_t r = bn_mod_u32(x, 3);
+    if (r == 0) { bn_mul_u32(x, 2); bn_divmod_u32(x, 3); }
+    else { bn_mul_u32(x, 4); if (r == 1) bn_sub_u64(x, 1); else bn_add_u64(x, 1); bn_divmod_u32(x, 3); }
+}
+
 seq_t a(idx_t n)
 {
-    seq_t x = 80;                     /* a(1) */
-    for (idx_t i = 1; i < n; ++i) {
-        seq_t q = x / 3;              /* floor division by 3 */
-        seq_t r = x % 3;              /* remainder 0,1,2 */
-
-        if (r == 0) {
-            x = x - q;                /* subtract quotient */
-        } else if (r == 1) {
-            x = x + q;                /* add quotient */
-        } else { /* r == 2 */
-            x = x + q + 1;            /* add quotient + 1 */
-        }
-    }
-    return x;
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    uint64_t N = (uint64_t)n;
+    if (!started || N < at) { bn_set_u64(&x, 80); at = 1; started = 1; }
+    while (at < N) { step(&x); at++; }
+    return bn_to_seq(&x);
 }

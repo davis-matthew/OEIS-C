@@ -9,7 +9,7 @@
  *            the q-Pascal rule [m,j] = [m-1,j-1] + 4^j*[m-1,j], [m,0] = 1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 80 (2026-11-03)
+ * Validated: full, pass, 81 terms through n = 80 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

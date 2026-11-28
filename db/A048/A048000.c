@@ -8,8 +8,8 @@
  * Formula:   a(n) = Sum_{k=1..floor(n/5)} binomial(floor(n/3), 4*k) *
  *            binomial(ceil(2*n/3), k)
  * Range:     u8 n <= 20, u16 n <= 35, u32 n <= 62, u64 n <= 119,
- *            u128 n <= 230, big any n
- * Validated: standard, pass, 59 terms through n = 5446 (2026-11-01)
+ *            u128 n <= 230, big n <= 5550
+ * Validated: full, timeout, 5550 terms through n = 5550 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

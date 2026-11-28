@@ -8,7 +8,7 @@
  *            a(n-3)*a(n-1) for n>4
  * Range:     i8 n <= 24, i16 n <= 26, i32 n <= 28, i64 n <= 30, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 40 (2026-11-03)
+ * Validated: full, pass, 40 terms through n = 40 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least prime p ≥ 5 such that (p^2-1)/24 is divisible by
  *            prime(n)
- * Range:     u8 n <= 14, u16 n <= 421, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9232 (2026-11-01)
+ * Range:     u8 n <= 14, u16 n <= 421, u32 n <= 8851, u64 n <= 9011,
+ *            u128 n <= 8883, big n <= 8837
+ * Validated: full, timeout, 8837 terms through n = 8837 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

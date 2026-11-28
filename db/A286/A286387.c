@@ -8,7 +8,7 @@
  *            a(0)=0, a(1)=1, a(2k)=a(k), a(2k+1)=a(k)+a(k+1)
  * Range:     u8 n <= 98, u16 n <= 5260, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 107 terms through n = 7417 (2026-11-08)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

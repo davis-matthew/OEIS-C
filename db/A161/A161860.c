@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = square numbers that are anagrams of some cube number
- * Range:     u8 n <= 1, u16 n <= 9, u32 n <= 1234, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 9, u32 n <= 1268, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 50 terms through n = 9733 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_counts, ipow_i32, ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (A270807(n+2) - A270807(n+1))/2, where A270807(1) = 1,
  *            A270807(k+1) = A270807(k) + A270807(k)/gpf(A270807(k)) + 1
- * Range:     u8 n <= 42, u16 n <= 1069, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 42, u16 n <= 658, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9177 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   largest_prime_factor, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

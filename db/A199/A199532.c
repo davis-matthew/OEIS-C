@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (115*n^4 + 230*n^3 + 41*n^2 - 2*n) / 12 This matches the
  *            provided empirical polynomial for the sequence A199532
- * Range:     u8 none, u16 n <= 4, u32 n <= 81, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 none, u16 n <= 4, u32 n <= 77, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

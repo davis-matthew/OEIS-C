@@ -11,7 +11,7 @@
  *            every split one part divides the other, k is a term of A384539
  * Range:     u8 n <= 66, u16 n <= 123, u32 n <= 132, u64 n <= 132,
  *            u128 n <= 132, big any n
- * Validated: standard, pass, 76 terms through n = 130 (2026-11-03)
+ * Validated: full, pass, 132 terms through n = 132 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

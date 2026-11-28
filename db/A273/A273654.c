@@ -9,7 +9,7 @@
  * Formula:   a(n) = C(n,4) * ( 1 + 7*2^(n-4) + 6*3^(n-4) + 4^(n-4) )
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 28, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 983 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

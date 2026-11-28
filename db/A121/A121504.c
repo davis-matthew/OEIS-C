@@ -9,7 +9,7 @@
  *            C(k)*(1+2^(k+1))/16^k (C(k) = Catalan numbers)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 812 (2026-11-03)
+ * Validated: full, pass, 831 terms through n = 830 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

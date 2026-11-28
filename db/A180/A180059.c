@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = smallest positive k such that popcount(k*n) <
  *            popcount(k), or 0 if none
- * Range:     u8 n <= 10, u16 n <= 636, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 168, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 8938 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

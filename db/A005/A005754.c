@@ -8,9 +8,9 @@
  *            transform of b = A005753), where b(m) = Sum_{i+j=m+1} a(i)*a(j).
  *            Computed by c(m) = Sum_{d|m} (-1)^(m/d+1) * d * b(d), n*a(n+1) =
  *            Sum_{k=1..n} c(k)*a(n+1-k)
- * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 17, u64 n <= 31, u128 n <= 57,
+ * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 17, u64 n <= 31, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 337 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

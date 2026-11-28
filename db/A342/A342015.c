@@ -7,9 +7,9 @@
  * Formula:   with m = A276086(n) = Prod prime(k+1)^d_k (d_k = primorial-base
  *            digits of n), a(n) = (Sum_k d_k * m/prime(k+1)) mod m, since m'
  *            = m*Sum e_i/p_i. a(0) = 0
- * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 417, u64 n <= 2308,
+ * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 416, u64 n <= 2308,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 86 terms through n = 2213 (2026-11-10)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

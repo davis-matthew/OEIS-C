@@ -10,9 +10,9 @@
  *            limit, determining the * arithmetic mean of each triple of
  *            consecutive primes that is divisible by 3, * testing whether
  *            that mean is a semiprime (exactly two prime factors...
- * Range:     u8 none, u16 n <= 305, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 107, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9957 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

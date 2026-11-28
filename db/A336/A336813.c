@@ -11,7 +11,7 @@
  *            For each t, S_t + k - x_k does not increase wi...
  * Range:     u8 n <= 46, u16 n <= 118, u32 n <= 270, u64 n <= 270,
  *            u128 n <= 270, big any n
- * Validated: standard, pass, 76 terms through n = 270 (2026-11-08)
+ * Validated: full, pass, 270 terms through n = 270 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

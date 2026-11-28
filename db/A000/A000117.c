@@ -8,7 +8,7 @@
  *            phi(2d)*2^(2n/d) for n >= 1, a(0) = 1
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 19, u64 n <= 36, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 482 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

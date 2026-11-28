@@ -8,7 +8,7 @@
  *            A052331(n)
  * Range:     u8 n <= 15, u16 n <= 40, u32 n <= 102, u64 n <= 262,
  *            u128 n <= 640, big any n
- * Validated: standard, pass, 86 terms through n = 4040 (2026-11-08)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

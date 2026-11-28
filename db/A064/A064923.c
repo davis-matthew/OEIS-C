@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Min { k | A064920(k) = n }, found by search: k = m*p with
  *            p prime, m = n+1-p >= 1, gpf(m) <= p; take the smallest m*p
- * Range:     u8 n <= 31, u16 n <= 521, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 31, u16 n <= 511, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 990 (2026-11-07)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime, largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

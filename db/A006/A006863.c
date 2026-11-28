@@ -9,7 +9,7 @@
  *            2n, p^b exactly dividing 2n
  * Range:     u8 n <= 2, u16 n <= 11, u32 n <= 29, u64 n <= 209,
  *            u128 n <= 1259, big any n
- * Validated: standard, pass, 48 terms through n = 8906 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n into distinct parts of the form
  *            k*(k+5)/2
- * Range:     u8 n <= 87, u16 n <= 1364, u32 n <= 5654, u64 n <= 10000,
+ * Range:     u8 n <= 249, u16 n <= 1364, u32 n <= 5654, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9845 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

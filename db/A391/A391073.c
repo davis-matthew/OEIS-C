@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = # { d | 1 ≤ d < n and the area of the triangle (n, n+d,
  *            n+2d) is an integer }
- * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 504, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9358 (2026-11-01)
+ * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 149, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 9612
+ * Validated: full, timeout, 9613 terms through n = 9612 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

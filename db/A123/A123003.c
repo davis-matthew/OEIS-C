@@ -8,7 +8,7 @@
  * Formula:   a(n) = (2*(n+1) + 1 - 16*(n-1)*2^n - 243*3^n + 64*4^(n+1))/4
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 13, u64 n <= 29, u128 n <= 60,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 915 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

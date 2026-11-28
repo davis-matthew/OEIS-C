@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = (-1)^k * (6*k + 1) if n = k*(3*k + 1)/2 for some integer
  *            k; otherwise a(n) = 0
- * Range:     i8 n <= 2, i16 n <= 621, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 2, i16 n <= 682, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 114 terms through n = 882 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

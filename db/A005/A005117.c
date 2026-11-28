@@ -9,7 +9,7 @@
  *            divides k
  * Range:     u8 n <= 157, u16 n <= 39844, u32 n <= 60794, u64 n <= 60794,
  *            u128 n <= 60794, big any n
- * Validated: standard, pass, 87 terms through n = 9631 (2026-11-01)
+ * Validated: full, pass, 60794 terms through n = 60794 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

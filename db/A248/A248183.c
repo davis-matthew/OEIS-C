@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = minimal k such that 2*(k+1)*(k+2) > n^2 (equivalently
  *            a(n)=floor((-1+sqrt(1+2*n^2))/2) for n>1)
- * Range:     u8 n <= 12, u16 n <= 315, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 12, u16 n <= 238, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 84 terms through n = 1985 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

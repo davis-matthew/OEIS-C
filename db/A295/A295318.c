@@ -9,9 +9,9 @@
  * Formula:   a(n) = Sum_{i even, 2 ≤ i ≤ floor((n-1)/2)} i * (n - i) * Closed
  *            form: let K = floor((n-1)/4). Then * a(n) = n * K * (K + 1) - (
  *            2 * K * (K + 1) * (2*K + 1) ) / 3
- * Range:     u8 n <= 16, u16 n <= 110, u32 n <= 4296, u64 n <= 5000,
+ * Range:     u8 n <= 16, u16 n <= 100, u32 n <= 4096, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 67 terms through n = 4417 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

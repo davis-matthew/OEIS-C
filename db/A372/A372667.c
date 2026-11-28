@@ -6,9 +6,9 @@
  * Keywords:  nonn, tabf
  * Formula:   a(n) = i^2 + j^2 + k^2 where (i,j,k) is the (n+1)-th triple with
  *            0 <= k <= j <= i, enumerated by increasing i, then j, then k
- * Range:     u8 n <= 272, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 219, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9181 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 59, u16 n <= 179, u32 n <= 612, u64 n <= 2309,
  *            u128 n <= 4950, big any n
- * Validated: standard, pass, 82 terms through n = 4863 (2026-11-03)
+ * Validated: full, pass, 4950 terms through n = 4950 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,7 +51,7 @@ static void ensure_rows(idx_t needed)
 
     /* Grow the cache array first */
     if (triangle_cache == NULL) {
-        triangle_cache = (seq_t **)malloc(sizeof(seq_t *));
+        triangle_cache = (seq_t **)malloc((size_t)(needed + 1) * sizeof(seq_t *));
         assert(triangle_cache != NULL);
     } else {
         triangle_cache = (seq_t **)realloc(triangle_cache,

@@ -13,7 +13,7 @@
  *            O = floor((j+2)/2). The sequence starts at a(...
  * Range:     u8 n <= 1, u16 n <= 23, u32 n <= 125, u64 n <= 511,
  *            u128 n <= 544, big any n
- * Validated: standard, pass, 53 terms through n = 445 (2026-11-01)
+ * Validated: full, pass, 544 terms through n = 544 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

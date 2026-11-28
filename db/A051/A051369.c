@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy, less
  * Formula:   a(1) = 3; for n ≥ 1: a(n+1) = a(n) + sum_of_digits(a(n)²)
- * Range:     u8 n <= 3, u16 n <= 18, u32 n <= 3119, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 18, u32 n <= 1719, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9812 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(1)=1; if x∈a then ⌊5x/2⌋ and ⌊7x/2⌋ are also in a
- * Range:     u8 n <= 17, u16 n <= 316, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 187, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9684 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

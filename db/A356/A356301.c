@@ -8,9 +8,9 @@
  * Formula:   a(n) = A356300(A161942(n), A000265(n)): nearest common ancestor
  *            in the tree of A253563 (parent of v: v/L(v) if L(v)^2 | v, else
  *            v/L(v)*prevprime(L(v)); L = largest prime factor; parent(2)=1)
- * Range:     u8 n <= 540, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 119, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9676 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

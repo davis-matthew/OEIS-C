@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of iterations of "multiply nonzero digits in base
  *            10" needed to reach a number < 10 (nonzero multiplicative
  *            persistence)
- * Range:     u8 n <= 2094, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 255, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 116 terms through n = 8981 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

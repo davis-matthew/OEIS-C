@@ -6,9 +6,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = Sum_{d|n} μ(n/d)*d^(14-1)/φ(n) equivalent multiplicative
  *            form a(p^e) = p^(12e-12) * (p^13-1)/(p-1)
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 37, u128 n <= 1469,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 37, u128 n <= 928,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 7546 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

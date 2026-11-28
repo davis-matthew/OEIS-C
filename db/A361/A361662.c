@@ -9,9 +9,9 @@
  *            A074206(k), where A074206(k) = sum_{j>=1} sum_{i=0..j}
  *            (-1)^(j-i) C(j,i) prod_t C(e_t+i-1,e_t), evaluated mod n from
  *            the prime signature of k
- * Range:     u8 n <= 6, u16 n <= 44, u32 n <= 394, u64 n <= 8152,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9394 (2026-11-10)
+ * Range:     u8 n <= 16, u16 n <= 44, u32 n <= 394, u64 n <= 8113,
+ *            u128 n <= 8220, big n <= 7826
+ * Validated: full, timeout, 7826 terms through n = 7826 (2026-11-26)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -21,14 +21,21 @@
 #include <stdint.h>
 #include <stdbool.h>
 
+/* candidate values are kept in 128 bits in fixed widths (comparisons of
+   wrapped values would pick a wrong minimum); exact in the big build */
+#ifdef __cplusplus
+typedef seq_t A361662_v;
+#else
+typedef unsigned __int128 A361662_v;
+#endif
 static uint64_t A361662_n;
 static uint64_t *A361662_tab;
 static size_t A361662_N;
 static uint64_t A361662_pr[400];
 static int A361662_np = 0;
 static int A361662_ex[400];
-static seq_t A361662_L;
-static seq_t A361662_best;
+static A361662_v A361662_L;
+static A361662_v A361662_best;
 static bool A361662_have;
 
 static void A361662_init_primes(void)
@@ -80,7 +87,7 @@ static bool A361662_eval(int d)
     return total == 0;
 }
 
-static void A361662_dfs(int d, seq_t k, int maxe)
+static void A361662_dfs(int d, A361662_v k, int maxe)
 {
     if (A361662_have && k >= A361662_best) return;
     if (A361662_eval(d)) {
@@ -88,8 +95,8 @@ static void A361662_dfs(int d, seq_t k, int maxe)
         return;
     }
     if (d >= 399) return;
-    seq_t p = (seq_t)A361662_pr[d];
-    seq_t kk = k;
+    A361662_v p = (A361662_v)A361662_pr[d];
+    A361662_v kk = k;
     for (int e = 1; e <= maxe; e++) {
         if (kk > A361662_L / p) break;
         kk = kk * p;
@@ -103,10 +110,10 @@ seq_t a(idx_t n)
 {
     A361662_init_primes();
     A361662_n = (uint64_t)n;
-    seq_t L = 64;
+    A361662_v L = 64;
     for (;;) {
         int bits = 0;
-        seq_t t = L;
+        A361662_v t = L;
         while (t > 0) { t >>= 1; bits++; }
         size_t N = (size_t)(2 * bits + 4);
         A361662_N = N;
@@ -124,11 +131,11 @@ seq_t a(idx_t n)
         A361662_L = L;
         A361662_have = false;
         A361662_best = 0;
-        A361662_dfs(0, (seq_t)1, 1000);
+        A361662_dfs(0, (A361662_v)1, 1000);
         free(A361662_tab);
         A361662_tab = NULL;
-        if (A361662_have) return A361662_best;
-        seq_t nl = L * 4;
+        if (A361662_have) return (seq_t)A361662_best;
+        A361662_v nl = L * 4;
         if (nl <= L) return (seq_t)0;
         L = nl;
     }

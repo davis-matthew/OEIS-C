@@ -9,7 +9,7 @@
  *            yield 0 because sum_all = sum_unitary
  * Range:     u8 n <= 9, u16 n <= 19, u32 n <= 33, u64 n <= 67, u128 n <= 131,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 977 (2026-11-02)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

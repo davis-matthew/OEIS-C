@@ -9,7 +9,7 @@
  *            tau(p^{k-1})
  * Range:     i8 n <= 0, i16 n <= 0, i32 n <= 1, i64 n <= 3, i128 n <= 7,
  *            big any n
- * Validated: standard, pass, 22 terms through n = 176 (2026-11-03)
+ * Validated: full, pass, 182 terms through n = 181 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Keywords:  nonn, look
  * Formula:   not stated
  * Range:     u8 n <= 126, u16 n <= 284, u32 n <= 818, u64 n <= 3310,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9938 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6575
+ * Validated: full, timeout, 6576 terms through n = 6575 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

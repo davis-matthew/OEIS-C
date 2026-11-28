@@ -15,7 +15,7 @@
  *            a(p_i) = 2^i
  * Range:     u8 n <= 18, u16 n <= 52, u32 n <= 130, u64 n <= 310,
  *            u128 n <= 718, big any n
- * Validated: standard, pass, 72 terms through n = 1023 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

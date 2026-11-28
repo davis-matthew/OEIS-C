@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = lcm_{1<=i,j<=t, i!=j} ord(p_i, p_j^e_j), where n = Π
  *            p_k^e_k are the prime power factorisation of n
- * Range:     u8 n <= 537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 513, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 107 terms through n = 9940 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, gcd, powmod, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

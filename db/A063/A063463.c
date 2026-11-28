@@ -10,7 +10,7 @@
  *            arithmetic instead of trial division of the big value
  * Range:     i8 none, i16 n <= 1, i32 n <= 4, i64 n <= 9, i128 n <= 20,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 41 (2026-11-07)
+ * Validated: full, pass, 41 terms through n = 41 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

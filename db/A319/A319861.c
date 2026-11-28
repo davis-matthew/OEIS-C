@@ -11,9 +11,9 @@
  *            = r(r+1)/2 + k with 0 ≤ k ≤ r, then a(n) = odd_part( C(r,k) ),
  *            where C(r,k) = binomial(r,k) and odd_part(x) removes all factors
  *            of 2
- * Range:     u8 n <= 69, u16 n <= 237, u32 n <= 717, u64 n <= 1325,
+ * Range:     u8 n <= 69, u16 n <= 197, u32 n <= 646, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1196 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

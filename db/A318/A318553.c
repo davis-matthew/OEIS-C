@@ -9,7 +9,7 @@
  *            (n+1) % 3 == 0: a(n) = n - a(n-1) * else: a(n) = n + a(n-1)
  * Range:     i8 n <= 29, i16 n <= 1548, i32 n <= 10934, i64 n <= 10934,
  *            i128 n <= 10934, big any n
- * Validated: standard, pass, 84 terms through n = 9957 (2026-11-03)
+ * Validated: full, pass, 10934 terms through n = 10934 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

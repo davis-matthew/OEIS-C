@@ -11,7 +11,7 @@
  *            flattening is row-wise: first row n=0, then row n=1, then n=2, …
  * Range:     i8 n <= 22154, i16 n <= 22154, i32 n <= 22154, i64 n <= 22154,
  *            i128 n <= 22154, big any n
- * Validated: standard, pass, 137 terms through n = 9038 (2026-11-01)
+ * Validated: full, pass, 22155 terms through n = 22154 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

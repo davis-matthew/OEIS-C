@@ -7,9 +7,9 @@
  * Formula:   a(n) = a(1)=1, a(2)=6, a(3)=26, a(n) = (9*n^3 - 45*n^2 + 106*n -
  *            108)/2 for n >= 4 (derived from the generating-function or
  *            closed form)
- * Range:     u8 n <= 4, u16 n <= 20, u32 n <= 804, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 20, u32 n <= 783, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 56 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

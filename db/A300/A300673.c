@@ -10,7 +10,7 @@
  *            a(n-k) (n>=1)
  * Range:     i8 n <= 7, i16 n <= 11, i32 n <= 17, i64 n <= 29, i128 n <= 48,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 573 (2026-11-03)
+ * Validated: full, pass, 593 terms through n = 592 (2026-11-20)
  * Helpers:   mem, mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

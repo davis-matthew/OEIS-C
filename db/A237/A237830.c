@@ -8,8 +8,8 @@
  * Formula:   a(n) = coefficient of xⁿ in
  *            (1/∏(1‑xᵏ))·(x/(1‑x))·∑ₖ₌₁^∞(-1)^(k‑1)·x^(3k(k‑1)/2)·(1‑x^(2k))
  * Range:     u8 n <= 18, u16 n <= 46, u32 n <= 134, u64 n <= 427,
- *            u128 n <= 1479, big any n
- * Validated: standard, pass, 64 terms through n = 8874 (2026-11-03)
+ *            u128 n <= 1479, big n <= 5376
+ * Validated: full, timeout, 5376 terms through n = 5376 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

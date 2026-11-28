@@ -8,7 +8,7 @@
  *            n*(n-1)*(n-2)*(n-3)*(n-4)*(n-5)*(n-6)*(n-7)/8!
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 63, u64 n <= 967,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 49 terms through n = 996 (2026-11-01)
+ * Validated: full, pass, 993 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

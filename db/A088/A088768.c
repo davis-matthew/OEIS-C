@@ -8,7 +8,7 @@
  *            both prime; computed by a doubling sieve search
  * Range:     u8 n <= 24, u16 n <= 1525, u32 n <= 5300, u64 n <= 5300,
  *            u128 n <= 5300, big any n
- * Validated: standard, pass, 71 terms through n = 5178 (2026-11-07)
+ * Validated: full, pass, 5300 terms through n = 5300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

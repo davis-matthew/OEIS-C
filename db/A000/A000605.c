@@ -7,9 +7,9 @@
  * Formula:   a(n) = #{(x,y,z) in Z^3 : x^2 + y^2 + z^2 <= n^2} =
  *            A117609(n^2); counted directly per x by sweeping y up and z down
  *            with two pointers
- * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 1008, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9986 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 1008, u64 n <= 7721,
+ *            u128 n <= 7654, big n <= 7928
+ * Validated: full, timeout, 7929 terms through n = 7928 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

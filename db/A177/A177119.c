@@ -9,7 +9,7 @@
  *            are a permutation of some consecutive block of "0123456789"
  * Range:     u8 n <= 8, u16 n <= 58, u32 n <= 6744, u64 n <= 6744,
  *            u128 n <= 6744, big any n
- * Validated: full, pass, 6744 terms through n = 6744 (2026-11-03)
+ * Validated: full, pass, 6744 terms through n = 6744 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            3<=p<=largest_prime_less_than_n) + (n if n is prime else 0)
  * Range:     i8 n <= 18, i16 n <= 39, i32 n <= 82, i64 n <= 167,
  *            i128 n <= 336, big any n
- * Validated: standard, pass, 60 terms through n = 862 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

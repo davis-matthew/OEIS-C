@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of odd terms among t(0..n), where t(0)=0, t(k+1) =
  *            t(k) + 1 + (number of 0's in binary expansion of t(k)) (A233271)
- * Range:     u8 n <= 73, u16 n <= 9481, u32 n <= 16405, u64 n <= 16405,
+ * Range:     u8 n <= 73, u16 n <= 8734, u32 n <= 16405, u64 n <= 16405,
  *            u128 n <= 16405, big any n
- * Validated: standard, pass, 107 terms through n = 9482 (2026-11-07)
+ * Validated: full, pass, 16406 terms through n = 16405 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

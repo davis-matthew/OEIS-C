@@ -7,7 +7,7 @@
  * Formula:   a(n) = Bell(n+3) – 3·Bell(n+2) + 3·Bell(n+1) – Bell(n)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 191 (2026-11-03)
+ * Validated: full, pass, 216 terms through n = 215 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

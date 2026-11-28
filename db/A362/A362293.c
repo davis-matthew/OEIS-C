@@ -8,7 +8,7 @@
  *            * a(n-3*k-1), a(0) = 1, with A362292(k) = (k+1/3)^k * (3k)!/k!
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 420 (2026-11-10)
+ * Validated: full, pass, 429 terms through n = 428 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

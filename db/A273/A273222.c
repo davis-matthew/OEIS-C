@@ -7,7 +7,7 @@
  * Formula:   a(n) = p*(p - 1)*(73*p^2 - 45*p + 14)/24 , where p = prime(n)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 44, u64 n <= 5096,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 45 terms through n = 9606 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

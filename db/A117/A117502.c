@@ -9,7 +9,7 @@
  *            k < r, and a(n) = Fibonacci(r+1) for k = r
  * Range:     u8 n <= 90, u16 n <= 299, u32 n <= 1127, u64 n <= 4370,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 94 terms through n = 3917 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

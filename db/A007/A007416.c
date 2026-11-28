@@ -12,7 +12,7 @@
  *            values are sorted, and the bound B is raised...
  * Range:     u8 n <= 16, u16 n <= 57, u32 n <= 325, u64 n <= 3240,
  *            u128 n <= 66875, big any n
- * Validated: standard, pass, 66 terms through n = 8931 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

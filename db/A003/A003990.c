@@ -6,9 +6,9 @@
  * Keywords:  tabl, nonn, easy, nice, look
  * Formula:   a(n) = lcm(x,y), where x,y come from reading antidiagonals of
  *            lcm table
- * Range:     u8 n <= 271, u16 n <= 4950, u32 n <= 4950, u64 n <= 4950,
+ * Range:     u8 n <= 255, u16 n <= 4950, u32 n <= 4950, u64 n <= 4950,
  *            u128 n <= 4950, big any n
- * Validated: standard, pass, 100 terms through n = 4391 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4950 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

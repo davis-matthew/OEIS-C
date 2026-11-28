@@ -11,7 +11,7 @@
  *            [g^j]P_{m+1} = j*[g^(j-1)]P_m + (j+1)*[g^(j+1)]P_m
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 209 (2026-11-03)
+ * Validated: full, pass, 216 terms through n = 215 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

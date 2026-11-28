@@ -12,8 +12,8 @@
  *            ⌊5·x/2⌋ + (x odd? 2 : 1) (x > 1 or =1). * The...
  * Range:     u8 n <= 21, u16 n <= 78, u32 n <= 300, u64 n <= 1176,
  *            u128 n <= 4753, big any n
- * Validated: standard, pass, 73 terms through n = 4667 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -22,6 +22,9 @@
 #include <stdbool.h>
 
 /* Return the n-th term of A191728 (n ≥ 1). */
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
 seq_t a(idx_t n) {
     /* Determine the diagonal d (0‑based) such that
      * the number of terms up to and including diagonal d
@@ -64,15 +67,15 @@ seq_t a(idx_t n) {
     }
 
     /* Apply f repeatedly c times. */
-    seq_t x = start_val;
+    /* x -> floor(5x/2) + (2 if x odd, else 1), followed exactly (multi-limb) */
+    bn x = {0};
+    bn_set_u64(&x, cur);
     for (idx_t t = 0; t < c; ++t) {
-        seq_t res = (x * 5) / 2;      /* floor(5*x/2) */
-        if (x & 1)                    /* x odd */
-            res += 2;
-        else
-            res += 1;
-        x = res;
+        int odd = bn_is_odd(&x);
+        bn_mul_u32(&x, 5); bn_shr(&x, 1);
+        bn_add_u64(&x, odd ? 2 : 1);
     }
-
-    return x;
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

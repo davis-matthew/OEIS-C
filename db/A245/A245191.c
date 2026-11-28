@@ -9,7 +9,7 @@
  * Formula:   a(n) = Σ_{i≥0, i≡n (mod 2)} (binomial(2n+2, n+2+i) mod 2)·2^i
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 84 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

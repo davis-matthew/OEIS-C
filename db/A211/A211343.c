@@ -13,7 +13,7 @@
  *            k(k+1)/2) % k == 0 * { 0 otherwise } * * The sequenc...
  * Range:     u8 n <= 3608, u16 n <= 28864, u32 n <= 28864, u64 n <= 28864,
  *            u128 n <= 28864, big any n
- * Validated: standard, pass, 110 terms through n = 9808 (2026-11-01)
+ * Validated: full, pass, 28864 terms through n = 28864 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

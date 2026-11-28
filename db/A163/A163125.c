@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = digit_sum( A003052(n) )
- * Range:     u8 n <= 29, u16 n <= 6483, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9463 (2026-11-01)
+ * Range:     u8 n <= 29, u16 n <= 6413, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7608
+ * Validated: full, timeout, 7608 terms through n = 7608 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

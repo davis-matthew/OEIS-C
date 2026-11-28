@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) is the nth semiprime that becomes prime when its decimal
  *            digits are sorted in non‑increasing order
- * Range:     u8 n <= 5, u16 n <= 467, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 455, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 949 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   bigomega_seq, is_prime_u64, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

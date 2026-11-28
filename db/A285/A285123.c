@@ -8,9 +8,9 @@
  * Formula:   a(n) = min(|d(k+1-i) - d(i)| for i = 1..k), * where d(1..k) are
  *            the divisors of prime(n) - 1. * Equivalent: a(n) = min_{d |
  *            (p-1)} | d - (p-1)/d |, p = prime(n)
- * Range:     u8 n <= 55, u16 n <= 8726, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 55, u16 n <= 6543, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9782 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

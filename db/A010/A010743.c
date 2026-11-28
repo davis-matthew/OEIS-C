@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 10, i16 n <= 16, i32 n <= 24, i64 n <= 38, i128 n <= 62,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 723 (2026-11-03)
+ * Validated: full, pass, 741 terms through n = 740 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,8 @@ seq_t a(idx_t n)
     if (cache == NULL) {
         cap = 16;
         cache = mem_new(seq_t, cap);
-    } else if (n + 1 > cap) {
+    }
+    if (n + 1 > cap) {
         size_t new_cap = cap;
         while (new_cap <= n) new_cap = new_cap ? new_cap * 2 : 16;
         cache = mem_resize(seq_t, cache, new_cap);

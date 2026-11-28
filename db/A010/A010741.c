@@ -8,7 +8,7 @@
  *            where S(n) = Σ_{k=1}^{n‑3} (-1)^{n‑k‑3} · C(n‑4, k‑1) · a(k)
  * Range:     i8 n <= 10, i16 n <= 15, i32 n <= 24, i64 n <= 36, i128 n <= 59,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 649 (2026-11-03)
+ * Validated: full, pass, 705 terms through n = 704 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            odd number with exactly n divisors and then multiplying it by 2
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 22, u64 n <= 40, u128 n <= 61,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 61 (2026-11-03)
+ * Validated: full, pass, 61 terms through n = 61 (2026-11-20)
  * Helpers:   build_primes_upto, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

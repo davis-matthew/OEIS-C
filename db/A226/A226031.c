@@ -10,8 +10,8 @@
  *            defined by OEIS A226031. This function computes a(n) for any
  *            non‑negative integer n
  * Range:     u8 n <= 23, u16 n <= 40, u32 n <= 85, u64 n <= 222,
- *            u128 n <= 583, big any n
- * Validated: standard, pass, 71 terms through n = 9971 (2026-11-01)
+ *            u128 n <= 583, big n <= 9290
+ * Validated: full, timeout, 9291 terms through n = 9290 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

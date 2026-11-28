@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n-1) + binomial(n, floor(n/2))*(n + 1)/2
  * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 30, u64 n <= 62, u128 n <= 125,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 3062 (2026-11-01)
+ * Validated: full, pass, 3301 terms through n = 3300 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

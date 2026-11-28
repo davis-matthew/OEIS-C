@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of UUU's in all skew Dyck paths of semilength n
  *            (from OEIS A128721). Sequence is 0,0,0,4,28,157,820,4155,20742,
- * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 29, u128 n <= 56,
+ * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 29, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 259 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

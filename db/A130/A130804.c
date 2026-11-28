@@ -8,9 +8,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(1)=1; for n>1, a(n) is the smallest integer k>a(n‑1) such that
  *            (S+k) mod digit_sum(S+k) == 0, where S = Σ_{j=1}^{n-1} a(j)
- * Range:     u8 n <= 16, u16 n <= 659, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 153, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9503 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

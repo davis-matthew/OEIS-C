@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n-1)*(n+18) - 8 (a(0) = 1)
  * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 27, u64 n <= 58, u128 n <= 121,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 2963 (2026-11-01)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

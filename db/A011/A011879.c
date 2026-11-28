@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor(n*(n-1)/26)
  * Range:     u8 n <= 82, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 79 terms through n = 290 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

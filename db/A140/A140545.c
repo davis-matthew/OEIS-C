@@ -7,7 +7,7 @@
  * Formula:   a(n) returns the n-th prime of the form 17*k + 6 (n≥1)
  * Range:     u8 n <= 3, u16 n <= 408, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9808 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

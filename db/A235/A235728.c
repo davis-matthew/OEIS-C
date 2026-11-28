@@ -10,9 +10,9 @@
  *            m*(m+1)+prime(m) * are all prime, where m = phi(k) + phi(n-k)/2
  *            }| * (phi is Euler's totient, prime(m) is the m-th prime,
  *            1‑indexed)
- * Range:     u8 n <= 19, u16 n <= 375, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 19, u16 n <= 273, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9971 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

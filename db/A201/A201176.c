@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth prime of the form 5k^3 + 7 (search)
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 71, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 44 terms through n = 2262 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

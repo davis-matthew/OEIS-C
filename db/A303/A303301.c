@@ -11,9 +11,9 @@
  *            - n + 4)/2, where m = 0, +1, -1, +2, -2, +3, -3, ... (col‑index
  *            0,1,2,3,4,...) The array is traversed by antidiagonals upwards:
  *            (0,0),(1,0),(0,1),(2,0),(1,1),(0,2),…
- * Range:     i8 n <= 239, i16 n <= 7698, i32 n <= 20300, i64 n <= 20300,
+ * Range:     i8 n <= 151, i16 n <= 4908, i32 n <= 20300, i64 n <= 20300,
  *            i128 n <= 20300, big any n
- * Validated: standard, pass, 107 terms through n = 9604 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

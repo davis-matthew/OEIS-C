@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = floor(2^n / n^3)
- * Range:     u8 n <= 21, u16 n <= 30, u32 n <= 48, u64 n <= 83, u128 n <= 148,
+ * Range:     u8 n <= 21, u16 n <= 30, u32 n <= 48, u64 n <= 83, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 941 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            and A160595(n) = phi(n)/gcd(n-1, phi(n)). The code computes this
  *            by an incremental scan that numbers each distinct pair in order
  *            of first appearance
- * Range:     u8 n <= 380, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 256, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 118 terms through n = 9753 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd, mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

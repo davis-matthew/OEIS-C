@@ -7,7 +7,7 @@
  * Formula:   a(n) = numerator( (1/(4*n + 2))*Sum_{i=0..2*n} (-1)^i/(2*i+1) )
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 5, u64 n <= 11, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 567 (2026-11-01)
+ * Validated: full, pass, 578 terms through n = 577 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

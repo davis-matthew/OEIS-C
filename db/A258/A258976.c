@@ -7,7 +7,7 @@
  * Formula:   Numbers n such that 1 + sigma(n)^2 is prime (OEIS A258976)
  * Range:     u8 n <= 3, u16 n <= 33, u32 n <= 1786, u64 n <= 1786,
  *            u128 n <= 1786, big any n
- * Validated: standard, pass, 75 terms through n = 1740 (2026-11-03)
+ * Validated: full, pass, 1786 terms through n = 1786 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

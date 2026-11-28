@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{i=0..3} A000110(floor((n+i)/4))
  * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 24, u64 n <= 38, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 701 (2026-11-01)
+ * Validated: full, pass, 740 terms through n = 739 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

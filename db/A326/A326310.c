@@ -8,9 +8,9 @@
  *            divisors is an integer but whose quadratic mean is not an
  *            integer. The implementation uses a simple sieve-like generator
  *            that tests each integer consecutively and memoises the results
- * Range:     u8 n <= 3, u16 n <= 22, u32 n <= 1562, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 22, u32 n <= 327, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9991 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32, ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = binomial(n+4,4) - Sum_{k=0..n-5} a(k) * a(n-k-5)
  * Range:     i8 n <= 5, i16 n <= 13, i32 n <= 29, i64 n <= 58, i128 n <= 115,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 951 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

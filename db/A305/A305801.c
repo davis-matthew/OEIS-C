@@ -12,7 +12,7 @@
  *            f(i)=f(j) with f(n)=0 for odd primes and f(n)=n otherwise
  * Range:     u8 n <= 319, u16 n <= 72725, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 8004 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

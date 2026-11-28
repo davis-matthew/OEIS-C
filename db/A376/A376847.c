@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = # { m > n : rad(m) | n and Ω(m) ≤ Ω(n) }
- * Range:     u8 n <= 33, u16 n <= 5821, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9991 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

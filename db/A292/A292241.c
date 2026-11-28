@@ -7,9 +7,9 @@
  * Formula:   a(n) = 3-adic valuation of A254103(n); A254103(0)=0,
  *            A254103(2n)=3*A254103(n)-1,
  *            A254103(2n+1)=floor(3*(1+A254103(n))/2); a(0)=0
- * Range:     u8 n <= 95, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 95, u16 n <= 3071, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 137 terms through n = 9703 (2026-11-08)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,68 +5,45 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = min{|u(n)|, |v(n)|} where (u(n),v(n)) = (2+i)^n computed
- *            by the recurrence (u,v) → (2u−v, u+2v), starting at (u,v) =
- *            (2,1). This implementation uses signed big integers represented
- *            by an absolute value and a sign bit
- * Range:     u8 n <= 6, u16 n <= 13, u32 n <= 27, u64 n <= 55, u128 n <= 111,
+ * Formula:   (2+i)^n = u + vi (Gaussian integers, primitive); a(n) = min(|u|, |v|) (exact)
+ * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 28, u64 n <= 55, u128 n <= 112,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 198 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-typedef struct { seq_t val; int sign; } Signed;
+typedef struct { bn m; int neg; } sbn;
 
-/* Normalise a signed value: zero is represented with positive sign. */
-static inline Signed signed_norm(Signed s) {
-    if (s.val == 0) s.sign = 1;
-    return s;
+static void s_lin(sbn *r, const sbn *x, uint32_t cx, const sbn *y, int ysign)   /* r = cx x + ysign y */
+{
+    bn t = {0}, u = {0};
+    bn_copy(&t, &x->m); bn_mul_u32(&t, cx);
+    int tn = x->neg, yn = y->neg ^ (ysign < 0);
+    if (tn == yn) { bn_add(&u, &t, &y->m); r->neg = tn; }
+    else if (bn_cmp(&t, &y->m) >= 0) { bn_sub(&u, &t, &y->m); r->neg = tn; }
+    else { bn_sub(&u, &y->m, &t); r->neg = yn; }
+    bn_copy(&r->m, &u);
+    if (bn_is_zero(&r->m)) r->neg = 0;
+    bn_free(&t); bn_free(&u);
 }
 
-/* Add two signed numbers: s = a + b. */
-static inline Signed signed_add(Signed a, Signed b) {
-    if (a.sign == b.sign) {
-        return signed_norm((Signed){a.val + b.val, a.sign});
+seq_t a(idx_t n)
+{
+    sbn u = {{0}, 0}, v = {{0}, 0}, nu = {{0}, 0}, nv = {{0}, 0};
+    bn_set_u64(&u.m, 1); bn_set_u64(&v.m, 0);
+    for (uint64_t i = 0; i < (uint64_t)n; i++) {        /* (u + vi)(2 + i) = (2u - v) + (u + 2v) i */
+        s_lin(&nu, &u, 2, &v, -1);
+        s_lin(&nv, &v, 2, &u, +1);
+        bn_copy(&u.m, &nu.m); u.neg = nu.neg;
+        bn_copy(&v.m, &nv.m); v.neg = nv.neg;
     }
-    /* signs differ: subtract smaller magnitude from larger. */
-    if (a.val >= b.val) {
-        return signed_norm((Signed){a.val - b.val, a.sign});
-    } else {
-        return signed_norm((Signed){b.val - a.val, b.sign});
-    }
-}
-
-/* Multiply signed number by 2. */
-static inline Signed signed_mul2(Signed a) {
-    return signed_norm((Signed){a.val * 2, a.sign});
-}
-
-/* Compute a(n). */
-seq_t a(idx_t n) {
-    if (n == 0) return 0;                 /* offset starts at 1 */
-
-    /* Initial (u,v) = (2,1). */
-    Signed u = {(seq_t)2, 1};
-    Signed v = {(seq_t)1, 1};
-
-    for (idx_t i = 2; i <= n; ++i) {
-        Signed old_u = u;
-
-        Signed two_u = signed_mul2(u);
-        Signed two_v = signed_mul2(v);
-
-        /* new_u = 2*u - v  → 2*u + (-v) */
-        Signed neg_v = {v.val, -v.sign};
-        u = signed_add(two_u, neg_v);
-
-        /* new_v = u + 2*v  → old_u + 2*v */
-        v = signed_add(two_v, old_u);
-    }
-
-    /* a(n) is the minimum of the absolute values of u and v. */
-    return (u.val < v.val) ? u.val : v.val;
+    seq_t r = bn_to_seq(bn_cmp(&u.m, &v.m) < 0 ? &u.m : &v.m);
+    bn_free(&u.m); bn_free(&v.m); bn_free(&nu.m); bn_free(&nv.m);
+    return r;
 }

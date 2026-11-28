@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*n^2 + 15*n + 19
  * Range:     u8 n <= 7, u16 n <= 86, u32 n <= 86, u64 n <= 86, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 62 terms through n = 86 (2026-11-01)
+ * Validated: full, pass, 86 terms through n = 86 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

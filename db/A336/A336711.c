@@ -8,9 +8,9 @@
  * Formula:   row n lists k with phi(k) = A002034(k^n); found by a bounded
  *            search over k with a sieve, using the bounds n*max(e*(p-1))+1 <=
  *            S(k^n) <= n*max(e*p). Row n is the n-th row of the triangle
- * Range:     u8 n <= 25, u16 n <= 315, u32 n <= 1001, u64 n <= 1001,
- *            u128 n <= 1001, big any n
- * Validated: standard, pass, 76 terms through n = 877 (2026-11-08)
+ * Range:     u8 n <= 25, u16 n <= 315, u32 n <= 951, u64 n <= 946,
+ *            u128 n <= 943, big n <= 946
+ * Validated: full, timeout, 946 terms through n = 946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

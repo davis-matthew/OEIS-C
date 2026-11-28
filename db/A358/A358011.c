@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into at most 6 distinct prime
  *            parts. This is computed by a 0‑1 knapsack DP over the primes ≤ n
  * Range:     u8 n <= 110, u16 n <= 467, u32 n <= 6845, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9699 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6094
+ * Validated: full, timeout, 6095 terms through n = 6094 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

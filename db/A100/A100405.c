@@ -8,8 +8,8 @@
  * Formula:   Product_{k>0} (1+x^(3k)/(1-x^k)) – partitions where each part
  *            appears at least 3 times
  * Range:     u8 n <= 38, u16 n <= 91, u32 n <= 258, u64 n <= 815,
- *            u128 n <= 2804, big any n
- * Validated: standard, pass, 77 terms through n = 9970 (2026-11-03)
+ *            u128 n <= 2804, big n <= 2596
+ * Validated: full, timeout, 2597 terms through n = 2596 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

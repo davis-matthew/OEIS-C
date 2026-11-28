@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor( (rad(n))^(1 / ω(n)) ) where rad(n) is the product
  *            of distinct prime factors of n and ω(n) is the number of
  *            distinct prime factors
- * Range:     u8 n <= 32, u16 n <= 4405, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 32, u16 n <= 254, u32 n <= 4109, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 96 terms through n = 4711 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

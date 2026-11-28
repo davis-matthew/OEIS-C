@@ -11,7 +11,7 @@
  *            C(k,2), n ). * This implements the OEIS A325004 sequence
  * Range:     u8 n <= 22, u16 n <= 58, u32 n <= 144, u64 n <= 325,
  *            u128 n <= 325, big any n
- * Validated: standard, pass, 71 terms through n = 314 (2026-11-01)
+ * Validated: full, pass, 325 terms through n = 325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

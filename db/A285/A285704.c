@@ -10,7 +10,7 @@
  *            Product (1 + q + ... + q^e), q = prevprime(p)
  * Range:     i8 n <= 134, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 111 terms through n = 9146 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

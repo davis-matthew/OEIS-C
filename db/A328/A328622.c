@@ -10,7 +10,7 @@
  * Formula:   a(n) = A276085(A328618(A276086(n)))
  * Range:     u8 n <= 209, u16 n <= 30029, u32 n <= 30029, u64 n <= 30029,
  *            u128 n <= 30029, big any n
- * Validated: standard, pass, 98 terms through n = 9791 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30029 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

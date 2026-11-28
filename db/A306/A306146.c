@@ -9,7 +9,7 @@
  *            (-1)^omega(m) * Prod_{p|m} (p-1)
  * Range:     u8 n <= 20, u16 n <= 1765, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 8707 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

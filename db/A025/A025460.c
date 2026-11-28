@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n into exactly 7 positive cubes
- * Range:     u8 n <= 32039, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 124 terms through n = 9006 (2026-11-03)
+ * Range:     u8 n <= 32039, u16 n <= 65536, u32 n <= 64465, u64 n <= 62141,
+ *            u128 n <= 50864, big n <= 12764
+ * Validated: full, timeout, 12765 terms through n = 12764 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

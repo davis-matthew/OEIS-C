@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor((n-1)/2)} (3^k-1)*binomial(n,2*k+1)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 23, u64 n <= 45, u128 n <= 89,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

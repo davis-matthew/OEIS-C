@@ -12,7 +12,7 @@
  *            2n+2, 2). Every trajectory that enters that cycle * s...
  * Range:     u8 n <= 70, u16 n <= 306, u32 n <= 306, u64 n <= 306,
  *            u128 n <= 306, big any n
- * Validated: standard, pass, 77 terms through n = 278 (2026-11-08)
+ * Validated: full, pass, 306 terms through n = 306 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

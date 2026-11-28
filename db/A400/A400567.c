@@ -12,7 +12,7 @@
  *            for each n adds the values at SG‑prime indices....
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 16, u64 n <= 26, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 564 (2026-11-02)
+ * Validated: full, pass, 576 terms through n = 575 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(0)=1; a(2^k)=1; a(2^k*n)=a(n); a(2n+1)=Σ_{k=0}^n a(k)*a(n-k)
  * Range:     u8 n <= 32, u16 n <= 92, u32 n <= 284, u64 n <= 988,
  *            u128 n <= 3620, big any n
- * Validated: standard, pass, 81 terms through n = 9851 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

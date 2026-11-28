@@ -7,7 +7,7 @@
  * Formula:   a(0) = 3; for n>=1, a(n) = 6 if (n-1) mod 5 == 4, else 1
  * Range:     u8 n <= 20000, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 107 terms through n = 9766 (2026-11-01)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

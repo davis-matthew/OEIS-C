@@ -9,7 +9,7 @@
  *            factors of n
  * Range:     u8 n <= 17, u16 n <= 29, u32 n <= 209, u64 n <= 329,
  *            u128 n <= 2309, big any n
- * Validated: standard, pass, 70 terms through n = 9536 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

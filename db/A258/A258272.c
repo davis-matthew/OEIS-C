@@ -11,7 +11,7 @@
  *            coin‑change algorithm
  * Range:     u8 n <= 7, u16 n <= 333, u32 n <= 5006, u64 n <= 5006,
  *            u128 n <= 5006, big any n
- * Validated: standard, pass, 63 terms through n = 4868 (2026-11-01)
+ * Validated: full, pass, 5006 terms through n = 5006 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

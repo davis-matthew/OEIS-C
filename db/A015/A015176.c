@@ -8,7 +8,7 @@
  *            q-binomial coefficients)
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 6, i64 n <= 8, i128 n <= 12,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 56 (2026-11-03)
+ * Validated: full, pass, 61 terms through n = 60 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

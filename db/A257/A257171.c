@@ -7,9 +7,9 @@
  * Formula:   a(0) = 1; a(1) = 5; a(n) = (n^3 + 5 n^2 + 14 n + 16) / 8 for n
  *            even (n ≥ 2) a(n) = (n^3 + 4 n^2 + 11 n + 8 ) / 8 for n odd (n ≥
  *            3)
- * Range:     u8 n <= 11, u16 n <= 79, u32 n <= 2316, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 79, u32 n <= 1623, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9993 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

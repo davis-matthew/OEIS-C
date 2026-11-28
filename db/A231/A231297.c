@@ -12,9 +12,9 @@
  *            256*a(n-14) (n>16) with a(1)=4, a(2)=16, a(3)=69, a(4)=301,
  *            a(5)=1414, a(6)=6850, a(7)=33316, a(8)=162796, a(9)=797293,
  *            a(10...
- * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 28, u128 n <= 33,
+ * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 28, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

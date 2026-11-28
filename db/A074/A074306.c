@@ -8,9 +8,9 @@
  *            a(2)=3, a(3)=1, a(4)=6, a(5)=5 The implementation stores already
  *            computed values and grows the storage on demand. It works in
  *            both C11 and C++17
- * Range:     u8 n <= 71, u16 n <= 71, u32 n <= 71, u64 n <= 71, u128 n <= 71,
- *            big any n
- * Validated: partial, pass, 72 terms through n = 71 (2026-11-01)
+ * Range:     u8 n <= 171, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

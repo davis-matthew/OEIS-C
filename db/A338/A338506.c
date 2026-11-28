@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^tau(n) (tau(n) = number of divisors of n)
  * Range:     u8 n <= 23, u16 n <= 119, u32 n <= 839, u64 n <= 7559,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9674 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_divisors, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

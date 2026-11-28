@@ -10,7 +10,7 @@
  * Formula:   a(n) = binomial(n-2, 2) * Bell(n-3)
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 16, u64 n <= 26, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 560 (2026-11-03)
+ * Validated: full, pass, 574 terms through n = 577 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

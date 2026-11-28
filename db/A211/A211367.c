@@ -10,7 +10,7 @@
  *            (1,1), * then (1,2),(2,1), then (1,3),(2,2),(3,1), etc
  * Range:     u8 n <= 5, u16 n <= 13, u32 n <= 27, u64 n <= 64, u128 n <= 169,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 2002 (2026-11-03)
+ * Validated: full, pass, 2016 terms through n = 2016 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

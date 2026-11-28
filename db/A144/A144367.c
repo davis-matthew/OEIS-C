@@ -8,7 +8,7 @@
  *            a(d) * a((n-3)/d) (Dirichlet convolution shifted by 3)
  * Range:     u8 n <= 23, u16 n <= 47, u32 n <= 95, u64 n <= 191,
  *            u128 n <= 383, big any n
- * Validated: standard, pass, 66 terms through n = 985 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

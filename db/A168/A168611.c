@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^n - 4
  * Range:     i8 n <= 4, i16 n <= 9, i32 n <= 19, i64 n <= 39, i128 n <= 80,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 916 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

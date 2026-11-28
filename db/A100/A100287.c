@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A101224(n,n) where A101224(n,1) = n^2 - n + 1
  *            A101224(n,k) = (n-k+1) * floor( (A101224(n,k-1)-1)/(n-k+1) )
- * Range:     u8 n <= 16, u16 n <= 276, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 884 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

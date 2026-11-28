@@ -9,7 +9,7 @@
  *            factors less than 23. Sequence indexed from 1
  * Range:     u8 n <= 47, u16 n <= 1200, u32 n <= 1200, u64 n <= 1200,
  *            u128 n <= 1200, big any n
- * Validated: standard, pass, 104 terms through n = 1149 (2026-11-03)
+ * Validated: full, pass, 1200 terms through n = 1200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

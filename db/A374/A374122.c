@@ -10,7 +10,7 @@
  *            derivative d(k) ≡ 0 (mod 3)
  * Range:     u8 n <= 82, u16 n <= 12000, u32 n <= 12000, u64 n <= 12000,
  *            u128 n <= 12000, big any n
- * Validated: standard, pass, 87 terms through n = 9903 (2026-11-03)
+ * Validated: full, pass, 12000 terms through n = 12000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

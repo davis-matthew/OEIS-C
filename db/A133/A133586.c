@@ -8,7 +8,7 @@
  *            F(k) is the Fibonacci sequence with F(0)=0, F(1)=1
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 46, u64 n <= 92, u128 n <= 185,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 959 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   fibonacci
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

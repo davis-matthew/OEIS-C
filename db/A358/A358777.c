@@ -11,7 +11,7 @@
  *            with multiplicity) is even, otherwise 0
  * Range:     i8 n <= 100000, i16 n <= 100000, i32 n <= 100000,
  *            i64 n <= 100000, i128 n <= 100000, big any n
- * Validated: standard, pass, 151 terms through n = 9971 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

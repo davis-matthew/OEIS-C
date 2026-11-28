@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n-th number that is the sum of two positive 4th powers
  *            x^4 + y^4 with x <= y
- * Range:     u8 none, u16 none, u32 n <= 19999, u64 n <= 20000,
+ * Range:     u8 none, u16 none, u32 n <= 10677, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 64 terms through n = 9828 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -59,7 +59,16 @@ seq_t a(idx_t n) {
         }
         
         mem_qsort(sums, count, sizeof(seq_t), cmp_func);
-        
+        /* only sums <= (y_max+1)^4 are complete: a larger one may still be
+           missing a pair with a component above y_max (the old code used
+           every sum and was wrong from a(199) on) */
+        {
+            seq_t B = (seq_t)(y_max + 1);
+            B = B * B * B * B;
+            idx_t keep = 0;
+            while (keep < count && sums[keep] <= B) keep++;
+            count = keep;
+        }
         unique_count = 0;
         for (idx_t i = 0; i < count; i++) {
             if (i == 0 || sums[i] != sums[i - 1]) {

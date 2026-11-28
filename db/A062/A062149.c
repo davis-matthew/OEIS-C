@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+2)! * binomial(n+7,7) / 2
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 384 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

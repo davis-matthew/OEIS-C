@@ -9,7 +9,7 @@
  *            0, returned in order of increasing k
  * Range:     u8 none, u16 n <= 96, u32 n <= 3530, u64 n <= 3530,
  *            u128 n <= 3530, big any n
- * Validated: standard, pass, 63 terms through n = 3208 (2026-11-03)
+ * Validated: full, pass, 3530 terms through n = 3530 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 1114, u64 n <= 1114,
  *            u128 n <= 1114, big any n
- * Validated: full, pass, 1114 terms through n = 1114 (2026-11-02)
+ * Validated: full, pass, 1114 terms through n = 1114 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            over bitmasks of small primes); p = prime...
  * Range:     u8 n <= 14, u16 n <= 36, u32 n <= 62, u64 n <= 62, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 62 (2026-11-03)
+ * Validated: full, pass, 62 terms through n = 62 (2026-11-20)
  * Helpers:   is_prime_u64, nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

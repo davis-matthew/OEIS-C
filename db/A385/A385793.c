@@ -7,7 +7,7 @@
  * Formula:   Primes whose decimal representation uses only the digits 4, 5, 9
  * Range:     u8 n <= 2, u16 n <= 27, u32 n <= 1334, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9231 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

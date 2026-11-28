@@ -12,9 +12,9 @@
  *            also a multiple of 3. * * The sequence starts
  *            1,8,14,20,26,35,38,44,… as given in OEIS. * * Computation:
  *            iterate...
- * Range:     u8 n <= 49, u16 n <= 14042, u32 n <= 33911, u64 n <= 33911,
- *            u128 n <= 33911, big any n
- * Validated: standard, pass, 83 terms through n = 9909 (2026-11-01)
+ * Range:     u8 n <= 49, u16 n <= 11387, u32 n <= 23001, u64 n <= 22950,
+ *            u128 n <= 22606, big n <= 8063
+ * Validated: full, timeout, 8063 terms through n = 8063 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

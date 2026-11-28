@@ -7,9 +7,9 @@
  * Formula:   a(n) = least prime factor of A247683(n), where A247683 lists the
  *            odd composites == 7 (mod 9), i.e. composites of the form 18k+7.
  *            The code finds them by search and trial division
- * Range:     u8 n <= 6, u16 n <= 2630, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 9960 (2026-11-07)
+ * Range:     u8 n <= 6, u16 n <= 2555, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7521
+ * Validated: full, timeout, 7521 terms through n = 7521 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

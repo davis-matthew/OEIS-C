@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 17, u32 n <= 1038, u64 n <= 1038,
  *            u128 n <= 1038, big any n
- * Validated: standard, pass, 57 terms through n = 1036 (2026-11-03)
+ * Validated: full, pass, 1029 terms through n = 1038 (2026-11-22)
  * Helpers:   is_prime_u64, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

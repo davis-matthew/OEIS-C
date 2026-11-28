@@ -13,7 +13,7 @@
  *            a(n) = ∏_{k=1}^{∞} prime(k+1) ^ { #{ i : i>0, l...
  * Range:     u8 n <= 128, u16 n <= 5888, u32 n <= 40320, u64 n <= 40320,
  *            u128 n <= 40320, big any n
- * Validated: standard, pass, 103 terms through n = 9832 (2026-11-01)
+ * Validated: full, pass, 40321 terms through n = 40320 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

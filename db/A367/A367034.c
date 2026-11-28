@@ -9,7 +9,7 @@
  *            symbol)
  * Range:     u8 n <= 11025, u16 n <= 11025, u32 n <= 11025, u64 n <= 11025,
  *            u128 n <= 11025, big any n
- * Validated: standard, pass, 121 terms through n = 9167 (2026-11-01)
+ * Validated: full, pass, 11026 terms through n = 11025 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

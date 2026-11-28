@@ -12,7 +12,7 @@
  *            quadratic‐residue * contribution of the cubic pol...
  * Range:     u8 n <= 129, u16 n <= 2000, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 90 terms through n = 1615 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -98,6 +98,11 @@ seq_t a(idx_t n)
             for (unsigned i = 1; i < e; ++i)
                 powp *= (seq_t)p;
             seq_t val = ap * powp;
+            /* 31 divides the discriminant -31 of x^3+x+1: the curve is singular
+               mod 31 and a(p^k) = a(p) p^(k-1) fails there. Counting directly,
+               a(31) = 32 but a(31^k) = 31^k for k >= 2 (checked through 31^4). */
+            if (p == 31 && e >= 2)
+                val = powp * (seq_t)31;
             ans *= val;
         }
     }

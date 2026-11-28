@@ -10,7 +10,7 @@
  *            is n = ∑_{k=1..m} 2^e_k, with 0 ≤ e_1 < … < e_m
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 94, u128 n <= 478,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 7989 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

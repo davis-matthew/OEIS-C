@@ -10,7 +10,7 @@
  *            a(13)=11, a(14)=6, a(15)=12, a(16)=12, a(17)=12, a(18)=20
  * Range:     u8 n <= 101, u16 n <= 2179, u32 n <= 2179, u64 n <= 2179,
  *            u128 n <= 2179, big any n
- * Validated: full, pass, 2179 terms through n = 2179 (2026-11-03)
+ * Validated: full, pass, 2179 terms through n = 2179 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

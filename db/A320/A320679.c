@@ -9,9 +9,9 @@
  *            with prime total sum and divides the total by 3, because each
  *            4‑set is counted exactly 3 times (it can be partitioned into two
  *            pairs in 3 different ways)
- * Range:     u8 n <= 11, u16 n <= 41, u32 n <= 941, u64 n <= 2500,
+ * Range:     u8 n <= 11, u16 n <= 41, u32 n <= 709, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 61 terms through n = 2462 (2026-11-01)
+ * Validated: full, pass, 2497 terms through n = 2500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = lcm(prime(n+1)-1, prime(n)-1) / gcd(prime(n+1)-1,
  *            prime(n)-1)
- * Range:     u8 n <= 8, u16 n <= 96, u32 n <= 9363, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 74, u32 n <= 8952, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9471 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = nearest square to n(n+1)(2n+1)/6
- * Range:     u8 n <= 5, u16 n <= 36, u32 n <= 2342, u64 n <= 9999,
+ * Range:     u8 n <= 5, u16 n <= 36, u32 n <= 1289, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 61 terms through n = 9531 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

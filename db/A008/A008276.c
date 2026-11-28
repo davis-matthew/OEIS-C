@@ -13,7 +13,7 @@
  *            s(n-1,k-1) - (n-1)*s(n-1,k). The triangle is...
  * Range:     i8 n <= 18, i16 n <= 41, i32 n <= 99, i64 n <= 227,
  *            i128 n <= 622, big any n
- * Validated: standard, pass, 63 terms through n = 4573 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

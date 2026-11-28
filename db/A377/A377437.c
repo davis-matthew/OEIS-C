@@ -10,9 +10,9 @@
  *            (return -1 if it never reaches 1). This is computed by iterating
  *            * the map: x = odd_part(x) (remove 2,3); if x==1 stop, * else x
  *            = 5*x+1 and repeat. Steps count the number of 5x...
- * Range:     u8 n <= 22, u16 n <= 9929, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 382, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9930 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

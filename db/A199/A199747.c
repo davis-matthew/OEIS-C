@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n*(3*n+1)/2, n)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 300 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

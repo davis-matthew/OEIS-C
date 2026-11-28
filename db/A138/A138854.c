@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 n <= 2, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9438 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -116,9 +116,19 @@ static void ensure_sums(idx_t n)
         /* Sort the sums. */
         mem_qsort(tmp, tot, sizeof(seq_t), seq_cmp);
 
+        /* Only sums below (L+1)^3 + 2^3 + 3^3 are complete: a triple with a
+           prime above L is at least that (the old code kept every sum and
+           was wrong from a(408) on). */
+        {
+            seq_t B = (seq_t)(prime_lim + 1);
+            size_t keep = 0;
+            B = B * B * B + (seq_t)35;
+            while (keep < tot && tmp[keep] < B) keep++;
+            tot = keep;
+        }
         /* Deduplicate into the cache array. */
         if (sums_cache) mem_free(sums_cache);
-        sums_cache = mem_new(seq_t, tot);
+        sums_cache = mem_new(seq_t, tot ? tot : 1);
 
         size_t uniq = 0;
         if (tot > 0)

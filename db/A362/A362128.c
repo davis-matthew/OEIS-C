@@ -11,7 +11,7 @@
  *            This is a simulation, not a closed formula
  * Range:     u8 n <= 18, u16 n <= 190, u32 n <= 8238, u64 n <= 8238,
  *            u128 n <= 8238, big any n
- * Validated: standard, pass, 75 terms through n = 7901 (2026-11-10)
+ * Validated: full, pass, 8238 terms through n = 8238 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

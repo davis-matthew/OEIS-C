@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   a(n) = (t+1)(t+2)/2 where t = floor((-1 + sqrt(8*n-7))/2)
- * Range:     u8 n <= 8, u16 n <= 1912, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 8, u16 n <= 2048, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 82 terms through n = 3999 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

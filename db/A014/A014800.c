@@ -8,7 +8,7 @@
  *            a(n) = (m^2 * (m+1) / 2)^2
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 37, u64 n <= 1500,
  *            u128 n <= 1500, big any n
- * Validated: standard, pass, 43 terms through n = 1414 (2026-11-01)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

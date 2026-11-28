@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) XOR a(n-15), with a(0..13)=0, a(14)=1
  * Range:     u8 n <= 33000, u16 n <= 33000, u32 n <= 33000, u64 n <= 33000,
  *            u128 n <= 33000, big any n
- * Validated: standard, pass, 97 terms through n = 9890 (2026-11-01)
+ * Validated: full, pass, 33001 terms through n = 33000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

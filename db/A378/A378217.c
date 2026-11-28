@@ -8,7 +8,7 @@
  *            A330575(1)=1, A330575(n) = n + Sum_{d|n, d<n} A330575(d)
  * Range:     i8 n <= 77, i16 n <= 18689, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 93 terms through n = 7901 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

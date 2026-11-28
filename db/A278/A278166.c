@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of primes among {k-1} over the orbit of k -> k -
  *            A002828(k) from k=(n+1)^2-1 down to 0 (sieve-based simulation)
- * Range:     u8 n <= 65, u16 n <= 1510, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9288 (2026-11-08)
+ * Range:     u8 n <= 65, u16 n <= 1510, u32 n <= 4026, u64 n <= 4013,
+ *            u128 n <= 3995, big n <= 3981
+ * Validated: full, timeout, 3981 terms through n = 3981 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

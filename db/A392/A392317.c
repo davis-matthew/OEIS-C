@@ -8,7 +8,7 @@
  *            (a(0)=0, least unused |value| at distance k!, tie -> positive)
  * Range:     i8 n <= 2, i16 n <= 2, i32 n <= 9000, i64 n <= 9000,
  *            i128 n <= 9000, big any n
- * Validated: standard, pass, 77 terms through n = 5982 (2026-11-10)
+ * Validated: full, pass, 9001 terms through n = 9000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

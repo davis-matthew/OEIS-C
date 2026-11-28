@@ -9,7 +9,7 @@
  *            a(n) = (n!)^2 if n ≡ 3 (mod 4) (Offset: a(2) is the first term)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 99 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

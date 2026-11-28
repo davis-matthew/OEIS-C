@@ -8,7 +8,7 @@
  * Formula:   a(n) = (101*a(n-1) + 1) mod 2^13, a(1) = 1
  * Range:     u8 n <= 2, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 61 terms through n = 8186 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

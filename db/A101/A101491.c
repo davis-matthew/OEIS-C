@@ -11,7 +11,7 @@
  *            The sequence a(n) is read by rows of this triangle
  * Range:     u8 n <= 65, u16 n <= 190, u32 n <= 630, u64 n <= 2345,
  *            u128 n <= 8778, big any n
- * Validated: standard, pass, 94 terms through n = 9977 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-22)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,19 +36,19 @@ seq_t a(idx_t n)
 
     if (col == 0) {
         /* Compute T(r,0) = Σ (-1)^(r-i) * C(i,floor(i/2)) without overflow. */
-        unsigned __int128 pos = 0;
-        unsigned __int128 neg = 0;
+        /* (under big the old unsigned __int128 intermediates cut values past 2^128) */
+        seq_t pos = 0;
+        seq_t neg = 0;
         for (idx_t i = 0; i <= r; ++i) {
             idx_t k   = i / 2;
             seq_t ti  = binomial(i, k);
-            unsigned __int128 term = (unsigned __int128)ti;
+            seq_t term = ti;
             if (((r - i) & 1) == 0)
                 pos += term;
             else
                 neg += term;
         }
-        unsigned __int128 res = pos - neg;
-        return (seq_t)res;
+        return pos - neg;
     } else {
         /* For k>0, T(r,k)=C(r, floor((r-k)/2)). */
         idx_t k = (r - col) / 2;

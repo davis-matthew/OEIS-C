@@ -13,7 +13,7 @@
  *            prime‑power divisors
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9917 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -22,14 +22,17 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-/* Precomputed prime counts Pi(e) for 0 <= e <= 64 */
-static const uint8_t prime_count[65] = {
-    0, 0, 1, 2, 2, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, /* 0-15 */
-    6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, /* 16-31 */
-    7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, /* 32-47 */
-    8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, /* 48-63 */
-    8                                            /* 64 */
-};
+/* Pi(e), the number of primes <= e (the old table had Pi(13) = 5; it is 6) */
+static uint8_t A095683_pi(unsigned e)
+{
+    unsigned c = 0, q, d;
+    for (q = 2; q <= e; q++) {
+        for (d = 2; d * d <= q && q % d; d++) ;
+        if (d * d > q) c++;
+    }
+    return (uint8_t)c;
+}
+#define prime_count_of(e) A095683_pi(e)
 
 /* Simple prime test for small numbers */
 static bool is_prime_uint64(uint64_t n) {
@@ -56,7 +59,7 @@ seq_t a(idx_t n)
             m >>= 1;
             ++exp;
         }
-        uint8_t k = prime_count[exp];
+        uint8_t k = prime_count_of(exp);
         if (k == 0) return (seq_t)0;
         result *= (seq_t)k;
     }
@@ -69,7 +72,7 @@ seq_t a(idx_t n)
                 m /= p;
                 ++exp;
             }
-            uint8_t k = prime_count[exp];
+            uint8_t k = prime_count_of(exp);
             if (k == 0) return (seq_t)0;
             result *= (seq_t)k;
         }

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2^π(n) - 2^(π(n)-π(floor(n/2)))
  * Range:     u8 n <= 22, u16 n <= 58, u32 n <= 136, u64 n <= 312,
  *            u128 n <= 726, big any n
- * Validated: standard, pass, 66 terms through n = 9336 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

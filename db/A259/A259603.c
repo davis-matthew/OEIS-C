@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A259429(n) + A259429(n+1))/2, where A259429 is computed
  *            by a greedy search (a(1)=1, then smallest unused odd number
  *            making neighbor mean a cube)
- * Range:     u8 n <= 4, u16 n <= 9934, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 9541, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9935 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

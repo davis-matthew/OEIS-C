@@ -11,7 +11,7 @@
  *            Fermat liars b < m (a subgroup of (Z/mZ)^* of si...
  * Range:     u8 n <= 6, u16 n <= 62, u32 n <= 432, u64 n <= 432,
  *            u128 n <= 432, big any n
- * Validated: standard, pass, 60 terms through n = 388 (2026-11-07)
+ * Validated: full, pass, 432 terms through n = 432 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

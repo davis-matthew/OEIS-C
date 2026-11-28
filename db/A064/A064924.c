@@ -9,7 +9,7 @@
  * Formula:   a(n) = p * (n - p + 1) * where p is the largest prime ≤ n
  * Range:     u8 n <= 51, u16 n <= 2992, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9127 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -45,6 +45,14 @@ static void ensure_primes_up_to(idx_t limit)
 
     if ((size_t)limit <= sieve_limit)
         return;   /* already have enough */
+
+    /* the primes up to sqrt(limit) must be known before the new range can
+     * be sieved with them; a first call with a large limit finds them first */
+    {
+        size_t r = 1;
+        while ((r + 1) * (r + 1) <= (size_t)limit) ++r;
+        if (r > sieve_limit && r < (size_t)limit) ensure_primes_up_to((idx_t)r);
+    }
 
     /* enlarge the sieve array */
     size_t new_limit = (size_t)limit;

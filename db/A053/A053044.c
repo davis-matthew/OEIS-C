@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = A003434(A000142(n))
- * Range:     u8 n <= 65, u16 n <= 6901, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9849 (2026-11-01)
+ * Range:     u8 n <= 65, u16 n <= 6901, u32 n <= 8020, u64 n <= 7896,
+ *            u128 n <= 7994, big n <= 8310
+ * Validated: full, timeout, 8310 terms through n = 8310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

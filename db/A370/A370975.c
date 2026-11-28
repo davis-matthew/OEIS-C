@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A370952(n+1) - A370952(n))/(2*n+1), where A370952(1) = 1
  *            and A370952(n) is the least positive integer not already used
  *            with A370952(n) == A370952(n-1) (mod 2*n-1) (computed by search)
- * Range:     i8 n <= 25, i16 n <= 4669, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 25, i16 n <= 4531, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9561 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

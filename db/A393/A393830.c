@@ -10,9 +10,9 @@
  *            A393829(n) is the nearest lower odd semiprime neighbor. The
  *            implementation searches for the neighbors by trial, using the
  *            supplied factor_u64 and get_prime utilities
- * Range:     u8 n <= 54, u16 n <= 7176, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 8296 (2026-11-01)
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A002977(n+1) - A002977(n), where A002977 is the
  *            Klarner-Rado sequence: b(1) = 1; if m is present then so are
  *            2m+1 and 3m+1 (two-pointer merge)
- * Range:     u8 n <= 64, u16 n <= 5111, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 64, u16 n <= 4980, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9552 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

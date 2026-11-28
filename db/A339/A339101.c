@@ -8,7 +8,7 @@
  * Formula:   a(n) = number of compositions of n into distinct parts >=3
  * Range:     u8 n <= 22, u16 n <= 43, u32 n <= 94, u64 n <= 222,
  *            u128 n <= 569, big any n
- * Validated: standard, pass, 67 terms through n = 4760 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

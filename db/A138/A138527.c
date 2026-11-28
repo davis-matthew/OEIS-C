@@ -9,9 +9,9 @@
  *            = 1 * For n ≥ 1: * n*a(n) = - Σ_{k=1}^{n} delta[k] * a(n-k) *
  *            where * delta[k] = Σ_{d|k} d * e(d) * e(d) = { 0 if d mod 10 ∈
  *            {0,5} * 1 if d mod 10 ∈ {2,4,6,8} * 2 if d mod 10 ∈ {1,3,7,9} }
- * Range:     i8 n <= 15, i16 n <= 60, i32 n <= 330, i64 n <= 1000,
+ * Range:     i8 n <= 15, i16 n <= 60, i32 n <= 265, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 92 terms through n = 939 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

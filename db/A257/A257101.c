@@ -8,9 +8,9 @@
  * Keywords:  sign, frac
  * Formula:   a(n) = numerator of ∏_{p^e∥n} ( (-1)^e * (1/5 choose e) ), *
  *            where (1/5 choose e) = (1/5)(1/5-1)…(1/5-e+1)/e!
- * Range:     i8 n <= 7, i16 n <= 31, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 7, i16 n <= 31, i32 n <= 255, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9039 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  * Formula:   a(n) = least a*b for a+b=n that has the maximal divisor count
  *            τ(a*b)
  * Range:     u8 n <= 34, u16 n <= 519, u32 n <= 10001, u64 n <= 10001,
- *            u128 n <= 10001, big any n
- * Validated: standard, pass, 74 terms through n = 8364 (2026-11-01)
+ *            u128 n <= 10001, big n <= 8591
+ * Validated: full, timeout, 8590 terms through n = 8591 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

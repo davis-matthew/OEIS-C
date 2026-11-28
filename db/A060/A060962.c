@@ -10,7 +10,7 @@
  *            ∏_{j=1}^7 (1 – x^j)
  * Range:     u8 n <= 14, u16 n <= 52, u32 n <= 386, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 67 terms through n = 453 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

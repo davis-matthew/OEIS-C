@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = Sum_{k=0..n} binomial(n+k,k) * sin(Pi*(n+k)/2)
- * Range:     i8 n <= 5, i16 n <= 9, i32 n <= 17, i64 n <= 33, i128 n <= 65,
+ * Range:     i8 n <= 5, i16 n <= 9, i32 n <= 17, i64 n <= 33, i128 n <= 62,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

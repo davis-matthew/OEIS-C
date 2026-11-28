@@ -6,99 +6,80 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
- * Formula:   a(n) = number of terminal nodes (leaves) in the beanstalk tree
- *            associated with n; a(n) = 0 if n lies on the infinite trunk,
- *            a(n) = 1 if n itself is a leaf, otherwise a(n) = a(child1) +
- *            a(child2) where the two children of n are the numbers m such
- *            that m - popcount(m) = n. The implementation uses m...
+ * Formula:   a(n) = 0 on the infinite trunk; otherwise the number of leaves of the
+ *            finite subtree of n under m -> m - popcount(m)
  * Range:     u8 n <= 16384, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 225 terms through n = 9847 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/mem.h"
+#include <stdlib.h>
 
-/* maximum recursion depth considered finite; anything deeper is treated as
-   belonging to the infinite trunk */
-#define MAX_DEPTH 1000
+/* Beanstalk: parent(m) = m - popcount(m), children of n lie in (n, n+64].
+   Trunk: every chain from above Y + W passes through the window
+   [Y, Y + W) when W exceeds every popcount there (a chain step is at most
+   the bit length), so the infinite trunk meets that window; if the chains
+   from all W window nodes merge at z, the trunk below z is the chain of z.
+   Y is doubled until z >= the needed bound.  Off the trunk, the subtree of
+   n is finite and its leaves are counted recursively (memoised). */
+static unsigned char *trunk = NULL;   /* trunk[m] for m <= TL */
+static uint64_t TL = 0;
 
-/* maximum possible difference between a node and its child (maximum
-   possible number of set bits in a 64‑bit integer). */
-#define MAX_T 64
+static uint64_t par(uint64_t m) { return m - (uint64_t)__builtin_popcountll(m); }
 
-/* helper: number of 1-bits in a 64‑bit integer */
-static inline int popcount_idx(idx_t x) {
-    return __builtin_popcountll((unsigned long long)x);
-}
-
-/* memoisation tables */
-static seq_t *cache = NULL;        /* computed values or 0 for infinite trunk */
-static unsigned char *state = NULL;/* 0 = unknown, 1 = computing, 2 = computed */
-static size_t cache_cap = 0;
-
-/* enlarge cache to hold at least size elements */
-static void extend_cache(size_t size) {
-    if (size <= cache_cap) return;
-    /* round up to nearest power of two for amortised efficiency */
-    size_t new_cap = cache_cap ? cache_cap : 1;
-    while (new_cap < size) new_cap <<= 1;
-    cache = mem_resize(seq_t, cache, new_cap);
-    state = (unsigned char*)realloc(state, new_cap * sizeof(unsigned char));
-    for (size_t i = cache_cap; i < new_cap; ++i) {
-        state[i] = 0;        /* unknown */
-    }
-    cache_cap = new_cap;
-}
-
-/* recursive helper; depth limits detection of infinite trunk */
-static seq_t compute_value(idx_t n, int depth) {
-    if (n >= (idx_t)cache_cap) extend_cache((size_t)(n + 1));
-
-    if (state[n] == 2) return cache[n];
-    if (depth > MAX_DEPTH) {
-        cache[n] = 0;        /* infinite trunk detected by depth limit */
-        state[n] = 2;
-        return 0;
-    }
-
-    state[n] = 1;            /* mark as computing */
-
-    seq_t sum = 0;
-    bool infinite_child = false;
-    int child_count = 0;
-
-    for (int t = 1; t <= MAX_T; ++t) {
-        idx_t child = n + (idx_t)t;
-        if (popcount_idx(child) != t) continue;
-        /* child is a real child of n */
-        seq_t val = compute_value(child, depth + 1);
-        if (val == 0) {                  /* child lies on infinite trunk */
-            infinite_child = true;
-            break;
+static void build_trunk(uint64_t X)
+{
+    for (uint64_t Y = 2 * X + 128;; Y *= 2) {
+        enum { W = 72 };
+        uint64_t f[W];
+        int c = W;
+        for (int i = 0; i < W; i++) f[i] = Y + (uint64_t)i;
+        while (c > 1) {                     /* step the largest front down, merge equal fronts */
+            int mi = 0;
+            for (int i = 1; i < c; i++) if (f[i] > f[mi]) mi = i;
+            f[mi] = par(f[mi]);
+            for (int i = 0; i < c; i++)
+                if (i != mi && f[i] == f[mi]) { f[mi] = f[--c]; break; }
         }
-        sum += val;
-        child_count++;
+        if (f[0] < X) continue;
+        free(trunk);
+        TL = f[0];
+        trunk = (unsigned char *)calloc(TL + 1, 1);
+        for (uint64_t m = f[0];; m = par(m)) { trunk[m] = 1; if (!m) break; }
+        return;
     }
-
-    if (infinite_child) {
-        cache[n] = 0;
-    } else if (child_count == 0) {
-        cache[n] = 1;                    /* leaf */
-    } else {
-        cache[n] = sum;
-    }
-
-    state[n] = 2;
-    return cache[n];
 }
 
-/* public function required by the specification */
-seq_t a(idx_t n) {
-    return compute_value(n, 0);
+static uint32_t *memo = NULL;   /* leaves + 1, 0 = unknown */
+static uint64_t mcap = 0;
+
+static uint64_t leaves(uint64_t n)
+{
+    if (n + 70 >= mcap) {
+        uint64_t nc = mcap ? mcap : 4096;
+        while (nc <= n + 70) nc *= 2;
+        memo = (uint32_t *)realloc(memo, nc * sizeof(uint32_t));
+        for (uint64_t i = mcap; i < nc; i++) memo[i] = 0;
+        mcap = nc;
+    }
+    if (memo[n]) return memo[n] - 1;
+    uint64_t s = 0;
+    int kids = 0;
+    for (uint64_t m = n + 1; m <= n + 70; m++)
+        if (par(m) == n) { s += leaves(m); kids++; }
+    if (!kids) s = 1;
+    memo[n] = (uint32_t)(s + 1);
+    return s;
+}
+
+seq_t a(idx_t n)
+{
+    uint64_t N = (uint64_t)n;
+    if (N > TL || !trunk) build_trunk(N < 4096 ? 4096 : 2 * N);
+    if (trunk[N]) return 0;
+    return (seq_t)leaves(N);
 }

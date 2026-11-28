@@ -9,7 +9,7 @@
  *            -p, a(p^e) = 0 (p odd prime, e > 1)
  * Range:     u8 n <= 128, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 102 terms through n = 8866 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

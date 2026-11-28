@@ -7,7 +7,7 @@
  * Formula:   a(n) = smallest k such that k! > 2^n
  * Range:     u8 n <= 1675, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9820 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

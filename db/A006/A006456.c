@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(0) = 1; a(n) = Sum_{1 <= k^2 <= n} a(n-k^2), if n > 0
  * Range:     u8 n <= 18, u16 n <= 33, u32 n <= 65, u64 n <= 129,
  *            u128 n <= 256, big any n
- * Validated: standard, pass, 61 terms through n = 4996 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

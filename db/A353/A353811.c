@@ -9,9 +9,9 @@
  * Formula:   a(n) = 1 if sigma(n) is odd and sigma(n) has an odd * number of
  *            prime factors (with multiplicity), otherwise 0 * (off‑by‑offset:
  *            a(1) corresponds to n = 1)
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 144 terms through n = 9648 (2026-11-01)
+ * Range:     u8 n <= 143, u16 n <= 22049, u32 n <= 100000, u64 n <= 100000,
+ *            u128 n <= 100000, big any n
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   bigomega_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

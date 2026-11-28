@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of quadruples (x,y,z,w) ∈ ℕ^4 with * x^4 + y^2 +
  *            z^2 + w^2 = n, * w > 0, and 8·y^2 − 8·y·z + 9·z^2 is a perfect
  *            square. * This function computes a(n) exactly for every n ≥ 1
- * Range:     u8 n <= 36, u16 n <= 7624, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9293 (2026-11-01)
+ * Range:     u8 n <= 36, u16 n <= 7396, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5400
+ * Validated: full, timeout, 5400 terms through n = 5400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

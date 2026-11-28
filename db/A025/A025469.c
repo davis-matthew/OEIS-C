@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = number of solutions to n = x^3 + y^3 + z^3 with x>y>z>0
- * Range:     u8 n <= 17073, u16 n <= 17073, u32 n <= 17073, u64 n <= 17073,
+ * Range:     u8 n <= 280, u16 n <= 17073, u32 n <= 17073, u64 n <= 17073,
  *            u128 n <= 17073, big any n
- * Validated: standard, pass, 124 terms through n = 9911 (2026-11-03)
+ * Validated: full, pass, 17074 terms through n = 17073 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

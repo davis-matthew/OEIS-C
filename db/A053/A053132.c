@@ -5,9 +5,9 @@
  * Offset:    5    (a(5) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = binomial(2*n-4,5)/2 (for n ≥ 5, otherwise 0)
- * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 119, u64 n <= 200,
+ * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 113, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 47 terms through n = 187 (2026-11-01)
+ * Validated: full, pass, 196 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

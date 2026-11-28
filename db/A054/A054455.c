@@ -10,7 +10,7 @@
  *            a(n) = 3*a(n-1) - 5*a(n-3) + 3*a(n-5) + a(n-6)
  * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 36, u64 n <= 79, u128 n <= 168,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 980 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -44,7 +44,7 @@ seq_t a(idx_t n)
             cache[i] = init[i];
         next = 6;   /* first missing index */
     }
-    else if (n >= cache_size)      /* enlarge cache if necessary                 */
+    if (n >= cache_size)           /* enlarge cache if necessary                 */
     {
         size_t new_size = cache_size;
         while (new_size <= (size_t)n) new_size <<= 1;

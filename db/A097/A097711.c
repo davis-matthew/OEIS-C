@@ -11,7 +11,7 @@
  *            T(m-1,j)*(T(j,k-1)+T(j,k)) for 1<=k<m
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 11, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 68 (2026-11-07)
+ * Validated: full, pass, 85 terms through n = 84 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

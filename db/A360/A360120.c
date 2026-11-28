@@ -9,9 +9,9 @@
  *            k*n/(k-n) are integers, otherwise 0. Equivalent test: for n>0,
  *            a(n)=0 if there exist two positive divisors d and f of n² such
  *            that |d−f| = 2·n (k > n) or d+f = 2·n (k < n); otherwise a(n)=1
- * Range:     u8 n <= 16, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 137 terms through n = 8303 (2026-11-01)
+ * Validated: full, pass, 10080 terms through n = 10080 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

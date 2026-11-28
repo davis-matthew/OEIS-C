@@ -13,7 +13,7 @@
  *            T(k+j,k). Initial rows: T(0,0)=1, T(1,0)=1, T(1,1)=1
  * Range:     u8 n <= 14, u16 n <= 35, u32 n <= 90, u64 n <= 230,
  *            u128 n <= 702, big any n
- * Validated: standard, pass, 71 terms through n = 1154 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,9 +36,9 @@ static void ensure_rows(idx_t r)
     if (row_count > r) return;
 
     /* Allocate or grow the row_offs array as needed. */
-    if (row_count + 1 > row_cap) {
+    if (r + 1 > row_cap) {
         idx_t new_cap = row_cap ? row_cap * 2 : 8;
-        if (new_cap < row_count + 1) new_cap = row_count + 1;
+        if (new_cap < r + 1) new_cap = r + 1;
         idx_t *tmp = (idx_t *)realloc(row_offs, new_cap * sizeof(idx_t));
         if (!tmp) abort();
         row_offs = tmp;

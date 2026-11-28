@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{k=0..n} C(n,k)*A166587(k). Recurrence (valid for n ≥
  *            3): (-n-1)*a(n) + (n+1)*a(n-1) + 4*(n-2)*a(n-2) +
  *            4*(-n+2)*a(n-3) = 0 Initial values: a(0)=1, a(1)=2, a(2)=2
- * Range:     u8 n <= 14, u16 n <= 22, u32 n <= 40, u64 n <= 74, u128 n <= 137,
+ * Range:     u8 n <= 14, u16 n <= 22, u32 n <= 40, u64 n <= 74, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 961 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            n ≥ 1; a(1) = 1). Does not rely on any precomputed tables
  * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 36, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 59 terms through n = 979 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

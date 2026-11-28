@@ -9,9 +9,9 @@
  *            (3+√3)/2. This is equivalent to a breadth‑first traversal of the
  *            tree with root 1, child of 1 = 2, and for any node v≥2:
  *            child0(v) = floor(√3·v) = floor_sqrt(3*v*v) child1...
- * Range:     u8 n <= 4, u16 n <= 47, u32 n <= 2936, u64 n <= 8192,
+ * Range:     u8 n <= 4, u16 n <= 47, u32 n <= 4095, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 80 terms through n = 7748 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

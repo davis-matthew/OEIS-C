@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = least prime p such that ((2*n+1)^2 + p^2)/2 is prime
- * Range:     u8 n <= 6, u16 n <= 568, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 127, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 107 terms through n = 9391 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            parts ≤ k
  * Range:     u8 n <= 27, u16 n <= 59, u32 n <= 179, u64 n <= 599,
  *            u128 n <= 2519, big any n
- * Validated: standard, pass, 74 terms through n = 9909 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

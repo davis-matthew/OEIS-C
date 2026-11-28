@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{k=1}^{4*n-9} prime(k) – prime(4*n)^4
  * Range:     i8 none, i16 none, i32 n <= 4, i64 n <= 6, i128 n <= 8,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 48 (2026-11-03)
+ * Validated: full, pass, 48 terms through n = 50 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

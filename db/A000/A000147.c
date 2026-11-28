@@ -11,7 +11,7 @@
  *            (P(m-j(3j-1)/2) + P(m-j(3j+1)/2)), P(0) = 1
  * Range:     u8 n <= 13, u16 n <= 27, u32 n <= 72, u64 n <= 224,
  *            u128 n <= 761, big any n
- * Validated: standard, pass, 57 terms through n = 970 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

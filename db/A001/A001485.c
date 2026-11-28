@@ -10,7 +10,7 @@
  *            raised to the 7th power by repeated sparse multiplication
  * Range:     i8 n <= 13, i16 n <= 399, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9356 (2026-11-01)
+ * Validated: full, pass, 9994 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

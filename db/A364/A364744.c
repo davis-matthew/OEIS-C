@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/(n+1)) * Σ_{k=0..n} binomial(n+1, k) * binomial(5*k,
  *            n-k)
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 25, u128 n <= 47,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 25, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

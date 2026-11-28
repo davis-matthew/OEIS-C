@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 3, u16 n <= 28, u32 n <= 3001, u64 n <= 3001,
  *            u128 n <= 3001, big any n
- * Validated: standard, pass, 71 terms through n = 2848 (2026-11-01)
+ * Validated: full, pass, 3001 terms through n = 3001 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

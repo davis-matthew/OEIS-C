@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} (n+k)^n
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 338 (2026-11-01)
+ * Validated: full, pass, 351 terms through n = 351 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

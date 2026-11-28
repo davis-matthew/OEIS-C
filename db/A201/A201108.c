@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(2*(n-1)^3+3)
  * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 145, u64 n <= 2700,
  *            u128 n <= 2700, big any n
- * Validated: standard, pass, 46 terms through n = 2557 (2026-11-03)
+ * Validated: full, pass, 2700 terms through n = 2700 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

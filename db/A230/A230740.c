@@ -9,7 +9,7 @@
  *            (k*(k+1)/2 + x) / (1 + k*(k+1)/2*x)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 10, u64 n <= 16, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 253 (2026-11-03)
+ * Validated: full, pass, 261 terms through n = 260 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

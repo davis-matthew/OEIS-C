@@ -9,7 +9,7 @@
  *            over 3-smooth numbers in increasing order, minimizing x+y-x*y)
  * Range:     u8 n <= 10, u16 n <= 22, u32 n <= 43, u64 n <= 84, u128 n <= 168,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 4328 (2026-11-10)
+ * Validated: full, pass, 4370 terms through n = 4370 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

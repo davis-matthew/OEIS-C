@@ -8,7 +8,7 @@
  *            is the divisor count τ(k))
  * Range:     u8 n <= 37, u16 n <= 4246, u32 n <= 7955, u64 n <= 7955,
  *            u128 n <= 7955, big any n
- * Validated: standard, pass, 95 terms through n = 6150 (2026-11-03)
+ * Validated: full, pass, 7955 terms through n = 7955 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

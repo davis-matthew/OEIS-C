@@ -7,7 +7,7 @@
  * Formula:   a(n) = Fibonacci(n) - (Fibonacci(n) mod 2) (OEIS A104221)
  * Range:     u8 n <= 13, u16 n <= 24, u32 n <= 47, u64 n <= 93, u128 n <= 186,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 4699 (2026-11-01)
+ * Validated: full, pass, 4782 terms through n = 4781 (2026-11-20)
  * Helpers:   fib_fast
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

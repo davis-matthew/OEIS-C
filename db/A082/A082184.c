@@ -10,7 +10,7 @@
  *            and the smallest triangular number possible
  * Range:     u8 n <= 30, u16 n <= 3390, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 83 terms through n = 8955 (2026-11-03)
+ * Validated: full, pass, 65535 terms through n = 65536 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

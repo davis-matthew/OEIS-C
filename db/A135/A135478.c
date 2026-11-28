@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(n+1) + smallest prime p such that n*(n+1)+p is prime
  * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 66 terms through n = 9590 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   is_prime_seq, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

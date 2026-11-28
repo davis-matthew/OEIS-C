@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 1 - floor((n+1)*(1-1/r)) + floor(n*(1-1/r)) where r =
  *            sqrt(10)
- * Range:     u8 n <= 6, u16 n <= 86, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 126, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8988 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

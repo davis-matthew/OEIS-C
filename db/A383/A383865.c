@@ -6,48 +6,45 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, mult
- * Formula:   a(n) = ∏_{p^e || n} (1 + 2^{ω(e)}), where ω(e) is the number of
- *            distinct prime factors of e. a(1) = 1. The function is
- *            multiplicative and computed via prime factorization and simple
- *            prime counting
+ * Formula:   multiplicative with a(p^e) = 1 + A037445(e), A037445(e) = number
+ *            of infinitary divisors of e = 2^(sum of the binary weights of
+ *            the prime exponents of e)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9400 (2026-11-01)
- * Helpers:   factor_u64
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/factor_u64.h"
 
-seq_t a(idx_t n) {
-    if (n == 1) return 1;
+/* The old code counted the infinitary divisors of e with a rule that is right only below e = 8 (a(256) = 1 + 4 = 5). */
 
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t cnt = 0;
-
-    factor_u64((uint64_t)n, primes, exps, &cnt);
-
-    seq_t result = 1;
-    for (size_t i = 0; i < cnt; ++i) {
-        uint64_t e = exps[i];
-        uint64_t temp = e;
-        uint64_t distinct = 0;
-
-        for (uint64_t p = 2; p * p <= temp; ++p) {
-            if (temp % p == 0) {
-                ++distinct;
-                while (temp % p == 0) temp /= p;
-            }
-        }
-        if (temp > 1) ++distinct;
-
-        seq_t mult = 1 + ((seq_t)1 << distinct);
-        result *= mult;
+static uint64_t A383865_ninf(uint64_t e)
+{
+    uint64_t q, w = 0;
+    for (q = 2; e > 1; q++) {
+        uint64_t f = 0;
+        while (e % q == 0) { e /= q; f++; }
+        w += (uint64_t)__builtin_popcountll(f);
     }
-    return result;
+    return (uint64_t)1 << w;
+}
+
+seq_t a(idx_t n)
+{
+    uint64_t m = (uint64_t)n, P;
+    seq_t r = 1;
+    if (n < 1) return (seq_t)0;
+    for (P = 2; m > 1; P = (P == 2 ? 3 : P + 2)) {
+        uint64_t e = 0;
+        if (P > m / P) P = m;                 /* what is left is prime */
+        while (m % P == 0) { m /= P; e++; }
+        if (e) {
+            seq_t p = (seq_t)P;
+            r *= (seq_t)(1 + A383865_ninf(e));
+        }
+    }
+    return r;
 }

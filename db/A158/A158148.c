@@ -12,7 +12,7 @@
  *            Partition counts are computed via the * recurrence for...
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 59, u64 n <= 433, u128 n <= 433,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 427 (2026-11-03)
+ * Validated: full, pass, 433 terms through n = 433 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            the recurrence derived from the exponential generating function
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 13, i64 n <= 22, i128 n <= 38,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 530 (2026-11-03)
+ * Validated: full, pass, 531 terms through n = 530 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

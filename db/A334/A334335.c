@@ -10,7 +10,7 @@
  *            Sum_{d|n} d*a(d), a(n) = (1/n) * Sum_{d|n} mu(n/d)*c(d)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 10, u64 n <= 14, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 76 (2026-11-08)
+ * Validated: full, pass, 76 terms through n = 76 (2026-11-20)
  * Helpers:   gcd_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

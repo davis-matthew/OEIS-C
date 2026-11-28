@@ -4,99 +4,78 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = (A258851)^10(n) – 10-fold pi‑based arithmetic derivative
- *            The pi‑based derivative dπ(n) = Σ k·π(p)·n/p for each prime
- *            power p^k || n
+ * Formula:   a(n) = A258851^10(n), A258851(m) = sum over p^e || m of e pi(p)
+ *            m/p (the pi-based arithmetic derivative)
  * Range:     u8 n <= 7, u16 n <= 7, u32 n <= 143, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9435 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*------------------------------------------------------------*/
 #include <stdint.h>
-#include <stdbool.h>
-#include <stddef.h>
+#include <stdlib.h>
 
-#define MAX_PRIME 200000        /* must exceed sqrt(max intermediate value) */
+/* pi(p) from a bit sieve with per-word prefix counts, grown on demand (for
+   n <= 10000 the largest prime met is 23137091). The old code had pi only
+   below 200000 and read past its table for larger prime factors. */
+static uint64_t *A258860_comp = NULL;   /* bit i set: i composite (or < 2) */
+static uint32_t *A258860_cnt = NULL;    /* primes below word w */
+static uint64_t A258860_lim = 0;
 
-/* Prime sieve data --------------------------------------------------- */
-static uint8_t  is_prime[MAX_PRIME + 1];
-static uint16_t pi_of    [MAX_PRIME + 1];
-static uint32_t primes   [MAX_PRIME + 1];
-static size_t   primes_count = 0;
-static bool     primes_computed = false;
-
-/* Initialize prime tables once --------------------------------------- */
-static void init_primes(void)
+static void A258860_sieve(uint64_t need)
 {
-    if (primes_computed) return;
-
-    /* Eratosthenes sieve */
-    for (int i = 0; i <= MAX_PRIME; ++i) is_prime[i] = 1;
-    is_prime[0] = is_prime[1] = 0;
-    for (int i = 2; i * i <= MAX_PRIME; ++i)
-        if (is_prime[i])
-            for (int j = i * i; j <= MAX_PRIME; j += i)
-                is_prime[j] = 0;
-
-    /* Prefix sum π(i) and prime list */
-    size_t cnt = 0;
-    for (int i = 1; i <= MAX_PRIME; ++i) {
-        if (is_prime[i]) ++cnt;
-        pi_of[i] = (uint16_t)cnt;
-    }
-    primes_count = 0;
-    for (int i = 2; i <= MAX_PRIME; ++i)
-        if (is_prime[i]) primes[primes_count++] = (uint32_t)i;
-
-    primes_computed = true;
+    uint64_t L = A258860_lim ? A258860_lim : (1ULL << 20), i, j, W;
+    if (need <= A258860_lim) return;
+    while (L < need) L *= 2;
+    W = L / 64 + 1;
+    free(A258860_comp); free(A258860_cnt);
+    A258860_comp = (uint64_t *)calloc(W, 8);
+    A258860_cnt = (uint32_t *)calloc(W + 1, 4);
+    if (!A258860_comp || !A258860_cnt) exit(EXIT_FAILURE);
+    A258860_comp[0] |= 3;
+    for (i = 2; i * i <= L; i++)
+        if (!(A258860_comp[i >> 6] >> (i & 63) & 1))
+            for (j = i * i; j <= L; j += i) A258860_comp[j >> 6] |= 1ULL << (j & 63);
+    for (i = 0, j = 0; i < W; i++) { A258860_cnt[i] = (uint32_t)j; j += (uint64_t)__builtin_popcountll(~A258860_comp[i]); }
+    A258860_lim = L;
 }
 
-/* Compute the pi‑based arithmetic derivative of n ------------------- */
-static seq_t pi_derivative(seq_t n)
+static int A258860_isp(uint64_t x) { return !(A258860_comp[x >> 6] >> (x & 63) & 1); }
+
+static uint64_t A258860_pi(uint64_t x)
 {
-    if (n <= 1) return 0;
-
-    /* Work in 64‑bit to factor n (n fits in 64 bits for all n up to 10 000) */
-    uint64_t temp = (uint64_t)n;
-    seq_t    result = 0;
-
-    for (size_t idx = 0; idx < primes_count &&
-                         (uint64_t)primes[idx] * (uint64_t)primes[idx] <= temp; ++idx)
-    {
-        uint32_t p = primes[idx];
-        if (temp % p == 0) {
-            uint32_t exp = 0;
-            while (temp % p == 0) {
-                ++exp;
-                temp /= p;
-            }
-            /* term = exp * π(p) * n/p */
-            seq_t term = (seq_t)exp * (seq_t)pi_of[p] * (n / (seq_t)p);
-            result += term;
-        }
-    }
-
-    if (temp > 1) {   /* remaining factor is prime > sqrt(original n) */
-        uint32_t p = (uint32_t)temp;
-        seq_t term = (seq_t)1 * (seq_t)pi_of[p] * (n / (seq_t)p);
-        result += term;
-    }
-
-    return result;
+    uint64_t w = x >> 6, b = x & 63;
+    uint64_t mask = b == 63 ? ~0ULL : ((1ULL << (b + 1)) - 1);
+    A258860_sieve(x + 1);
+    return A258860_cnt[w] + (uint64_t)__builtin_popcountll(~A258860_comp[w] & mask);
 }
 
-/* Sequence element a(n) ------------------------------------------------*/
+static unsigned __int128 A258860_d(uint64_t m)
+{
+    unsigned __int128 r = 0;
+    uint64_t t = m, p;
+    if (m <= 1) return 0;
+    for (p = 2; p * p <= t; p++) {
+        uint64_t e = 0;
+        if (p > 3 && p < A258860_lim && !A258860_isp(p)) continue;
+        while (t % p == 0) { t /= p; e++; }
+        if (e) r += (unsigned __int128)e * A258860_pi(p) * (m / p);
+    }
+    if (t > 1) r += (unsigned __int128)A258860_pi(t) * (m / t);
+    return r;
+}
+
 seq_t a(idx_t n)
 {
-    init_primes();
-
-    seq_t val = (seq_t)n;
-    for (int i = 0; i < 10; ++i)
-        val = pi_derivative(val);
-
-    return val;
+    unsigned __int128 v = (uint64_t)n;
+    int i;
+    A258860_sieve(1 << 20);
+    for (i = 0; i < 10; i++) {
+        if (v <= 1) { v = 0; continue; }  /* 0' = 1' = 0 */
+        if (v >> 64) return (seq_t)0;     /* not reached for the b-file range */
+        v = A258860_d((uint64_t)v);
+    }
+    return(seq_t)(uint64_t)v;
 }

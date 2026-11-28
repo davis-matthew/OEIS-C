@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Sum_{0<k<n} binomial(n-1,k)*a(k)*a(n-k), a(1) = 1
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 10, u64 n <= 17, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 348 (2026-11-03)
+ * Validated: full, pass, 392 terms through n = 392 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A256393(n+1) - A256393(n), where A256393(1) = 2,
  *            A256393(2k) = A256393(2k-1) + gpf(A256393(2k-1)), A256393(2k+1)
  *            = A256393(2k) + lpf(A256393(2k))
- * Range:     u8 n <= 46, u16 n <= 470, u32 n <= 3803, u64 n <= 4095,
+ * Range:     u8 n <= 46, u16 n <= 467, u32 n <= 3761, u64 n <= 4095,
  *            u128 n <= 4095, big any n
- * Validated: standard, pass, 109 terms through n = 3873 (2026-11-07)
+ * Validated: full, pass, 4095 terms through n = 4095 (2026-11-20)
  * Helpers:   largest_prime_factor, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

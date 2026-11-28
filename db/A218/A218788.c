@@ -13,7 +13,7 @@
  *            search for the child whose subtree dies out
  * Range:     u8 n <= 212, u16 n <= 388, u32 n <= 702, u64 n <= 2465,
  *            u128 n <= 8687, big any n
- * Validated: standard, pass, 102 terms through n = 8498 (2026-11-07)
+ * Validated: full, pass, 8727 terms through n = 8727 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

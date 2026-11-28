@@ -8,9 +8,9 @@
  * Formula:   a(0) = 1; a(n) = (1/n) * Σ_{k=1..n} ( Σ_{d|k} d * s(d) ) *
  *            a(n-k) where s(d) = { -2, 4, -2, 0, -2, 4, -2, 1 } for d ≡ 1…8
  *            (mod 8)
- * Range:     i8 n <= 7, i16 n <= 22, i32 n <= 72, i64 n <= 245, i128 n <= 876,
- *            big any n
- * Validated: standard, pass, 54 terms through n = 2365 (2026-11-03)
+ * Range:     i8 n <= 7, i16 n <= 22, i32 n <= 72, i64 n <= 245, i128 n <= 759,
+ *            big n <= 2470
+ * Validated: full, timeout, 2471 terms through n = 2470 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

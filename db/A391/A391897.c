@@ -10,7 +10,7 @@
  *            = p if e==1, p^(e-2) * (p^2-1) if e>=2
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 447 (2026-11-03)
+ * Validated: full, pass, 456 terms through n = 456 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

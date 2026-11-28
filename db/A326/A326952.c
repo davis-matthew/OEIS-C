@@ -9,9 +9,9 @@
  *            decimal digits of the prime in nondecreasing order and
  *            interprets them as a decimal integer. bigOmega is the total
  *            number of prime factors counting multiplicity (OEIS A00...
- * Range:     u8 n <= 54, u16 n <= 9592, u32 n <= 9592, u64 n <= 9592,
+ * Range:     u8 n <= 54, u16 n <= 6646, u32 n <= 9592, u64 n <= 9592,
  *            u128 n <= 9592, big any n
- * Validated: standard, pass, 116 terms through n = 8821 (2026-11-01)
+ * Validated: full, pass, 9592 terms through n = 9592 (2026-11-20)
  * Helpers:   bigomega_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

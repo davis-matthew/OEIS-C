@@ -8,9 +8,9 @@
  *            1). The function generates candidates in order and memoises the
  *            results in a static cache. It uses the helper bool
  *            is_prime(idx_t x) from ../utils/is_prime.h
- * Range:     u8 n <= 4, u16 n <= 182, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 128, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 979 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
  * Formula:   not stated
- * Range:     u8 n <= 598, u16 n <= 9841, u32 n <= 9841, u64 n <= 9841,
+ * Range:     u8 n <= 256, u16 n <= 9841, u32 n <= 9841, u64 n <= 9841,
  *            u128 n <= 9841, big any n
- * Validated: standard, pass, 94 terms through n = 8879 (2026-11-01)
+ * Validated: full, pass, 9842 terms through n = 9841 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

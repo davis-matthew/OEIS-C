@@ -10,7 +10,7 @@
  *            2p+1 is also prime
  * Range:     u8 n <= 83, u16 n <= 7745, u32 n <= 7745, u64 n <= 7745,
  *            u128 n <= 7745, big any n
- * Validated: standard, pass, 67 terms through n = 7726 (2026-11-01)
+ * Validated: full, pass, 7745 terms through n = 7745 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            exceed a(n)
  * Range:     u8 n <= 13, u16 n <= 22, u32 n <= 39, u64 n <= 72, u128 n <= 137,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 3316 (2026-11-01)
+ * Validated: full, pass, 3336 terms through n = 3335 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

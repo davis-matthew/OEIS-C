@@ -11,7 +11,7 @@
  *            T(j-1) + (j-1)*q*T(j-2), T(0) = T(1) = 1
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 18, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 194 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

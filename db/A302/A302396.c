@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-1)^k * binomial(n,k) * 2^binomial(n-k,4)
  * Range:     u8 n <= 5, u16 n <= 6, u32 n <= 6, u64 n <= 7, u128 n <= 9,
  *            big any n
- * Validated: standard, pass, 19 terms through n = 18 (2026-11-01)
+ * Validated: full, pass, 19 terms through n = 18 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(1)=1; if x∈a then 3x+1∈a and 4x+1∈a. Algorithm: breadth‑first
  *            generation using a min‑heap, storing values in a static cache to
  *            allow arbitrary order of calls
- * Range:     u8 n <= 12, u16 n <= 575, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 264, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9950 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

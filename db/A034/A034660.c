@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1^n + 2^n + 3^n + 4^n + 6^n + 12^n
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

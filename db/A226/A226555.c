@@ -8,9 +8,9 @@
  * Formula:   a(n) = numerator of Sum_{k=1..n} A226314(n,k)/A054531(n,k) * = S
  *            / gcd(S, n), where S = Sum_{k=1..n} (n*gcd(n,k) - (n-k)), *
  *            since A226314(n,k)/A054531(n,k) = (n*gcd(n,k) - (n-k)) / n
- * Range:     u8 n <= 11, u16 n <= 149, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 11, u16 n <= 119, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 891 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

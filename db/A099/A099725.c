@@ -10,7 +10,7 @@
  *            8, 10 …)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9883 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -62,7 +62,8 @@ static void ensure_non_squares(size_t need)
     if (non_squares_capacity == 0) {
         non_squares_capacity = 32;
         non_squares = (uint64_t *)malloc(non_squares_capacity * sizeof(uint64_t));
-    } else if (non_square_count + (need - non_square_count) > non_squares_capacity) {
+    }
+    if (need > non_squares_capacity) {
         while (non_squares_capacity < non_square_count + (need - non_square_count))
             non_squares_capacity <<= 1;
         non_squares = (uint64_t *)realloc(non_squares, non_squares_capacity * sizeof(uint64_t));
@@ -109,9 +110,8 @@ static void ensure_cache_capacity(size_t size)
     if (cache_capacity == 0) {
         cache_capacity = 32;
         cache = mem_new(seq_t, cache_capacity);
-    } else {
-        while (cache_capacity < size) cache_capacity <<= 1;
     }
+    while (cache_capacity < size) cache_capacity <<= 1;
     cache = mem_resize(seq_t, cache, cache_capacity);
 }
 

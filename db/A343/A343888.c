@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look, base
  * Formula:   not stated
- * Range:     u8 n <= 14, u16 n <= 6235, u32 n <= 8999, u64 n <= 8999,
+ * Range:     u8 n <= 14, u16 n <= 5699, u32 n <= 8999, u64 n <= 8999,
  *            u128 n <= 8999, big any n
- * Validated: standard, pass, 76 terms through n = 8860 (2026-11-03)
+ * Validated: full, pass, 8999 terms through n = 8999 (2026-11-20)
  * Helpers:   digit_frequencies, mem, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

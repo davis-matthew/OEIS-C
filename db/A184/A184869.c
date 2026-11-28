@@ -7,9 +7,9 @@
  * Formula:   a(n) = k such that floor[(k-1/2)*(2+sqrt(2))+1/2] is prime. This
  *            implementation finds k by testing candidates and caching the
  *            resulting terms
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 1157, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 1232, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9318 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

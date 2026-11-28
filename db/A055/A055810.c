@@ -5,9 +5,9 @@
  * Offset:    5    (a(5) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (240 -54*n -49*n^2 +6*n^3 +n^4)/24 for n > 5, a(5)=1
- * Range:     u8 n <= 5, u16 n <= 15, u32 n <= 291, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 15, u32 n <= 254, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 50 terms through n = 979 (2026-11-01)
+ * Validated: full, pass, 996 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

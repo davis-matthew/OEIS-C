@@ -11,9 +11,9 @@
  *            of unitary primes p_s c = 1 if k0 = 0 2^(1−A) if k0 = 2 2^(−A)
  *            otherwise (k0 = 1 or k0 ≥ 3) In practice the factor c is applied
  *            by multiplying or dividing by powers of 2 afte...
- * Range:     u8 n <= 54, u16 n <= 1264, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 1217, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9765 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = (11*n + 7)^11
  * Range:     u8 none, u16 none, u32 n <= 0, u64 n <= 4, u128 n <= 288,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 8743 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

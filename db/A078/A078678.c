@@ -8,9 +8,9 @@
  * Formula:   a(n) = (2*n*a(n-1) + (n-2)*a(n-2) + 2*(n-4)*a(n-3) -
  *            (n-4)*a(n-4)) / n with initial values a(0)=1, a(1)=2, a(2)=4,
  *            a(3)=8. This uses the recurrence from the OEIS entry
- * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 25, u64 n <= 48, u128 n <= 93,
+ * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 25, u64 n <= 48, u128 n <= 90,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 216 (2026-11-03)
+ * Validated: full, pass, 221 terms through n = 220 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

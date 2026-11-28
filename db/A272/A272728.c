@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A272727(2n-1) - n, where A272727(0)=0 and A272727(k+1) =
  *            number of j in 0..k with A272727(j) = A272727(k-j)
- * Range:     u8 n <= 849, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 256, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 111 terms through n = 6870 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

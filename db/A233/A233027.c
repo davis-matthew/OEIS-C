@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = number of k <= n with gcd(k, n) = 1 and digit(k) ∩
  *            digit(n) = ∅
- * Range:     u8 n <= 503, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 255, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 89 terms through n = 9519 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

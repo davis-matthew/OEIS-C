@@ -10,8 +10,8 @@
  *            computation is performed by dynamic programming: we convolve the
  *            24 identical generating functions of a single square...
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 24, u64 n <= 287,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 44 terms through n = 9850 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6741
+ * Validated: full, timeout, 6742 terms through n = 6741 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

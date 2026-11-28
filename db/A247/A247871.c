@@ -7,9 +7,9 @@
  * Formula:   a(n) = least prime factor of A247679(n), where A247679 lists the
  *            composite numbers == 17 (mod 18); computed by a search with
  *            trial division
- * Range:     u8 n <= 7, u16 n <= 2598, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 8262 (2026-11-07)
+ * Range:     u8 n <= 7, u16 n <= 2548, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7000
+ * Validated: full, timeout, 7000 terms through n = 7000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

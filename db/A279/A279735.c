@@ -11,7 +11,7 @@
  *            a(1)=0, a(2)=2, a(3)=8, a(4)=26
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 22, u64 n <= 44, u128 n <= 89,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 190 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,7 +40,7 @@ seq_t a(idx_t n)
         cache[1] = 2;              /* a(2) */
         cache[2] = 8;              /* a(3) */
         cache[3] = 26;             /* a(4) */
-        cache_len = init_len;
+        cache_len = 4;                 /* the block below computes the rest */
         computed = 4;
     }
 

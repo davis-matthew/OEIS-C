@@ -11,7 +11,7 @@
  *            a(10) = 174, a(11) = 238 * This function comp...
  * Range:     u8 n <= 11, u16 n <= 49, u32 n <= 788, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9936 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

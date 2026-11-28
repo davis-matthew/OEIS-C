@@ -9,7 +9,7 @@
  *            Fibonacci((p-1)/5) == 0 (mod p)
  * Range:     u8 n <= 1, u16 n <= 328, u32 n <= 24903, u64 n <= 24903,
  *            u128 n <= 24903, big any n
- * Validated: standard, pass, 59 terms through n = 9919 (2026-11-01)
+ * Validated: full, pass, 24903 terms through n = 24903 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            index k = n - m*(m+1)/2. The function * memoises the fille...
  * Range:     u8 n <= 28, u16 n <= 79, u32 n <= 277, u64 n <= 953,
  *            u128 n <= 3583, big any n
- * Validated: standard, pass, 82 terms through n = 4651 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

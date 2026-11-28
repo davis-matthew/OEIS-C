@@ -10,7 +10,7 @@
  *            are the antidiagonal coordinates of n
  * Range:     u8 n <= 38, u16 n <= 70, u32 n <= 142, u64 n <= 284,
  *            u128 n <= 541, big any n
- * Validated: standard, pass, 84 terms through n = 9640 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

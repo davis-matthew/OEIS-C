@@ -7,7 +7,7 @@
  * Formula:   a(n) = 9^n - n^7
  * Range:     i8 n <= 2, i16 n <= 5, i32 n <= 9, i64 n <= 19, i128 n <= 40,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 384 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = φ(k) where k is the divisor of the row containing the
  *            n-th coefficient. Each row n lists φ(d) for the divisors d of n
  *            in increasing order, and the rows are concatenated in order
- * Range:     u8 n <= 1467, u16 n <= 7069, u32 n <= 7069, u64 n <= 7069,
+ * Range:     u8 n <= 1465, u16 n <= 7069, u32 n <= 7069, u64 n <= 7069,
  *            u128 n <= 7069, big any n
- * Validated: standard, pass, 116 terms through n = 6963 (2026-11-01)
+ * Validated: full, pass, 7069 terms through n = 7069 (2026-11-20)
  * Helpers:   num_divisors_idx, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

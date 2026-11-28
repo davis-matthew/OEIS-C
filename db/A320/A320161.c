@@ -9,9 +9,9 @@
  *            U_0=0, U_1=1, U_j = k*U_{j-1} - U_{j-2} (A316269) and m = p -
  *            Kronecker(k^2-4, p). Computed by direct search over k; row
  *            lengths are 3 for p=2 and p=3, and p-2 for p>=5
- * Range:     u8 n <= 47, u16 n <= 6229, u32 n <= 29083, u64 n <= 29083,
- *            u128 n <= 29083, big any n
- * Validated: standard, pass, 82 terms through n = 9110 (2026-11-08)
+ * Range:     u8 n <= 47, u16 n <= 6229, u32 n <= 6484, u64 n <= 6477,
+ *            u128 n <= 6468, big n <= 6425
+ * Validated: full, timeout, 6425 terms through n = 6425 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

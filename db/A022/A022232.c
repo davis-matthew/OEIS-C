@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{i=1..3} (7^(n-i+1)-1)/(7^i-1)
  * Range:     u8 none, u16 n <= 4, u32 n <= 6, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            of T in row‑major order. * * This implementation builds th...
  * Range:     u8 n <= 21, u16 n <= 67, u32 n <= 195, u64 n <= 712,
  *            u128 n <= 2646, big any n
- * Validated: standard, pass, 73 terms through n = 4781 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

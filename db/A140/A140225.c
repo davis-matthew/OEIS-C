@@ -10,8 +10,8 @@
  *            max{d(1), d(2), …, d(n)}, where d(k) is the number of divisors
  *            of k
  * Range:     u8 n <= 65536, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 121 terms through n = 9698 (2026-11-03)
+ *            u128 n <= 65536, big n <= 61858
+ * Validated: full, timeout, 61858 terms through n = 61858 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

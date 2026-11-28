@@ -13,7 +13,7 @@
  *            tau(n) that also divide n. For tau(n) odd (...
  * Range:     u8 n <= 15, u16 n <= 35, u32 n <= 89, u64 n <= 239,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 73 terms through n = 1000 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

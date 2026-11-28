@@ -10,7 +10,7 @@
  *            maximum allowed iterations
  * Range:     u8 n <= 38, u16 n <= 88, u32 n <= 88, u64 n <= 195,
  *            u128 n <= 195, big any n
- * Validated: standard, pass, 120 terms through n = 193 (2026-11-01)
+ * Validated: full, pass, 196 terms through n = 195 (2026-11-20)
  * Helpers:   is_palindrome_base, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

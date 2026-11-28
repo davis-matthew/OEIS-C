@@ -7,9 +7,9 @@
  * Formula:   a(n) = ((8*n+12)/(3*n+12))*((3*n+3)/(n+3))*2^n*C(n+1)
  *            Recurrence: (n+4)*a(n) = 4*(3n+7)*a(n-1) - 16*(2n+1)*a(n-2)
  *            Initial terms: a(0)=1, a(1)=8, a(2)=56
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 22, u128 n <= 43,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 22, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 954 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

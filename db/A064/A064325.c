@@ -10,9 +10,9 @@
  *            implemented code uses a memoised table and a larger intermediate
  *            type ( __int128 for C builds, seq_t itself for C++ builds) to
  *            avoid o...
- * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 20, i128 n <= 37,
+ * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 20, i128 n <= 36,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 822 (2026-11-03)
+ * Validated: full, pass, 851 terms through n = 850 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

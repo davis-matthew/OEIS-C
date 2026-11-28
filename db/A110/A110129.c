@@ -8,7 +8,7 @@
  *            n)*n^(n-2*j)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 308 (2026-11-01)
+ * Validated: full, pass, 323 terms through n = 322 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   Count solutions of a/b - c/d = (a - c)/(b + d) with a+b+c+d = n,
  *            a,b,c,d positive integers
- * Range:     u8 n <= 173, u16 n <= 500, u32 n <= 500, u64 n <= 500,
+ * Range:     u8 n <= 144, u16 n <= 500, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 90 terms through n = 495 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

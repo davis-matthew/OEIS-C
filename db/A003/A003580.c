@@ -7,7 +7,7 @@
  * Formula:   a(n+1) = a(n) + Sum_{k=0}^{n} C(n,k) * 8^k * a(n-k), a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 169 (2026-11-03)
+ * Validated: full, pass, 191 terms through n = 190 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

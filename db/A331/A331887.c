@@ -7,8 +7,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = [x^n] Product_{k: gcd(n,k)>1} (1 + x^k)
  * Range:     u8 n <= 47, u16 n <= 119, u32 n <= 329, u64 n <= 1049,
- *            u128 n <= 3779, big any n
- * Validated: standard, pass, 87 terms through n = 9915 (2026-11-03)
+ *            u128 n <= 3779, big n <= 7457
+ * Validated: full, timeout, 7458 terms through n = 7457 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

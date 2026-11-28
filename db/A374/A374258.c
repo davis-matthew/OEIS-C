@@ -8,9 +8,9 @@
  * Formula:   a(n) = ((3^(row+1)+1)^(col-1)+2)/3, where (row,col) is the
  *            element of the square array read by descending antidiagonals
  *            (sum = row+col is constant)
- * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 37, u64 n <= 70, u128 n <= 158,
+ * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 37, u64 n <= 70, u128 n <= 143,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 716 (2026-11-01)
+ * Validated: full, pass, 820 terms through n = 820 (2026-11-20)
  * Helpers:   ipow, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

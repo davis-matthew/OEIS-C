@@ -9,7 +9,7 @@
  *            Riordan triangle * T(r,c) = 2^c ⋅ binomial(c, r‑c)
  * Range:     u8 n <= 32, u16 n <= 100, u32 n <= 317, u64 n <= 1162,
  *            u128 n <= 4254, big any n
- * Validated: standard, pass, 94 terms through n = 5002 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

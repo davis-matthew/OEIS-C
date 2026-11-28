@@ -9,7 +9,7 @@
  *            that compact(n + m) = n; if no such m exists, a(n) = 0
  * Range:     u8 n <= 25, u16 n <= 122, u32 n <= 449, u64 n <= 449,
  *            u128 n <= 449, big any n
- * Validated: standard, pass, 76 terms through n = 441 (2026-11-01)
+ * Validated: full, pass, 449 terms through n = 449 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

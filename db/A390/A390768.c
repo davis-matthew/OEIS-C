@@ -8,9 +8,9 @@
  *            A139391(n) is the reduced Collatz step: • If n is even,
  *            A139391(n) = odd part of n (n >> v2(n)). • If n is odd,
  *            A139391(n) = (3*n + 1) / 2^e where e = v2(3*n + 1)
- * Range:     i8 n <= 42, i16 n <= 16384, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 42, i16 n <= 10922, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 89 terms through n = 9316 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

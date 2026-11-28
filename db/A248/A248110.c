@@ -9,7 +9,7 @@
  *            is the smallest integer with S(i)≥n
  * Range:     u8 n <= 2270, u16 n <= 13501, u32 n <= 13501, u64 n <= 13501,
  *            u128 n <= 13501, big any n
- * Validated: standard, pass, 86 terms through n = 9280 (2026-11-01)
+ * Validated: full, pass, 13501 terms through n = 13501 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

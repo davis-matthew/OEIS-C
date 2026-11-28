@@ -6,8 +6,8 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = coefficient of x^n y^10 in 1/∏_{j≥0} (1-y x^(2^j))
  * Range:     u8 n <= 65536, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 88 terms through n = 9659 (2026-11-01)
+ *            u128 n <= 63288, big n <= 19929
+ * Validated: full, timeout, 19930 terms through n = 19929 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of ways to write n as a sum of distinct elements
  *            of the Fibonacci‑type sequence 1, 5, 6, 11, 17, … Implements a
  *            0/1 subset‑sum dynamic programming algorithm
- * Range:     u8 n <= 6438, u16 n <= 14517, u32 n <= 14517, u64 n <= 14517,
+ * Range:     u8 n <= 192, u16 n <= 14517, u32 n <= 14517, u64 n <= 14517,
  *            u128 n <= 14517, big any n
- * Validated: standard, pass, 106 terms through n = 9854 (2026-11-03)
+ * Validated: full, pass, 14518 terms through n = 14517 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

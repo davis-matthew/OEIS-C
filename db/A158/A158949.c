@@ -6,9 +6,9 @@
  * Keywords:  easy, mult, nonn
  * Formula:   a(n) = ∏_{p^e‖n} (p^(2e)*(p^2+1) – 2) / (p^2 – 1), a(1)=1 where
  *            the product runs over the distinct prime powers p^e dividing n
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 3505, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 256, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9725 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=0}^{⌊⌊n/2⌋/3⌋} binom(n, k) * binom(n-k, ⌊n/2⌋-3k)
  * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 29, u64 n <= 57, u128 n <= 110,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 190 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

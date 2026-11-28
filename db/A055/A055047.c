@@ -8,9 +8,9 @@
  *            9^i·(3·j+1) with i,j ≥ 0. The function obtains a(n) by
  *            iteratively merging i = 0…20 arithmetic progressions 9^i·(3j+1)
  *            and selecting the next smallest value
- * Range:     u8 n <= 10, u16 n <= 2705, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 2648, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9901 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

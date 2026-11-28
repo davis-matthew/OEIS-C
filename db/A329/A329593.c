@@ -4,47 +4,30 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = (2^(A003558(n)) - A332433(n))/(2*n+1)
- * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 32, u64 n <= 73, u128 n <= 145,
+ * Formula:   a(0) = 1; a(n) = (2^s - e)/(2n+1), s = least with 2^s == +-1 (mod 2n+1) (s = 1 for n = 1),
+ *            e = 1 if 2^s == 1, else -1 (exact)
+ * Range:     u8 n <= 13, u16 n <= 22, u32 n <= 38, u64 n <= 73, u128 n <= 145,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 998 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    /* Special case n = 0: a(0) = 1 */
-    if (n == 0)
-        return (seq_t)1;
-
-    /* m = 2*n + 1  (fits into idx_t) */
-    idx_t m = 2 * n + 1;
-
-    /* Find the smallest k with 2^k ≡ ±1 (mod m) */
-    idx_t k = 1;
-    idx_t modpow = 2 % m;          /* 2^1 mod m, m > 1 here */
-
-    while (modpow != 1 && modpow != m - 1) {
-        modpow = (modpow * 2) % m;
-        ++k;
-    }
-
-    /* sign = +1 if 2^k ≡ 1, -1 if 2^k ≡ -1 (i.e. m-1) */
-    int sign = (modpow == 1) ? 1 : -1;
-
-    /* Compute 2^k exactly (big_pow handles all seq_t sizes) */
-    seq_t powk = ipow((seq_t)2, (seq_t)k);
-
-    /* Numerator is 2^k - sign, where sign is ±1 */
-    seq_t numerator = (sign == 1) ? (powk - (seq_t)1) : (powk + (seq_t)1);
-
-    /* Divide by m to get a(n) */
-    seq_t result = numerator / (seq_t)m;
-    return result;
+    uint64_t N = (uint64_t)n, m = 2 * N + 1, s = 1, r = 2 % m;
+    if (N == 0) return 1;
+    while (r != 1 && r != m - 1) { r = r * 2 % m; s++; }
+    bn x = {0};
+    bn_pow_u64(&x, 2, s);
+    if (r == 1) bn_sub_u64(&x, 1); else bn_add_u64(&x, 1);
+    bn_divmod_u32(&x, (uint32_t)m);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

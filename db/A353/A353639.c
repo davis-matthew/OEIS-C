@@ -9,9 +9,9 @@
  * Formula:   a(n) = 1 if n is odd and A064989(σ(n)) > A064989(n), otherwise
  *            0. (A064989 shifts each prime factor p^e to the previous prime
  *            (or 1 if p=2) and multiplies the resulting powers.)
- * Range:     u8 n <= 7920, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 242, u16 n <= 32174, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 8959 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32, is_prime, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

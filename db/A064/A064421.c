@@ -9,7 +9,7 @@
  *            lazily with per-prime pointers to the smallest unused multiple
  * Range:     u8 n <= 136, u16 n <= 33789, u32 n <= 33789, u64 n <= 33789,
  *            u128 n <= 33789, big any n
- * Validated: standard, pass, 87 terms through n = 9467 (2026-11-07)
+ * Validated: full, pass, 33789 terms through n = 33789 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = numerator of (1134*n^3 + 2097*n^2 + 1188*n + 193) /
  *            (10368*n^4 + 20736*n^3 + 14112*n^2 + 3744*n + 320) after
  *            reducing the fraction to lowest terms
- * Range:     u8 n <= 0, u16 n <= 3, u32 n <= 155, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 3, u32 n <= 91, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 48 terms through n = 8565 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

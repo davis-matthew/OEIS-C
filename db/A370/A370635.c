@@ -11,7 +11,7 @@
  *            which each prime appears
  * Range:     u8 n <= 9, u16 n <= 285, u32 n <= 2074, u64 n <= 2074,
  *            u128 n <= 2074, big any n
- * Validated: standard, pass, 70 terms through n = 2055 (2026-11-10)
+ * Validated: full, pass, 2074 terms through n = 2074 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

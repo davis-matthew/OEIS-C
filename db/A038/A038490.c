@@ -9,9 +9,9 @@
  *            the necessary exponent, sorting them with qsort, and returning
  *            the n‑th smallest element. O(n log n) time, O(n) memory.
  *            Compatible with both C11 and C++17 builds
- * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 45, u64 n <= 171, u128 n <= 699,
+ * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 45, u64 n <= 171, u128 n <= 666,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 9956 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

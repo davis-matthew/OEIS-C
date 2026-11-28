@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*3^n + 12*2^n - 19, for n >= 3. a(1) = 1, a(2) = 16
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 19, u64 n <= 39, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

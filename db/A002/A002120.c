@@ -10,7 +10,7 @@
  *            (-1)^(n-k+1)*A010051(n-k)*a(k)
  * Range:     i8 n <= 24, i16 n <= 55, i32 n <= 122, i64 n <= 254,
  *            i128 n <= 513, big any n
- * Validated: standard, pass, 77 terms through n = 994 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

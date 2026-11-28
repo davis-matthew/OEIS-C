@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*(7*n - 5)*(49*n^2 - 35*n - 10)/8
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 99, u64 n <= 5000,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 59, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 47 terms through n = 4704 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

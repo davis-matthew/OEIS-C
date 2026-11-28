@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{i=0..6} ⌊(n+i)/7⌋!
  * Range:     u8 n <= 14, u16 n <= 19, u32 n <= 27, u64 n <= 41, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 89 (2026-11-01)
+ * Validated: full, pass, 91 terms through n = 91 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

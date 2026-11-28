@@ -8,7 +8,7 @@
  * Formula:   a(n) = 6^(prime(n)-1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 203 (2026-11-01)
+ * Validated: full, pass, 208 terms through n = 208 (2026-11-20)
  * Helpers:   build_primes, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            = 12k^2 + 11k + 2) Equivalently: let D = 25 + 48n and s =
  *            floor(sqrt(D)). If s*s != D then a(n)=0. If s ≡ 5 or 19 (mod 24)
  *            then a(n)= 1. If s ≡ 11 or 13 (mod 24) then a(n)= -1
- * Range:     i8 n <= 0, i16 n <= 330, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 0, i16 n <= 340, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 101 terms through n = 996 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

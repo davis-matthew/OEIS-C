@@ -10,9 +10,9 @@
  *            a(n-5) - a(n-6) - a(n-7) + a(n-8) + a(n-10) - a(n-11) - a(n-12)
  *            + a(n-13) - a(n-15) + a(n-16) + a(n-17) - a(n-18) for n ≥ 18
  *            Ini...
- * Range:     u8 n <= 29, u16 n <= 206, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 29, u16 n <= 170, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 964 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

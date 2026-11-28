@@ -10,8 +10,8 @@
  *            t. A033677(k) is implemented as k divided by its largest divisor
  *            <= sqrt(k)
  * Range:     u8 n <= 63, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9381 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9598
+ * Validated: full, timeout, 9597 terms through n = 9598 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

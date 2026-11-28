@@ -8,7 +8,7 @@
  *            53, 3 → 5 (ternary tribonacci word on {5,4,3})
  * Range:     u8 n <= 49999, u16 n <= 49999, u32 n <= 49999, u64 n <= 49999,
  *            u128 n <= 49999, big any n
- * Validated: standard, pass, 112 terms through n = 8442 (2026-11-01)
+ * Validated: full, pass, 49999 terms through n = 49999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

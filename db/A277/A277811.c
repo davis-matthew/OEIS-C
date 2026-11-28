@@ -8,7 +8,7 @@
  *            lowbit(n)), A019565(m) = Product_{k in bits of m} prime(k+1)
  * Range:     u8 n <= 10, u16 n <= 42, u32 n <= 597, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 80 terms through n = 7639 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            treating the binary digits of a(n) as base‑9 digits
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 4, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 8 terms through n = 8 (2026-11-03)
+ * Validated: full, pass, 8 terms through n = 8 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

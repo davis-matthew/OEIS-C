@@ -11,7 +11,7 @@
  *            returns the number assigned to that coordinate b...
  * Range:     u8 n <= 240, u16 n <= 1024, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 80 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

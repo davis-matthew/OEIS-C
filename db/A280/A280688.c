@@ -9,7 +9,7 @@
  *            prime)
  * Range:     u8 n <= 55, u16 n <= 99, u32 n <= 191, u64 n <= 375,
  *            u128 n <= 747, big any n
- * Validated: standard, pass, 118 terms through n = 845 (2026-11-08)
+ * Validated: full, pass, 987 terms through n = 987 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

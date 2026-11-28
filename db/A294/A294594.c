@@ -12,7 +12,7 @@
  *            collecting those with count 5
  * Range:     u8 n <= 8, u16 n <= 772, u32 n <= 843, u64 n <= 843,
  *            u128 n <= 843, big any n
- * Validated: standard, pass, 68 terms through n = 801 (2026-11-03)
+ * Validated: full, pass, 843 terms through n = 843 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

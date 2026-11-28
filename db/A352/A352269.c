@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabf
  * Formula:   not stated
- * Range:     u8 n <= 2246, u16 n <= 10490, u32 n <= 10490, u64 n <= 10490,
+ * Range:     u8 n <= 1606, u16 n <= 10490, u32 n <= 10490, u64 n <= 10490,
  *            u128 n <= 10490, big any n
- * Validated: standard, pass, 122 terms through n = 9896 (2026-11-01)
+ * Validated: full, pass, 10490 terms through n = 10490 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

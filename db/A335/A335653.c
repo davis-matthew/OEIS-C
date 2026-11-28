@@ -5,110 +5,86 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, look
- * Formula:   not stated
+ * Formula:   a(n) = least prime among 2n+1 with one bit flipped: the cleared-bit
+ *            values (all < 2n+1) first, else 2n+1 + 2^k over its zero bits k ascending
  * Range:     u8 n <= 41, u16 n <= 185, u32 n <= 1111, u64 n <= 1675,
  *            u128 n <= 2234, big any n
- * Validated: standard, pass, 92 terms through n = 2144 (2026-11-03)
- * Helpers:   bit_length, is_prime_u64
+ * Validated: full, pass, 2235 terms through n = 2234 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Sequence A335653
-   a(n) = smallest prime whose binary expansion has Hamming distance 1 from 2n+1,
-   or 0 if no such prime exists.
-*/
-#include <stdbool.h>
 #include <stdint.h>
-#include "../utils/bit_length.h"
-#include "../utils/is_prime_u64.h"
 
-/* Miller–Rabin primality test for seq_t (supports 8/16/32/64/128/ arbitrary-precision) */
-/* n fits in uint64_t (n >= 0 here) */
-static bool is_prime_big_fits_u64(seq_t v)
-{
-    if (sizeof(seq_t) <= 8) return true;
-    return !((seq_t)UINT64_MAX < v);
-}
-
-static bool is_prime_big(seq_t n) {
-    if (n < 2) return false;
-    /* exact in 64 bits when n fits: the seq_t products below overflow at
-       u64/i64 once n passes 2^32, and are slow under big */
-    if (is_prime_big_fits_u64(n)) return is_prime_u64((uint64_t)n);
-    if (n == 2 || n == 3) return true;
-    if ((n & 1) == 0) return false;
-
-    /* write n-1 as d * 2^s with d odd */
-    seq_t d = n - 1;
-    unsigned s = 0;
-    while ((d & 1) == 0) {
-        d >>= 1;
-        s++;
-    }
-
-    /* deterministic bases covering 128‑bit values */
-    static const int base_list[] = {2,3,5,7,11,13,17,19,23,29,31,37};
-    const int num_bases = sizeof(base_list)/sizeof(base_list[0]);
-
-    for (int i = 0; i < num_bases; i++) {
-        seq_t a = (seq_t)base_list[i];
-        if (a >= n) continue;
-
-        /* compute a^d mod n */
-        seq_t x = 1;
-        seq_t pow = a % n;
-        seq_t exp = d;
-        while (exp > 0) {
-            if (exp & 1) x = (x * pow) % n;
-            pow = (pow * pow) % n;
-            exp >>= 1;
-        }
-
-        if (x == 1 || x == n-1) continue;
-
-        bool cont = false;
-        for (unsigned r = 1; r < s; r++) {
-            x = (x * x) % n;
-            if (x == n-1) { cont = true; break; }
-        }
-        if (!cont) return false;
-    }
-    return true;
-}
+#ifdef __cplusplus
+static bool isp(const seq_t &v) { return v >= (seq_t)2 && mpz_probab_prime_p(v.mpz().get_mpz_t(), 30); }
 
 seq_t a(idx_t n)
 {
-    /* Compute 2n+1 */
-    seq_t base = (seq_t)n * 2 + 1;
-
-    /* Determine bit width of seq_t */
-    const unsigned int widthbits = sizeof(seq_t) * 8;
-
-    /* Bit length of base */
-    const unsigned int bitlen = bit_length(base);
-
-    /* Upper bound on bit positions to try:
-       we search all existing bits and a few beyond.
-       For built‑in types we cannot shift past widthbits-1. */
-    unsigned int max_k = bitlen + 16;
-    if (max_k >= widthbits)
-        max_k = widthbits - 1;
-
-    seq_t best = 0;
-    bool found = false;
-
-    for (unsigned int k = 0; k <= max_k; ++k) {
-        seq_t cand = base ^ ((seq_t)1 << k);
-        if (cand < 2)         /* 0 or 1 cannot be prime */
-            continue;
-        if (is_prime_big(cand)) {
-            if (!found || cand < best) {
-                best = cand;
-                found = true;
-            }
+    seq_t b = (seq_t)n * (seq_t)2 + (seq_t)1, best = 0;
+    for (unsigned k = 0; ((b >> k) != (seq_t)0); k++)          /* clear a set bit: values < b */
+        if (((b >> k) & (seq_t)1) != (seq_t)0) {
+            seq_t c = b - ((seq_t)1 << k);
+            if (isp(c) && (best == (seq_t)0 || c < best)) best = c;
         }
-    }
-
-    return found ? best : (seq_t)0;
+    if (best != (seq_t)0) return best;
+    for (unsigned k = 0;; k++)                                 /* set a zero bit: increasing in k */
+        if (((b >> k) & (seq_t)1) == (seq_t)0 && isp(b + ((seq_t)1 << k))) return b + ((seq_t)1 << k);
 }
+#else
+typedef unsigned __int128 u128;
+
+static u128 m128(u128 x, u128 y, u128 m)       /* x*y mod m, any m < 2^128 */
+{
+    if (m >> 64 == 0) return (x % m) * (y % m) % m;
+    u128 r = 0;
+    x %= m; y %= m;
+    while (y) {
+        if (y & 1) r = (r >= m - x) ? r - (m - x) : r + x;
+        x = (x >= m - x) ? x - (m - x) : x + x;
+        y >>= 1;
+    }
+    return r;
+}
+
+/* Miller-Rabin to the first 16 prime bases: deterministic below 3.3e24, no
+   counterexample known below 2^128 */
+static int isprime128(u128 c)
+{
+    static const unsigned P[16] = {2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53};
+    if (c < 2) return 0;
+    for (int i = 0; i < 16; i++) {
+        if (c == P[i]) return 1;
+        if (c % P[i] == 0) return 0;
+    }
+    u128 d = c - 1;
+    int s = 0;
+    while ((d & 1) == 0) { d >>= 1; s++; }
+    for (int i = 0; i < 16; i++) {
+        u128 x = 1, b = P[i], e = d;
+        while (e) { if (e & 1) x = m128(x, b, c); b = m128(b, b, c); e >>= 1; }
+        if (x == 1 || x == c - 1) continue;
+        int comp = 1;
+        for (int r = 1; r < s && comp; r++) { x = m128(x, x, c); if (x == c - 1) comp = 0; }
+        if (comp) return 0;
+    }
+    return 1;
+}
+
+/* fixed widths: the answer is computed in 128 bits; when it would need more
+   than 127 bits it cannot fit any fixed width (returned 0 is never compared) */
+seq_t a(idx_t n)
+{
+    u128 b = (u128)n * 2 + 1, best = 0;
+    for (int k = 0; k < 128 && (b >> k); k++)
+        if ((b >> k) & 1) {
+            u128 c = b - ((u128)1 << k);
+            if (isprime128(c) && (best == 0 || c < best)) best = c;
+        }
+    if (best) return (seq_t)best;
+    for (int k = 0; k < 127; k++)
+        if (!((b >> k) & 1) && isprime128(b + ((u128)1 << k))) return (seq_t)(b + ((u128)1 << k));
+    return 0;
+}
+#endif

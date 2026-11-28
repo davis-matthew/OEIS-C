@@ -10,7 +10,7 @@
  *            flattening of the triangle T(n,k)=n AND k
  * Range:     u8 n <= 33151, u16 n <= 125750, u32 n <= 125750, u64 n <= 125750,
  *            u128 n <= 125750, big any n
- * Validated: standard, pass, 119 terms through n = 9333 (2026-11-01)
+ * Validated: full, pass, 125751 terms through n = 125750 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

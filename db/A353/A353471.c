@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n)=1 if tau(n)=2*omega(n) (i.e. n is a prime or a product of
  *            two distinct primes), else 0
- * Range:     u8 n <= 1409, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 256, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 9965 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime_seq, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

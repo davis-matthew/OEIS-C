@@ -12,7 +12,7 @@
  *            neighbor with difference <= 1; it must be sati...
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 27, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

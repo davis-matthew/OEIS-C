@@ -12,7 +12,7 @@
  *            in binary, or changing a final 1 to 0
  * Range:     u8 n <= 28, u16 n <= 89, u32 n <= 236, u64 n <= 988,
  *            u128 n <= 7674, big any n
- * Validated: standard, pass, 75 terms through n = 7769 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,36 +4,25 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = n + ⌊n · csc(2π/5)⌋ + ⌊n · csc²(2π/5)⌋
+ * Formula:   a(n) = n + [n csc(2Pi/5)] + [n csc(2Pi/5)^2] = 3n + [n frac(csc(2Pi/5))]
+ *            + [n frac(csc(2Pi/5)^2)]
+ *            (each floor exact, from a convergent with denominator near 2^64)
  * Range:     u8 n <= 81, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 8896 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+#include "../utils/beatty_u64.h"
+
+/* The old code used a fixed-precision rational for the constant(s), which
+   drifts by one once n is large enough; beatty_u64 is exact for every
+   64-bit n (see db/utils/beatty_u64.h). */
 seq_t a(idx_t n)
 {
-    /* 1/sin(72°) = csc(2π/5) and its square.  They are irrational,
-       but the following double constants are accurate to far more
-       than the 53‑bit precision of IEEE‑754, enough to guarantee the
-       correct integer part for all n that fit in a 64‑bit unsigned. */
-    static const double inv_s  = 1.05146252291352600040271896;   /* csc(2π/5)   */
-    static const double inv_s2 = inv_s * inv_s;                 /* csc²(2π/5)  */
-
-    /* Convert the index to double, perform the multiplication,
-       subtract a tiny epsilon to guard against rounding up
-       that could cause an incorrect floor. */
-    double nd = (double)n;
-    double v1 = nd * inv_s - 1e-12;
-    double v2 = nd * inv_s2 - 1e-12;
-
-    /* Truncate toward zero – for non‑negative numbers this is floor. */
-    unsigned long long f1 = (unsigned long long)v1;
-    unsigned long long f2 = (unsigned long long)v2;
-
-    /* Assemble the result using only integer arithmetic on the
-       target seq_t type. */
-    return (seq_t)n + (seq_t)f1 + (seq_t)f2;
+    uint64_t m = (uint64_t)n;
+    return (seq_t)3 * (seq_t)n + (seq_t)beatty_u64(m, 536996955951219788ULL, 10434779372631738545ULL, 1) + (seq_t)beatty_u64(m, 720016798592704030ULL, 6820097006153642399ULL, 1);
 }

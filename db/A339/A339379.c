@@ -13,7 +13,7 @@
  *            a(n) gives the n‑th such digit in this flattened triangle
  * Range:     u8 n <= 19982, u16 n <= 19982, u32 n <= 19982, u64 n <= 19982,
  *            u128 n <= 19982, big any n
- * Validated: standard, pass, 96 terms through n = 9660 (2026-11-01)
+ * Validated: full, pass, 19983 terms through n = 19982 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = binary Hamming distance between prime(n) and prime(n+1)
- * Range:     u8 n <= 53, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 53, u16 n <= 6541, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 116 terms through n = 9486 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

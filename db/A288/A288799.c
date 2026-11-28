@@ -9,7 +9,7 @@
  *            distinct primes, a(1)=1, a(2)=2), extended until n appears
  * Range:     u8 n <= 15, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 75 terms through n = 9798 (2026-11-08)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   gcd_u64, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

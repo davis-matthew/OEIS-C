@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} phi(d)^(n/d+1)
  * Range:     u8 n <= 14, u16 n <= 34, u32 n <= 74, u64 n <= 154,
  *            u128 n <= 314, big any n
- * Validated: standard, pass, 65 terms through n = 8141 (2026-11-01)
+ * Validated: full, pass, 8299 terms through n = 8299 (2026-11-20)
  * Helpers:   ipow, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

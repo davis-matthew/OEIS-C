@@ -11,7 +11,7 @@
  *            Lucas_{k-1} and signs alternate starting with...
  * Range:     i8 n <= 31, i16 n <= 98, i32 n <= 338, i64 n <= 1250,
  *            i128 n <= 4614, big any n
- * Validated: standard, pass, 82 terms through n = 6134 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

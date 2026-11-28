@@ -4,35 +4,29 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = n + [n*sec(Pi/5)] + [n*(sec(Pi/5))^2]
+ * Formula:   a(n) = n + [n*sec(Pi/5)] + [n*(sec(Pi/5))^2]; sec(Pi/5) =
+ *            sqrt(5)-1 and sec(Pi/5)^2 = 6-2 sqrt(5), so a(n) = 4n + [n
+ *            frac(sqrt5)] - [n frac(2 sqrt5)] - 1, each floor taken exactly from
+ *            a convergent with denominator near 2^64
  * Range:     u8 n <= 68, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9481 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
+#include "../utils/beatty_u64.h"
 
 seq_t a(idx_t n)
 {
-    /* sqrt(5) is approximated by the fraction P/Q = 2236068 / 1,000,000
-       which is accurate up to 3⋅10⁻⁸.  For n ≤ 10⁴ the induced error is
-       < 0.25, guaranteeing that the integer floor values are correct. */
-    const unsigned long long P = 2236068ULL; /* numerator of √5 ≈ P/Q */
-    const unsigned long long Q = 1000000ULL; /* denominator              */
-
-    /* floor(n * sqrt(5)) */
-    unsigned __int128 prod  = (unsigned __int128)n * P;
-    uint64_t fn = (uint64_t)(prod / Q);
-
-    /* floor(2 * n * sqrt(5)) */
-    unsigned __int128 prod2 = (unsigned __int128)(2 * n) * P;
-    uint64_t f2n = (uint64_t)(prod2 / Q);
-
-    /* a(n) = 6*n + floor(n*sqrt5) - floor(2*n*sqrt5) - 1 */
-    unsigned __int128 res = (unsigned __int128)6 * n + fn - f2n - 1;
-
-    return (seq_t)res;
+    uint64_t m = (uint64_t)n;
+    /* sqrt(5) - 2 ~ 1440033597185408060 / 6100080207560938369 (it is larger) */
+    uint64_t f1 = beatty_u64(m, 1440033597185408060ULL, 6100080207560938369ULL, 1);
+    /* 2 sqrt(5) - 4 ~ 6100080207560938369 / 12920177213714580768 (it is smaller) */
+    uint64_t f2 = beatty_u64(m, 6100080207560938369ULL, 12920177213714580768ULL, 0);
+    /* [n(sqrt5-1)] = n + f1;  [n(6-2 sqrt5)] = 6n - [2n sqrt5] - 1 = 2n - f2 - 1 (n >= 1) */
+    if (m == 0) return (seq_t)0;
+    return (seq_t)4 * (seq_t)n + (seq_t)f1 - (seq_t)f2 - (seq_t)1;
 }

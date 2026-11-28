@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*L(3n) (n odd) or n*L(3n)-1 (n even > 0)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 28, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 1458 (2026-11-01)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

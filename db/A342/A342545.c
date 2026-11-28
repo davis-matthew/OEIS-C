@@ -8,7 +8,7 @@
  *            0's in base n
  * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 14, u64 n <= 26, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 694 (2026-11-01)
+ * Validated: full, pass, 701 terms through n = 702 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

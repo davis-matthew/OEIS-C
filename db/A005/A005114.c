@@ -11,7 +11,7 @@
  *            primes P <= L
  * Range:     u8 n <= 16, u16 n <= 8941, u32 n <= 13863, u64 n <= 13863,
  *            u128 n <= 13863, big any n
- * Validated: standard, pass, 69 terms through n = 9761 (2026-11-01)
+ * Validated: full, pass, 13863 terms through n = 13863 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

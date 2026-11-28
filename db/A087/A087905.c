@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{d|n} (d/n)^d (offset 1)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 445 (2026-11-01)
+ * Validated: full, pass, 445 terms through n = 445 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            T(r,k) = –k·(k+1)/2 (mod 2^r)
  * Range:     u8 n <= 511, u16 n <= 65534, u32 n <= 65534, u64 n <= 65534,
  *            u128 n <= 65534, big any n
- * Validated: standard, pass, 90 terms through n = 9675 (2026-11-01)
+ * Validated: full, pass, 65535 terms through n = 65534 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = gcd(phi(n), arithmetic_derivative(n)) for n ≥ 1.
  *            Arithmetic derivative is computed by prime factorization: d(n) =
  *            n * Σ (e_i / p_i) where n = Π p_i^e_i
- * Range:     u8 n <= 510, u16 n <= 12500, u32 n <= 12500, u64 n <= 12500,
+ * Range:     u8 n <= 143, u16 n <= 12500, u32 n <= 12500, u64 n <= 12500,
  *            u128 n <= 12500, big any n
- * Validated: standard, pass, 116 terms through n = 8997 (2026-11-01)
+ * Validated: full, pass, 12500 terms through n = 12500 (2026-11-20)
  * Helpers:   factor_u64, gcd, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

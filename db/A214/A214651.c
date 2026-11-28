@@ -8,9 +8,9 @@
  *            repeated k times for each k=1,2,3,..., where the block
  *            containing position n is the one with cumulative length
  *            sum_{i=1}^{k} i² >= n
- * Range:     u8 n <= 450, u16 n <= 1015, u32 n <= 1015, u64 n <= 1015,
+ * Range:     u8 n <= 204, u16 n <= 1015, u32 n <= 1015, u64 n <= 1015,
  *            u128 n <= 1015, big any n
- * Validated: standard, pass, 103 terms through n = 752 (2026-11-01)
+ * Validated: full, pass, 1015 terms through n = 1015 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

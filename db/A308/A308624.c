@@ -13,7 +13,7 @@
  *            k) * floor(r/k)!^(k-(r mod k)))
  * Range:     u8 n <= 30, u16 n <= 70, u32 n <= 176, u64 n <= 442,
  *            u128 n <= 1140, big any n
- * Validated: standard, pass, 82 terms through n = 7615 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

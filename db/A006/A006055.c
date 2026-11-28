@@ -11,7 +11,7 @@
  *            for 64-bit values, Miller-Rabin above that
  * Range:     u8 n <= 7, u16 n <= 8, u32 n <= 12, u64 n <= 14, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 36 (2026-11-03)
+ * Validated: full, pass, 36 terms through n = 36 (2026-11-20)
  * Helpers:   is_prime_u64, mulmod_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

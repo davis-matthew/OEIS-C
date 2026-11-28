@@ -10,9 +10,9 @@
  *            A324892(n/d) * a(d). For multiplicativity this reduces to a(p^e)
  *            = -∑_{k=1..e} A324892(p^k) * a(p^{e-k}) (p prime, e≥1), with
  *            A324892(p^k) = p^k if σ(p^k) is prime else 1. The value...
- * Range:     i8 n <= 16, i16 n <= 8191, i32 n <= 32769, i64 n <= 32769,
+ * Range:     i8 n <= 16, i16 n <= 256, i32 n <= 32769, i64 n <= 32769,
  *            i128 n <= 32769, big any n
- * Validated: standard, pass, 104 terms through n = 9840 (2026-11-03)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            integers
  * Range:     u8 n <= 136, u16 n <= 5913, u32 n <= 5913, u64 n <= 5913,
  *            u128 n <= 5913, big any n
- * Validated: standard, pass, 75 terms through n = 5767 (2026-11-07)
+ * Validated: full, pass, 5913 terms through n = 5913 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

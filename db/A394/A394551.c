@@ -10,7 +10,7 @@
  *            product is 1 when the lower bound exceeds the upper bound)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 10, i64 n <= 17, i128 n <= 29,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 383 (2026-11-03)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

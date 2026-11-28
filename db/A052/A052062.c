@@ -11,7 +11,7 @@
  *            previously computed terms. The implementation checks ea...
  * Range:     u8 n <= 12, u16 n <= 130, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 65 terms through n = 9998 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

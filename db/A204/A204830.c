@@ -10,7 +10,7 @@
  *            The function produces the n-th term (a(1) = 120, a(2) = 180, …)
  * Range:     u8 n <= 3, u16 n <= 1215, u32 n <= 10296, u64 n <= 10296,
  *            u128 n <= 10296, big any n
- * Validated: standard, pass, 63 terms through n = 8925 (2026-11-03)
+ * Validated: full, pass, 10296 terms through n = 10296 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

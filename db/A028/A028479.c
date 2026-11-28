@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 827 (2026-11-03)
+ * Validated: full, pass, 901 terms through n = 900 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -34,7 +34,7 @@ seq_t a(idx_t n)
     /* Ensure cache contains at least n+1 elements.
      * The first 9 terms are always required for the recurrence. */
     if (!cache) {
-        idx_t need = (n + 1 > 9) ? (n + 1) : 9;
+        idx_t need = 9;
         cache = mem_new(seq_t, need);
         if (!cache) exit(1);
 
@@ -50,7 +50,8 @@ seq_t a(idx_t n)
         cache[8] = (seq_t)71385601;
 
         cache_size = need;
-    } else if (cache_size <= n) {
+    }
+    if (cache_size <= n) {
         idx_t old_size = cache_size;
         idx_t new_size = n + 1;
         seq_t *tmp = mem_resize(seq_t, cache, new_size);

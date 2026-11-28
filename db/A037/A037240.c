@@ -8,9 +8,9 @@
  *            if n≡0,3 (mod 6) Equivalently, a(n) = ( 24*C(n+5,5) +
  *            9*(n+4)*(n+2) * [n≡0,2,4 (mod 6)] + 16*(n+3) * [n≡0,3 (mod 6)] )
  *            / 144
- * Range:     u8 n <= 5, u16 n <= 20, u32 n <= 310, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 20, u32 n <= 217, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9010 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

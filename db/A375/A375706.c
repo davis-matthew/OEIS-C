@@ -8,9 +8,9 @@
  *            non‑perfect‑powers Computation: iterate over integers, skip
  *            those that are perfect powers, and track the nth and (n+1)‑st
  *            non‑perfect‑powers
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 128 terms through n = 9124 (2026-11-01)
+ * Range:     u8 n <= 33598, u16 n <= 32877, u32 n <= 32747, u64 n <= 32272,
+ *            u128 n <= 32616, big n <= 32781
+ * Validated: full, timeout, 32781 terms through n = 32781 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

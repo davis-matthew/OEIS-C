@@ -10,7 +10,7 @@
  *            4) g(p,e) = ∑_{k=0..e} (-1)^k p^{12k} if p≡3 (mod 4)
  * Range:     i8 n <= 2, i16 n <= 2, i32 n <= 6, i64 n <= 38, i128 n <= 1534,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 9643 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

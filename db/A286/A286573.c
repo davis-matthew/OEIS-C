@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/2)*(2 + (x+k)^2 - x - 3*k), x = A007733(n), k =
  *            A046523(n)
- * Range:     u8 n <= 17, u16 n <= 359, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 268, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 7806 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1, for n = 1; for n > 1, a(n) = - Σ_{p prime; p|n} a(n/p)
  * Range:     i8 n <= 1079, i16 n <= 100000, i32 n <= 100000, i64 n <= 100000,
  *            i128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 8616 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

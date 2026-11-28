@@ -8,7 +8,7 @@
  *            2*(n+1)*(2*n+3)/((n+7)*(n-3)) * a(n), a(4) = 1
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 34, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1232 (2026-11-01)
+ * Validated: full, pass, 1647 terms through n = 1650 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

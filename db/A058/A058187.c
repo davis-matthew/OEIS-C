@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(floor(n/2)+3, 3)
  * Range:     u8 n <= 19, u16 n <= 143, u32 n <= 880, u64 n <= 880,
  *            u128 n <= 880, big any n
- * Validated: standard, pass, 68 terms through n = 873 (2026-11-01)
+ * Validated: full, pass, 881 terms through n = 880 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

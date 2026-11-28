@@ -8,9 +8,9 @@
  * Formula:   a(n) = least m with k | A232637(m), k = n-th number not
  *            divisible by 4 (k = n + floor((n-1)/3)); A232637(m) =
  *            A000069(A000069(m)); computed by direct search over m
- * Range:     u8 n <= 11, u16 n <= 384, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9254 (2026-11-07)
+ * Range:     u8 n <= 11, u16 n <= 191, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6145
+ * Validated: full, timeout, 6145 terms through n = 6145 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

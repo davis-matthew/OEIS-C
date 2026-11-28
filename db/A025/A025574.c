@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of y^(n+1) in (y^2+2*y+1)*(y^2+y+1)^(2*n-2)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 25, u128 n <= 50,
- *            big any n
- * Validated: standard, pass, 39 terms through n = 1164 (2026-11-01)
+ *            big n <= 1135
+ * Validated: full, timeout, 1135 terms through n = 1135 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

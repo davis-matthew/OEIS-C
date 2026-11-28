@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of integers 1 ≤ k ≤ n that do NOT appear in the
  *            Collatz trajectory starting at n. The trajectory is the usual
  *            even/odd rule until reaching 1
- * Range:     u8 n <= 26, u16 n <= 2842, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9696 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = A000035(floor(A110240(n) / 2^(n-2)))
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 135 terms through n = 9801 (2026-11-01)
+ * Range:     u8 n <= 8447, u16 n <= 8399, u32 n <= 8513, u64 n <= 8422,
+ *            u128 n <= 8883, big n <= 8841
+ * Validated: full, timeout, 8840 terms through n = 8841 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

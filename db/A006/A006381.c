@@ -7,9 +7,9 @@
  * Keywords:  nonn, nice, easy
  * Formula:   a(n) = (1/(1-x)^8 + 13/(1-x^2)^4 + 6/(1-x)^4/(1-x^2)^2 +
  *            12/(1-x^4)^2 + 8/(1-x)^2/(1-x^3)^2 + 8/(1-x^2)/(1-x^6))/48
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 134, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 76, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 898 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

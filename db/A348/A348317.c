@@ -8,9 +8,9 @@
  * Formula:   a(n) = A348150(n) – A002275(n) A348150(n) = smallest n‑digit
  *            integer without the digit 0 that is a Niven number (i.e.
  *            divisible by the sum of its digits)
- * Range:     u8 n <= 79, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9670 (2026-11-01)
+ * Range:     u8 n <= 79, u16 n <= 6322, u32 n <= 6296, u64 n <= 6342,
+ *            u128 n <= 6348, big n <= 6361
+ * Validated: full, timeout, 6361 terms through n = 6361 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

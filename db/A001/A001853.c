@@ -11,7 +11,7 @@
  *            m*R_h(m+1) = Sum_{k=1..m} (Sum_{d|k} d*R_{h-1}(d)) * R...
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 23, u64 n <= 44, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 283 (2026-11-03)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  * Formula:   lexicographically earliest a(n) with a(i)=a(j) ↔
  *            A349915(i)=A349915(j), where A349915 is the Dirichlet inverse of
  *            h(n) = (τodd(n)+σodd(n))/2
- * Range:     u8 n <= 242, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 105 terms through n = 9861 (2026-11-03)
+ * Range:     u8 n <= 164, u16 n <= 16876, u32 n <= 17056, u64 n <= 16726,
+ *            u128 n <= 15711, big n <= 7874
+ * Validated: full, timeout, 7874 terms through n = 7874 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

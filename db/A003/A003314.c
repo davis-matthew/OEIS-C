@@ -9,7 +9,7 @@
  *            floor(log_2(n)): a(n) = n*(k+2) - 2^(k+1)
  * Range:     u8 n <= 45, u16 n <= 5266, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 73 terms through n = 9255 (2026-11-01)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

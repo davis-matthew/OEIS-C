@@ -8,7 +8,7 @@
  *            digit d_i = floor(rem/w_i); a(n) = Sum d_i*10^(i-1)
  * Range:     u8 n <= 53, u16 n <= 4175, u32 n <= 4320, u64 n <= 4320,
  *            u128 n <= 4320, big any n
- * Validated: standard, pass, 89 terms through n = 4003 (2026-11-08)
+ * Validated: full, pass, 4321 terms through n = 4320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

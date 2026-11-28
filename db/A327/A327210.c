@@ -8,9 +8,9 @@
  *            in 1..k have A327208(j) = 1, where A327208(j) =
  *            floor((2j+2)*sqrt(3)) - floor((j+2)*sqrt(3)) - floor(j*sqrt(3));
  *            found by a linear scan
- * Range:     u8 n <= 1, u16 n <= 36, u32 n <= 9999, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9212 (2026-11-08)
+ * Range:     u8 n <= 1, u16 n <= 36, u32 n <= 9361, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4334
+ * Validated: full, timeout, 4334 terms through n = 4334 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

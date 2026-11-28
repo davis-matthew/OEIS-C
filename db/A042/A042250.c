@@ -11,7 +11,7 @@
  *            A(0)=floor(sqrt(651)). The coefficients are g...
  * Range:     u8 none, u16 n <= 5, u32 n <= 14, u64 n <= 31, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

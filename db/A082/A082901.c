@@ -9,9 +9,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, look
  * Formula:   a(n) = n*floor[(floor(n/2)+sigma(n))/n] - sigma(n)
- * Range:     i8 n <= 59, i16 n <= 65536, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 59, i16 n <= 9239, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 100 terms through n = 9763 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

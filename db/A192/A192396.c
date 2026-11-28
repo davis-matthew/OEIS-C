@@ -10,7 +10,7 @@
  *            (d+1)(d+2)/2, offset t = n - d*(d+1)/2, i = d - t, j = t
  * Range:     u8 n <= 37, u16 n <= 80, u32 n <= 175, u64 n <= 441,
  *            u128 n <= 1138, big any n
- * Validated: standard, pass, 82 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  *            number of partitions of n into parts congruent to 1 or 5 mod 6,
  *            computed by coin-change DP
  * Range:     u8 n <= 44, u16 n <= 118, u32 n <= 358, u64 n <= 1190,
- *            u128 n <= 4237, big any n
- * Validated: standard, pass, 80 terms through n = 9749 (2026-11-03)
+ *            u128 n <= 4237, big n <= 8036
+ * Validated: full, timeout, 8037 terms through n = 8036 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

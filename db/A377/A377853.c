@@ -10,7 +10,7 @@
  *            equals n, of Product_{j in μ} prime(j)
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 35, u64 n <= 69, u128 n <= 134,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 3265 (2026-11-03)
+ * Validated: full, pass, 3333 terms through n = 3333 (2026-11-20)
  * Helpers:   ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

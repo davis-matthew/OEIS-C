@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^n in Product_{k>=1}(1 - x^{k(k+1)/2})
- * Range:     i8 n <= 411, i16 n <= 8587, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 119, i16 n <= 8587, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 107 terms through n = 9379 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

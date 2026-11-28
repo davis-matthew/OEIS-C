@@ -8,7 +8,7 @@
  * Formula:   a(n) = sum_{d | 2n} C(floor(n/d)+floor(d/2)-1, floor(d/2))
  * Range:     u8 n <= 39, u16 n <= 159, u32 n <= 593, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 937 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

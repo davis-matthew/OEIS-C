@@ -8,7 +8,7 @@
  *            DP a_k(i) = a_{k-1}(i) + k*a_k(i-k) over k = 1..N, with a(0) = 1
  * Range:     u8 n <= 8, u16 n <= 18, u32 n <= 41, u64 n <= 94, u128 n <= 211,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 5623 (2026-11-03)
+ * Validated: full, pass, 6001 terms through n = 6000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

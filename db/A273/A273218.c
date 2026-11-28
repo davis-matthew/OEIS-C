@@ -9,7 +9,7 @@
  *            the binomial coefficient)
  * Range:     i8 n <= 16, i16 n <= 31, i32 n <= 60, i64 n <= 115,
  *            i128 n <= 225, big any n
- * Validated: standard, pass, 65 terms through n = 911 (2026-11-03)
+ * Validated: full, pass, 1030 terms through n = 1030 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

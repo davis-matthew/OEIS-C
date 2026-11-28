@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(n+2)*prime(n+1) - prime(n)*prime(n+1) (offset 1)
  * Range:     u8 n <= 10, u16 n <= 325, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 996 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_trial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

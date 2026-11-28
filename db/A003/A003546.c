@@ -7,7 +7,7 @@
  * Formula:   divisors of 2^40 - 1, sorted in increasing order
  * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 3, u64 n <= 192, u128 n <= 192,
  *            big any n
- * Validated: full, pass, 192 terms through n = 192 (2026-11-03)
+ * Validated: full, pass, 192 terms through n = 192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

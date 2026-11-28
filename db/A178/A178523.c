@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = a(n-1)+a(n-2)+2*F(n+1)-2, a(0)=0, a(1)=0
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 38, u64 n <= 82, u128 n <= 173,
- *            big any n
- * Validated: standard, pass, 52 terms through n = 4454 (2026-11-01)
+ *            big n <= 2873
+ * Validated: full, timeout, 2874 terms through n = 2873 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

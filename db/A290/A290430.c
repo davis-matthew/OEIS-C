@@ -10,7 +10,7 @@
  *            square array * of A(n,k) by antidiagonals (OEIS A290430)
  * Range:     u8 n <= 123, u16 n <= 384, u32 n <= 1239, u64 n <= 4310,
  *            u128 n <= 9869, big any n
- * Validated: standard, pass, 121 terms through n = 9015 (2026-11-03)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

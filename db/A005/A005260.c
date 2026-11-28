@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k = 0..n} binomial(n,k)^4
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 722 (2026-11-01)
+ * Validated: full, pass, 835 terms through n = 834 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

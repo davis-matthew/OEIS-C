@@ -9,7 +9,7 @@
  *            1 (computed via a brute‑force search with memoisation)
  * Range:     u8 n <= 32, u16 n <= 3901, u32 n <= 5001, u64 n <= 5001,
  *            u128 n <= 5001, big any n
- * Validated: standard, pass, 75 terms through n = 4903 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5001 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

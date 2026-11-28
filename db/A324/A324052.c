@@ -8,7 +8,7 @@
  *            A005940(1+n), computed from its prime factorization
  * Range:     i8 n <= 55, i16 n <= 471, i32 n <= 8191, i64 n <= 8191,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 99 terms through n = 7382 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

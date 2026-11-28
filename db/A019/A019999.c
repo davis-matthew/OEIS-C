@@ -3,13 +3,13 @@
  *          refinement from an initial n-simplex.
  * https://oeis.org/A019999
  *
- * Offset:    0    (a(0) is the first term)
+ * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (n^3 + 5 n^2 + 8 n + 4) * n! * 2^n, with a(0)=4, a(1)=36,
  *            etc
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 25,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 392 (2026-11-01)
+ * Validated: full, pass, 399 terms through n = 400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -17,6 +17,11 @@
 
 seq_t a(idx_t n)
 {
+    /* the OEIS offset is 2 (it was 0 when this was written); the formula
+       below is in terms of m = n - 2, with a(2) = 4 its first term */
+    if (n < 2) return 0;
+    n -= 2;
+
     seq_t fact = 1;      /* n! */
     seq_t pow2 = 1;      /* 2^n */
 

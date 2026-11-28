@@ -12,9 +12,9 @@
  *            array of terms we find the largest k such that the suffix of S
  *            is a repetition of some block y. The routine below does this by
  *            brute‑force search of block lengths, but with a si...
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9207 (2026-11-03)
+ * Range:     u8 n <= 9332, u16 n <= 9463, u32 n <= 9425, u64 n <= 9471,
+ *            u128 n <= 8874, big n <= 5671
+ * Validated: full, timeout, 5671 terms through n = 5671 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

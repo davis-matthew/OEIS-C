@@ -13,7 +13,7 @@
  *            c(k)*a(n...
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 29, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1165 (2026-11-01)
+ * Validated: full, pass, 1300 terms through n = 1300 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

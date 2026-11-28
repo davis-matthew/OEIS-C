@@ -9,9 +9,9 @@
  *            the first k primes taken modulo n contains every residue 0..n-1.
  *            * The function searches for that k by generating primes on
  *            demand
- * Range:     u8 n <= 5, u16 n <= 850, u32 n <= 3000, u64 n <= 3000,
+ * Range:     u8 n <= 5, u16 n <= 523, u32 n <= 3000, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 74 terms through n = 2966 (2026-11-01)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

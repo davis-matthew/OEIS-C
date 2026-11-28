@@ -8,7 +8,7 @@
  * Formula:   a(n) = Fibonacci(n)*(1-(-1)^n)/2 + Fibonacci(n+1)*(1+(-1)^n)/2
  * Range:     u8 n <= 13, u16 n <= 23, u32 n <= 47, u64 n <= 93, u128 n <= 185,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 1892 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

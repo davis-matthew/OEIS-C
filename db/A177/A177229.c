@@ -7,9 +7,9 @@
  * Keywords:  sign, tabl, less, easy
  * Formula:   a(n) = 4 if k==0 or k==r else -binomial(r,k), * where r =
  *            floor((sqrt(8*n+1)-1)/2), * k = n - r*(r+1)/2
- * Range:     i8 n <= 7, i16 n <= 178, i32 n <= 609, i64 n <= 1325,
+ * Range:     i8 n <= 7, i16 n <= 178, i32 n <= 479, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1289 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

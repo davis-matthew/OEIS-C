@@ -12,7 +12,7 @@
  *            ascending from 3 to n. In all cases n its...
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 327 (2026-11-01)
+ * Validated: full, pass, 340 terms through n = 340 (2026-11-20)
  * Helpers:   num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

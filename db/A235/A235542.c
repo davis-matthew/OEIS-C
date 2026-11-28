@@ -13,7 +13,7 @@
  *            –128*a(n‑19); Initial values: a(1)=48, a(2)=222, a(3)=1049, a...
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 15, u64 n <= 35, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            where r*(r+1)/2 ≥ n and r*(r-1)/2 < n
  * Range:     u8 n <= 75, u16 n <= 9867, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 80 terms through n = 9151 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

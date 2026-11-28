@@ -7,9 +7,9 @@
  * Formula:   a(n) = index of n-th strict record (left-to-right maximum) of
  *            A088177; computed by generating A088177 (a(1)=a(2)=1, then
  *            smallest positive value making all adjacent products distinct)
- * Range:     u8 n <= 12, u16 n <= 183, u32 n <= 381, u64 n <= 381,
+ * Range:     u8 n <= 12, u16 n <= 173, u32 n <= 381, u64 n <= 381,
  *            u128 n <= 381, big any n
- * Validated: standard, pass, 73 terms through n = 380 (2026-11-10)
+ * Validated: full, pass, 381 terms through n = 381 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

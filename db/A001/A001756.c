@@ -9,7 +9,7 @@
  * Formula:   a(n) = a(n-1)*n*(2*n-7)/(n-3), a(3) = 15
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 10, u64 n <= 17, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 98 terms through n = 100 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

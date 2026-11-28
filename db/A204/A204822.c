@@ -6,9 +6,9 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) = sigma(A005101(n)) where A005101(n) is the nth abundant
  *            number (sum of proper divisors > n)
- * Range:     u8 n <= 24, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 938 (2026-11-01)
+ * Range:     u8 n <= 24, u16 n <= 4373, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

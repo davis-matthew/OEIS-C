@@ -13,7 +13,7 @@
  *            table size it returns 0. This covers all n needed for th...
  * Range:     u8 none, u16 n <= 21, u32 n <= 20197, u64 n <= 20197,
  *            u128 n <= 20197, big any n
- * Validated: standard, pass, 122 terms through n = 9077 (2026-11-01)
+ * Validated: full, pass, 20198 terms through n = 20197 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

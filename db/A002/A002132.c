@@ -10,7 +10,7 @@
  *            2*Sum_{k>=1} (-1)^(k+1)*a(n-k^2), a(n) = 0 for n < 4
  * Range:     u8 n <= 19, u16 n <= 116, u32 n <= 4619, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 8431 (2026-11-03)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

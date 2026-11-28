@@ -8,9 +8,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 144 terms through n = 9516 (2026-11-01)
+ * Range:     u8 n <= 539, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ *            u128 n <= 100000, big any n
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -21,6 +21,7 @@
 #include <stdbool.h>
 #include <stddef.h>
 #include <stdint.h>
+#include <stdlib.h>
 
 #define MAX_PRIME 20000           /* enough for n up to ~10 000 */
 
@@ -74,15 +75,40 @@ static void init_primes(void)
 /* ------------------------------------------------------------------ */
 /* helper: map a prime via the involution (fails gracefully for >MAX)  */
 /* ------------------------------------------------------------------ */
+/* the i-th prime = 1 (mod 4) <-> the i-th prime = 3 (mod 4), 2 fixed; the
+   sieve grows until the partner exists (the old fixed table stopped at
+   20000 and left primes near it mapped to themselves: a(19759) wrong) */
 static uint64_t map_prime(uint64_t p)
 {
-    if (p <= MAX_PRIME) {
-        uint64_t mp = prime_map[(size_t)p];
-        if (mp) return mp;
-    }
+    static uint32_t *L1 = NULL, *L3 = NULL;
+    static size_t n1 = 0, n3 = 0;
+    static uint64_t lim = 0;
+    size_t i;
     if (p == 2) return 2;
-    /* for primes > MAX_PRIME we default to itself – should not occur for tested range */
-    return p;
+    for (;;) {
+        if (p <= lim) {
+            uint32_t *own = (p % 4 == 1) ? L1 : L3, *oth = (p % 4 == 1) ? L3 : L1;
+            size_t no = (p % 4 == 1) ? n1 : n3, nt = (p % 4 == 1) ? n3 : n1;
+            size_t lo = 0, hi = no;
+            while (lo < hi) { size_t mid = (lo + hi) / 2; if (own[mid] < p) lo = mid + 1; else hi = mid; }
+            i = lo;
+            if (i < nt) return oth[i];
+        }
+        {
+            uint64_t L = lim ? 2 * lim : (p > 10000 ? 4 * p : 40000), a, b;
+            unsigned char *c = (unsigned char *)calloc(L + 1, 1);
+            if (!c) exit(EXIT_FAILURE);
+            for (a = 2; a * a <= L; a++) if (!c[a]) for (b = a * a; b <= L; b += a) c[b] = 1;
+            free(L1); free(L3);
+            L1 = (uint32_t *)malloc((L / 2 + 1) * sizeof(uint32_t));
+            L3 = (uint32_t *)malloc((L / 2 + 1) * sizeof(uint32_t));
+            if (!L1 || !L3) exit(EXIT_FAILURE);
+            n1 = n3 = 0;
+            for (a = 3; a <= L; a += 2) if (!c[a]) { if (a % 4 == 1) L1[n1++] = (uint32_t)a; else L3[n3++] = (uint32_t)a; }
+            free(c);
+            lim = L;
+        }
+    }
 }
 
 /* ------------------------------------------------------------------ */

@@ -8,7 +8,7 @@
  * Formula:   a(n) = Fibonacci(n+1) * Catalan(n) (zero‑based index)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 51,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 961 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

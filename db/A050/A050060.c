@@ -10,7 +10,7 @@
  *            2*n-3-2^(p+1) and p = floor(log2(n-2))
  * Range:     u8 n <= 22, u16 n <= 57, u32 n <= 195, u64 n <= 770,
  *            u128 n <= 3633, big any n
- * Validated: standard, pass, 63 terms through n = 7908 (2026-11-03)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,7 +28,7 @@ static size_t cache_len = 0;     /* largest index computed (>=0) */
 /* Ensure the cache can store values up to given n (1‑based). */
 static void ensure_cache(idx_t n)
 {
-    size_t need = (size_t)n;
+    size_t need = (size_t)n + 1;        /* cache[n] is used: n + 1 slots */
     if (need <= cache_cap)
         return;
 

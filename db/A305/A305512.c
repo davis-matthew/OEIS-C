@@ -11,7 +11,7 @@
  *            749, 1719, 3710, 8182, 18453, 40666, 90453, 201921
  * Range:     u8 n <= 8, u16 n <= 15, u32 n <= 29, u64 n <= 57, u128 n <= 112,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 186 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

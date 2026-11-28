@@ -8,9 +8,9 @@
  * Formula:   a(n) = ((i+j)^2-2*(i+j)+4-(3*i+j-2)*(-1)^(i+j))/2 where (i,j)
  *            are obtained from the anti‑diagonal enumeration of the
  *            two‑dimensional table T(k,l). Index n starts at 1
- * Range:     u8 n <= 231, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 120, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 83 terms through n = 9739 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

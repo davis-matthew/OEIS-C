@@ -11,7 +11,7 @@
  *            A118195 with memoisation
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 74 (2026-11-02)
+ * Validated: full, pass, 76 terms through n = 75 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            A088023(n)=A088023(2t-n+1)+n-t with t=2^floor(log2 n))
  * Range:     u8 n <= 16385, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 115 terms through n = 9938 (2026-11-07)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

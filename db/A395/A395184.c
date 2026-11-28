@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 15, u64 n <= 30, u128 n <= 60,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -27,7 +27,7 @@ seq_t a(idx_t n)
 {
     /* First allocation: ensure space for initially requested n */
     if (cache_len == 0) {
-        cache_len = (n >= 3 ? n + 1 : 3);
+        cache_len = 3;                 /* the code below computes the rest */
         cache = mem_new(seq_t, cache_len);
         if (!cache)
             return (seq_t)0;

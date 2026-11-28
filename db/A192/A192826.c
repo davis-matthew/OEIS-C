@@ -8,7 +8,7 @@
  *            for n>2; a(2) = 4
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 28, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 183 (2026-11-01)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, cons, easy
  * Formula:   a(n) = floor( sqrt(3)*10^(n+1) / 4 ) mod 10 This computes the
  *            (n‑th) decimal digit of sqrt(3)/4
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9967 (2026-11-01)
+ * Range:     u8 n <= 7386, u16 n <= 7374, u32 n <= 7443, u64 n <= 7429,
+ *            u128 n <= 7406, big n <= 7343
+ * Validated: full, timeout, 7344 terms through n = 7343 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

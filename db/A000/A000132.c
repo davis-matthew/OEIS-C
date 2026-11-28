@@ -9,7 +9,7 @@
  *            32*sigma(m/4) for m >= 1 (the second term only when 4 | m)
  * Range:     u8 n <= 6, u16 n <= 234, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9587 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   sigma_u64_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

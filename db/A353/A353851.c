@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} tau(d) * (tau(d)-1)^(n/d-1)
  * Range:     u8 n <= 23, u16 n <= 59, u32 n <= 119, u64 n <= 245,
  *            u128 n <= 485, big any n
- * Validated: standard, pass, 83 terms through n = 9761 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            equivalently a number ≡ 1 (mod 4) that is either – a prime ≡ 1
  *            (mod 4) or – the product of exactly two primes ≡ 3 (mod 4)
  *            (prime can repeat)
- * Range:     u8 none, u16 n <= 6971, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 5378, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9565 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

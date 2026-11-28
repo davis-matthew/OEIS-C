@@ -10,7 +10,7 @@
  *            t^2)*P_m'(t) + t*P_m(t) (all coefficients nonnegative)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 5, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 215 (2026-11-03)
+ * Validated: full, pass, 216 terms through n = 215 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

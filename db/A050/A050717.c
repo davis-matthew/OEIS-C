@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the nth integer n such that inserting digit 7 between
  *            every pair of adjacent decimal digits of n yields a prime
- * Range:     u8 n <= 2, u16 n <= 857, u32 n <= 6495, u64 n <= 20000,
+ * Range:     u8 n <= 2, u16 n <= 56, u32 n <= 5092, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 71 terms through n = 9267 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

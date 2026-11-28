@@ -10,7 +10,7 @@
  *            integer with 2^p < n-1 ≤ 2^(p+1). Initial values: a(1)=1, a(2)=3
  * Range:     u8 n <= 16, u16 n <= 53, u32 n <= 193, u64 n <= 768,
  *            u128 n <= 3618, big any n
- * Validated: standard, pass, 59 terms through n = 7359 (2026-11-03)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   ilog2, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

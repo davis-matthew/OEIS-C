@@ -9,7 +9,7 @@
  * Formula:   a(n) = coefficient [x^(n-k)] of 2^n*n!*L(n,3/2,x) read row‑wise
  * Range:     i8 n <= 7, i16 n <= 17, i32 n <= 49, i64 n <= 130, i128 n <= 372,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 5026 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

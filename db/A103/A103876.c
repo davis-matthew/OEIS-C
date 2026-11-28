@@ -6,9 +6,9 @@
  * Offset:    4    (a(4) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = p - (10 mod p)^(-1) where p = prime(n)
- * Range:     u8 n <= 54, u16 n <= 6756, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 82 terms through n = 9614 (2026-11-01)
+ * Validated: full, pass, 19997 terms through n = 20000 (2026-11-20)
  * Helpers:   is_prime_trial, modinv_idx_to_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

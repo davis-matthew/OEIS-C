@@ -10,9 +10,9 @@
  *            ((1 - q^k)^4 (1 + q^k)^2 (1 + q^(2k)) / (1 + q^(4k))^2)^2 * *
  *            which can be rewritten as * * ∏_{n≥1} (1 - q^n)^{e_n} * with * *
  *            e_n = 4 + (n even ? 2 : 0) + (n ≡ 0 mod 4 ?...
- * Range:     i8 n <= 6, i16 n <= 19, i32 n <= 338, i64 n <= 1000,
+ * Range:     i8 n <= 6, i16 n <= 19, i32 n <= 303, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 965 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

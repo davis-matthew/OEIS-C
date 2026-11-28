@@ -6,8 +6,8 @@
  * Keywords:  easy, nonn, changed
  * Formula:   not stated
  * Range:     u8 n <= 14, u16 n <= 27, u32 n <= 77, u64 n <= 209,
- *            u128 n <= 592, big any n
- * Validated: standard, pass, 56 terms through n = 998 (2026-11-03)
+ *            u128 n <= 560, big any n
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

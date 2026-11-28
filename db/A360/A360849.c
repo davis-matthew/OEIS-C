@@ -5,72 +5,51 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(m, n) where the pair (m, n) is defined by the
- *            antidiagonal ordering of the array T(m, n). For a given index n
- *            (with n ≥ 1) let d be the smallest integer ≥ 2 such that
- *            d(d‑1)/2 ≥ n. Then let offset = n – (d‑2)(d‑1)/2, which is
- *            1‑based within the d‑th diagonal. The coordinates are m =
- *            offs...
+ * Formula:   T(m,n) = Sum_{j=2..min(m,n)} C(m,j) C(n,j) (j!/2) (j-1)! (products and sums only)
  * Range:     u8 n <= 31, u16 n <= 60, u32 n <= 143, u64 n <= 337,
- *            u128 n <= 880, big any n
- * Validated: standard, pass, 82 terms through n = 1190 (2026-11-01)
- * Helpers:   binomial
+ *            u128 n <= 881, big any n
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-26)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdlib.h>
-#include "../utils/binomial.h"
+#include "../utils/mem.h"
 
-/* Helper: compute factorials iteratively.
-   For built‑in integer types the result may overflow for large n,
-   but the tests use only n for which the value fits in seq_t. */
-static seq_t factorial(idx_t n)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(int64_t ni, int64_t ki)
 {
-    seq_t result = 1;
-    for (idx_t i = 2; i <= n; ++i)
-        result *= (seq_t)i;
-    return result;
-}
-
-static idx_t _diag_for_n(idx_t n) {
-    idx_t low = 2, high = 2;
-    while ((unsigned __int128)(high - 1) * high / 2 < n)
-        high <<= 1;                     /* double until high is enough */
-    while (low < high) {
-        idx_t mid = low + (high - low) / 2;
-        if ((unsigned __int128)(mid - 1) * mid / 2 >= n)
-            high = mid;
-        else
-            low = mid + 1;
+    if (ni < 0 || ki < 0 || ki > ni) return 0;
+    uint64_t n = (uint64_t)ni, k = (uint64_t)ki;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-    return low;                         /* d = low */
+    return PC[n * (R + 1) + k];
 }
 
-static seq_t _T_value(idx_t m, idx_t n) {
-    idx_t mn = m < n ? m : n;
-    if (mn < 2)
-        return (seq_t)0;
-    seq_t sum = 0;
-    for (idx_t j = 2; j <= mn; ++j) {
-        seq_t term = binomial(m, j);
-        term *= binomial(n, j);
-        term *= factorial(j);
-        term *= factorial(j - 1);
-        term /= (seq_t)2;
-        sum += term;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, d = 1;
+    while (d * (d + 1) / 2 < N) d++;
+    uint64_t m = N - d * (d - 1) / 2, n = d + 1 - m;    /* T is symmetric, m, n >= 1 */
+    seq_t s = 0;
+    for (uint64_t j = 2; j <= (m < n ? m : n); j++) {
+        seq_t f = 1;
+        for (uint64_t i = 3; i <= j; i++) f *= (seq_t)i;              /* j!/2 */
+        for (uint64_t i = 2; i < j; i++) f *= (seq_t)i;               /* (j-1)! */
+        s += C((int64_t)m, (int64_t)j) * C((int64_t)n, (int64_t)j) * f;
     }
-    return sum;
-}
-
-seq_t a(idx_t n) {
-    if (n < 1)
-        return (seq_t)0;
-    idx_t d = _diag_for_n(n);
-    unsigned __int128 tri_prev = (unsigned __int128)(d - 2) * (d - 1) / 2;
-    idx_t offset = n - (idx_t)tri_prev;      /* 1‑based position in the diagonal */
-    idx_t m = offset;
-    idx_t NN = d - offset;
-    return _T_value(m, NN);
+    return s;
 }

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = |{ 0 < k ≤ n : let q = #{ prime p ≤ k·n | p and p+2 are
  *            prime } . Then q and q+2 are both prime }|
- * Range:     u8 n <= 160, u16 n <= 1100, u32 n <= 1100, u64 n <= 1100,
+ * Range:     u8 n <= 117, u16 n <= 1100, u32 n <= 1100, u64 n <= 1100,
  *            u128 n <= 1100, big any n
- * Validated: standard, pass, 96 terms through n = 1040 (2026-11-01)
+ * Validated: full, pass, 1100 terms through n = 1100 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

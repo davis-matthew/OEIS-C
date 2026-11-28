@@ -9,7 +9,7 @@
  *            e<p, = p*(e-p+2) otherwise
  * Range:     u8 n <= 22680, u16 n <= 22680, u32 n <= 22680, u64 n <= 22680,
  *            u128 n <= 22680, big any n
- * Validated: standard, pass, 116 terms through n = 9993 (2026-11-01)
+ * Validated: full, pass, 22680 terms through n = 22680 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            and an even 2-adic valuation. The computation is performed by
  *            recursion with memoisation, enumerating all divisors of each
  *            intermediate product
- * Range:     u8 n <= 1259, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 118 terms through n = 9740 (2026-11-03)
+ * Range:     u8 n <= 1259, u16 n <= 22574, u32 n <= 22541, u64 n <= 22493,
+ *            u128 n <= 22364, big n <= 22229
+ * Validated: full, timeout, 22229 terms through n = 22229 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

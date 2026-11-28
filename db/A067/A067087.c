@@ -7,7 +7,7 @@
  * Formula:   a(n) = concatenation of the n-th prime and its decimal reverse
  * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 53 terms through n = 951 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_digits, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

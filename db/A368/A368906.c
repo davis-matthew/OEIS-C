@@ -8,9 +8,9 @@
  * Formula:   a(n) = #{k in 0..n : A342001(A005940(1+k)) not divisible by p^p
  *            for any prime p}; computed by direct count over k, with A005940
  *            exponents from the binary digits of k
- * Range:     u8 n <= 334, u16 n <= 2938, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 98 terms through n = 9307 (2026-11-10)
+ * Range:     u8 n <= 83, u16 n <= 2387, u32 n <= 33700, u64 n <= 33245,
+ *            u128 n <= 30619, big n <= 8905
+ * Validated: full, timeout, 8906 terms through n = 8905 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

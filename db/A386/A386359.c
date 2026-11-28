@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/4)*(9^n - 2*4^n + 3), n > 0; a(0) = 0
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 284 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = product of all primes p such that 2n - p is prime
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 20, u64 n <= 38, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1881 (2026-11-01)
+ * Validated: full, pass, 1999 terms through n = 2000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

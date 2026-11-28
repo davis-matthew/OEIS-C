@@ -9,7 +9,7 @@
  *            = T(n-k,k) if n > k; A(n,k) = T(n,k-n) if n < k
  * Range:     i8 n <= 136, i16 n <= 7260, i32 n <= 7260, i64 n <= 7260,
  *            i128 n <= 7260, big any n
- * Validated: standard, pass, 107 terms through n = 7252 (2026-11-08)
+ * Validated: full, pass, 7260 terms through n = 7260 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

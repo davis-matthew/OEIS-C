@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabf
  * Formula:   not stated
- * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 163, u64 n <= 8192,
+ * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 511, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 74 terms through n = 8167 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

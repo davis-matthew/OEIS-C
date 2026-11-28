@@ -9,7 +9,7 @@
  *            T(m,k)=sigma(binomial(m,k)) is flattened row by row
  * Range:     u8 n <= 48, u16 n <= 177, u32 n <= 608, u64 n <= 2239,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 90 terms through n = 5137 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

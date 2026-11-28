@@ -7,9 +7,9 @@
  * Formula:   a(n) = ((4*n-5)*(28*n^2-70*n+39)*a(n-1) -
  *            (2*n-5)*(n-1)*(4*n-3)*a(n-2)) / (n*(2*n-3)*(4*n-7)) (a(0)=1,
  *            a(1)=1)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 34,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 856 (2026-11-01)
+ * Validated: full, pass, 876 terms through n = 875 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

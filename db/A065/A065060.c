@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn, changed
  * Formula:   primes p such that prime(p) - pi(p) is a prime
- * Range:     u8 n <= 4, u16 n <= 106, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 96, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 808 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

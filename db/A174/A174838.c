@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th integer k such that semiprime(k)+1 is prime
  *            (semiprime(k) is the k-th semiprime, i.e. the k-th number that
  *            is a product of exactly two primes)
- * Range:     u8 n <= 12, u16 n <= 601, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 475, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9923 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

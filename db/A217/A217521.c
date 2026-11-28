@@ -9,7 +9,7 @@
  *            max_{k<k0} 4^k with 4^k ≡ r ), where k0 = ⌈log₄ n⌉
  * Range:     u8 n <= 28, u16 n <= 128, u32 n <= 128, u64 n <= 128,
  *            u128 n <= 128, big any n
- * Validated: standard, pass, 69 terms through n = 128 (2026-11-03)
+ * Validated: full, pass, 127 terms through n = 128 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

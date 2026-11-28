@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=0..n} Stirling2(n,i)*8^i
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 9, u64 n <= 17, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 194 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

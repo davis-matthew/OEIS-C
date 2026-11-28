@@ -7,7 +7,7 @@
  * Formula:   a(n) = PROD_{i=1..7} (9^(n-i+1)-1)/(9^i-1)
  * Range:     u8 n <= 7, u16 n <= 7, u32 n <= 8, u64 n <= 9, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 137 (2026-11-01)
+ * Validated: full, pass, 144 terms through n = 150 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

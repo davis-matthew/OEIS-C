@@ -9,7 +9,7 @@
  *            ascending, with 0 placed after the smallest nonzero digit)
  * Range:     u8 n <= 14, u16 n <= 62, u32 n <= 1023, u64 n <= 1023,
  *            u128 n <= 1023, big any n
- * Validated: full, pass, 1023 terms through n = 1023 (2026-11-07)
+ * Validated: full, pass, 1023 terms through n = 1023 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

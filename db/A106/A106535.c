@@ -9,7 +9,7 @@
  *            x > 1 s.t. Fibonacci(x) == 0 (mod p) equals p-1
  * Range:     u8 n <= 11, u16 n <= 1159, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 65 terms through n = 1980 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

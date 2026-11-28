@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = smallest m such that prime(n) divides both m and σ(m)
- * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 1237, u64 n <= 5000,
+ * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 1237, u64 n <= 4956,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 54 terms through n = 4994 (2026-11-01)
+ * Validated: full, timeout, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

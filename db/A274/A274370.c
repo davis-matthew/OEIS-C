@@ -12,7 +12,7 @@
  *            definition)
  * Range:     i8 n <= 15000, i16 n <= 15000, i32 n <= 15000, i64 n <= 15000,
  *            i128 n <= 15000, big any n
- * Validated: standard, pass, 92 terms through n = 9854 (2026-11-01)
+ * Validated: full, pass, 15001 terms through n = 15000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

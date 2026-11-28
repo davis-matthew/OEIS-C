@@ -4,39 +4,52 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = number of distinct primes p such that p^2 divides n (i.e.
- *            the number of prime factors with exponent >= 2 in the
- *            factorization of n)
+ * Formula:   additive with a(p^e) = A001222(A000041(e)): the number of prime
+ *            factors, with multiplicity, of the partition number p(e)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9431 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+
+/* The old code tabulated a(p^e) only for small e (a(128) needs p(7) = 15 =
+   3*5, so 2). p(e) is formed exactly (e < 64 for 64-bit n, p(63) =
+   1505499) and factored by trial division. */
+static unsigned A369165_bigomega_partition(uint64_t e)
+{
+    uint64_t P[64] = {1}, x, d;
+    unsigned c = 0, i, k;
+    for (i = 1; i <= e; i++) {              /* p(i) by Euler's pentagonal recurrence */
+        long long s = 0;
+        for (k = 1;; k++) {
+            long long g1 = (long long)k * (3 * k - 1) / 2, g2 = (long long)k * (3 * k + 1) / 2;
+            int sg = (k & 1) ? 1 : -1;
+            if (g1 > (long long)i) break;
+            s += sg * (long long)P[i - g1];
+            if (g2 <= (long long)i) s += sg * (long long)P[i - g2];
+        }
+        P[i] = (uint64_t)s;
+    }
+    x = P[e];
+    for (d = 2; d * d <= x; d++)
+        while (x % d == 0) { x /= d; c++; }
+    if (x > 1) c++;
+    return c;
+}
+
 seq_t a(idx_t n)
 {
-    /* copy n into a mutable variable of type idx_t, which is unsigned */
-    idx_t x = n;
-    seq_t cnt = 0;              /* result accumulator */
-
-    /* trial division up to sqrt(x) */
-    for (idx_t p = 2; p * p <= x; ++p) {
-        if (x % p == 0) {
-            idx_t exp = 0;
-            while (x % p == 0) {
-                x /= p;
-                ++exp;
-            }
-            if (exp >= 2) {
-                ++cnt;
-            }
-        }
+    uint64_t m = (uint64_t)n, P;
+    seq_t r = 0;
+    for (P = 2; P * P <= m; P++) {
+        uint64_t e = 0;
+        while (m % P == 0) { m /= P; e++; }
+        if (e) r += (seq_t)A369165_bigomega_partition(e);
     }
-
-    /* If after the loop x > 1, it is a prime factor with exponent 1
-       (since all factors > sqrt(n) must appear only once). No action needed. */
-
-    return cnt;
+    if (m > 1) r += (seq_t)A369165_bigomega_partition(1);
+    return r;
 }

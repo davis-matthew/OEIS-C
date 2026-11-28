@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = # of solutions (x,y,z) ∈ ℕ³ of n = x*(x+1) + y*(3*y+1)/2
  *            + z*(3*z-1)/2 (x,y,z are non‑negative integers)
- * Range:     u8 n <= 2, u16 n <= 358, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 682, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 8898 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

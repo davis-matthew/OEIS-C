@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least j such that 2*n+1 = 2*A000040(k) + A000040(j) for
  *            some k > 1, or 0 if no such j exists
- * Range:     u8 n <= 16384, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 784, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 8830 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   is_prime_trial, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

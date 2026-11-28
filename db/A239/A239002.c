@@ -10,7 +10,7 @@
  *            unbounded‑knapsack DP with each Fibonacci coin used at most once
  * Range:     u8 n <= 10946, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 103 terms through n = 9520 (2026-11-03)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

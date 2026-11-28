@@ -7,7 +7,7 @@
  * Formula:   a(n) = greatest k such that k^8 divides n!
  * Range:     u8 n <= 35, u16 n <= 59, u32 n <= 97, u64 n <= 151,
  *            u128 n <= 259, big any n
- * Validated: standard, pass, 73 terms through n = 944 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_u64_idx, sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

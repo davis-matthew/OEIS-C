@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} mu(n/d)*A122111(d)
  * Range:     i8 n <= 18, i16 n <= 52, i32 n <= 130, i64 n <= 310,
  *            i128 n <= 718, big any n
- * Validated: standard, pass, 94 terms through n = 4054 (2026-11-08)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

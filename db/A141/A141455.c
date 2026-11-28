@@ -9,7 +9,7 @@
  *            A038566(n), with n written as 0 when n is prime
  * Range:     u8 n <= 10209, u16 n <= 10209, u32 n <= 10209, u64 n <= 10209,
  *            u128 n <= 10209, big any n
- * Validated: standard, pass, 115 terms through n = 7728 (2026-11-01)
+ * Validated: full, pass, 10208 terms through n = 10209 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^n - 1 + Fibonacci(n-1)*2^(n+1)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 19, u64 n <= 38, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 197 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   fib_pair, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

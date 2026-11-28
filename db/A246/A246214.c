@@ -12,7 +12,7 @@
  *            C(n‑1,k‑1) · comp_m(k) · f_m(n‑k), with comp_m(k)...
  * Range:     u8 n <= 5, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 197 (2026-11-03)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) - 2*a(n-2), a(0) = 0, a(1) = 1
  * Range:     i8 n <= 16, i16 n <= 31, i32 n <= 63, i64 n <= 127,
  *            i128 n <= 255, big any n
- * Validated: standard, pass, 62 terms through n = 911 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

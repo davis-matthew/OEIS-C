@@ -8,7 +8,7 @@
  *            number of subsets of {1,3,5,...,23} whose elements sum to n
  * Range:     u8 n <= 144, u16 n <= 144, u32 n <= 144, u64 n <= 144,
  *            u128 n <= 144, big any n
- * Validated: full, pass, 145 terms through n = 144 (2026-11-03)
+ * Validated: full, pass, 145 terms through n = 144 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            k*s_n(k-1) + 1 (k > 1)
  * Range:     u8 n <= 8, u16 n <= 20, u32 n <= 26, u64 n <= 26, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 160 (2026-11-03)
+ * Validated: full, pass, 162 terms through n = 162 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

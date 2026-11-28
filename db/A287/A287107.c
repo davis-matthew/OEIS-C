@@ -9,9 +9,9 @@
  *            implementation directly generates the morphic word given by σ:
  *            0→10, 1→12, 2→0, starting from the seed letter '1', and locates
  *            the nth occurrence of the symbol '2'. The word is grown...
- * Range:     u8 n <= 63, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9379 (2026-11-01)
+ * Range:     u8 n <= 63, u16 n <= 8651, u32 n <= 8651, u64 n <= 8651,
+ *            u128 n <= 8651, big any n
+ * Validated: full, pass, 8651 terms through n = 8651 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

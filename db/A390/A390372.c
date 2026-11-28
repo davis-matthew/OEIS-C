@@ -9,9 +9,9 @@
  *            (p^{2*floor((e-1)/2)+2} - 1) * p / (p^2 - 1) * - [ e ≡ 2 (mod 4)
  *            ] * p^{e/2} * (where [] is the Iverson bracket). * For n = 1,
  *            a(1) = 1
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 3612, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9977 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

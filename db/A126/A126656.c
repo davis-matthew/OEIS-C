@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∑_{k=1}^{n-1} a(k) * ⌊n/k⌋ , a(1) = 1
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 2951 (2026-11-03)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            0 otherwise
  * Range:     u8 n <= 50, u16 n <= 127, u32 n <= 366, u64 n <= 1155,
  *            u128 n <= 4058, big any n
- * Validated: standard, pass, 94 terms through n = 9845 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   binomial, catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

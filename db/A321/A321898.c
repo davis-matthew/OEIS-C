@@ -9,7 +9,7 @@
  * Formula:   a(n) = ∏_{p^e∥n} (π(p)!)^e where π(p) = number of primes ≤ p
  * Range:     u8 n <= 12, u16 n <= 22, u32 n <= 40, u64 n <= 72, u128 n <= 148,
  *            big any n
- * Validated: standard, pass, 67 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

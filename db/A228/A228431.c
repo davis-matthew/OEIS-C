@@ -10,9 +10,9 @@
  * Formula:   a(n) = number of ordered pairs (x,y) with x>0, y>0, x+y=n such
  *            that p(3,x)+p(6,y) is prime, where p(3,k)=k*(k+1)/2 and
  *            p(6,k)=k*(2*k-1)
- * Range:     u8 n <= 12, u16 n <= 355, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 182, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 8465 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

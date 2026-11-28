@@ -9,7 +9,7 @@
  *            the recurrence B(0)=2, B(1)=6, B(k)=6*B(k-1)-B(k-2)
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 25, u64 n <= 51, u128 n <= 101,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 995 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

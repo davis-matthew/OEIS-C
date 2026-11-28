@@ -8,7 +8,7 @@
  * Formula:   a(n) = Fibonacci(Fibonacci(A001605(n)))
  * Range:     u8 n <= 4, u16 n <= 4, u32 n <= 4, u64 n <= 5, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 7 terms through n = 7 (2026-11-03)
+ * Validated: full, pass, 7 terms through n = 7 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

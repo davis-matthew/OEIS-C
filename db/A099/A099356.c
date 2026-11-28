@@ -9,9 +9,9 @@
  *            {a(0),b(0),a(1),b(1),…,a(n-1),b(n-1)}. b(0)=0, a(0)=0. For n≥1:
  *            a(n) = mex of the values seen so far, b(n) = b(n-1) +
  *            (-1)^{a(n-1)}·a(n-1) + a(n) + 1
- * Range:     u8 n <= 47, u16 n <= 699, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9940 (2026-11-01)
+ * Range:     u8 n <= 47, u16 n <= 650, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 9757, big n <= 5431
+ * Validated: full, timeout, 5432 terms through n = 5431 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -140,6 +140,8 @@ seq_t a(idx_t n)
             A[i] = ai;
             B[i] = bi;
             used_insert(bi);
+            /* b(i) may be the mex just computed; advance past it */
+            while (used_contains(cur_mex)) cur_mex = cur_mex + (seq_t)1;
         }
         CurrentN = n;
     }

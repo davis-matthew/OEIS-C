@@ -8,9 +8,9 @@
  * Formula:   a(n) = gcd(D, sigma(D)) with D = A005940(1+n); D is built from
  *            the binary expansion of n and sigma(D) as a product of
  *            sigma(p^e) over its prime powers
- * Range:     u8 n <= 52, u16 n <= 916, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 52, u16 n <= 483, u32 n <= 15343, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 122 terms through n = 9990 (2026-11-08)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

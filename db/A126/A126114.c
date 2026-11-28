@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = X^2 if X <= k+1 else (X-k-1)^2 where k =
  *            floor((sqrt(1+4*(n-1))-1)/2) and X = n - k*(k+1)
- * Range:     u8 n <= 16, u16 n <= 3215, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 4096, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9323 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

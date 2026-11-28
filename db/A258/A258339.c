@@ -9,7 +9,7 @@
  *            digits of n (computed by search)
  * Range:     u8 n <= 19, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 102 terms through n = 4400 (2026-11-07)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

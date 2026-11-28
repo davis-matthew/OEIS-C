@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look
  * Formula:   a(n) = number of k, 0<k<n, such that φ(n)=φ(k)+φ(n‑k)
- * Range:     u8 n <= 103, u16 n <= 9858, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 119 terms through n = 9858 (2026-11-03)
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 31521
+ * Validated: full, timeout, 31521 terms through n = 31521 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

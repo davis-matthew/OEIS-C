@@ -8,8 +8,8 @@
  *            floor((2k+4)*sqrt(2)) - floor((k+4)*sqrt(2)) - floor(k*sqrt(2));
  *            found by a linear search
  * Range:     u8 n <= 1, u16 n <= 45, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 8673 (2026-11-08)
+ *            u128 n <= 10000, big n <= 4423
+ * Validated: full, timeout, 4423 terms through n = 4423 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

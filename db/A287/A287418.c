@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8739 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -52,7 +52,6 @@ static void ensure_cache(idx_t n)
         if (!cache) return;          /* allocation failure – undefined */
         cache[0] = 0;
         cached_len = 1;
-        return;
     }
 
     /* repeated application of the morphism */

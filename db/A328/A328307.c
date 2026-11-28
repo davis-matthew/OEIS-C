@@ -12,7 +12,7 @@
  *            counted) or some p^p divides it (never 0)
  * Range:     u8 n <= 1613, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 101 terms through n = 8022 (2026-11-10)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

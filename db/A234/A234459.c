@@ -8,7 +8,7 @@
  * Formula:   a(n) = (∏_{x<y≤n} (x² + y²)) · n! · Re( (1+i)ⁿ · i^{n(n‑1)/2} )
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 4, i64 n <= 5, i128 n <= 7,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 26 (2026-11-03)
+ * Validated: full, pass, 27 terms through n = 27 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

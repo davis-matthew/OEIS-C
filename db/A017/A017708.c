@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^22 / gcd( sigma_22(n), n^22 )
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 7, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 8154 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

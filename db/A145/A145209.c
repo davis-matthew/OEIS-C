@@ -8,7 +8,7 @@
  *            a(1)=9782, a(2)=10111839727
  * Range:     u8 none, u16 n <= 1, u32 n <= 1, u64 n <= 3, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 143 (2026-11-01)
+ * Validated: full, pass, 166 terms through n = 166 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

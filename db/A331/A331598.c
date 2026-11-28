@@ -10,7 +10,7 @@
  *            exponent is max(0, e_A122111(k) - e_A241909(k))
  * Range:     u8 n <= 45, u16 n <= 117, u32 n <= 273, u64 n <= 625,
  *            u128 n <= 1453, big any n
- * Validated: standard, pass, 121 terms through n = 9625 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn
  * Formula:   not stated
- * Range:     u8 n <= 1, u16 n <= 63, u32 n <= 249, u64 n <= 249,
+ * Range:     u8 n <= 1, u16 n <= 42, u32 n <= 249, u64 n <= 249,
  *            u128 n <= 249, big any n
- * Validated: standard, pass, 57 terms through n = 243 (2026-11-03)
+ * Validated: full, pass, 249 terms through n = 249 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

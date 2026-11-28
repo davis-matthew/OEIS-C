@@ -13,7 +13,7 @@
  *            a(8)=3223042422, a(9)=104788977596, a(10)=3405425285562
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 8, u64 n <= 14, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 198 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -60,9 +60,9 @@ seq_t a(idx_t n)
         /* Initialise the base terms up to the smaller of size and 10. */
         for (idx_t i = 1; i <= (size < 10 ? size : 10); ++i)
             cache[i] = base_vals[i];
-        max_n_computed = size;
+        max_n_computed = size < 10 ? size : 10;   /* the code below computes the rest */
     }
-    else if (n > max_n_computed)
+    if (n > max_n_computed)
     {
         /* Extend cache to accommodate new terms. */
         idx_t new_size = n;

@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} 1/(1‑x^(2k+1))
  * Range:     u8 n <= 45, u16 n <= 107, u32 n <= 294, u64 n <= 908,
- *            u128 n <= 3072, big any n
- * Validated: standard, pass, 82 terms through n = 9474 (2026-11-03)
+ *            u128 n <= 3072, big n <= 6832
+ * Validated: full, timeout, 6833 terms through n = 6832 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

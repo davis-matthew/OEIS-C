@@ -10,8 +10,8 @@
  *            forming psi(x^2)^2 and dividing twice by the sparse series
  *            phi(x)
  * Range:     i8 n <= 4, i16 n <= 12, i32 n <= 38, i64 n <= 131, i128 n <= 469,
- *            big any n
- * Validated: standard, pass, 48 terms through n = 8902 (2026-11-03)
+ *            big n <= 7953
+ * Validated: full, timeout, 7954 terms through n = 7953 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

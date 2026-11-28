@@ -9,7 +9,7 @@
  *            r(r+1)/2. S are signed Stirling numbers of the first kind
  * Range:     i8 n <= 23, i16 n <= 49, i32 n <= 112, i64 n <= 247,
  *            i128 n <= 656, big any n
- * Validated: standard, pass, 61 terms through n = 7996 (2026-11-03)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

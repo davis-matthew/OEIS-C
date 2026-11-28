@@ -9,9 +9,9 @@
  * Formula:   a(n) = smallest unitary divisor d>1 of n with
  *            A048720(A065621(sigma(n/d)),sigma(d)) = sigma(n); a(1)=1.
  *            Computed by enumerating unitary divisors
- * Range:     u8 n <= 254, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 89, u16 n <= 11879, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 105 terms through n = 9600 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

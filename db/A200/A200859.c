@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2*a(n-1) + 3*a(n-2) + 5^n ; a(0) = -2, a(1) = 1
  * Range:     i8 n <= 2, i16 n <= 6, i32 n <= 12, i64 n <= 26, i128 n <= 54,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 871 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

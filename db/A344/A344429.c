@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} mu(k) * k^n
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 9, i64 n <= 16, i128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 372 (2026-11-01)
+ * Validated: full, pass, 386 terms through n = 386 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

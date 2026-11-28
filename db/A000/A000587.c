@@ -10,7 +10,7 @@
  *            T(m+1,k+1) = T(m+1,k) + T(m,k), and a(n) = T(n,0)
  * Range:     i8 n <= 8, i16 n <= 12, i32 n <= 18, i64 n <= 29, i128 n <= 48,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 584 (2026-11-03)
+ * Validated: full, pass, 596 terms through n = 595 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            progression. * The sides are (2*n - d, 2*n, 2*n + d) with 1 ≤ d
  *            < n. * A triangle has integer area iff d² + 3*m² = n² for some
  *            integer m ≥ 1. * Hence a(n) counts solutions to d²...
- * Range:     u8 n <= 13, u16 n <= 87, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 221, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 8980 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

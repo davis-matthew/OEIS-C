@@ -6,9 +6,9 @@
  * Keywords:  nonn, nice, easy
  * Formula:   a(n) = a(n-1) + a^k(n-2), where k = floor(n/2) and a^k denotes a
  *            composed k times with a^0(x) = x
- * Range:     u8 n <= 282, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 258, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 91 terms through n = 924 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

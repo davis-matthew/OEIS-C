@@ -12,7 +12,7 @@
  *            even, else 0; t_n = 0 if n even, else -2^{⌊n/2⌋}. Thi...
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 10, i64 n <= 15, i128 n <= 22,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 108 (2026-11-01)
+ * Validated: full, pass, 115 terms through n = 114 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

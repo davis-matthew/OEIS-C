@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 6, u16 n <= 18, u32 n <= 64, u64 n <= 236, u128 n <= 900,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 9966 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,6 +39,8 @@ seq_t a(idx_t n)
         if (sz == 0) {
             /* First allocation: start with capacity 1 */
             cap = 1;
+            while (cap < n)
+                cap <<= 1;
         } else {
             /* Grow while capacity < n */
             while (cap < n)

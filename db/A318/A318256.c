@@ -10,7 +10,7 @@
  *            sum_of_digits_base_p(n+1) ≥ p }
  * Range:     u8 n <= 23, u16 n <= 59, u32 n <= 179, u64 n <= 419,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 936 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = 2^(2p-2) (mod p^3), where p is the nth odd prime (a(1) =
  *            16 for p = 3). A prime sieve is regenerated only when more
  *            primes are required
- * Range:     u8 n <= 2, u16 n <= 11, u32 n <= 267, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 11, u32 n <= 256, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 967 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

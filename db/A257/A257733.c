@@ -13,7 +13,7 @@
  *            number. Computed iteratively, with a sieve for the lucky numbers
  * Range:     u8 n <= 36, u16 n <= 1360, u32 n <= 8587, u64 n <= 8587,
  *            u128 n <= 8587, big any n
- * Validated: standard, pass, 99 terms through n = 8287 (2026-11-07)
+ * Validated: full, pass, 8587 terms through n = 8587 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

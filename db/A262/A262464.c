@@ -12,7 +12,7 @@
  *            it first reaches n. The scan is incremental...
  * Range:     u8 n <= 7, u16 n <= 37, u32 n <= 127, u64 n <= 127,
  *            u128 n <= 127, big any n
- * Validated: standard, pass, 62 terms through n = 125 (2026-11-07)
+ * Validated: full, pass, 127 terms through n = 127 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,8 +6,8 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) = odd_part(3*(a(n-1)+a(n-2))/2 + 1), a(1)=1,a(2)=3
  * Range:     u8 n <= 10, u16 n <= 28, u32 n <= 62, u64 n <= 120,
- *            u128 n <= 288, big any n
- * Validated: standard, pass, 58 terms through n = 997 (2026-11-03)
+ *            u128 n <= 280, big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of divisors d of n such that d-2 is prime
  * Range:     u8 n <= 10395, u16 n <= 10395, u32 n <= 10395, u64 n <= 10395,
  *            u128 n <= 10395, big any n
- * Validated: standard, pass, 121 terms through n = 9760 (2026-11-01)
+ * Validated: full, pass, 10395 terms through n = 10395 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            remainders mod n (digits 0/1), a(0)=0
  * Range:     u8 n <= 8, u16 n <= 98, u32 n <= 9998, u64 n <= 9998,
  *            u128 n <= 9998, big any n
- * Validated: standard, pass, 81 terms through n = 9786 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 9998 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

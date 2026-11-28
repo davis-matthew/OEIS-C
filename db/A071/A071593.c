@@ -8,7 +8,7 @@
  * Formula:   a(n) = nth positive integer k such that popcount(k) = τ(k)
  * Range:     u8 n <= 32, u16 n <= 3715, u32 n <= 51000, u64 n <= 51000,
  *            u128 n <= 51000, big any n
- * Validated: standard, pass, 72 terms through n = 9305 (2026-11-03)
+ * Validated: full, pass, 51000 terms through n = 51000 (2026-11-20)
  * Helpers:   mem, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

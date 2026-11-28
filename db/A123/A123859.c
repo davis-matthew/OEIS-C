@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1)=1. For n>1, a(n)=a(n-1)+∑{a(k): 1≤k<n and a(k) divides
  *            Σ_{i=1}^{n-1} a(i)}
- * Range:     u8 n <= 11, u16 n <= 81, u32 n <= 1128, u64 n <= 1128,
+ * Range:     u8 n <= 11, u16 n <= 70, u32 n <= 1128, u64 n <= 1128,
  *            u128 n <= 1128, big any n
- * Validated: standard, pass, 67 terms through n = 1057 (2026-11-03)
+ * Validated: full, pass, 1128 terms through n = 1128 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

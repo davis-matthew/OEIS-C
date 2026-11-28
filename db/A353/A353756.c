@@ -8,9 +8,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = A353752(n) / gcd(A062401(n), A353752(n)) where A353752(n)
  *            = ∏_{p^e || n} φ(σ(p^e)) A062401(n) = φ(σ(n))
- * Range:     u8 n <= 1144, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9980 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, gcd, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

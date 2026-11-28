@@ -9,7 +9,7 @@
  *            and col = n - row·(row+1)/2 (q = 4)
  * Range:     i8 n <= 7, i16 n <= 22, i32 n <= 80, i64 n <= 262,
  *            i128 n <= 1006, big any n
- * Validated: standard, pass, 61 terms through n = 4751 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

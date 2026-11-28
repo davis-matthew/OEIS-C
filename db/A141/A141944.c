@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime congruent to 47 mod 50 (i.e., 22 mod 25)
  * Range:     u8 n <= 3, u16 n <= 334, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 920 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

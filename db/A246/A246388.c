@@ -4,19 +4,21 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = floor((2*n + 1) * π)
+ * Formula:   a(n) = floor((2n+1) Pi) = 3(2n+1) + floor((2n+1)(Pi-3)), the floor
+ *            exact from a convergent of Pi - 3
  * Range:     u8 n <= 40, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 917 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-seq_t a(idx_t n) {
-    /* Use the convergent 355/113 ≈ π, which is accurate enough for
-       n up to at least 10^4 (error < 0.005 < 0.5). */
-    unsigned __int128 k   = (unsigned __int128)n * 2 + 1; /* 2*n+1 */
-    unsigned __int128 prod = k * 355;                    /* (2*n+1)*355 */
-    return (seq_t)(prod / 113);                          /* floor((2*n+1)*π) */
+#include <stdint.h>
+#include "../utils/beatty_u64.h"
+
+seq_t a(idx_t n)
+{
+    uint64_t m = 2 * (uint64_t)n + 1;
+    return (seq_t)3 * (seq_t)m + (seq_t)beatty_u64(m, 119287362859764724ULL, 842468587426513207ULL, 1);
 }

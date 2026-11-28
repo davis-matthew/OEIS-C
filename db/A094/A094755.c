@@ -5,45 +5,44 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = least integer value of (1 + 2^n + 3^n + ... + k^n)/(1 + 2
- *            + 3 + ... + k), k > 1
- * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 11, u64 n <= 23, u128 n <= 35,
+ * Formula:   odd n > 1: (2^n + 1)/3; even n: least integer (1^n + ... + k^n)/(k(k+1)/2), k > 1;
+ *            a(1) = 1 (exact)
+ * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 23, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 663 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 719 terms through n = 719 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
-#include <stdbool.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    if (n == 1)
-        return 1;
-
-    /* For odd n (n ≥ 3) the minimal integer value happens at k = 2. */
-    if ((n & 1ULL) != 0ULL)
-    {
-        seq_t pow2n = ipow((seq_t)2, (seq_t)n);
-        return (pow2n + 1) / 3;
+    uint64_t N = (uint64_t)n;
+    if (N == 1) return 1;
+    bn s = {0}, t = {0}, q = {0}, d = {0};
+    if (N & 1) {
+        bn_pow_u64(&s, 2, N); bn_add_u64(&s, 1); bn_divmod_u32(&s, 3);
+        seq_t v = bn_to_seq(&s);
+        bn_free(&s);
+        return v;
     }
-
-    seq_t sum = 0;
-    for (idx_t i = 1; ; ++i)
-    {
-        seq_t term = ipow((seq_t)i, (seq_t)n);
-        sum += term;
-
-        if (i > 1)
-        {
-            seq_t den = (seq_t)i * ((seq_t)i + 1);
-            den /= 2;                 /* denominator = k(k+1)/2 */
-            if (sum % den == 0)
-                return sum / den;     /* the least integer value found */
-        }
+    bn_set_u64(&s, 1);
+    for (uint64_t k = 2;; k++) {
+        bn_pow_u64(&t, k, N);
+        bn_add(&s, &s, &t);
+        uint64_t T = k * (k + 1) / 2;
+        bn_set_u64(&d, T);
+        bn r = {0};
+        bn_divmod(&q, &r, &s, &d);
+        int ok = bn_is_zero(&r);
+        bn_free(&r);
+        if (ok) break;
     }
+    seq_t v = bn_to_seq(&q);
+    bn_free(&s); bn_free(&t); bn_free(&q); bn_free(&d);
+    return v;
 }

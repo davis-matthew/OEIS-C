@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{i=1..8} ((-2)^(n-i+1)-1)/((-2)^i-1)
  * Range:     u8 none, u16 n <= 8, u32 n <= 11, u64 n <= 16, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 194 (2026-11-01)
+ * Validated: full, pass, 193 terms through n = 200 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

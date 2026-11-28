@@ -8,7 +8,7 @@
  *            all * distinct (xenodromes)
  * Range:     u8 n <= 171, u16 n <= 5193, u32 n <= 11743, u64 n <= 11743,
  *            u128 n <= 11743, big any n
- * Validated: full, pass, 11743 terms through n = 11743 (2026-11-03)
+ * Validated: full, pass, 11743 terms through n = 11743 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

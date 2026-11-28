@@ -9,7 +9,7 @@
  *            2·x2 + 3·x3 + 4·x4 + 5·x5 = 5·n
  * Range:     u8 n <= 5, u16 n <= 27, u32 n <= 200, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 54 terms through n = 194 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

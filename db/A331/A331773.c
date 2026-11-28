@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ( n*(n-2) + Σ_{d=1..⌊(n-1)/2⌋} μ(d) * ( n*⌊⌊(n-1)/2⌋/d⌋ -
  *            d*⌊⌊(n-1)/2⌋/d⌋*(⌊⌊(n-1)/2⌋/d⌋+1) )² ) / 2
- * Range:     u8 n <= 8, u16 n <= 36, u32 n <= 613, u64 n <= 1000,
+ * Range:     u8 n <= 8, u16 n <= 36, u32 n <= 579, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 889 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

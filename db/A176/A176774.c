@@ -9,7 +9,7 @@
  *            there exists k ≥ 1 with ((m‑2) k² – (m‑4) k)/2 = n
  * Range:     u8 n <= 3, u16 n <= 43, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9822 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

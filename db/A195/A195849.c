@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of partitions of n into parts congruent to 0, 1 or
  *            6 modulo 7
  * Range:     u8 n <= 40, u16 n <= 103, u32 n <= 302, u64 n <= 978,
- *            u128 n <= 3414, big any n
- * Validated: standard, pass, 77 terms through n = 9944 (2026-11-03)
+ *            u128 n <= 3414, big n <= 7415
+ * Validated: full, timeout, 7416 terms through n = 7415 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

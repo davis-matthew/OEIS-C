@@ -8,7 +8,7 @@
  *            a(p^e)=A064989((q^(e+1)-1)/(q-1)) for e>1, q=nextPrime(p)
  * Range:     u8 n <= 31, u16 n <= 1023, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 105 terms through n = 9617 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

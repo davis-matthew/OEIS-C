@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 23, u16 n <= 151, u32 n <= 151, u64 n <= 151,
  *            u128 n <= 151, big any n
- * Validated: full, pass, 151 terms through n = 151 (2026-11-02)
+ * Validated: full, pass, 151 terms through n = 151 (2026-11-20)
  * Helpers:   digit_product
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

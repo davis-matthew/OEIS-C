@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^p_n - 5, where p_n is the n-th prime
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 18, i128 n <= 31,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   build_primes_upto, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

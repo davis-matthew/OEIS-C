@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} Stirling1(n, k)*2^(k^2)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 5, u64 n <= 8, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 57 (2026-11-03)
+ * Validated: full, pass, 58 terms through n = 57 (2026-11-20)
  * Helpers:   ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

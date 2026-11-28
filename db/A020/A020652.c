@@ -8,9 +8,9 @@
  * Formula:   a(n) is the numerator of the reduced fraction at position n when
  *            all positive fractions p/q are ordered by increasing sum p+q,
  *            then increasing numerator p
- * Range:     u8 n <= 20202, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 113 terms through n = 9283 (2026-11-01)
+ * Range:     u8 n <= 20202, u16 n <= 85390, u32 n <= 85966, u64 n <= 85542,
+ *            u128 n <= 83867, big n <= 85328
+ * Validated: full, timeout, 85328 terms through n = 85328 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

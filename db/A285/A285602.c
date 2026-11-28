@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 265 (2026-11-01)
+ * Validated: full, pass, 285 terms through n = 284 (2026-11-20)
  * Helpers:   gcd, sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

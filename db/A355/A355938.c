@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if sigma(n^2) is a noncomposite (1 or prime), otherwise
  *            0
- * Range:     u8 n <= 16, u16 n <= 1708, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 16, u16 n <= 167, u32 n <= 33809, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 141 terms through n = 9013 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

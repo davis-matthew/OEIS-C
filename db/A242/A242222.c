@@ -12,7 +12,7 @@
  *            factorisation of prime(n)-1
  * Range:     u8 n <= 36, u16 n <= 700, u32 n <= 700, u64 n <= 700,
  *            u128 n <= 700, big any n
- * Validated: standard, pass, 86 terms through n = 673 (2026-11-03)
+ * Validated: full, pass, 700 terms through n = 700 (2026-11-20)
  * Helpers:   build_primes_upto, build_spf, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

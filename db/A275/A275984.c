@@ -8,7 +8,7 @@
  * Formula:   a(n) = the n-th decimal digit of 2^44497 – 1
  * Range:     u8 n <= 26789, u16 n <= 26789, u32 n <= 26789, u64 n <= 26789,
  *            u128 n <= 26789, big any n
- * Validated: full, pass, 13395 terms through n = 26789 (2026-11-03)
+ * Validated: full, pass, 13395 terms through n = 26789 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

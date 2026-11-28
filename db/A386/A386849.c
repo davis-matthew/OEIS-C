@@ -8,9 +8,9 @@
  * Keywords:  sign, look
  * Formula:   a(n) is the least triangular number t ≥ 1 such that n² + 8t is a
  *            square
- * Range:     i8 n <= 8, i16 n <= 33, i32 n <= 521, i64 n <= 10000,
+ * Range:     i8 n <= 8, i16 n <= 33, i32 n <= 431, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9512 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 51, u16 n <= 4574, u32 n <= 10535, u64 n <= 10535,
  *            u128 n <= 10535, big any n
- * Validated: standard, pass, 80 terms through n = 8513 (2026-11-01)
+ * Validated: full, pass, 10535 terms through n = 10535 (2026-11-20)
  * Helpers:   digit_sum, is_pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

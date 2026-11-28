@@ -5,47 +5,35 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, easy
- * Formula:   a(0) = 1; a(n) = A004185(2*a(n-1)+1) for n > 0 (A004185 sorts
- *            the decimal digits of its argument in nondecreasing order)
- * Range:     u8 n <= 8, u16 n <= 21, u32 n <= 52, u64 n <= 107, u128 n <= 224,
+ * Formula:   a(0) = 1; a(n) = digits of 2a(n-1) + 1 sorted into nondecreasing order (exact)
+ * Range:     u8 n <= 8, u16 n <= 22, u32 n <= 53, u64 n <= 107, u128 n <= 224,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 940 (2026-11-01)
- * Helpers:   digit_counts
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include <stddef.h>
-#include "../utils/digit_counts.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    seq_t cur = (seq_t)1;          /* a(0) */
-
-    /* For n = 0 the loop is skipped; the value 1 is returned. */
-    for (idx_t i = 1; i <= n; ++i)
-    {
-        /* Compute next = 2*cur + 1 */
-        seq_t next = cur * (seq_t)2 + (seq_t)1;
-
-        /* Sort the digits of next in nondecreasing order. */
-        unsigned char cnt[10] = {0};
-        digit_counts(next, cnt);
-
-        seq_t sorted = (seq_t)0;
-        for (int d = 0; d < 10; ++d)
-        {
-            while (cnt[d] > 0)
-            {
-                sorted = sorted * (seq_t)10 + (seq_t)d;
-                --cnt[d];
-            }
-        }
-        cur = sorted;               /* a(i) */
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    if (!started || (uint64_t)n < at) { bn_set_u64(&x, 1); at = 0; started = 1; }
+    while (at < (uint64_t)n) {
+        bn_add(&x, &x, &x); bn_add_u64(&x, 1);
+        unsigned char *d;
+        int k = bn_decimal(&x, &d), cnt[10] = {0};
+        for (int i = 0; i < k; i++) cnt[d[i]]++;
+        free(d);
+        bn_set_u64(&x, 0);
+        for (int g = 1; g <= 9; g++)                  /* zeros sort first and vanish as leading digits */
+            for (int c = 0; c < cnt[g]; c++) { bn_mul_u32(&x, 10); bn_add_u64(&x, (uint64_t)g); }
+        at++;
     }
-
-    return cur;                      /* a(n) */
+    return bn_to_seq(&x);
 }

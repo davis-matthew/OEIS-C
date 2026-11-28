@@ -9,8 +9,8 @@
  *            binom(2k,k)*binom(n-2k-1,k) ) * with binom(m,k) = 0 if m < k *
  *            (binom(-1,0) = 1) implicitly handled by the k==0 case
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 35, u64 n <= 67, u128 n <= 132,
- *            big any n
- * Validated: standard, pass, 53 terms through n = 2887 (2026-11-01)
+ *            big n <= 2200
+ * Validated: full, timeout, 2201 terms through n = 2200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

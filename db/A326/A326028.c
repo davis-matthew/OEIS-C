@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 46655, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 9597 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -85,15 +85,9 @@ seq_t a(idx_t n)
     idx_t G = 0;          /* gcd of exponents */
     int first = 1;
 
-    /* Small prime list up to 100 to factor n (n <= 10000). */
-    static const idx_t primes[25] = {
-        2, 3, 5, 7, 11, 13, 17, 19, 23, 29,
-        31, 37, 41, 43, 47, 53, 59, 61, 67, 71,
-        73, 79, 83, 89, 97
-    };
-
-    for (size_t i = 0; i < 25 && primes[i] * primes[i] <= temp; ++i) {
-        idx_t p = primes[i];
+    /* trial division by every candidate up to sqrt(temp) (the old loop used
+       the primes below 100 only, so 101^2 = 10201 was taken for a prime) */
+    for (idx_t p = 2; p * p <= temp; p += (p == 2 ? 1 : 2)) {
         if (temp % p == 0) {
             idx_t cnt = 0;
             while (temp % p == 0) {

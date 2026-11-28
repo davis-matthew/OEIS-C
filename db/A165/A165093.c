@@ -9,7 +9,7 @@
  *            trajectory of n under the base‑8 Kaprekar map (A165090)
  * Range:     u8 n <= 65, u16 n <= 4096, u32 n <= 4096, u64 n <= 4096,
  *            u128 n <= 4096, big any n
- * Validated: standard, pass, 121 terms through n = 3922 (2026-11-03)
+ * Validated: full, pass, 4097 terms through n = 4096 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

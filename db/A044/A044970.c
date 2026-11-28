@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the n‑th number whose base‑3 representation contains
  *            exactly one digit 0 and no digit 1
- * Range:     u8 n <= 11, u16 n <= 46, u32 n <= 92, u64 n <= 92, u128 n <= 92,
- *            big any n
- * Validated: standard, pass, 56 terms through n = 92 (2026-11-01)
+ * Range:     u8 n <= 11, u16 n <= 46, u32 n <= 191, u64 n <= 781,
+ *            u128 n <= 3161, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

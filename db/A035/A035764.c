@@ -8,7 +8,7 @@
  *            Σ_{i=0}^{min(27,2n)} binom(27,i) * binom(26+2n-i, 26)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 4, u64 n <= 13, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 9533 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

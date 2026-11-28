@@ -8,8 +8,8 @@
  * Formula:   a(n) = the n-th composite number whose arithmetic mean of prime
  *            factors (counted with multiplicity) is prime
  * Range:     u8 n <= 45, u16 n <= 4483, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9892 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7819
+ * Validated: full, timeout, 7819 terms through n = 7819 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

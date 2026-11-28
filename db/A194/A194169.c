@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = ⌊√5 · n(n+1)/2⌋ – Σ_{k=1..n} ⌊√5 · k⌋
- * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 73, u64 n <= 5000,
+ * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 170, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 89 terms through n = 4472 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

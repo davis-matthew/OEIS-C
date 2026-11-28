@@ -8,7 +8,7 @@
  *            (offset 1)
  * Range:     i8 n <= 14, i16 n <= 15, i32 n <= 17, i64 n <= 18, i128 n <= 20,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 26 (2026-11-03)
+ * Validated: full, pass, 26 terms through n = 26 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

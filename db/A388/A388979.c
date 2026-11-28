@@ -8,7 +8,7 @@
  *            A003961(s)), where s = A007913(n) is the squarefree part of n
  * Range:     u8 n <= 11, u16 n <= 71, u32 n <= 5183, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 92 terms through n = 7935 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

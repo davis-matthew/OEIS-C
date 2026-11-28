@@ -9,7 +9,7 @@
  *            unvisited numbers)
  * Range:     u8 none, u16 n <= 52433, u32 n <= 95358, u64 n <= 95358,
  *            u128 n <= 95358, big any n
- * Validated: standard, pass, 49 terms through n = 9770 (2026-11-08)
+ * Validated: full, pass, 95358 terms through n = 95358 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

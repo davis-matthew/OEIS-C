@@ -7,9 +7,9 @@
  * Formula:   a(n) = least k such that 3*n*k + 1 is prime. Computation:
  *            brute‑force search for k starting at 1, testing primality of
  *            3*n*k+1 with isPrimeGeneric
- * Range:     u8 n <= 27, u16 n <= 2900, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 27, u16 n <= 950, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 102 terms through n = 4577 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

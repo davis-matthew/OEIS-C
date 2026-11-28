@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = v2(prime(n)-1) + v2(prime(n)+1) + 2 (for n ≥ 2), a(1) =
  *            0, where v2(x) is the exponent of 2 in the factorisation of x
- * Range:     u8 n <= 54, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9989 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

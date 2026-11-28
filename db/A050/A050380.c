@@ -11,7 +11,7 @@
  *            (DP over the divisor lattice)
  * Range:     u8 n <= 32, u16 n <= 133, u32 n <= 400, u64 n <= 400,
  *            u128 n <= 400, big any n
- * Validated: standard, pass, 70 terms through n = 357 (2026-11-07)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

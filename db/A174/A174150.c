@@ -5,10 +5,12 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl, easy
- * Formula:   not stated
- * Range:     u8 n <= 16, u16 n <= 39, u32 n <= 109, u64 n <= 335,
+ * Formula:   T(n,k) = round(c(n)/(c(k) c(n-k))), c(n) = (n-1)! n! (n+1)! /
+ *            2^(n-1) (n >= 2), c(0) = c(1) = 1, from prime exponents (Legendre);
+ *            the ratio X/Y (Y a power of 2) is rounded half to even
+ * Range:     u8 n <= 16, u16 n <= 39, u32 n <= 110, u64 n <= 335,
  *            u128 n <= 1147, big any n
- * Validated: standard, pass, 71 terms through n = 1097 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -101,14 +103,30 @@ static seq_t compute_T(idx_t n, idx_t k)
     compute_c_exp(k,   exp_k);
     compute_c_exp(n - k, exp_nk);
 
-    seq_t result = 1;
+    /* the ratio is X / Y with Y a power of 2 (from the 2^(n-1) in c); the old
+       code dropped the negative exponents, i.e. returned X instead of
+       round(X / Y) (a(110) came out twice the value) */
+#ifdef __cplusplus
+    typedef seq_t W;
+#else
+    typedef unsigned __int128 W;      /* X = value * Y passes 2^64 first */
+#endif
+    W X = 1, Y = 1;
     for (size_t i = 0; i < primes_cnt; ++i)
     {
         int e = exp_n[i] - exp_k[i] - exp_nk[i];
         for (int j = 0; j < e; ++j)
-            result *= (seq_t)primes[i];
+            X *= (W)primes[i];
+        for (int j = 0; j < -e; ++j)
+            Y *= (W)primes[i];
     }
-    return result;
+    /* round half to even, as Mathematica's Round, which made the b-file
+       (7513128614722.5 -> 7513128614722) */
+    {
+        W q = X / Y, r = X % Y;
+        if (r * 2 > Y || (r * 2 == Y && q % 2 != 0)) q += 1;
+        return (seq_t)q;
+    }
 }
 
 /* Main sequence function.  */

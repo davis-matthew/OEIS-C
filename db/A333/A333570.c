@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = |{ c ∈ [0,n-1] : c^n + c ≡ 0 (mod n) }|
- * Range:     u8 n <= 414, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 111 terms through n = 8718 (2026-11-01)
+ * Range:     u8 n <= 255, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ *            u128 n <= 20000, big n <= 9839
+ * Validated: full, timeout, 9839 terms through n = 9839 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

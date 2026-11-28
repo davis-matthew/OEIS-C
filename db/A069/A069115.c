@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = squarefree part of prime(n)+1 (the smallest integer a
  *            such that a*(prime(n)+1) is a square)
- * Range:     u8 n <= 18, u16 n <= 799, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 1900, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9221 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

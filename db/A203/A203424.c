@@ -7,7 +7,7 @@
  * Formula:   a(n) = \prod_{k=1}^{n} (-2k)^{k-1}
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 5, i64 n <= 6, i128 n <= 8,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 35 (2026-11-01)
+ * Validated: full, pass, 35 terms through n = 35 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

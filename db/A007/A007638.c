@@ -7,7 +7,7 @@
  * Formula:   search for the n-th k where 3*k^2 - 3*k + 23 is composite
  * Range:     u8 none, u16 n <= 53, u32 n <= 3100, u64 n <= 3100,
  *            u128 n <= 3100, big any n
- * Validated: standard, pass, 75 terms through n = 2896 (2026-11-03)
+ * Validated: full, pass, 3100 terms through n = 3100 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

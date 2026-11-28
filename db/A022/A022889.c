@@ -7,7 +7,7 @@
  * Formula:   a(n) = n-th prime p(k) such that p(k) + p(k+5) = p(k+1) + p(k+4)
  * Range:     u8 n <= 14, u16 n <= 501, u32 n <= 501, u64 n <= 501,
  *            u128 n <= 501, big any n
- * Validated: standard, pass, 64 terms through n = 497 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 501 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

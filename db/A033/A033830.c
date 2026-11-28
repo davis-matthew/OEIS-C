@@ -9,7 +9,7 @@
  *            as the product of three 2-digit integers (10…99)
  * Range:     u8 none, u16 none, u32 n <= 42730, u64 n <= 42730,
  *            u128 n <= 42730, big any n
- * Validated: standard, pass, 59 terms through n = 8587 (2026-11-03)
+ * Validated: full, pass, 42730 terms through n = 42730 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

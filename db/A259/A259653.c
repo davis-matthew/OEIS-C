@@ -12,7 +12,7 @@
  *            implementation uses that equivalent linear recurrence
  * Range:     u8 n <= 11, u16 n <= 42, u32 n <= 173, u64 n <= 725,
  *            u128 n <= 3026, big any n
- * Validated: standard, pass, 61 terms through n = 3970 (2026-11-03)
+ * Validated: full, pass, 4097 terms through n = 4096 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = enumerates balanced ternary zero‑free numbers that are *
  *            palindromes or sign‑reversed palindromes, in increasing order
- * Range:     u8 n <= 8, u16 n <= 98, u32 n <= 3078, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 83, u32 n <= 3049, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9963 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

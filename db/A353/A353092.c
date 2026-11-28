@@ -11,7 +11,7 @@
  *            the inventory index resets to k = 0; otherwise k is i...
  * Range:     u8 n <= 884, u16 n <= 11196, u32 n <= 11196, u64 n <= 11196,
  *            u128 n <= 11196, big any n
- * Validated: standard, pass, 95 terms through n = 9677 (2026-11-03)
+ * Validated: full, pass, 11197 terms through n = 11196 (2026-11-20)
  * Helpers:   bigomega, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            (A291784(k)=(psi(k)+phi(k))/2)
  * Range:     u8 n <= 18, u16 n <= 64, u32 n <= 176, u64 n <= 400,
  *            u128 n <= 848, big any n
- * Validated: standard, pass, 63 terms through n = 9714 (2026-11-08)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

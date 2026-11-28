@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n+1) = -Sum_{d|n} a(d)^(n/d) (OEIS A307781)
  * Range:     i8 n <= 38, i16 n <= 74, i32 n <= 144, i64 n <= 284,
  *            i128 n <= 561, big any n
- * Validated: standard, pass, 76 terms through n = 9622 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

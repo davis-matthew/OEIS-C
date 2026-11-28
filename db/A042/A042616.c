@@ -10,7 +10,7 @@
  *            the standard quadratic‑irrational algorithm
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 11, u64 n <= 25, u128 n <= 51,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 178 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,7 +51,6 @@ static void ensure_cache(idx_t n)
         next_m = m1;
         next_d = d1;
         last_idx = 0;
-        return;
     }
 
     if ((size_t)n >= cache_cap) {

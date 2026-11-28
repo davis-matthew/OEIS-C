@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl, easy, nice
  * Formula:   a(n) = r*(r+3)/2 - n, where r = floor((sqrt(1+8*n)-1)/2)
- * Range:     u8 n <= 7, u16 n <= 1753, u32 n <= 5049, u64 n <= 5049,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 5049, u64 n <= 5049,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 118 terms through n = 4863 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

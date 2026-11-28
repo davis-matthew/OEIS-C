@@ -8,9 +8,9 @@
  * Formula:   a(n) = A192895(A005940(1+n)); A005940(1+n) = product of
  *            prime(k)^(number of 1's in binary n followed by k-1 zeros);
  *            A192895(x) = Sum_{d|x, d<x} popcount(d) - popcount(x)
- * Range:     i8 n <= 43, i16 n <= 1635, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 43, i16 n <= 439, i32 n <= 8175, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 115 terms through n = 9800 (2026-11-08)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

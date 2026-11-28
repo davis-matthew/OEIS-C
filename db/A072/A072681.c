@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n - A007917(n)) * (A007918(n) - n)
  * Range:     u8 n <= 1338, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9623 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

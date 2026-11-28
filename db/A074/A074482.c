@@ -12,9 +12,9 @@
  *            b(k,n) + (b(k,n) mod (k+n)). For each n there is an index y =
  *            A074483(n) such that for k>y, b(k+1,n)-b(k,n) = a(n). The
  *            function below computes a(n) by iterating the recurre...
- * Range:     u8 none, u16 n <= 15, u32 n <= 37, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9832 (2026-11-01)
+ * Range:     u8 none, u16 n <= 15, u32 n <= 37, u64 n <= 4329, u128 n <= 4305,
+ *            big n <= 3363
+ * Validated: full, timeout, 3364 terms through n = 3363 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

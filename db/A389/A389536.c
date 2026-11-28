@@ -11,7 +11,7 @@
  *            which runs in O(n²) time (≈8·10⁶ updates for n=10⁴)
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 34, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 1933 (2026-11-03)
+ * Validated: full, pass, 2050 terms through n = 2050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A126760(A003961(n)) = 1 + 2*floor(m/6) + [m mod 6 == 5],
  *            where m = A003961(A000265(n))
- * Range:     u8 n <= 62, u16 n <= 6560, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 62, u16 n <= 2186, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 105 terms through n = 9818 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

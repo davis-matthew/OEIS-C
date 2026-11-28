@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n,47)
  * Range:     u8 n <= 48, u16 n <= 50, u32 n <= 55, u64 n <= 72, u128 n <= 145,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 954 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

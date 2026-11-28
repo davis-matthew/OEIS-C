@@ -11,7 +11,7 @@
  *            criteria for GF(2)
  * Range:     u8 n <= 27, u16 n <= 5386, u32 n <= 71800, u64 n <= 71800,
  *            u128 n <= 71800, big any n
- * Validated: standard, pass, 79 terms through n = 9512 (2026-11-03)
+ * Validated: full, pass, 71800 terms through n = 71800 (2026-11-20)
  * Helpers:   bit_length, bit_length_u128, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

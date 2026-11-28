@@ -11,7 +11,7 @@
  *            offset P is defined by P = m + k (k < m, odd) P...
  * Range:     u8 n <= 233, u16 n <= 9730, u32 n <= 9730, u64 n <= 9730,
  *            u128 n <= 9730, big any n
- * Validated: standard, pass, 82 terms through n = 9424 (2026-11-01)
+ * Validated: full, pass, 9730 terms through n = 9730 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

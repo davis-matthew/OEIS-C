@@ -9,7 +9,7 @@
  *            (1-q^k)^24, E14(q) = 1 - 24*Sum_{n>=1} sigma_13(n) q^n
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 9853 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

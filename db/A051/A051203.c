@@ -7,9 +7,9 @@
  * Formula:   a(n) = least k with A005210(k) = n, where A005210(k) =
  *            |A005210(k-1) + 2*A005210(k-2) - k|, A005210(1) = A005210(2) =
  *            1; found by simulating the recurrence
- * Range:     u8 none, u16 n <= 520, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 none, u16 n <= 480, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 78 terms through n = 9138 (2026-11-07)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

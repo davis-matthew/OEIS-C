@@ -8,7 +8,7 @@
  * Formula:   a(n) = A007913(A000178(n))
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 34, u64 n <= 66, u128 n <= 108,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 2924 (2026-11-01)
+ * Validated: full, pass, 2970 terms through n = 2970 (2026-11-20)
  * Helpers:   build_spf
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

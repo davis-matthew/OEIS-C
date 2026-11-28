@@ -7,7 +7,7 @@
  * Formula:   a(2*n) = 2 * tau(n), a(2*n+1) = tau(2*n+1)
  * Range:     u8 n <= 2101, u16 n <= 2101, u32 n <= 2101, u64 n <= 2101,
  *            u128 n <= 2101, big any n
- * Validated: standard, pass, 121 terms through n = 2079 (2026-11-01)
+ * Validated: full, pass, 2101 terms through n = 2101 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            calls may arrive in any order
  * Range:     u8 n <= 42, u16 n <= 208, u32 n <= 1804, u64 n <= 8193,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 65 terms through n = 7368 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

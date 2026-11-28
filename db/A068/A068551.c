@@ -9,7 +9,7 @@
  *            C(k+1) = C(k) * (4*k-2) / (k+1)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 16, u64 n <= 32, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 171 (2026-11-03)
+ * Validated: full, pass, 176 terms through n = 175 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            < p)
  * Range:     u8 n <= 7, u16 n <= 7, u32 n <= 7, u64 n <= 13, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 34 (2026-11-08)
+ * Validated: full, pass, 34 terms through n = 34 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

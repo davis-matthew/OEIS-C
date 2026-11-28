@@ -8,7 +8,7 @@
  *            a(1)=1, a(2)=5 Uses a simple linear‑recurrence with caching
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 37, u64 n <= 75, u128 n <= 150,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 3494 (2026-11-03)
+ * Validated: full, pass, 3911 terms through n = 3910 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            integer such that r*(r+1)/2 <= n, * and column index c...
  * Range:     u8 n <= 22, u16 n <= 81, u32 n <= 307, u64 n <= 1189,
  *            u128 n <= 4496, big any n
- * Validated: standard, pass, 82 terms through n = 4928 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

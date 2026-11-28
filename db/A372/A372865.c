@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (∑_{k = 1..n-1} k*a(k)) (mod n), a(1) = 1
- * Range:     u8 n <= 12, u16 n <= 73, u32 n <= 2960, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 73, u32 n <= 2954, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9913 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -53,6 +53,8 @@ seq_t a(idx_t n)
         }
         return a_cache[1];
     }
+
+    if (computed_to < 1) a(1);          /* a(1), which a first call with n > 1 needs */
 
     if (n > computed_to) {
         ensure_cache_cap(n);

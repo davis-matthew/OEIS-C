@@ -10,7 +10,7 @@
  * Formula:   a(n) = [x^n y^3] Prod_{j>=1} 1/(1-y*x^j)^A000085(j)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 20, u64 n <= 33, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 767 (2026-11-03)
+ * Validated: full, pass, 800 terms through n = 802 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

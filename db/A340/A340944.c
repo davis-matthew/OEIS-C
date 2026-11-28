@@ -13,7 +13,7 @@
  *            z where z = (r - s*i)*i^s with s = round(sqr...
  * Range:     i8 n <= 10101, i16 n <= 10101, i32 n <= 10101, i64 n <= 10101,
  *            i128 n <= 10101, big any n
- * Validated: standard, pass, 90 terms through n = 9494 (2026-11-01)
+ * Validated: full, pass, 10102 terms through n = 10101 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

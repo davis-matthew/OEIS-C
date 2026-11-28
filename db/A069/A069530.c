@@ -9,9 +9,9 @@
  *            1507, 2849, 3367, 4849, 5291 or 7373; otherwise a(n) is the
  *            smallest multiple m = n*k such that the decimal digit sum of m
  *            equals 11
- * Range:     u8 n <= 9, u16 n <= 220, u32 n <= 2188, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9680 (2026-11-01)
+ * Range:     u8 n <= 9, u16 n <= 220, u32 n <= 2188, u64 n <= 4648,
+ *            u128 n <= 4648, big n <= 4648
+ * Validated: full, timeout, 4648 terms through n = 4648 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

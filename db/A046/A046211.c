@@ -10,9 +10,9 @@
  *            128‑bit variable when seq_t is no larger than 64‑bit, and *
  *            otherwise using the arbitrary‑precision pow3 utility. * * The
  *            implementation works for any seq_t supplied by the bui...
- * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 24, u64 n <= 44, u128 n <= 84,
+ * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 24, u64 n <= 44, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1946 (2026-11-02)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

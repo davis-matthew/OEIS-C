@@ -8,9 +8,9 @@
  *            where k is the number of decimal digits of n and d[0] is the
  *            most significant digit. This sums all decimal substrings of n
  *            except n itself
- * Range:     u8 n <= 233, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 99, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 8973 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

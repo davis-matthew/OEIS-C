@@ -7,7 +7,7 @@
  * Formula:   a(n) is the nth integer k such that gcd(k, phi(k)) = τ(k)
  * Range:     u8 n <= 17, u16 n <= 1621, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 68 terms through n = 1894 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   gcd, mem, num_divisors, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = the n-th integer m such that m^2 + 14 is prime
- * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 1518, u64 n <= 5000,
+ * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 1364, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 67 terms through n = 4975 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

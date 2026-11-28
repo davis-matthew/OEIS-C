@@ -11,7 +11,7 @@
  *            -> y^2 -> y^3; then all m <= K^3 are liste...
  * Range:     u8 n <= 19, u16 n <= 135, u32 n <= 135, u64 n <= 135,
  *            u128 n <= 135, big any n
- * Validated: standard, pass, 65 terms through n = 130 (2026-11-01)
+ * Validated: full, pass, 135 terms through n = 135 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

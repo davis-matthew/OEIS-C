@@ -13,7 +13,7 @@
  *            a(4)=58792, a(5)=114243, a(6)=223442, a(7)=44666...
  * Range:     u8 none, u16 n <= 4, u32 n <= 20, u64 n <= 52, u128 n <= 116,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 201 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -29,10 +29,12 @@ static idx_t  cache_max = 0;          /* largest index for which a(i) is stored 
 
 static void ensure_cache(idx_t need)
 {
-    if (cache_cap >= (size_t)need)
+    /* cache[need] is written, so the capacity must exceed need (the old
+       test let need == cap write one past the end and corrupt the heap) */
+    if (cache_cap > (size_t)need)
         return;
     size_t new_cap = cache_cap ? cache_cap * 2 : 32;
-    while (new_cap < (size_t)need)
+    while (new_cap <= (size_t)need)
         new_cap <<= 1;
 
     if (cache == NULL) {

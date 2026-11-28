@@ -12,7 +12,7 @@
  *            sequence equals * 0, 1, 2, 3, … in order. The...
  * Range:     u8 n <= 95, u16 n <= 1061, u32 n <= 1061, u64 n <= 1061,
  *            u128 n <= 1061, big any n
- * Validated: standard, pass, 127 terms through n = 1033 (2026-11-03)
+ * Validated: full, pass, 1061 terms through n = 1061 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

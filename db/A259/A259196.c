@@ -7,7 +7,7 @@
  * Formula:   Number of partitions of n into six primes (order disregarded)
  * Range:     u8 n <= 77, u16 n <= 399, u32 n <= 6743, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9737 (2026-11-03)
+ * Validated: full, pass, 9989 terms through n = 10000 (2026-11-24)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -76,8 +76,13 @@ seq_t a(idx_t n)
         return 0;
 
     /* Initialise or extend the DP table if necessary. */
-    if (!init_done || n > max_init)
-        init_dp((n > max_init ? n : max_init));
+    /* free the old tables and go to at least twice the old bound (the old
+       code allocated seven fresh tables per new n and leaked them) */
+    if (!init_done || n > max_init) {
+        idx_t lim = n < 2 * max_init ? 2 * max_init : n;
+        for (int j = 0; j <= 6; ++j) { mem_free(dp[j]); dp[j] = NULL; }
+        init_dp(lim);
+    }
 
     return dp[6][n];
 }

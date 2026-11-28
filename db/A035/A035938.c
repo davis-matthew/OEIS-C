@@ -10,7 +10,7 @@
  *            the form 7k, 7k+2 or 7k-2)
  * Range:     u8 n <= 25, u16 n <= 68, u32 n <= 208, u64 n <= 693,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 867 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

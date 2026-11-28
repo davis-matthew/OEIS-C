@@ -8,8 +8,8 @@
  * Formula:   a(n) = total number of parts in all partitions of n into squares
  *            (equivalently a(n) = Sum_{k=1..n} k * A243148(n,k) )
  * Range:     u8 n <= 27, u16 n <= 115, u32 n <= 602, u64 n <= 3661,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9613 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8073
+ * Validated: full, timeout, 8073 terms through n = 8073 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

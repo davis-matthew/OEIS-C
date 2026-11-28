@@ -11,7 +11,7 @@
  *            p_{-2}=0, p_{-1}=1, and for n ≥ 0: p_n = a_n * p_{...
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 13, u64 n <= 28, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 168 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

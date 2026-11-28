@@ -8,9 +8,9 @@
  * Formula:   a(n) = nth triangular number T such that the sum of factorials
  *            of the decimal digits of T is prime. The function searches
  *            triangular numbers in increasing order and caches the valid ones
- * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 5307, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4904, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9074 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

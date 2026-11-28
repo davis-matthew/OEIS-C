@@ -8,7 +8,7 @@
  *            T(j,2k)=2^j+1-T(j-1,k), read by rows (row j has 2^j terms)
  * Range:     i8 n <= 128, i16 n <= 8191, i32 n <= 8191, i64 n <= 8191,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 89 terms through n = 7734 (2026-11-07)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            A_k(m) = c_k(m)^3, c_k(0)=1, c_k(1)=[k even],...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 30 (2026-11-01)
+ * Validated: full, pass, 30 terms through n = 30 (2026-11-20)
  * Helpers:   mobius_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

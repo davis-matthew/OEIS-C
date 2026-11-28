@@ -9,9 +9,9 @@
  *            otherwise. * The implementation memoizes results and respects
  *            the properties * a(10·n)=a(n) and a(n) = -1 when n is divisible
  *            by 3 or 11
- * Range:     i8 n <= 22, i16 n <= 961, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 22, i16 n <= 100, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9986 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem, next_prime, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

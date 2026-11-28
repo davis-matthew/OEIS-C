@@ -10,7 +10,7 @@
  *            24n+24 and scanning
  * Range:     u8 n <= 10, u16 n <= 2910, u32 n <= 62122, u64 n <= 62122,
  *            u128 n <= 62122, big any n
- * Validated: standard, pass, 77 terms through n = 9782 (2026-11-10)
+ * Validated: full, pass, 62122 terms through n = 62122 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

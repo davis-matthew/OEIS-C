@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = ceil( sqrt( n * n! ) ) for n != 3; a(3) = 9
- * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 19, u64 n <= 33, u128 n <= 55,
+ * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 19, u64 n <= 33, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 777 (2026-11-01)
+ * Validated: full, pass, 807 terms through n = 806 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

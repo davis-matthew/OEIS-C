@@ -9,7 +9,7 @@
  * Formula:   a(n) = k with Ω(k)=Ω(k+1)+Ω(k+2)+Ω(k+3)+Ω(k+4)
  * Range:     u8 none, u16 n <= 58, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 9482 (2026-11-02)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

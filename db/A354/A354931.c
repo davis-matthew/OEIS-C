@@ -9,7 +9,7 @@
  *            with d | m, (k/d) | m+1)
  * Range:     u8 n <= 17, u16 n <= 437, u32 n <= 3349, u64 n <= 3349,
  *            u128 n <= 3349, big any n
- * Validated: standard, pass, 82 terms through n = 3207 (2026-11-10)
+ * Validated: full, pass, 3349 terms through n = 3349 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

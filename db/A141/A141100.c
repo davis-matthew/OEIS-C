@@ -7,9 +7,9 @@
  * Formula:   Number of unordered pairs of odd composite numbers that sum to
  *            2n. * The function sieves odd composites up to 2n and counts
  *            pairs using a * two‑pointer scan over the sorted list
- * Range:     u8 n <= 165, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 129, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 110 terms through n = 968 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            least one run has length exactly 8)
  * Range:     u8 n <= 16, u16 n <= 25, u32 n <= 42, u64 n <= 73, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 174 (2026-11-01)
+ * Validated: full, pass, 173 terms through n = 180 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

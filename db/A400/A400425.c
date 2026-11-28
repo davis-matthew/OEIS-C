@@ -9,7 +9,7 @@
  *            x^j/(d!*j^d))
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 429 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

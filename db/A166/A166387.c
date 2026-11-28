@@ -11,9 +11,9 @@
  *            Computes OEIS sequence A166387. The sum is evaluated directly in
  *            O(n) * time. Because all intermediate values are non‑negative,
  *            integer * division in C provides the...
- * Range:     u8 n <= 336, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 8799 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            rows consecutively: a(0)=1, a(1)=2, a(2)=-1, a(3)=1, …
  * Range:     i8 n <= 29, i16 n <= 95, i32 n <= 333, i64 n <= 1195,
  *            i128 n <= 4597, big any n
- * Validated: standard, pass, 82 terms through n = 4832 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

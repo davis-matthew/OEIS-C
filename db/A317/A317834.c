@@ -9,9 +9,9 @@
  * Formula:   a(n) = numerator of f(n), f(1)=1, f(n) = (1/2)*(A078899(n) -
  *            Sum_{d|n, 1<d<n} f(d)*f(n/d)); computed as integers
  *            F(n)=f(n)*4^bigomega(n)
- * Range:     i8 n <= 7, i16 n <= 511, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 7, i16 n <= 127, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 113 terms through n = 9919 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

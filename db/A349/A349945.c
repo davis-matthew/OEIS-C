@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of nonnegative integer solutions (a,b,c,d) to a^4
  *            + b^2 + (c^4 + d^2)/5 = n
- * Range:     u8 n <= 12, u16 n <= 2278, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 3276, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9767 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

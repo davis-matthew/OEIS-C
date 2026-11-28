@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nice, nonn, tabf
  * Formula:   a(n) = A030303(n+1) - A030303(n)
- * Range:     u8 n <= 268, u16 n <= 5120, u32 n <= 5120, u64 n <= 5120,
+ * Range:     u8 n <= 192, u16 n <= 5120, u32 n <= 5120, u64 n <= 5120,
  *            u128 n <= 5120, big any n
- * Validated: standard, pass, 120 terms through n = 5010 (2026-11-01)
+ * Validated: full, pass, 5120 terms through n = 5120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

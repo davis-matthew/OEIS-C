@@ -7,7 +7,7 @@
  * Formula:   G.f.: (x^6+x^4+2*x^3+x^2+1)/((1-x^3)^2*(1-x^2)^2*(1-x)^3)
  * Range:     u8 n <= 6, u16 n <= 22, u32 n <= 159, u64 n <= 6556,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9435 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

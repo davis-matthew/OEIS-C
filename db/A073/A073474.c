@@ -10,7 +10,7 @@
  *            Σ_{j=k..r} binomial(j,k) · (r)_j with (r)_j = r·(r–1)…(r–j+1)
  * Range:     u8 n <= 14, u16 n <= 28, u32 n <= 67, u64 n <= 174,
  *            u128 n <= 445, big any n
- * Validated: standard, pass, 61 terms through n = 9822 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = 100*10^floor((n-1)/8) + 9*((n-1)%8+1) - 91 (n≥1)
  * Range:     u8 n <= 8, u16 n <= 24, u32 n <= 64, u64 n <= 144, u128 n <= 296,
  *            big any n
- * Validated: standard, pass, 64 terms through n = 400 (2026-11-01)
+ * Validated: full, pass, 408 terms through n = 408 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

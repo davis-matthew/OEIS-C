@@ -10,7 +10,7 @@
  *            b(n) = b(n-1) + Σ_{i=0}^{n-2} b(n-2-i)*(a(i)+b(i))
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 22, u64 n <= 40, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

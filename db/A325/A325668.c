@@ -11,7 +11,7 @@
  *            differences
  * Range:     i8 n <= 9, i16 n <= 17, i32 n <= 35, i64 n <= 67, i128 n <= 130,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

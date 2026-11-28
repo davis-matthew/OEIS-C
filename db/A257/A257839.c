@@ -9,9 +9,9 @@
  * Formula:   a(n) is the smallest positive integer x such that 4/n = 1/x +
  *            1/y + 1/z with 0 < x < y < z. Return 0 if no such representation
  *            exists. This is OEIS A257839
- * Range:     u8 n <= 17, u16 n <= 44, u32 n <= 784, u64 n <= 1000,
+ * Range:     u8 n <= 17, u16 n <= 44, u32 n <= 672, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 96 terms through n = 908 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

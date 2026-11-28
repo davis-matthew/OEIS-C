@@ -9,8 +9,8 @@
  *            4 and its odd part is squarefree) or (k is not a multiple of 4
  *            and k itself is not squarefree)
  * Range:     u8 n <= 88, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9703 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6035
+ * Validated: full, timeout, 6035 terms through n = 6035 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

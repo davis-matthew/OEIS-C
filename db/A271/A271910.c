@@ -11,7 +11,7 @@
  *            along antidiagonals
  * Range:     u8 n <= 7, u16 n <= 419, u32 n <= 3003, u64 n <= 3003,
  *            u128 n <= 3003, big any n
- * Validated: standard, pass, 82 terms through n = 2227 (2026-11-01)
+ * Validated: full, pass, 3003 terms through n = 3003 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            = A055396(n+1); computed as a(n) = C(x+y,2) - y + 1
  * Range:     u8 n <= 44, u16 n <= 722, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 92 terms through n = 7881 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

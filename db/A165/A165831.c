@@ -7,7 +7,7 @@
  * Formula:   a(n) = 10^A001222(n) = 10^bigomega(n)
  * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 1023, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9751 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

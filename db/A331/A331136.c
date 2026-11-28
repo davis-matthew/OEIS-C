@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{primes p < n} r_2(n-p)/4, where r_2(m) = A004018(m)
  * Range:     u8 n <= 1196, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9540 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -14,7 +14,7 @@
  *            sequence is obtained by reading the triangle row‑by‑row
  * Range:     u8 n <= 36, u16 n <= 68, u32 n <= 171, u64 n <= 435,
  *            u128 n <= 1178, big any n
- * Validated: standard, pass, 82 terms through n = 1241 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

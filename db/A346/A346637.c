@@ -9,7 +9,7 @@
  * Formula:   a(n) = n^5 - 5*binomial(n+1,5)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 85, u64 n <= 7192,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 49 terms through n = 9560 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

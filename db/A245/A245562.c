@@ -11,7 +11,7 @@
  *            for 0. The first element (n = 0) is a sentinel 0
  * Range:     u8 n <= 2770, u16 n <= 2770, u32 n <= 2770, u64 n <= 2770,
  *            u128 n <= 2770, big any n
- * Validated: standard, pass, 104 terms through n = 2654 (2026-11-01)
+ * Validated: full, pass, 2771 terms through n = 2770 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

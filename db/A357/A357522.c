@@ -10,7 +10,7 @@
  *            linear scan over numbers without 3 equal consecutive bits
  * Range:     u8 n <= 231, u16 n <= 10944, u32 n <= 10944, u64 n <= 10944,
  *            u128 n <= 10944, big any n
- * Validated: standard, pass, 84 terms through n = 9471 (2026-11-10)
+ * Validated: full, pass, 10945 terms through n = 10944 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

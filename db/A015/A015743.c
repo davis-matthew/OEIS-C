@@ -9,8 +9,8 @@
  *            distinct parts that contain an 8). The value is obtained by a
  *            standard one‑dimensional DP for distinct parts, excluding part 8
  * Range:     u8 n <= 38, u16 n <= 90, u32 n <= 254, u64 n <= 818,
- *            u128 n <= 2867, big any n
- * Validated: standard, pass, 70 terms through n = 9802 (2026-11-03)
+ *            u128 n <= 2867, big n <= 5936
+ * Validated: full, timeout, 5936 terms through n = 5936 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

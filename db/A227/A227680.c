@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   numbers whose sum of semiprime divisors is a prime number
  * Range:     u8 n <= 24, u16 n <= 5611, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9444 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8954
+ * Validated: full, timeout, 8954 terms through n = 8954 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            dividing e_k (all terms integral, no overflow)
  * Range:     u8 n <= 148, u16 n <= 2643, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 104 terms through n = 7991 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

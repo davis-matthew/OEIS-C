@@ -6,8 +6,8 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = least k*n with k>0 such that k*n ∈ A126684
  * Range:     u8 n <= 10, u16 n <= 58, u32 n <= 3070, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9633 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6140
+ * Validated: full, timeout, 6141 terms through n = 6140 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

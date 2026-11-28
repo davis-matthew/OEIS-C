@@ -9,9 +9,9 @@
  *            S(2,e) = 2^{e+1} - 1 * for p odd : if e is odd : S(p,e) =
  *            (p^{e+1} - 1) / (p - 1) if e is even: S(p,e) = (p^{e+1} - 1) /
  *            (p - 1) – p^{e/2} a(n) = ∏ S(p_i, e_i)
- * Range:     u8 n <= 16, u16 n <= 2778, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9761 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

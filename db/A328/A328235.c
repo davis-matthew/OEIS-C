@@ -9,9 +9,9 @@
  *            multiple of the arithmetic derivative of n. The arithmetic
  *            derivative of an integer m is defined by D(m) = Σ e_i * m / p_i
  *            where m = Π p_i ^ e_i
- * Range:     u8 n <= 39, u16 n <= 7013, u32 n <= 16385, u64 n <= 16385,
+ * Range:     u8 n <= 39, u16 n <= 2879, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 108 terms through n = 7509 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16385 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

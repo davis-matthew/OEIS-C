@@ -7,7 +7,7 @@
  * Formula:   a(n) = (binomial(2*n-1,n)-n) * (n^n-1)/(n-1) for n ≥ 2
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 307 (2026-11-01)
+ * Validated: full, pass, 321 terms through n = 322 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

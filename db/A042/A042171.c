@@ -11,7 +11,7 @@
  *            standard continued‑fraction algorithm
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 17, u64 n <= 35, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 197 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = # of partitions of n into 3 square‑free parts (unordered)
  * Range:     u8 n <= 106, u16 n <= 1822, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9706 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

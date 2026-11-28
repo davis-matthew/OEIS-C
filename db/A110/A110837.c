@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2 * Sum_{0<k<n} max{a(k), a(n-k)}, a(1)=1
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 29, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 920 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

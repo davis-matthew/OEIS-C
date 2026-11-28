@@ -13,7 +13,7 @@
  *            function computes a(n) for any n ≥ 0
  * Range:     u8 n <= 88, u16 n <= 298, u32 n <= 1126, u64 n <= 4369,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 91 terms through n = 5009 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

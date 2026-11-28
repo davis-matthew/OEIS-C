@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor(sqrt(n^2 + (n+1)^2)) = floor(sqrt(2n^2+2n+1))
  *            (duplicate of A097432)
- * Range:     u8 n <= 10, u16 n <= 257, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 10, u16 n <= 180, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 935 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

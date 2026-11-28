@@ -8,7 +8,7 @@
  * Formula:   a(n) = 120*(67*n^2 + 138*n + 68)*(4*n+7)!/((3*n+12)!*(n-1)!)
  * Range:     u8 none, u16 n <= 1, u32 n <= 11, u64 n <= 21, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 492 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

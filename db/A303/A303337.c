@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = Sum_{i=1..floor((n-1)/2)} [Omega(n*i) = 2]
- * Range:     u8 n <= 3250, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9956 (2026-11-01)
+ * Range:     u8 n <= 3250, u16 n <= 4585, u32 n <= 4421, u64 n <= 4338,
+ *            u128 n <= 4866, big n <= 4611
+ * Validated: full, timeout, 4611 terms through n = 4611 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

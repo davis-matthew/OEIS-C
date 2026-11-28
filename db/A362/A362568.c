@@ -8,7 +8,7 @@
  *            binomial(n‑k‑1,k)/(n‑k)!
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 11, i64 n <= 19, i128 n <= 31,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 391 (2026-11-01)
+ * Validated: full, pass, 418 terms through n = 417 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = the least x ≥ 0 such that * x² + (x + 2·n)² + 1 is prime.
  *            * If 4·n² + 1 is prime then a(n) = 0. * The sequence is defined
  *            for n ≥ 0
- * Range:     u8 n <= 5, u16 n <= 185, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 125, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 8884 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

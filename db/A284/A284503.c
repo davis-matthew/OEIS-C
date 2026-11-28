@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥0} (1 - x^(7k+5))
  * Range:     i8 n <= 215, i16 n <= 580, i32 n <= 1753, i64 n <= 5772,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9958 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

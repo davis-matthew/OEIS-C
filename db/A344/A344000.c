@@ -9,7 +9,7 @@
  *            -1 (mod each prime power of 2k) via CRT
  * Range:     u8 n <= 157, u16 n <= 9196, u32 n <= 9196, u64 n <= 9196,
  *            u128 n <= 9196, big any n
- * Validated: standard, pass, 91 terms through n = 8257 (2026-11-10)
+ * Validated: full, pass, 9196 terms through n = 9196 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            appearing at least twice
  * Range:     u8 n <= 35, u16 n <= 95, u32 n <= 335, u64 n <= 1259,
  *            u128 n <= 5039, big any n
- * Validated: standard, pass, 86 terms through n = 9804 (2026-11-03)
+ * Validated: full, pass, 10401 terms through n = 10401 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

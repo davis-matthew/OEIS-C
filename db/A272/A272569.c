@@ -10,9 +10,9 @@
  *            recursion; caching is shared across calls. * floor_sqrt() (from
  *            ../utils/floor_sqrt.h) provides the required square‑root * for
  *            arbi...
- * Range:     u8 n <= 36, u16 n <= 76, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 36, u16 n <= 170, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9918 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

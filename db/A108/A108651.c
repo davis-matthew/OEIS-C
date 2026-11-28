@@ -8,7 +8,7 @@
  *            sequence of 5‑smooth numbers (1,2,3,4,5,6,8,9,10,12,…)
  * Range:     u8 n <= 18, u16 n <= 166, u32 n <= 700, u64 n <= 700,
  *            u128 n <= 700, big any n
- * Validated: standard, pass, 69 terms through n = 660 (2026-11-03)
+ * Validated: full, pass, 701 terms through n = 700 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

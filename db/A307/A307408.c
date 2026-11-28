@@ -7,7 +7,7 @@
  * Formula:   a(n) = (Ω(n) - 1) * ω(n) + 2
  * Range:     u8 n <= 13440, u16 n <= 13440, u32 n <= 13440, u64 n <= 13440,
  *            u128 n <= 13440, big any n
- * Validated: standard, pass, 120 terms through n = 9927 (2026-11-01)
+ * Validated: full, pass, 13440 terms through n = 13440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

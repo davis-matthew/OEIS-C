@@ -10,9 +10,9 @@
  *            ≥ 0, c,d ∈ ℤ, f(x)=x·(3x+1)/2, and f(c) ≤ f(d) }. * The
  *            algorithm enumerates all square terms (2^a·5^b)^2 ≤ n, then *
  *            counts unordered pairs of f-values summing to the remainder
- * Range:     u8 n <= 608, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 209, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9785 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

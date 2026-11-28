@@ -12,7 +12,7 @@
  *            Σ_{p^e‖n} e·a(p) (multiplicativity)
  * Range:     i8 n <= 5040, i16 n <= 5040, i32 n <= 5040, i64 n <= 5040,
  *            i128 n <= 5040, big any n
- * Validated: standard, pass, 119 terms through n = 5002 (2026-11-03)
+ * Validated: full, pass, 5040 terms through n = 5040 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

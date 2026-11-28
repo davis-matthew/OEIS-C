@@ -9,7 +9,7 @@
  *            digits of d expressed in primorial base
  * Range:     u8 n <= 5039, u16 n <= 30030, u32 n <= 30030, u64 n <= 30030,
  *            u128 n <= 30030, big any n
- * Validated: standard, pass, 109 terms through n = 8804 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-20)
  * Helpers:   factor_u64, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

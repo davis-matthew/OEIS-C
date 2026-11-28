@@ -9,7 +9,7 @@
  *            (k+1)! read by rows. For 0 ≤ n < ∞
  * Range:     u8 n <= 18, u16 n <= 41, u32 n <= 88, u64 n <= 227,
  *            u128 n <= 624, big any n
- * Validated: standard, pass, 69 terms through n = 5133 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

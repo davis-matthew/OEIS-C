@@ -9,7 +9,7 @@
  *            p(n-27) + p(n-28) where p(k) = A000041(k) and p(k)=0 for k<0
  * Range:     u8 n <= 54, u16 n <= 104, u32 n <= 241, u64 n <= 648,
  *            u128 n <= 1962, big any n
- * Validated: standard, pass, 89 terms through n = 9887 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

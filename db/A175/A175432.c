@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the greatest k such that sigma(n) = m^k for some m ≥ 1
  *            (sigma = A000203, the sum of divisors)
- * Range:     u8 n <= 30, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 30, u16 n <= 268, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 116 terms through n = 9773 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

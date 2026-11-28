@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=46, a(n)=46*a(n-1)-2*(n-1)*a(n-2)
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 5, i64 n <= 11, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 606 (2026-11-03)
+ * Validated: full, pass, 658 terms through n = 657 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

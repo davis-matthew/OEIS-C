@@ -9,9 +9,9 @@
  *            A276086(n); m's factorization comes straight from the
  *            primorial-base digits of n, and divisors are enumerated as
  *            exponent vectors
- * Range:     u8 n <= 245, u16 n <= 11550, u32 n <= 11550, u64 n <= 11550,
+ * Range:     u8 n <= 218, u16 n <= 11550, u32 n <= 11550, u64 n <= 11550,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 110 terms through n = 9774 (2026-11-10)
+ * Validated: full, pass, 11551 terms through n = 11550 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

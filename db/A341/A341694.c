@@ -11,7 +11,7 @@
  *            T(n,k) read by antidiagonals upwards (n = d-pos+1, k = pos)
  * Range:     u8 n <= 118, u16 n <= 320, u32 n <= 941, u64 n <= 3230,
  *            u128 n <= 11016, big any n
- * Validated: standard, pass, 94 terms through n = 9686 (2026-11-10)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

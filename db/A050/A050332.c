@@ -10,7 +10,7 @@
  *            multiplicity). The empty factorization is counted for n = 1
  * Range:     u8 n <= 2519, u16 n <= 2519, u32 n <= 2519, u64 n <= 2519,
  *            u128 n <= 2519, big any n
- * Validated: standard, pass, 119 terms through n = 2286 (2026-11-01)
+ * Validated: full, pass, 2519 terms through n = 2519 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

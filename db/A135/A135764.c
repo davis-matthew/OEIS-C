@@ -11,7 +11,7 @@
  *            along descending antidiagonals
  * Range:     u8 n <= 42, u16 n <= 150, u32 n <= 558, u64 n <= 2142,
  *            u128 n <= 8382, big any n
- * Validated: standard, pass, 116 terms through n = 9194 (2026-11-01)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

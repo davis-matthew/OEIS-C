@@ -9,9 +9,9 @@
  * Formula:   a(n) = smallest k > n such that k^2 + n^2 is prime, gcd(k,n)=1
  *            and k,n have opposite parity (so (k^2-n^2,2kn,k^2+n^2) is a
  *            primitive Pythagorean triple with prime hypotenuse)
- * Range:     u8 n <= 11, u16 n <= 470, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 174, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9899 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

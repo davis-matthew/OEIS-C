@@ -11,7 +11,7 @@
  *            x^3*(3*x^6-20*x^5+57*x^4-91*x^3+116*x^2+105*x+10)/(1-x)^7
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 51, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 48 terms through n = 857 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

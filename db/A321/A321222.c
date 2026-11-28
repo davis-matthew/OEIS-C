@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{p|n} (1 - p^n) (OEIS A321222)
  * Range:     i8 n <= 4, i16 n <= 5, i32 n <= 9, i64 n <= 16, i128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 379 (2026-11-01)
+ * Validated: full, pass, 388 terms through n = 388 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

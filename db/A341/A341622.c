@@ -9,9 +9,9 @@
  *            where p is a Mersenne‑prime exponent and 0 ≤ e < p. * The
  *            implementation generates the numbers in increasing order using a
  *            * small min‑heap, without relying on any external libraries
- * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 61, u64 n <= 101,
- *            u128 n <= 221, big any n
- * Validated: standard, pass, 62 terms through n = 4756 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 54, u64 n <= 101,
+ *            u128 n <= 220, big any n
+ * Validated: full, pass, 5153 terms through n = 5153 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

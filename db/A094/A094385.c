@@ -5,57 +5,40 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn, tabl
- * Formula:   a(n) = T(r,c) where r = ⌊(√(8n+1)−1)/2⌋, c = n−r(r+1)/2. T(n,k)
- *            = binomial(2n,k−1)·binomial(2n−k−1,n−k)/n (n,k≥1), T(n,0)=0ⁿ.
- *            a(0)=1. The sequence is the triangle read by rows
+ * Formula:   T(n,k) = C(2n,k-1) C(2n-k-1,n-k)/n for n, k >= 1; T(n,0) = 0^n (exact)
  * Range:     u8 n <= 23, u16 n <= 48, u32 n <= 125, u64 n <= 361,
  *            u128 n <= 1195, big any n
- * Validated: standard, pass, 71 terms through n = 1279 (2026-11-01)
- * Helpers:   binomial, gcd
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/binomial.h"
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    /* find row r and the start index of that row */
-    idx_t r = 0;
-    idx_t start = 0;
-    while (n >= start + (r + 1)) {
-        start += r + 1;
-        r++;
-    }
-    /* column index c */
-    idx_t c = n - start;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
+}
 
-    if (r == 0)          /* the only element of row 0 */
-        return (seq_t)1;
-
-    if (c == 0)          /* entries T(r,0) for r≥1 are 0 */
-        return (seq_t)0;
-
-    /* compute the two binomial factors */
-    seq_t b1 = binomial(2 * r, c - 1);
-    seq_t b2 = binomial(2 * r - c - 1, r - c);
-
-    seq_t rseq = (seq_t)r;
-
-    /* reduce by gcd to avoid overflow in the product division */
-    seq_t g  = gcd(b1, rseq);
-    seq_t r1 = rseq / g;
-    seq_t b1d = b1 / g;
-
-    g  = gcd(b2, r1);
-    seq_t r2 = r1 / g;
-    seq_t b2d = b2 / g;
-
-    seq_t result = b1d * b2d;
-    if (r2 > (seq_t)1)
-        result = result / r2;
-
-    return result;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t c = N - r * (r + 1) / 2;
+    if (r == 0) return 1;
+    if (c == 0) return 0;
+    bn x = {0}, y = {0};
+    binom(&x, 2 * r, c - 1);
+    if (2 * r < c + 1) bn_set_u64(&y, 0); else binom(&y, 2 * r - c - 1, r - c);
+    bn_mul(&x, &x, &y);
+    bn_divmod_u32(&x, (uint32_t)r);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x); bn_free(&y);
+    return v;
 }

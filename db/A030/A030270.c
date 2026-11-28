@@ -8,7 +8,7 @@
  * Formula:   a(n) = (A001333(n) + A001333(floor((n+2)/2))) / 2
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 25, u64 n <= 51, u128 n <= 101,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 2438 (2026-11-03)
+ * Validated: full, pass, 2615 terms through n = 2614 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

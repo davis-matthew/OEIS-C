@@ -7,9 +7,9 @@
  * Formula:   a(n) = n*(p+1)/(3p) where p is the smallest prime divisor of n
  *            with p≡2 (mod 3); otherwise if n%3==0 a(n)=n/3; otherwise
  *            a(n)=(n-1)/3
- * Range:     u8 n <= 16, u16 n <= 7830, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9750 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

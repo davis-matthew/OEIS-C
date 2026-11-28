@@ -9,7 +9,7 @@
  *            d≡1 (mod 3), and P(m,k) = m!/(m-k+1)! (falling factorial)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 431 (2026-11-03)
+ * Validated: full, pass, 450 terms through n = 449 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

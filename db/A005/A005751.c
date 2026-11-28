@@ -11,7 +11,7 @@
  *            (U(x)^2 + U(x^2))/2 - (M(x)^2 - M(x^2))/2 ). Exp(M)...
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 18, u64 n <= 31, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 335 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            a(n‑j) for n ≥ 5 where binom(n, j) = n!/(j!(n‑j)!)
  * Range:     u8 n <= 10, u16 n <= 14, u32 n <= 19, u64 n <= 29, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 387 (2026-11-03)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

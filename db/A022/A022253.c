@@ -8,7 +8,7 @@
  *            coefficient [n,2]_{q=9})
  * Range:     u8 none, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 165 (2026-11-01)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

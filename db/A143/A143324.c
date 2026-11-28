@@ -9,7 +9,7 @@
  *            Sum_{d|n} k^d * mu(n/d) in antidiagonal order
  * Range:     u8 n <= 31, u16 n <= 61, u32 n <= 163, u64 n <= 423,
  *            u128 n <= 1113, big any n
- * Validated: standard, pass, 82 terms through n = 8645 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

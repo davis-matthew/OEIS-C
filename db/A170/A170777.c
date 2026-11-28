@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^8 * (n^5 + 1) / 2
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 31, u128 n <= 970,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 9338 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

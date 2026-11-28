@@ -12,7 +12,7 @@
  *            performed in seq_t.)
  * Range:     u8 n <= 5, u16 n <= 22, u32 n <= 67, u64 n <= 67, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 67 (2026-11-01)
+ * Validated: full, pass, 67 terms through n = 67 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

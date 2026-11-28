@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ((prime(n)-2)*(prime(n)-1)*(prime(n)+1))/4, where
  *            prime(n) is the nth prime (n ≥ 1)
- * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 285, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 257, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 927 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

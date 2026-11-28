@@ -10,7 +10,7 @@
  *            152, 499, -290, 6224, 6496, 41203, 52034, 256561}
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 15, u64 n <= 141, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 950 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

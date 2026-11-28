@@ -6,8 +6,8 @@
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^n in x * ∏_{k≥1}(1-x^(7k))(1-x^(17k))
  * Range:     i8 n <= 10000, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9220 (2026-11-03)
+ *            i128 n <= 10000, big n <= 9582
+ * Validated: full, timeout, 9583 terms through n = 9582 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

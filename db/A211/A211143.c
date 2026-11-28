@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of 2 × 2 matrices with entries in {-n,…,0,…,n} and
  *            determinant = n²
  * Range:     u8 n <= 5, u16 n <= 149, u32 n <= 3000, u64 n <= 3000,
- *            u128 n <= 3000, big any n
- * Validated: standard, pass, 57 terms through n = 2852 (2026-11-01)
+ *            u128 n <= 3000, big n <= 2533
+ * Validated: full, timeout, 2534 terms through n = 2533 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

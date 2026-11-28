@@ -8,7 +8,7 @@
  *            \rfloor (recurrence: a(n) = n + 2*a(floor(n/2)), a(1)=1)
  * Range:     u8 n <= 47, u16 n <= 5247, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 74 terms through n = 9902 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

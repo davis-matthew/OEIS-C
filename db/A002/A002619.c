@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/n^2)*Sum_{d|n} phi(d)^2*(n/d)!*d^(n/d)
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 14, u64 n <= 22, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

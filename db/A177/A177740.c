@@ -9,9 +9,9 @@
  *            3) when the partitions of each n are listed in descending
  *            lexicographic order. The function searches the triangular array
  *            defined by OEIS A177740
- * Range:     u8 n <= 700, u16 n <= 9549, u32 n <= 9549, u64 n <= 9549,
+ * Range:     u8 n <= 243, u16 n <= 9549, u32 n <= 9549, u64 n <= 9549,
  *            u128 n <= 9549, big any n
- * Validated: standard, pass, 111 terms through n = 8485 (2026-11-01)
+ * Validated: full, pass, 9547 terms through n = 9549 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

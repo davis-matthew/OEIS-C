@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2 * σ(n) (sum of the even divisors of 2n)
  * Range:     u8 n <= 59, u16 n <= 9239, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 78 terms through n = 9841 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = least k such that among numbers 1 + 2*n*x (1 ≤ x ≤ k)
  *            there are exactly n primes. (This is the index of the n-th prime
  *            in the arithmetic progression 1 (mod 2n).)
- * Range:     u8 n <= 7, u16 n <= 360, u32 n <= 2500, u64 n <= 2500,
+ * Range:     u8 n <= 7, u16 n <= 81, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 76 terms through n = 2294 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

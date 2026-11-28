@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  base, nonn
  * Formula:   number of 9's in the decimal expansion of n(n+1)/2
- * Range:     u8 n <= 24, u16 n <= 423, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 24, u16 n <= 363, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9405 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   digit_frequencies
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (isprime(n)? n : 0) + Sum_{p|n} v_p(n)
  * Range:     u8 n <= 36, u16 n <= 906, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 896 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -84,7 +84,8 @@ static void ensure_cache(idx_t n)
     if (cache_cap == 0) {
         cache_cap = 4;
         cache = mem_new(seq_t, cache_cap);
-    } else if (cache_cap <= n) {
+    }
+    if (cache_cap <= n) {
         size_t new_cap = cache_cap * 2;
         while (new_cap <= n)
             new_cap *= 2;

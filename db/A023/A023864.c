@@ -10,7 +10,7 @@
  *            F(m) is the mth Fibonacci number (F(0)=0,F(1)=1)
  * Range:     u8 n <= 8, u16 n <= 19, u32 n <= 42, u64 n <= 88, u128 n <= 181,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 961 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

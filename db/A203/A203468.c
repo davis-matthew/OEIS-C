@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the n-th positive integer that has exactly one proper
  *            divisor greater than 1 which is a triangular number
- * Range:     u8 n <= 3, u16 n <= 756, u32 n <= 1942, u64 n <= 1942,
+ * Range:     u8 n <= 3, u16 n <= 793, u32 n <= 1942, u64 n <= 1942,
  *            u128 n <= 1942, big any n
- * Validated: standard, pass, 72 terms through n = 1914 (2026-11-03)
+ * Validated: full, pass, 1942 terms through n = 1942 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

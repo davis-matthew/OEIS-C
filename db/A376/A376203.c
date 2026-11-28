@@ -8,9 +8,9 @@
  *            d = number of distinct prime factors p ≡ 1 (mod 6) of k,
  *            provided that • k has no prime factor ≡ 5 (mod 6), • the prime 3
  *            occurs at most once. Otherwise A376202(k) = 0
- * Range:     u8 n <= 201, u16 n <= 7814, u32 n <= 7814, u64 n <= 7814,
+ * Range:     u8 n <= 135, u16 n <= 7814, u32 n <= 7814, u64 n <= 7814,
  *            u128 n <= 7814, big any n
- * Validated: standard, pass, 86 terms through n = 7723 (2026-11-01)
+ * Validated: full, pass, 7814 terms through n = 7814 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,73 +8,40 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  base, easy, nonn
- * Formula:   a(n) = sum over all substrings S of length 1..⌊digits(n)/2⌋ of
- *            (number obtained by deleting S) * S, with the restriction that
- *            if n has an even number of digits and a substring has length
- *            exactly n/2, only the first such substring (starting before the
- *            middle) is used
- * Range:     u8 n <= 157, u16 n <= 10997, u32 n <= 20000, u64 n <= 20000,
+ * Formula:   a(n) = sum over the cyclic digit substrings S of n of length L
+ *            <= len/2 of (digits left, in order) * (digits of S, in order);
+ *            for L = len/2 each complementary pair is used once (the entry's
+ *            example for 12345 includes 15*234, a wrap-around substring)
+ * Range:     u8 n <= 157, u16 n <= 10998, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 118 terms through n = 9999 (2026-11-01)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Note: seq_t and idx_t are defined by the build environment. */
-
 #include <stddef.h>
 
+/* The old code used contiguous substrings only, which agrees up to 4 digits
+   and misses the wrap-around ones from 5 digits on (a(10010) = 2220). */
 seq_t a(idx_t n)
 {
-    /* Convert n to decimal digits. */
-    unsigned char digits[20];
-    idx_t len = 0;
-    idx_t tmp = n;
-    if (tmp == 0) {
-        digits[0] = 0;
-        len = 1;
-    } else {
-        while (tmp > 0) {
-            digits[len++] = (unsigned char)(tmp % 10);
-            tmp /= 10;
-        }
-        /* Reverse digits to have most significant digit first. */
-        for (idx_t i = 0; i < len / 2; ++i) {
-            unsigned char swap = digits[i];
-            digits[i] = digits[len - 1 - i];
-            digits[len - 1 - i] = swap;
-        }
-    }
-
-    /* Precompute powers of 10. */
-    seq_t pow10[21];
-    pow10[0] = (seq_t)1;
-    for (idx_t i = 1; i <= len; ++i) pow10[i] = pow10[i - 1] * (seq_t)10;
-
-    /* Prefix numbers: prefix[i] = value of first i digits (i from 0 to len). */
-    seq_t prefix[21];
-    prefix[0] = (seq_t)0;
-    for (idx_t i = 0; i < len; ++i)
-        prefix[i + 1] = prefix[i] * (seq_t)10 + (seq_t)digits[i];
-
-    /* Suffix numbers: suffix[i] = value of digits from i to len-1. */
-    seq_t suffix[22];
-    suffix[len] = (seq_t)0;
-    for (idx_t i = len; i-- > 0; )
-        suffix[i] = (seq_t)digits[i] * pow10[len - i - 1] + suffix[i + 1];
-
-    seq_t total = (seq_t)0;
-    idx_t half = len / 2;
-
-    for (idx_t i = 0; i < len; ++i) {
-        for (idx_t j = i; j < len; ++j) {
-            idx_t L = j - i + 1;
-            if (L > half) continue;
-            if ((len % 2 == 0) && (L == half) && (i >= half)) continue; /* avoid double counting */
-            seq_t sub = prefix[j + 1] - prefix[i] * pow10[L];
-            seq_t rem = prefix[i] * pow10[len - j - 1] + suffix[j + 1];
-            total += rem * sub;
+    unsigned char d[24];
+    int len = 0, L, i, k;
+    seq_t total = 0;
+    unsigned long long t = (unsigned long long)n;
+    do { d[len++] = (unsigned char)(t % 10); t /= 10; } while (t);
+    for (i = 0; i < len / 2; i++) { unsigned char c = d[i]; d[i] = d[len - 1 - i]; d[len - 1 - i] = c; }
+    for (L = 1; L <= len / 2; L++) {
+        int starts = (2 * L == len) ? L : len;     /* pairs {S, complement} once */
+        for (i = 0; i < starts; i++) {
+            seq_t s = 0, r = 0;
+            for (k = 0; k < len; k++) {             /* positions in original order */
+                int in = (k >= i && k < i + L) || (k < i + L - len);
+                if (in) s = s * 10 + (seq_t)d[k];
+                else    r = r * 10 + (seq_t)d[k];
+            }
+            total += s * r;
         }
     }
     return total;

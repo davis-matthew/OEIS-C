@@ -5,119 +5,103 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = number of even k such that φ(k) = m, where m is the n-th
- *            distinct value of the Euler totient sequence A002202
+ * Formula:   a(n) = number of even k with phi(k) = m, m the n-th value taken
+ *            by phi (A002202); totient values found in order by testing each
+ *            m, and k counted exactly by an inverse-totient recursion (even k:
+ *            the factor 2^e, e >= 1, is forced)
  * Range:     u8 n <= 7476, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 8725 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  The following fixed-size limit is sufficient for
-    n up to about 10000. */
-#define MAX_N 12000
-
+/* Exact inverse totient: m = prod p^e has phi(m) = prod p^(e-1) (p-1), so
+   the solutions of phi(m) = N are found by choosing, over primes p with
+   (p-1) | N in increasing order, the factors p^(e-1)(p-1) that multiply to
+   N. Counted by recursion; no table limit (the old code sieved phi up to a
+   fixed bound and missed the largest m, which can exceed 4N by far). */
 #include <stdint.h>
 #include <stdlib.h>
-#include "../utils/mem.h"
+#include "../utils/is_prime_u64.h"
 
-/*  seq_t and idx_t are defined by the build system  */
-static seq_t *seq_values = NULL;   /* 1‑based array: seq_values[n] = a(n) */
-static idx_t  seq_len   = 0;       /* number of values computed (should be >= MAX_N) */
+static uint64_t *INV_p = NULL;   /* primes p with (p-1) | N, increasing */
+static size_t INV_np = 0;
 
-static void precompute(void)
+static int INV_cmp(const void *x, const void *y)
 {
-    static int initialized = 0;
-    if (initialized) return;
-    initialized = 1;
-
-    /*  Start with a reasonable upper bound for totient generation  */
-    idx_t limit = 200000;            /* will be increased if needed   */
-    while (1) {
-        /*  Allocate necessary arrays  */
-        idx_t *phi = (idx_t *)calloc(limit + 1, sizeof(idx_t));
-        unsigned char *is_composite = (unsigned char *)calloc(limit + 1, sizeof(unsigned char));
-        unsigned char *seen = (unsigned char *)calloc(limit + 1, sizeof(unsigned char));
-        seq_t *even_cnt = mem_new(seq_t, limit + 1);
-
-        /*  Linear sieve for Euler's totient  */
-        idx_t *pr = (idx_t *)malloc((limit/10 + 10) * sizeof(idx_t));
-        idx_t pr_cnt = 0, pr_cap = limit/10 + 10;
-        phi[1] = 1;
-        for (idx_t i = 2; i <= limit; ++i) {
-            if (!is_composite[i]) {
-                if (pr_cnt == pr_cap) {
-                    pr_cap *= 2;
-                    pr = (idx_t *)realloc(pr, pr_cap * sizeof(idx_t));
-                }
-                pr[pr_cnt++] = i;
-                phi[i] = i - 1;
-            }
-            for (idx_t j = 0; j < pr_cnt; ++j) {
-                idx_t p = pr[j];
-                idx_t t = i * p;
-                if (t > limit) break;
-                is_composite[t] = 1;
-                if (i % p == 0) {
-                    phi[t] = phi[i] * p;
-                    break;
-                } else {
-                    phi[t] = phi[i] * (p - 1);
-                }
-            }
-        }
-        free(pr);
-
-        /*  Count even preimages and mark seen totient values  */
-        for (idx_t i = 1; i <= limit; ++i) {
-            if ((i & 1) == 0) {
-                even_cnt[phi[i]]++;
-            }
-            seen[phi[i]] = 1;
-        }
-
-        /*  Collect distinct totient values in ascending order  */
-        idx_t *distinct = (idx_t *)malloc((limit + 1) * sizeof(idx_t));
-        idx_t distinct_cnt = 0;
-        for (idx_t v = 1; v <= limit; ++v) {
-            if (seen[v]) {
-                distinct[distinct_cnt++] = v;
-            }
-        }
-
-        if (distinct_cnt >= MAX_N) {
-            /*  Prepare the final sequence array  */
-            seq_values = mem_new(seq_t, (MAX_N + 1));
-            seq_len = MAX_N;
-            for (idx_t i = 1; i <= MAX_N; ++i) {
-                seq_values[i] = even_cnt[distinct[i-1]];
-            }
-
-            /*  Free temporary arrays  */
-            free(phi);
-            free(is_composite);
-            free(seen);
-            mem_free(even_cnt);
-            free(distinct);
-            break;          /*  computation complete  */
-        }
-
-        /*  Not enough distinct values: increase limit and retry  */
-        free(phi);
-        free(is_composite);
-        free(seen);
-        mem_free(even_cnt);
-        free(distinct);
-        limit *= 2;
-    }
+    uint64_t u = *(const uint64_t *)x, v = *(const uint64_t *)y;
+    return (u > v) - (u < v);
 }
+
+static void INV_primes(uint64_t N)
+{
+    uint64_t d;
+    size_t cap = 64;
+    INV_np = 0;
+    free(INV_p);
+    INV_p = (uint64_t *)malloc(cap * sizeof(uint64_t));
+    if (!INV_p) exit(EXIT_FAILURE);
+    for (d = 1; d * d <= N; d++) {
+        if (N % d) continue;
+        uint64_t ds[2] = {d, N / d};
+        int k;
+        for (k = 0; k < (d * d == N ? 1 : 2); k++) {
+            if (is_prime_u64(ds[k] + 1)) {
+                if (INV_np == cap) {
+                    cap *= 2;
+                    INV_p = (uint64_t *)realloc(INV_p, cap * sizeof(uint64_t));
+                    if (!INV_p) exit(EXIT_FAILURE);
+                }
+                INV_p[INV_np++] = ds[k] + 1;
+            }
+        }
+    }
+    qsort(INV_p, INV_np, sizeof(uint64_t), INV_cmp);
+}
+
+/* number of ways to write N as a product of p^(e-1)(p-1) over distinct
+   primes INV_p[i..], in increasing order (m = 1 for the empty product) */
+static uint64_t INV_count(uint64_t N, size_t i)
+{
+    uint64_t c = (N == 1) ? 1 : 0;
+    for (; i < INV_np; i++) {
+        uint64_t p = INV_p[i], f = p - 1;
+        if (f > N) break;
+        if (N % f) continue;
+        for (;;) {
+            c += INV_count(N / f, i + 1);
+            if ((N / f) % p) break;
+            f *= p;
+        }
+    }
+    return c;
+}
+
+/* number of solutions with the prime 2 present (INV_p[0] = 2 always) */
+static uint64_t INV_count_even(uint64_t N)
+{
+    uint64_t f = 1, c = 0;          /* 2^(e-1) (2-1) = 2^(e-1) */
+    for (;;) {
+        if (N % f) break;
+        c += INV_count(N / f, 1);
+        f *= 2;
+    }
+    return c;
+}
+
+static uint64_t A143422_m = 0, A143422_k = 0;   /* the k-th totient value is m */
 
 seq_t a(idx_t n)
 {
-    precompute();
-    if (n == 0) return 0;               /* offset is 1, but n>=1 in calls */
-    if (n > seq_len) return 0;           /* safety: shouldn't happen for given limits */
-    return seq_values[n];
+    if (n < 1) return (seq_t)0;
+    if ((uint64_t)n <= A143422_k) { A143422_m = 0; A143422_k = 0; }
+    while (A143422_k < (uint64_t)n) {
+        A143422_m++;
+        INV_primes(A143422_m);
+        if (INV_count(A143422_m, 0) > 0) A143422_k++;
+    }
+    INV_primes(A143422_m);
+    return (seq_t)INV_count_even(A143422_m);
 }

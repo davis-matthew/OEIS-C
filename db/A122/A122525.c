@@ -7,8 +7,8 @@
  * Keywords:  nonn, tabl
  * Formula:   not stated
  * Range:     u8 n <= 16, u16 n <= 30, u32 n <= 62, u64 n <= 160,
- *            u128 n <= 419, big any n
- * Validated: standard, pass, 61 terms through n = 9913 (2026-11-01)
+ *            u128 n <= 390, big any n
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

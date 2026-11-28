@@ -9,9 +9,9 @@
  * Formula:   a(n) = 1 if A023900(n) > 0 and phi(A023900(n)) ==
  *            A023900(phi(n)), otherwise a(n) = 0. A023900 is the Dirichlet
  *            inverse of Euler's totient function
- * Range:     u8 n <= 6452, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 136 terms through n = 9628 (2026-11-01)
+ * Range:     u8 n <= 331, u16 n <= 25897, u32 n <= 26163, u64 n <= 26358,
+ *            u128 n <= 26302, big n <= 12819
+ * Validated: full, timeout, 12819 terms through n = 12819 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

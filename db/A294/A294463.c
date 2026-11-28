@@ -9,7 +9,7 @@
  *            Implementation uses memoisation to answer queries in any order
  * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 11, i64 n <= 19, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 402 (2026-11-01)
+ * Validated: full, pass, 426 terms through n = 425 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

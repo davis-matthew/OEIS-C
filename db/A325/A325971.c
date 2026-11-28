@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least k >= A007947(n) with gcd(k-n, k+n-sigma(n)) = 1
  *            (search over k)
- * Range:     u8 n <= 254, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 155, u16 n <= 19439, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 106 terms through n = 9535 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

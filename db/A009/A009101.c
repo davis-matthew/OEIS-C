@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 136, u16 n <= 24566, u32 n <= 30000, u64 n <= 30000,
  *            u128 n <= 30000, big any n
- * Validated: standard, pass, 75 terms through n = 9819 (2026-11-01)
+ * Validated: full, pass, 30001 terms through n = 30000 (2026-11-20)
  * Helpers:   digit_frequencies, digit_product
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

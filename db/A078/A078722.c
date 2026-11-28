@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = prime( n*(n+1)/2 + 2 ) (prime(1)=2)
- * Range:     u8 n <= 9, u16 n <= 113, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 974 (2026-11-01)
+ * Range:     u8 n <= 9, u16 n <= 113, u32 n <= 804, u64 n <= 799,
+ *            u128 n <= 795, big n <= 794
+ * Validated: full, timeout, 795 terms through n = 794 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} d^(n-d+1)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 29, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 596 (2026-11-03)
+ * Validated: full, pass, 599 terms through n = 599 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

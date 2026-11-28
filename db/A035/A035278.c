@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) * (10*n - 1); a(1) = 1
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 309 (2026-11-03)
+ * Validated: full, pass, 320 terms through n = 320 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,15 +28,16 @@ extern seq_t a(idx_t n)
 
     /* Ensure cache is allocated up to n */
     if (!cache) {
-        /* Allocate for indices 0..n */
-        cache_len = n + 1;
+        /* Allocate for indices 0..1; the code below extends it to n */
+        cache_len = 2;
         cache = mem_new(seq_t, cache_len);
         if (!cache) return 0; /* malloc failure; caller must handle */
         cache[0] = 0;        /* unused */
         if (n >= 1) {
             cache[1] = 1;    /* a(1) = 1 */
         }
-    } else if ((size_t)n + 1 > cache_len) {
+    }
+    if ((size_t)n + 1 > cache_len) {
         /* Extend the cache to hold up to n */
         size_t old_len = cache_len;
         cache_len = n + 1;

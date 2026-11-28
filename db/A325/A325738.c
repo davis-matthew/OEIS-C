@@ -8,7 +8,7 @@
  *            floor(e*k/2), k >= 0, with offset 1
  * Range:     i8 n <= 10, i16 n <= 19, i32 n <= 38, i64 n <= 68, i128 n <= 132,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 195 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

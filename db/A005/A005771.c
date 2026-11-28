@@ -9,9 +9,9 @@
  *            Burnside over S_k: f_k(n) = (1/k!) * Sum_{sigma in S_k} [x^n]
  *            Prod_{cycles C of sigma on subsets} 1/(1-x^|C|), and a(n) =
  *            f_5(n) - f_4(n)
- * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 14, u64 n <= 45, u128 n <= 229,
+ * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 14, u64 n <= 45, u128 n <= 221,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 982 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

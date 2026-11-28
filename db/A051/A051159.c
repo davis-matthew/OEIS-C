@@ -8,9 +8,9 @@
  * Formula:   a(n) = T(floor((sqrt(8*n+1)-1)/2), n - floor(r*(r+1)/2)) where
  *            T(r,k) = binom(r%2, k%2) * binom(r/2, k/2). The triangle is
  *            flattened row‑major; a(0)=1, a(1)=1, a(2)=1, a(3)=1, …
- * Range:     u8 n <= 260, u16 n <= 756, u32 n <= 2518, u64 n <= 7380,
+ * Range:     u8 n <= 260, u16 n <= 756, u32 n <= 1982, u64 n <= 7380,
  *            u128 n <= 7380, big any n
- * Validated: standard, pass, 121 terms through n = 5937 (2026-11-01)
+ * Validated: full, pass, 7381 terms through n = 7380 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

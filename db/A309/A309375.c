@@ -11,7 +11,7 @@
  *            Long stretches with the same floor(p/s) are handled i...
  * Range:     u8 n <= 7, u16 n <= 61, u32 n <= 5527, u64 n <= 5527,
  *            u128 n <= 5527, big any n
- * Validated: standard, pass, 58 terms through n = 5355 (2026-11-08)
+ * Validated: full, pass, 5527 terms through n = 5527 (2026-11-20)
  * Helpers:   is_prime_u64, mulmod, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

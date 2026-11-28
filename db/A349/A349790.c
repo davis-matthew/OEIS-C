@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n) = -Sum_{d|n, d < n} lpf(n/d) * a(d)
  * Range:     i8 n <= 29, i16 n <= 839, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9631 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -47,7 +47,6 @@ static void ensure_cache(idx_t n)
         a_cache[1]      = (seq_t)1;     /* a(1) = 1 */
         a_computed[1]   = true;
         last_computed   = 1;
-        return;
     }
     if (a_cap <= n) {
         idx_t new_cap = n + 1;

@@ -9,9 +9,9 @@
  *            σ(m) is the sum of divisors of m. The XOR-Moebius transform of
  *            A318467. The function factorises n once and enumerates all
  *            square‑free divisors via subsets of the distinct prime factors
- * Range:     u8 n <= 16, u16 n <= 490, u32 n <= 65536, u64 n <= 65537,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 65536, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 92 terms through n = 9647 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

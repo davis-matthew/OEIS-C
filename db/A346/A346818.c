@@ -10,7 +10,7 @@
  *            of partitions of s into distinct parts (p_d[0]=1). a(0)=6
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 21, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 483 (2026-11-03)
+ * Validated: full, pass, 571 terms through n = 570 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            build: sum 2^E*(m!/z_j), then divide by m!. Fixed build: each...
  * Range:     u8 n <= 8, u16 n <= 10, u32 n <= 14, u64 n <= 19, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 99 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   gcd_i64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = (number of partitions of n into distinct odd parts) minus
  *            1 if n is odd (to exclude the one‑part partition)
  * Range:     u8 n <= 63, u16 n <= 164, u32 n <= 487, u64 n <= 1605,
- *            u128 n <= 5684, big any n
- * Validated: standard, pass, 84 terms through n = 9880 (2026-11-03)
+ *            u128 n <= 5684, big n <= 6832
+ * Validated: full, timeout, 6833 terms through n = 6832 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

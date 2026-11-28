@@ -8,9 +8,9 @@
  *            (31*n^2 + 9)/4 if n > 0 is odd * This expression is equivalent
  *            to the recurrence * a(n) = 2*a(n-1) - 2*a(n-3) + a(n-4) for n >
  *            4
- * Range:     u8 n <= 2, u16 n <= 90, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 45, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 60 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

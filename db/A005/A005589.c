@@ -8,7 +8,7 @@
  * Formula:   count letters in English name of n (no spaces, no hyphens)
  * Range:     u8 n <= 11159, u16 n <= 11159, u32 n <= 11159, u64 n <= 11159,
  *            u128 n <= 11159, big any n
- * Validated: standard, pass, 137 terms through n = 9302 (2026-11-01)
+ * Validated: full, pass, 11160 terms through n = 11159 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

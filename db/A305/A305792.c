@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{d|n, d<n} prime(A286622(d)-1)
  * Range:     u8 n <= 23, u16 n <= 59, u32 n <= 167, u64 n <= 419,
  *            u128 n <= 2519, big any n
- * Validated: standard, pass, 96 terms through n = 7348 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem, nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

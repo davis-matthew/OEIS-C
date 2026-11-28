@@ -7,7 +7,7 @@
  * Formula:   a(n) = k such that sigma(k) ≡ 2 (mod 8)
  * Range:     u8 n <= 34, u16 n <= 4782, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 83 terms through n = 9805 (2026-11-03)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

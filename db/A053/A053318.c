@@ -9,7 +9,7 @@
  *            a(1) = 2 (offset 1)
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 19, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 925 (2026-11-03)
+ * Validated: full, pass, 999 terms through n = 999 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

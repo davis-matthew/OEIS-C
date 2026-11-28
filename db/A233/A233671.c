@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = the nth integer k such that prime(k)^2 <
  *            prime(k-1)*prime(k+1)
- * Range:     u8 n <= 25, u16 n <= 3467, u32 n <= 3467, u64 n <= 10000,
+ * Range:     u8 n <= 25, u16 n <= 3136, u32 n <= 3136, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9380 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

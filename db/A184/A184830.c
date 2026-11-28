@@ -9,7 +9,7 @@
  *            (A000961(n) mod k), or 0 when no such k exists
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 9790, u64 n <= 9790,
  *            u128 n <= 9790, big any n
- * Validated: standard, pass, 76 terms through n = 9019 (2026-11-03)
+ * Validated: full, pass, 9790 terms through n = 9790 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

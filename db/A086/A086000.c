@@ -6,9 +6,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  easy, nonn
  * Formula:   not stated
- * Range:     u8 none, u16 n <= 22, u32 n <= 778, u64 n <= 10001,
- *            u128 n <= 10001, big any n
- * Validated: standard, pass, 68 terms through n = 9858 (2026-11-01)
+ * Range:     u8 none, u16 n <= 22, u32 n <= 165, u64 n <= 5586,
+ *            u128 n <= 5303, big n <= 1877
+ * Validated: full, timeout, 1876 terms through n = 1877 (2026-11-20)
  * Helpers:   build_spf, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

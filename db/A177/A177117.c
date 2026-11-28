@@ -11,7 +11,7 @@
  *            Σ_{p=0}^{n} a(p)*a(n-p) - 2*(n+1)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 29, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1332 (2026-11-03)
+ * Validated: full, pass, 1356 terms through n = 1355 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

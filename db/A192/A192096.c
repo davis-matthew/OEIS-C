@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2 * coefficient of x^n in ∏_{k≥1} (1 + 2·x^k + x^{2k})
  * Range:     u8 n <= 10, u16 n <= 33, u32 n <= 109, u64 n <= 379,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 954 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

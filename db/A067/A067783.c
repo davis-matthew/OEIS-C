@@ -11,7 +11,7 @@
  *            indices can be answered in O(1). This implementation wo...
  * Range:     u8 n <= 17, u16 n <= 42, u32 n <= 44, u64 n <= 57, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 57 (2026-11-03)
+ * Validated: full, pass, 57 terms through n = 57 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

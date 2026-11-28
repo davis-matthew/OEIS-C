@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 10, u16 n <= 110, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9337 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -43,10 +43,10 @@ seq_t a(idx_t n) {
         ++d;
     }
 
-    /* If zero digit exists, smallest multiple containing only n's digits is 10*n */
-    if (has_zero) {
-        return ((seq_t)nn) * 10;
-    }
+    /* 10n always qualifies when n has a zero digit, but a smaller multiple
+       can too (a(150) = 7*150 = 1050; the entry's comment that a(k) = 10k
+       then is not right), so the search below runs in every case */
+    (void)has_zero;
 
     /* Precompute 10^d */
     uint64_t pow10 = 1;

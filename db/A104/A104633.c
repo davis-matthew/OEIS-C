@@ -9,7 +9,7 @@
  *            k*(k-r-1)*(k-r-2)/2
  * Range:     u8 n <= 94, u16 n <= 4492, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 74 terms through n = 4604 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

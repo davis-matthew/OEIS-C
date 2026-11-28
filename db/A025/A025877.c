@@ -7,7 +7,7 @@
  * Formula:   a(n)=a(n-5)+a(n-6)+a(n-8), with a(0)=1 and a(n)=0 for negative n
  * Range:     u8 n <= 339, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 90 terms through n = 4984 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

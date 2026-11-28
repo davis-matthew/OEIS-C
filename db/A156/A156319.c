@@ -7,9 +7,9 @@
  * Formula:   a(n) is produced by reading the triangle defined by T(r,c) = 1
  *            if r = c, 2 if c = r-1, and 0 otherwise, row by row. This
  *            function maps the column–row index n to that triangle entry
- * Range:     u8 n <= 44, u16 n <= 5049, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 44, u16 n <= 2924, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 107 terms through n = 4698 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

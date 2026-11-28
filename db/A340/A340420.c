@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look
  * Formula:   not stated
- * Range:     u8 n <= 30, u16 n <= 8415, u32 n <= 65536, u64 n <= 65536,
+ * Range:     u8 n <= 30, u16 n <= 6366, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 87 terms through n = 8415 (2026-11-03)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

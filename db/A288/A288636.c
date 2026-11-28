@@ -4,87 +4,61 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(1) = 0; for n > 1, a(n) = 1 + max{ a(e) | n = b^e with b > 1,
- *            e > 1 }. If n is not an exact power, a(n) = 1
+ * Formula:   a(1) = 0; for n > 1 write n = b^e with b not a perfect power
+ *            (e the largest exponent); a(n) = 1 if e = 1, else 1 + a(e)
  * Range:     u8 n <= 65536, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 103 terms through n = 9779 (2026-11-01)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Multiply base^exp, stopping if intermediate value would exceed limit. */
-static idx_t pow_limit(idx_t base, idx_t exp, idx_t limit)
+#include <stdint.h>
+
+/* n = b^e with b not a perfect power and e maximal (unique); the tower is
+   b^(tower of e), so a(n) = 1 + a(e) for e > 1, a(n) = 1 if n is not a
+   perfect power, a(1) = 0. (Taking the best over every b^e, as the old code
+   did, counted 4096 = 8^4 as height 1 + a(4) = 3; the tower is 2^12, height
+   2.) */
+
+/* r with r^e == n, or 0 */
+static uint64_t A288636_root(uint64_t n, unsigned e)
 {
-    idx_t result = 1;
-    for (idx_t i = 0; i < exp; ++i)
-    {
-        if (base == 0) return 0;
-        if (limit / base < result)   /* would overflow or exceed limit */
-            return limit + 1;
-        result *= base;
+    uint64_t lo = 1, hi = 1;
+    while (hi <= n) {           /* bracket: hi^e > n */
+        unsigned __int128 v = 1;
+        unsigned i;
+        for (i = 0; i < e && v <= n; i++) v *= hi;
+        if (v > n) break;
+        hi *= 2;
     }
-    return result;
+    while (lo + 1 < hi) {
+        uint64_t mid = lo + (hi - lo) / 2;
+        unsigned __int128 v = 1;
+        unsigned i;
+        for (i = 0; i < e && v <= n; i++) v *= mid;
+        if (v <= n) lo = mid; else hi = mid;
+    }
+    {
+        unsigned __int128 v = 1;
+        unsigned i;
+        for (i = 0; i < e; i++) v *= lo;
+        return v == n ? lo : 0;
+    }
 }
 
-/* Integer e‑th root of n: returns r if r^e == n, otherwise 0. */
-static idx_t int_root(idx_t n, idx_t e)
+static unsigned A288636_h(uint64_t n)
 {
-    if (e == 1) return n;
-    if (n < 2)   return 0;
-
-    /* Find an upper bound for the root using doubling. */
-    idx_t low = 2;
-    idx_t high = 2;
-    while (pow_limit(high, e, n) <= n)
-    {
-        high <<= 1;
-        if (high > n)
-        {
-            high = n;
-            break;
-        }
-    }
-
-    /* Binary search between low and high. */
-    while (low <= high)
-    {
-        idx_t mid = low + ((high - low) >> 1);
-        idx_t val = pow_limit(mid, e, n);
-        if (val == n) return mid;
-        if (val < n)  low = mid + 1;
-        else          high = mid - 1;
-    }
-    return 0;
-}
-
-/* Recursive computation of a(n). */
-static seq_t compute_height(idx_t n)
-{
-    if (n <= 1) return (seq_t)0;
-
-    seq_t best = (seq_t)1;  /* default if n is not a perfect power */
-
-    /* Iterate over all possible exponents e ≥ 2 with 2^e ≤ n. */
-    for (idx_t e = 2; ; ++e)
-    {
-        if (pow_limit(2, e, n) > n) break;   /* 2^e would exceed n */
-
-        idx_t root = int_root(n, e);
-        if (root >= 2 && pow_limit(root, e, n) == n)
-        {
-            seq_t sub = compute_height(e);
-            seq_t candidate = sub + (seq_t)1;
-            if (candidate > best) best = candidate;
-        }
-    }
-    return best;
+    unsigned e;
+    if (n <= 1) return 0;
+    for (e = 63; e >= 2; e--)            /* largest e first */
+        if (A288636_root(n, e) >= 2)
+            return 1 + A288636_h(e);
+    return 1;
 }
 
 seq_t a(idx_t n)
 {
-    /* This function is deliberately free of static storage; it
-       recomputes the value on each call but remains fast for n ≤ 10000. */
-    return compute_height(n);
+    return (seq_t)A288636_h((uint64_t)n);
 }

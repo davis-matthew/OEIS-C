@@ -11,7 +11,7 @@
  *            connected bicolored graphs invariant under color...
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 15, u64 n <= 21, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 47 (2026-11-03)
+ * Validated: full, pass, 51 terms through n = 50 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

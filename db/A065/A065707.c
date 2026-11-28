@@ -11,7 +11,7 @@
  *            (n-j-1) / (j+1) (for 0 ≤ j < n-1) * Then a(n) = (Σ...
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 7, i64 n <= 13, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 350 (2026-11-01)
+ * Validated: full, pass, 361 terms through n = 360 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

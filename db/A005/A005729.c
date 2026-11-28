@@ -12,7 +12,7 @@
  *            e(p) = 0
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 143, u64 n <= 359,
  *            u128 n <= 2519, big any n
- * Validated: standard, pass, 76 terms through n = 10000 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            d>1 of N, else 2^(Sum_{d|N,d>1} phi(d)/(2*ord_d(u)))
  * Range:     u8 n <= 12, u16 n <= 21, u32 n <= 37, u64 n <= 70, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 184 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

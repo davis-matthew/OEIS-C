@@ -10,7 +10,7 @@
  *            indices of n that are >= j
  * Range:     i8 n <= 37, i16 n <= 105, i32 n <= 261, i64 n <= 621,
  *            i128 n <= 1437, big any n
- * Validated: standard, pass, 96 terms through n = 9788 (2026-11-08)
+ * Validated: full, pass, 12000 terms through n = 12000 (2026-11-20)
  * Helpers:   factor_u64, nth_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

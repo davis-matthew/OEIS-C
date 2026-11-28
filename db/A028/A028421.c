@@ -5,81 +5,32 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  tabl, nonn
- * Formula:   not stated
+ * Formula:   T(n,k) = (k+1) c(n+1,k+1), c the unsigned Stirling numbers of the first
+ *            kind: c(m+1,j) = m c(m,j) + c(m,j-1)
  * Range:     u8 n <= 15, u16 n <= 36, u32 n <= 79, u64 n <= 211,
  *            u128 n <= 595, big any n
- * Validated: standard, pass, 61 terms through n = 1256 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Triangle T(n,k):
-   T(0,0) = 1
-   T(n,0) = n * T(n-1,0)                     (n ≥ 1)
-   T(n,k) = n * T(n-1,k) + ((k+1)/k) * T(n-1,k-1)   (1 ≤ k ≤ n)
-   Each a(n) is the flattened triangle read by rows:
-   a(n) = T(r,k) where  n = r*(r+1)/2 + k   and 0 ≤ k ≤ r
-   The function below computes a(n) directly from this definition. */
-
-#include <stdlib.h>
-#include <math.h>
+#include <stdint.h>
 #include "../utils/mem.h"
 
-/* Computes the n-th term of A028421. */
+/* additions and multiplications only (exact mod 2^w in fixed widths) */
 seq_t a(idx_t n)
 {
-    /* Find row r and column k such that n = r*(r+1)/2 + k. */
-    /* Start with an initial guess using double sqrt. */
-    double sqrt_val = sqrt((double)n * 8.0 + 1.0);
-    size_t r = (size_t)((sqrt_val - 1.0) / 2.0);
-
-    /* Adjust r to satisfy r*(r+1)/2 ≤ n < (r+1)*(r+2)/2. */
-    while ((r + 1) * (r + 2) / 2 <= n) ++r;
-    while (r * (r + 1) / 2 > n) --r;
-
-    size_t k = (size_t)n - r * (r + 1) / 2;
-
-    /* If k > r (can happen for n out of range) return 0. */
-    if (k > r) return (seq_t)0;
-
-    /* Special case: first column is factorial. */
-    if (k == 0) {
-        seq_t fact = 1;
-        for (size_t i = 2; i <= r; ++i)
-            fact = fact * (seq_t)i;
-        return fact;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2, M = r + 1;   /* need c(M, k+1) */
+    seq_t *c = mem_new(seq_t, M + 2);
+    c[0] = 1;                                      /* c(0,0) */
+    for (uint64_t m = 0; m < M; m++) {             /* row m -> m+1 */
+        for (uint64_t j = m + 1; j >= 1; j--) c[j] = (seq_t)m * c[j] + c[j - 1];
+        c[0] = (seq_t)m * c[0];
     }
-
-    /* If r == 0 we already handled k==0; otherwise r >= 1. */
-    size_t maxlen = r + 1;
-    seq_t *prev = mem_new(seq_t, maxlen);
-    seq_t *curr = mem_new(seq_t, maxlen);
-    if (!prev || !curr) {
-        /* In case of allocation failure return 0. */
-        mem_free(prev); mem_free(curr);
-        return (seq_t)0;
-    }
-
-    prev[0] = 1;                          /* T(0,0) = 1 */
-
-    for (size_t nrow = 1; nrow <= r; ++nrow) {
-        curr[0] = (seq_t)nrow * prev[0];   /* T(n,0) = n*T(n-1,0) */
-
-        for (size_t col = 1; col <= nrow; ++col) {
-            seq_t term1 = (col <= nrow - 1) ? (seq_t)nrow * prev[col] : 0;
-            seq_t term2 = (seq_t)(col + 1) * prev[col - 1] / (seq_t)col;
-            curr[col] = term1 + term2;     /* T(n, k) recurrence */
-        }
-
-        /* swap prev and curr for next iteration */
-        seq_t *tmp = prev;
-        prev = curr;
-        curr = tmp;
-    }
-
-    seq_t result = prev[k];
-    mem_free(prev);
-    mem_free(curr);
-    return result;
+    seq_t v = (seq_t)(k + 1) * c[k + 1];
+    mem_free(c);
+    return v;
 }

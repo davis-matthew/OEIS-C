@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥0} 1/(1 - x^(k^k))
  * Range:     u8 n <= 39, u16 n <= 330, u32 n <= 6991, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 8406 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

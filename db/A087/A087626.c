@@ -7,9 +7,9 @@
  * Formula:   a(n) defined by the 5‑term linear recurrence
  *            (6+4*n)*a(n)+(-6-4*n)*a(n+1)+(-18-4*n)*a(n+2)+(24+5*n)*a(n+3)+(-6-n)*a(n+4)=0
  *            with initial values a(0)=1, a(1)=2, a(2)=5, a(3)=13
- * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 37, u128 n <= 70,
+ * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 37, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1752 (2026-11-03)
+ * Validated: full, pass, 1763 terms through n = 1762 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

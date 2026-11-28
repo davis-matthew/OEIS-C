@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth prime of the form 3·k³+5, with k starting at 0
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 111, u64 n <= 2600,
  *            u128 n <= 2600, big any n
- * Validated: standard, pass, 45 terms through n = 2129 (2026-11-03)
+ * Validated: full, pass, 2600 terms through n = 2600 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

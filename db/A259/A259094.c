@@ -9,7 +9,7 @@
  *            number of partitions of n into odd parts of size < 2k
  * Range:     u8 n <= 771, u16 n <= 4640, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 121 terms through n = 9458 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            Initial terms a(1)…a(18) are listed below
  * Range:     u8 none, u16 n <= 15, u32 n <= 60, u64 n <= 148, u128 n <= 192,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 142 (2026-11-03)
+ * Validated: full, pass, 192 terms through n = 192 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,9 +41,11 @@ static void ensure_cache(idx_t n)
         cache_cap = n > 36 ? n * 2 : 36;
         cache     = mem_new(seq_t, cache_cap);
         if (!cache) return;
-    } else if ((size_t)n > cache_cap) {
+    } else if ((size_t)n >= cache_cap) {
+        /* buf[n] is written, so the capacity must exceed n (the old check n > cap
+           let n == cap write one past the end and corrupt the heap) */
         size_t new_cap = cache_cap * 2;
-        if (new_cap < (size_t)n) new_cap = n * 2;
+        if (new_cap <= (size_t)n) new_cap = n * 2 + 1;
         seq_t *tmp = mem_resize(seq_t, cache, new_cap);
         if (!tmp) return;
         cache     = tmp;

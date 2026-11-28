@@ -11,7 +11,7 @@
  *            A'(x) = 1 + A(A(x)): a(n+1) = n! [x^n] A(A(x)) for n >= 1.)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 18, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 316 (2026-11-03)
+ * Validated: full, pass, 320 terms through n = 320 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

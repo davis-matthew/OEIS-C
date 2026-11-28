@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A181819(n) / gcd(n, A181819(n)), where A181819(n) =
  *            Product prime(e_i) for n = Product prime_i^e_i
- * Range:     u8 n <= 763, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8801 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

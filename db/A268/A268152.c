@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4^(2*n-1)*n*(36*n^3-84*n^2+67*n-17) with a(0)=0
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 11, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 799 (2026-11-01)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

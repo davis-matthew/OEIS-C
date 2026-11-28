@@ -11,7 +11,7 @@
  *            b_k = period[(k-1) mod 30]
  * Range:     u8 n <= 52, u16 n <= 147, u32 n <= 465, u64 n <= 1598,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 80 terms through n = 2372 (2026-11-03)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

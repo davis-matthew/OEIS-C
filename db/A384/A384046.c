@@ -10,7 +10,7 @@
  *            sequence a(n) is the nth element of this flattened triangle
  * Range:     u8 n <= 10204, u16 n <= 10204, u32 n <= 10204, u64 n <= 10204,
  *            u128 n <= 10204, big any n
- * Validated: standard, pass, 111 terms through n = 9323 (2026-11-01)
+ * Validated: full, pass, 10204 terms through n = 10204 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

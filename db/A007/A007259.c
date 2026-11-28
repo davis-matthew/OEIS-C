@@ -11,7 +11,7 @@
  *            a(0) = 1, where A000593(k) is the sum of the odd divisors of k
  * Range:     i8 n <= 3, i16 n <= 13, i32 n <= 49, i64 n <= 179, i128 n <= 670,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 9125 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

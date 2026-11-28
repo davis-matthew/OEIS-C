@@ -9,7 +9,7 @@
  *            the OEIS definition of A096769
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 441 (2026-11-01)
+ * Validated: full, pass, 444 terms through n = 444 (2026-11-20)
  * Helpers:   is_square_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

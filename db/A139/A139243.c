@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2^(p_{n+2}) - 2*2^(p_{n+1}) + 2^(p_n)) / 4
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 421 (2026-11-01)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

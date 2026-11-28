@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A351546(n) / gcd(n, A351546(n)), where A351546(n) is the
  *            largest unitary divisor of sigma(n) coprime to A003961(n)
- * Range:     u8 n <= 16, u16 n <= 2473, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 103 terms through n = 8246 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, gcd, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

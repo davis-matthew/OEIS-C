@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{i=1}^{7} (4^(n-i+1)-1)/(4^i-1)
  * Range:     u8 none, u16 none, u32 n <= 7, u64 n <= 11, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 188 (2026-11-01)
+ * Validated: full, pass, 194 terms through n = 200 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

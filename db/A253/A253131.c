@@ -11,7 +11,7 @@
  *            a(6)=2452, a(7)=4083
  * Range:     u8 n <= 2, u16 n <= 15, u32 n <= 121, u64 n <= 121,
  *            u128 n <= 121, big any n
- * Validated: standard, pass, 50 terms through n = 112 (2026-11-03)
+ * Validated: full, pass, 121 terms through n = 121 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

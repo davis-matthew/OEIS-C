@@ -14,7 +14,7 @@
  *            a(n)=T(floor(sqrt(n)), n - (floor(sqrt(n)))^2)
  * Range:     u8 n <= 87, u16 n <= 266, u32 n <= 807, u64 n <= 2859,
  *            u128 n <= 10200, big any n
- * Validated: standard, pass, 90 terms through n = 9816 (2026-11-01)
+ * Validated: full, pass, 10201 terms through n = 10200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

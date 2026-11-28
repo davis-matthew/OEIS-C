@@ -10,7 +10,7 @@
  *            Example: n = 1 → primes 2,3, sum 5 → a(1) = 235
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 94, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 46 terms through n = 9525 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,8 @@ static void ensure_primes(idx_t need)
     if (prime_cap == 0) {
         prime_cap = 16;
         prime_cache = (uint64_t *)malloc(prime_cap * sizeof(uint64_t));
-    } else if (prime_cap < (size_t)need) {
+    }
+    if (prime_cap < (size_t)need) {
         while (prime_cap < (size_t)need)
             prime_cap <<= 1;
         prime_cache = (uint64_t *)realloc(prime_cache, prime_cap * sizeof(uint64_t));

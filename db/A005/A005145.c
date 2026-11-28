@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(floor(1/2 + sqrt(2*n)))
  * Range:     u8 n <= 1485, u16 n <= 7875, u32 n <= 7875, u64 n <= 7875,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 82 terms through n = 6930 (2026-11-03)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            a(n-1)*a(n-2) if n is even
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 11, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 23 (2026-11-03)
+ * Validated: full, pass, 23 terms through n = 23 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

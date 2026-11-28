@@ -11,7 +11,7 @@
  *            For example, a(10)=11, a(11)=20, a(100)=110
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 51 terms through n = 7039 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   num_digits_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

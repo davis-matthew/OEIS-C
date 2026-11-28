@@ -12,7 +12,7 @@
  *            1: e(0) = 1, n*e(n) = Sum_{k=1..n} u(k)*e(n-k), a(n) = e(n-1...
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 6, i64 n <= 12, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 90 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

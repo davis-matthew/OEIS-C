@@ -8,7 +8,7 @@
  *            binomial(n,2*j+1)*(2*j+1)^(n-2*j-1)*(-1)^j
  * Range:     i8 n <= 5, i16 n <= 9, i32 n <= 14, i64 n <= 23, i128 n <= 39,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

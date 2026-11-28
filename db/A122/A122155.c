@@ -10,7 +10,7 @@
  *            floor_log2(n), p=2^k; then a(n)=2^ (k+1) - (n-p)
  * Range:     u8 n <= 255, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 86 terms through n = 9549 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

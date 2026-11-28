@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^340 mod 341
  * Range:     u8 n <= 1, u16 n <= 341, u32 n <= 341, u64 n <= 341,
  *            u128 n <= 341, big any n
- * Validated: standard, pass, 83 terms through n = 333 (2026-11-01)
+ * Validated: full, pass, 341 terms through n = 341 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

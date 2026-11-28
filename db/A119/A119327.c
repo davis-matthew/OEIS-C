@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum{j=0..n} C(4,2j) * C(n,2j)
  * Range:     u8 n <= 8, u16 n <= 36, u32 n <= 568, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 57 terms through n = 9673 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

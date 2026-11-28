@@ -11,7 +11,7 @@
  *            with A266998(t) = n-1 is a sum of d values T(...
  * Range:     u8 n <= 16, u16 n <= 17, u32 n <= 17, u64 n <= 17, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 19 terms through n = 18 (2026-11-07)
+ * Validated: full, pass, 19 terms through n = 18 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

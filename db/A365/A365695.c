@@ -8,7 +8,7 @@
  *            binomial(n+2k+1, k) / (n+2k+1)
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 28, u64 n <= 50, u128 n <= 94,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 2220 (2026-11-01)
+ * Validated: full, pass, 2244 terms through n = 2243 (2026-11-20)
  * Helpers:   binomial, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

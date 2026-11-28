@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = gcd(n, A094457(n)), where A094457(n) is the largest k < n
  *            with L1 distance <= 2 between prime exponent vectors of n and k
- * Range:     u8 n <= 409, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 8608 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

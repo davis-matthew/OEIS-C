@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of 4‑tuples (a,b,c,d) with 1 ≤ a ≤ b ≤ c ≤ d, a² +
  *            b² + c² + d² = n and gcd(a,b,c,d) = 1
  * Range:     u8 n <= 64, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9995 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6710
+ * Validated: full, timeout, 6710 terms through n = 6710 (2026-11-20)
  * Helpers:   gcd, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

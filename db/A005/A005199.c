@@ -11,9 +11,9 @@
  *            p(d), and E(x) = Sum E(n) x^n = Product_{k>=2} 1/(1-x^k)^p(k)
  *            (Euler transform: E(0) = 1, E(n) = (1/n) Sum_{m=1..n} (Sum_{d|m}
  *            d*p(d)) E(n-m)); this is d/dy at y=1 of Pro...
- * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 26, u64 n <= 47, u128 n <= 88,
+ * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 26, u64 n <= 47, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 118 (2026-11-03)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

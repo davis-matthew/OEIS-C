@@ -8,9 +8,9 @@
  *            multiplicatively: with sigma(n), usigma(n)=prod(1+p^e),
  *            r(n)=prod(1+p): A048146 = sigma - usigma, A162296 = sigma - r,
  *            so a(n) = n - sigma + (usigma + r)/2
- * Range:     i8 n <= 83, i16 n <= 17279, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 83, i16 n <= 13649, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 101 terms through n = 9963 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

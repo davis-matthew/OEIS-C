@@ -7,7 +7,7 @@
  * Formula:   a(4*k+j) = 2^k * k! * (2k-1)!!^3 * (2*k+1)^j for 0 <= j <= 3
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 17, u64 n <= 26, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 501 (2026-11-01)
+ * Validated: full, pass, 507 terms through n = 506 (2026-11-20)
  * Helpers:   ipow_idx, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

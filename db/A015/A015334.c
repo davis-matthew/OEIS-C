@@ -7,7 +7,7 @@
  * Formula:   a(n) = Gaussian binomial coefficient [n,6] for q = -11
  * Range:     u8 n <= 6, u16 n <= 6, u32 n <= 7, u64 n <= 9, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 95 terms through n = 100 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

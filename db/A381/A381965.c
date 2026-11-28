@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 709, u16 n <= 11256, u32 n <= 11256, u64 n <= 11256,
  *            u128 n <= 11256, big any n
- * Validated: standard, pass, 91 terms through n = 8315 (2026-11-03)
+ * Validated: full, pass, 11257 terms through n = 11256 (2026-11-20)
  * Helpers:   digit_frequencies, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

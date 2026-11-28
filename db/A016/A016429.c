@@ -11,7 +11,7 @@
  *            μ(1785/d)=−1, and keeping the remaining factors with μ=+...
  * Range:     i8 n <= 768, i16 n <= 768, i32 n <= 768, i64 n <= 768,
  *            i128 n <= 768, big any n
- * Validated: full, pass, 769 terms through n = 768 (2026-11-03)
+ * Validated: full, pass, 769 terms through n = 768 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

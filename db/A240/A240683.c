@@ -8,7 +8,7 @@
  *            835*n^3 + 10960*n^2 + 87636*n + 332640)/3840
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 13, u64 n <= 19, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 195 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, gcd_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

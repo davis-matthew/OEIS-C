@@ -11,7 +11,7 @@
  *            by cumulative row lengths, then takes the k-th term
  * Range:     u8 n <= 798, u16 n <= 10104, u32 n <= 10104, u64 n <= 10104,
  *            u128 n <= 10104, big any n
- * Validated: standard, pass, 98 terms through n = 9010 (2026-11-08)
+ * Validated: full, pass, 10104 terms through n = 10104 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

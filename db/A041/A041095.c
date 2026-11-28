@@ -8,7 +8,7 @@
  *            a(1)=2, a(2)=5, a(3)=12, a(4)=173, a(5)=358, a(6)=889, a(7)=2136
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 17, u64 n <= 35, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 194 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,6 @@ static void ensure_cache(idx_t n)
         for (idx_t i = 0; i < 8 && i <= n; ++i)
             cache[i] = init_vals[i];
         last_computed = (n >= 7) ? 7 : (idx_t)n;
-        return;
     }
 
     if (n <= last_computed)

@@ -9,7 +9,7 @@
  *            binomial(n-1,k) * a(k) (n≥1)
  * Range:     i8 n <= 4, i16 n <= 8, i32 n <= 16, i64 n <= 29, i128 n <= 46,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 552 (2026-11-03)
+ * Validated: full, pass, 581 terms through n = 580 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

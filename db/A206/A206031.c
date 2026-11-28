@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏ { σ(d) | d divides n } over distinct values of σ(d)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 47, u64 n <= 119, u128 n <= 479,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 4012 (2026-11-03)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

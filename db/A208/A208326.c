@@ -9,9 +9,9 @@
  *            ⌊(p·n + ⌊q·n√5⌋)/2⌋ and evaluating ⌊k√5⌋ as ⌊√(5k²)⌋. The helper
  *            floor_sqrt(seq_t) is provided in the utils directory. It returns
  *            ⌊√x⌋ for any seq_t x
- * Range:     u8 none, u16 n <= 11, u32 n <= 2646, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 11, u32 n <= 2930, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9958 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            a(n) = a(n-1)+a(n-1-2^⌊log₂(n-2)⌋)
  * Range:     u8 n <= 29, u16 n <= 188, u32 n <= 1650, u64 n <= 8193,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 63 terms through n = 7927 (2026-11-03)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

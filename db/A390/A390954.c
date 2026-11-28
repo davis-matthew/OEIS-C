@@ -8,7 +8,7 @@
  *            f(p^3) = -p^3, f(p^e) = 0 for e > 3
  * Range:     i8 n <= 48, i16 n <= 1368, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9768 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

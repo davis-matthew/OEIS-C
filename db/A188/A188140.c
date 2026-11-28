@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..⌊n/2⌋} C(n,k) * C(n-k, n-2k) * 2^{n*k}
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 80 (2026-11-01)
+ * Validated: full, pass, 81 terms through n = 80 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

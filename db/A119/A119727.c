@@ -12,7 +12,7 @@
  *            cache of the array values and generates new rows...
  * Range:     u8 n <= 17, u16 n <= 40, u32 n <= 112, u64 n <= 340,
  *            u128 n <= 1206, big any n
- * Validated: standard, pass, 71 terms through n = 4660 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

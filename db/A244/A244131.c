@@ -10,7 +10,7 @@
  *            T(row,0) = 0. Here n is the global index (starting at 0)
  * Range:     i8 n <= 12, i16 n <= 30, i32 n <= 60, i64 n <= 145,
  *            i128 n <= 393, big any n
- * Validated: standard, pass, 61 terms through n = 4821 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

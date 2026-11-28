@@ -10,7 +10,7 @@
  *            all numbers of the form 10^m – 3 with arbitrary trailing zeros.)
  * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 46, u64 n <= 121, u128 n <= 121,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 118 (2026-11-01)
+ * Validated: full, pass, 121 terms through n = 121 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

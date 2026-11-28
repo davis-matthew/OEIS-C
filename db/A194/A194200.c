@@ -4,44 +4,32 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = floor( Σ_{k=1..n} fractional_part(k·e) ) Using the
- *            identity that fractional_part(k·e) = {k·(e-2)}, we iteratively
- *            add the scaled fractional part of (e-2) modulo 1
- * Range:     u8 none, u16 n <= 1, u32 n <= 5000, u64 n <= 5000,
+ * Formula:   with B(x) = floor(x (e-2)) and T = n(n+1)/2, sum_{k<=n} frac(k e)
+ *            = e T - 2T - sum B(k), so a(n) = B(T) - sum_{k=1..n} B(k); each B
+ *            exact from a convergent of e - 2 (T < 2^64)
+ * Range:     u8 n <= 513, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 89 terms through n = 4744 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+#include "../utils/beatty_u64.h"
+
+/* running sum of B(k), so consecutive calls cost O(1) each */
+static uint64_t A194200_k = 0;
+static unsigned __int128 A194200_s = 0;
+
 seq_t a(idx_t n)
 {
-    /* Scale for the fractional part of (e-2). 1 000 000 000 fits in
-       seq_t for all builds used in the tests (64‑bit or larger).   */
-    const seq_t SCALE = (seq_t)1000000000ULL;          /* 10^9 */
-    /* floor((e‑2) × SCALE).  e-2 = 0.718281828459045…          */
-    const seq_t ALPHA_FRAC = (seq_t)718281828ULL; /* 0.718281828 × 10^9 */
-
-    seq_t f = 0;          /* current fractional part scaled by SCALE */
-    seq_t sum = 0;        /* sum of fractional parts scaled by SCALE  */
-    seq_t carry = 0;      /* integer part of the sum (answer)         */
-
-    for (idx_t k = 1; k <= n; ++k)
-    {
-        f += ALPHA_FRAC;          /* add the fractional part of 1·(e‑2)   */
-        if (f >= SCALE)           /* wrap around modulo 1                 */
-        {
-            f -= SCALE;
-        }
-
-        sum += f;                  /* add this fractional part to the sum */
-        if (sum >= SCALE)          /* check for carry over               */
-        {
-            sum -= SCALE;
-            ++carry;
-        }
+    uint64_t T = (uint64_t)n * ((uint64_t)n + 1) / 2, m;
+    if ((uint64_t)n < A194200_k) { A194200_k = 0; A194200_s = 0; }
+    while (A194200_k < (uint64_t)n) {
+        m = ++A194200_k;
+        A194200_s += beatty_u64(m, 1516595832860057669ULL, 2111421691000680031ULL, 1);
     }
-
-    return carry;
+    m = T;
+    return (seq_t)(uint64_t)((unsigned __int128)beatty_u64(m, 1516595832860057669ULL, 2111421691000680031ULL, 1) - A194200_s);
 }

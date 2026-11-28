@@ -8,9 +8,9 @@
  *            triangle entries T are given by T(n,n) = 1, T(n,k) = 0 if (n-k)
  *            mod 3 ≠ 0, T(n,k) = (3/(n-k)) * C(n, (n-k)/3-1) * (k+1)
  *            otherwise
- * Range:     u8 n <= 55, u16 n <= 302, u32 n <= 946, u64 n <= 1325,
+ * Range:     u8 n <= 55, u16 n <= 190, u32 n <= 703, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 121 terms through n = 1243 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

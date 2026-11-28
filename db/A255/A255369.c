@@ -8,7 +8,7 @@
  * Formula:   a(n) = (sigma(n)-n-1)*(2-mu(n))
  * Range:     i8 n <= 41, i16 n <= 6089, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 84 terms through n = 9293 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

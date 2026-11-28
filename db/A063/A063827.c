@@ -7,8 +7,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = round(sqrt(a(n-2)^2 + a(n-1)^2)) with a(0)=1, a(1)=2
  * Range:     u8 n <= 21, u16 n <= 44, u32 n <= 90, u64 n <= 182,
- *            u128 n <= 116, big any n
- * Validated: standard, pass, 65 terms through n = 487 (2026-11-01)
+ *            u128 n <= 179, big any n
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

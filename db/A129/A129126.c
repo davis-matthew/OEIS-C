@@ -10,7 +10,7 @@
  *            partitions into parts of k kinds
  * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 51, u64 n <= 953, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

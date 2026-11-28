@@ -10,7 +10,7 @@
  *            lowest unvisited diagonal neighbour
  * Range:     u8 n <= 63, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 78 terms through n = 6719 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            C(k)*(4k+2)/(k+2); product taken with a balanced product tree
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 9, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 57 (2026-11-01)
+ * Validated: full, pass, 61 terms through n = 60 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

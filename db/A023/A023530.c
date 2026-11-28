@@ -10,9 +10,9 @@
  *            precomputes primes as needed and then factors * the product by
  *            trial division using the cached primes. The factor * counting is
  *            performed on a 64‑bit unsigned value, which is...
- * Range:     u8 n <= 7, u16 n <= 55, u32 n <= 7088, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 55, u32 n <= 6543, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9870 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

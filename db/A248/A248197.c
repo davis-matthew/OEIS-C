@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest positive m such that (m + n) divides
  *            prime(prime(m)) + prime(prime(n)), where prime(k) is the k‑th
  *            prime (prime(1)=2)
- * Range:     u8 n <= 4, u16 n <= 581, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 8989 (2026-11-01)
+ * Range:     u8 n <= 4, u16 n <= 76, u32 n <= 2478, u64 n <= 2478,
+ *            u128 n <= 2478, big n <= 2478
+ * Validated: full, timeout, 2478 terms through n = 2478 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

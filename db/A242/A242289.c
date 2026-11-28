@@ -8,9 +8,9 @@
  *            (j = n-1 down to 1) subtracted, each at most once and taken
  *            greedily from the largest, starting from T_n; computed by direct
  *            simulation
- * Range:     u8 n <= 10, u16 n <= 75, u32 n <= 1743, u64 n <= 2000,
+ * Range:     u8 n <= 10, u16 n <= 75, u32 n <= 1624, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 102 terms through n = 1921 (2026-11-07)
+ * Validated: full, pass, 1999 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

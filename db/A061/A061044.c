@@ -7,7 +7,7 @@
  * Formula:   a(n) = denominator of (1/25 - 1/n^2) in lowest terms
  * Range:     u8 n <= 5, u16 n <= 51, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9385 (2026-11-01)
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

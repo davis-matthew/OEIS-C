@@ -10,9 +10,9 @@
  *            cumulative lengths of the rows of the triangle: let L_r =
  *            Σ_{i=0}^{r} (Fibonacci(i+3) – 1), then row r contains the terms
  *            a(L_{r-1}), …, a(L_r – 1)
- * Range:     u8 n <= 2343, u16 n <= 10925, u32 n <= 10925, u64 n <= 10925,
+ * Range:     u8 n <= 1701, u16 n <= 10925, u32 n <= 10925, u64 n <= 10925,
  *            u128 n <= 10925, big any n
- * Validated: standard, pass, 106 terms through n = 9398 (2026-11-03)
+ * Validated: full, pass, 10926 terms through n = 10925 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

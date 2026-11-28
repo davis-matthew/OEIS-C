@@ -8,7 +8,7 @@
  *            with n | m(m+1)/2 (found by search over m < 2n)
  * Range:     i8 n <= 152, i16 n <= 16383, i32 n <= 16383, i64 n <= 16383,
  *            i128 n <= 16383, big any n
- * Validated: standard, pass, 106 terms through n = 7485 (2026-11-10)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            = 1 / (1 + x + x^3 + x^7 + …) )
  * Range:     i8 n <= 11, i16 n <= 24, i32 n <= 51, i64 n <= 104,
  *            i128 n <= 210, big any n
- * Validated: standard, pass, 53 terms through n = 4690 (2026-11-03)
+ * Validated: full, pass, 4962 terms through n = 4962 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

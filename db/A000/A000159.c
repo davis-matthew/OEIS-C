@@ -9,7 +9,7 @@
  *            r_j = 2n/(2n-j) * C(2n-j,j) = C(2n-j,j) + C(2n-j-1,j-1)
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 250 (2026-11-03)
+ * Validated: full, pass, 248 terms through n = 250 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

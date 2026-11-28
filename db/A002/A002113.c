@@ -11,7 +11,7 @@
  *            half's last digit when d is odd)
  * Range:     u8 n <= 35, u16 n <= 754, u32 n <= 19999, u64 n <= 19999,
  *            u128 n <= 19999, big any n
- * Validated: standard, pass, 77 terms through n = 9663 (2026-11-01)
+ * Validated: full, pass, 19999 terms through n = 19999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

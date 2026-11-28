@@ -12,7 +12,7 @@
  *            coefficients. The terms a(0)=0 are produced on de...
  * Range:     i8 n <= 5, i16 n <= 9, i32 n <= 13, i64 n <= 21, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 441 (2026-11-03)
+ * Validated: full, pass, 452 terms through n = 451 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

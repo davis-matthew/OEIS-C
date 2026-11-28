@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 39, u16 n <= 3500, u32 n <= 3500, u64 n <= 3500,
  *            u128 n <= 3500, big any n
- * Validated: standard, pass, 96 terms through n = 3379 (2026-11-01)
+ * Validated: full, pass, 3500 terms through n = 3500 (2026-11-20)
  * Helpers:   build_primes_upto, factorize, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

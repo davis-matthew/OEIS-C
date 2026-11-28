@@ -8,7 +8,7 @@
  * Formula:   a(n) = 4*A010051(4*n+1) + 2*A010051(4*n+2) + A010051(4*n+3)
  * Range:     u8 n <= 14641, u16 n <= 14641, u32 n <= 14641, u64 n <= 14641,
  *            u128 n <= 14641, big any n
- * Validated: standard, pass, 103 terms through n = 9130 (2026-11-01)
+ * Validated: full, pass, 14642 terms through n = 14641 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

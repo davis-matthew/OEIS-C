@@ -7,9 +7,9 @@
  * Formula:   a(n) = ceiling(n*phi^8), with phi^8 = (47 + 21*sqrt(5))/2, so
  *            a(0) = 0 and, for n > 0, a(n) = floor((47*n +
  *            floor(sqrt(2205*n^2)))/2) + 1
- * Range:     u8 n <= 0, u16 n <= 5, u32 n <= 2155, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 5, u32 n <= 1395, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9330 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

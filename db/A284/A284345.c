@@ -10,7 +10,7 @@
  *            sqrt(n)) which easily satisfies the required limits
  * Range:     u8 n <= 107, u16 n <= 431, u32 n <= 2591, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9671 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

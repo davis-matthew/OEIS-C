@@ -10,9 +10,9 @@
  *            (phi(k) is deficient) * * The function caches found terms so it
  *            can answer any n in any order. * See the OEIS entry for A349761
  *            for detail
- * Range:     u8 n <= 17, u16 n <= 1733, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 978, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9751 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

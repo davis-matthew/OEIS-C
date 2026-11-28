@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the smallest unused power of two such that the sum of
  *            the first n terms is composite (greedy construction, a(1)=1)
- * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 127,
+ * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 3257 (2026-11-03)
+ * Validated: full, pass, 3319 terms through n = 3319 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -126,11 +126,75 @@ static bool isPrimeGeneric(seq_t n)
 #endif
 }
 
+/* Primality of a partial sum. The old 128-bit Miller-Rabin kept n-1 in 64
+   bits, so it misjudged sums past 2^64 (it took M89 = 2^89 - 1 for
+   composite). Partial sums reach ~3300 bits, so under big the test runs in
+   seq_t: trial division by the primes below 1000, then strong probable-prime
+   tests to the bases 3, 5, 7, 11, 13 (not 2: every Mersenne number is a
+   strong pseudoprime to base 2). The fixed-width builds hold sums below
+   2^128 at most and use the same test in 128 bits. */
+#ifdef __cplusplus
+typedef seq_t A073925_w;
+#else
+typedef unsigned __int128 A073925_w;
+#endif
+
+static A073925_w A073925_mulmod(A073925_w a, A073925_w b, A073925_w m)
+{
+#ifdef __cplusplus
+    return a * b % m;
+#else
+    A073925_w r = 0;
+    a %= m;
+    while (b) {                       /* m < 2^127 for every sum checked here */
+        if (b & 1) { r += a; if (r >= m) r -= m; }
+        a += a; if (a >= m) a -= m;
+        b >>= 1;
+    }
+    return r;
+#endif
+}
+
+static bool A073925_isprime(A073925_w n)
+{
+    static const unsigned B[5] = {3, 5, 7, 11, 13};
+    A073925_w d, x, one = 1;
+    unsigned p, i;
+    int s = 0, r;
+    if (n < 2) return false;
+    for (p = 2; p < 1000; p++) {
+        unsigned q;
+        for (q = 2; q * q <= p && p % q; q++) ;
+        if (q * q <= p) continue;
+        if (n == (A073925_w)p) return true;
+        if (n % (A073925_w)p == 0) return false;
+    }
+    if (n < (A073925_w)1000000) return true;
+    d = n - one;
+    while ((d & one) == 0) { d >>= 1; s++; }
+    for (i = 0; i < 5; i++) {
+        A073925_w e = d, b = (A073925_w)B[i];
+        x = 1;
+        while (e != 0) {
+            if ((e & one) != 0) x = A073925_mulmod(x, b, n);
+            b = A073925_mulmod(b, b, n);
+            e >>= 1;
+        }
+        if (x == one || x == n - one) continue;
+        for (r = 1; r < s; r++) {
+            x = A073925_mulmod(x, x, n);
+            if (x == n - one) break;
+        }
+        if (r == s) return false;
+    }
+    return true;
+}
+
 static bool is_composite_seq(seq_t n)
 {
     /* 2 and 3 are prime, all smaller sums are not composite */
     if (n <= 3) return false;
-    return !isPrimeGeneric(n);
+    return !A073925_isprime((A073925_w)n);
 }
 
 seq_t a(idx_t n)

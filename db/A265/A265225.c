@@ -9,7 +9,7 @@
  * Formula:   a(n) = (n+1)*(2*n - (-1)^n + 5)/4
  * Range:     u8 n <= 20, u16 n <= 360, u32 n <= 999, u64 n <= 999,
  *            u128 n <= 999, big any n
- * Validated: standard, pass, 69 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

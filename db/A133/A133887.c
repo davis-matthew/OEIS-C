@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+7,7) mod 49
  * Range:     u8 n <= 1500, u16 n <= 1500, u32 n <= 1500, u64 n <= 1500,
  *            u128 n <= 1500, big any n
- * Validated: standard, pass, 95 terms through n = 1452 (2026-11-01)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

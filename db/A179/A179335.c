@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = the smallest prime that appears as a contiguous decimal
  *            substring of the n‑th prime (OEIS A179335)
- * Range:     u8 n <= 54, u16 n <= 6897, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9740 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

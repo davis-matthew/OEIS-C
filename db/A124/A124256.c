@@ -7,9 +7,9 @@
  * Formula:   a(n) = n^2 - A124255(n) * where A124255(n) is the largest
  *            integer < n^2 expressible as * a^2 + b^2 with gcd(a,b)=1, a>0,
  *            b>0
- * Range:     u8 n <= 6, u16 n <= 22, u32 n <= 3000, u64 n <= 3000,
+ * Range:     u8 n <= 6, u16 n <= 22, u32 n <= 528, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 112 terms through n = 2789 (2026-11-01)
+ * Validated: full, pass, 2999 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

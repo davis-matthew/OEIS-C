@@ -12,7 +12,7 @@
  *            3*(2^(k-1)*row - (2^(k-1)-1))
  * Range:     u8 n <= 16, u16 n <= 46, u32 n <= 154, u64 n <= 562,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

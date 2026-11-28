@@ -7,7 +7,7 @@
  * Formula:   a(n) = -Sum_{d|n,d<n} d * a(d) Initial value: a(1) = 1
  * Range:     i8 n <= 23, i16 n <= 71, i32 n <= 383, i64 n <= 3839,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 81 terms through n = 9910 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

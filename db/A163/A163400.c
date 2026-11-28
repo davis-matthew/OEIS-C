@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 90409, u16 n <= 90409, u32 n <= 90409, u64 n <= 90409,
  *            u128 n <= 90409, big any n
- * Validated: standard, pass, 121 terms through n = 9624 (2026-11-01)
+ * Validated: full, pass, 90409 terms through n = 90409 (2026-11-20)
  * Helpers:   ilog2, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            fast prime-counting function (min_25 style Lucy method,
  *            O(x^(3/4)/log x)) followed by a segmented sieve near the
  *            estimate
- * Range:     u8 none, u16 n <= 3, u32 n <= 137, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 44 terms through n = 9637 (2026-11-07)
+ * Range:     u8 none, u16 n <= 3, u32 n <= 137, u64 n <= 3090, u128 n <= 3137,
+ *            big n <= 3192
+ * Validated: full, timeout, 3192 terms through n = 3192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{k : 2^k is a summand of n} prime(2^k)
  * Range:     u8 n <= 12, u16 n <= 46, u32 n <= 221, u64 n <= 1789,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9788 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

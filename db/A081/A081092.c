@@ -8,7 +8,7 @@
  * Formula:   primes having a prime number of 1's in binary representation
  * Range:     u8 n <= 40, u16 n <= 2334, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9984 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, popcount_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

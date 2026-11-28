@@ -10,9 +10,9 @@
  *            4, * row n consists of 1+x for each fraction in row n‑1,
  *            together with * x/(x+1) for each fraction in row n‑3, sorted in
  *            decreasing order. * The sequence a(n) is the numerator...
- * Range:     u8 n <= 133, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 74, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 90 terms through n = 960 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            candidates
  * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 21, u64 n <= 35, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 139 (2026-11-01)
+ * Validated: full, pass, 153 terms through n = 153 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

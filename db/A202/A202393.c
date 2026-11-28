@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = A010888(A019506(n)); computed by sieve/search for hoax
  *            numbers, then digital root = 1 + (m-1) mod 9
- * Range:     u8 n <= 11, u16 n <= 3407, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 2795, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9393 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum, is_prime_seq, mem, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

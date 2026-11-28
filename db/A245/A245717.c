@@ -6,9 +6,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = gcd(r, k^2) where r = ceil((sqrt(8n+1)-1)/2) and k = n -
  *            r(r-1)/2 (indices start at 1)
- * Range:     u8 n <= 7, u16 n <= 1987, u32 n <= 7875, u64 n <= 7875,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 7875, u64 n <= 7875,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 107 terms through n = 6881 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   gcd, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

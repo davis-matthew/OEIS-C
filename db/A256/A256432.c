@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if n is an octahedral number (2*m^3+m)/3 for some
  *            integer m, else 0
- * Range:     u8 n <= 42, u16 n <= 9879, u32 n <= 104994, u64 n <= 104994,
+ * Range:     u8 n <= 42, u16 n <= 21845, u32 n <= 104994, u64 n <= 104994,
  *            u128 n <= 104994, big any n
- * Validated: standard, pass, 102 terms through n = 9879 (2026-11-01)
+ * Validated: full, pass, 104995 terms through n = 104994 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

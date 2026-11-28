@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*(n - 3)*(n^4 + 3*n^3 - 18*n^2 - 18*n + 164)/6, n >= 6.
  *            Early terms: a(1)=0, a(2)=0, a(3)=6, a(4)=240, a(5)=1010
- * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 53, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 40, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 47 terms through n = 822 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

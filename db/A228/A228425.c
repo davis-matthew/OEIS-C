@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of pairs (x, y > 0) with x + y = n such that * T_x
  *            + y^2 is prime, where T_x = x*(x+1)/2 is the x-th triangular
  *            number
- * Range:     u8 n <= 16, u16 n <= 1024, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9973 (2026-11-01)
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8071
+ * Validated: full, timeout, 8071 terms through n = 8071 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

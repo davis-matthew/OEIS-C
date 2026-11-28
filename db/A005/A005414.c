@@ -11,7 +11,7 @@
  *            satisfies (W-1)*W*(W^2 - 2zWW' - 2zW + 3z^2W') =...
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 190 (2026-11-03)
+ * Validated: full, pass, 202 terms through n = 202 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

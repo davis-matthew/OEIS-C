@@ -11,7 +11,7 @@
  *            A004718(floor(n/2^k)))
  * Range:     i8 n <= 27, i16 n <= 126, i32 n <= 4082, i64 n <= 16383,
  *            i128 n <= 16383, big any n
- * Validated: standard, pass, 114 terms through n = 9193 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

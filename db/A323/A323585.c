@@ -12,7 +12,7 @@
  *            p^k (0 for k>=4)
  * Range:     u8 n <= 8, u16 n <= 19, u32 n <= 47, u64 n <= 121, u128 n <= 320,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 9516 (2026-11-08)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

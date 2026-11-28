@@ -12,7 +12,7 @@
  *            mod d)}, with cycles(f) = (1/L) Sum_{j|L} phi(L/j)*Fix(f...
  * Range:     u8 n <= 14, u16 n <= 23, u32 n <= 41, u64 n <= 50, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 50 (2026-11-01)
+ * Validated: full, pass, 50 terms through n = 50 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

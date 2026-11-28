@@ -9,7 +9,7 @@
  *            order. If n has no such divisors, a(n) = 0
  * Range:     u8 n <= 29, u16 n <= 74, u32 n <= 209, u64 n <= 629,
  *            u128 n <= 2834, big any n
- * Validated: standard, pass, 89 terms through n = 9726 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

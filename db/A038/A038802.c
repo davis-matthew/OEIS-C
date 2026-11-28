@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of consecutive primes < the smallest prime divisor
  *            of 2n+1, i.e., the index (0‑based) of that divisor among the
  *            primes 2,3,5,7,11,…
- * Range:     u8 n <= 137, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 124, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 94 terms through n = 974 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

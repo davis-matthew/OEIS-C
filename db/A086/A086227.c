@@ -10,9 +10,9 @@
  *            conductor formula h(-4 n^2) = ∏_{p^e || n} p^{e-1} * (p - χ(p)),
  *            with χ(p) = 1 if p ≡ 1 (mod 4), χ(p) = -1 if p ≡ 3 (mod 4), and
  *            χ(2) = 0. This yields an integer class num...
- * Range:     i8 n <= 187, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 83, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 9429 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

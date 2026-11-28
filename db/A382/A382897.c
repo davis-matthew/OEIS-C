@@ -7,9 +7,9 @@
  * Formula:   a(n) = n / A382895(n), where A382895(n) divides n successively
  *            by its nonzero decimal digits (most to least significant),
  *            skipping digits that don't divide the current value exactly
- * Range:     u8 n <= 299, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9895 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

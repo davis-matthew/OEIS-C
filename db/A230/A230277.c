@@ -12,7 +12,7 @@
  *            5 (mod 6) = 2 * ( p - 8y^2 ) otherwise a...
  * Range:     i8 n <= 72, i16 n <= 2500, i32 n <= 2500, i64 n <= 2500,
  *            i128 n <= 2500, big any n
- * Validated: standard, pass, 89 terms through n = 2449 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

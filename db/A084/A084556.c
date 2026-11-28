@@ -8,7 +8,7 @@
  *            a(0)=0 (i.e. each integer m occurs m! times in the sequence)
  * Range:     u8 n <= 46234, u16 n <= 46234, u32 n <= 46234, u64 n <= 46234,
  *            u128 n <= 46234, big any n
- * Validated: standard, pass, 121 terms through n = 9450 (2026-11-01)
+ * Validated: full, pass, 46235 terms through n = 46234 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

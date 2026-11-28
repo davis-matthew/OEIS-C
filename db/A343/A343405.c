@@ -11,7 +11,7 @@
  *            level, sorted, and listed in increasing order....
  * Range:     u8 n <= 21, u16 n <= 60, u32 n <= 130, u64 n <= 249,
  *            u128 n <= 466, big any n
- * Validated: standard, pass, 66 terms through n = 961 (2026-11-10)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

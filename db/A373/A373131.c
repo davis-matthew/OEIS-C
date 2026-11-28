@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{d|n} J_3(d) * sigma(d^2) (Jordan totient J_3)
  * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 71, u64 n <= 5669,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 48 terms through n = 9970 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

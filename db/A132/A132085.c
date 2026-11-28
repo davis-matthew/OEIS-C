@@ -9,9 +9,9 @@
  *            for every pair of parts (u,v) with u<v we have (u+1)^2 <= v. *
  *            Computed recursively with memoization exploiting the rapid
  *            growth of * allowed next parts
- * Range:     u8 n <= 2654, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9648 (2026-11-01)
+ * Range:     u8 n <= 2654, u16 n <= 5439, u32 n <= 5439, u64 n <= 5439,
+ *            u128 n <= 5439, big n <= 5439
+ * Validated: full, timeout, 5439 terms through n = 5439 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

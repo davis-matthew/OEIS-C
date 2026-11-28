@@ -8,7 +8,7 @@
  *            by a divisor-sum sieve with a doubling limit
  * Range:     u8 n <= 18, u16 n <= 1686, u32 n <= 20751, u64 n <= 20751,
  *            u128 n <= 20751, big any n
- * Validated: standard, pass, 81 terms through n = 9850 (2026-11-08)
+ * Validated: full, pass, 20751 terms through n = 20751 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

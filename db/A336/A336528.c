@@ -11,7 +11,7 @@
  *            decimal representations of two distinct earlier terms
  * Range:     u8 n <= 8, u16 n <= 28, u32 n <= 586, u64 n <= 15616,
  *            u128 n <= 15616, big any n
- * Validated: standard, pass, 56 terms through n = 9208 (2026-11-03)
+ * Validated: full, pass, 15616 terms through n = 15616 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

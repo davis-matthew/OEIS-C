@@ -8,7 +8,7 @@
  *            (Gaussian binomial coefficients [n,12] for q = 9, offset 12)
  * Range:     u8 n <= 12, u16 n <= 12, u32 n <= 12, u64 n <= 13, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 89 terms through n = 100 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

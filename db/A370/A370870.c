@@ -11,8 +11,8 @@
  *            implementation scans * integers in increasing order until the
  *            n‑th qualifying value is * found
  * Range:     u8 n <= 14, u16 n <= 5554, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 8256 (2026-11-01)
+ *            u128 n <= 10000, big n <= 4416
+ * Validated: full, timeout, 4416 terms through n = 4416 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

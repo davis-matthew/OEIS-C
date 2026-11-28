@@ -10,7 +10,7 @@
  *            (n-1)*(n+3)*(n+4)*a(n-2) * Initial values: a(0)=1, a(1)=10
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 15, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 433 (2026-11-03)
+ * Validated: full, pass, 440 terms through n = 439 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

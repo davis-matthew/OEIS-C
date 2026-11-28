@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 4*(2^floor(n/4)-1) + (n mod 4)*2^floor(n/4)
- * Range:     u8 n <= 24, u16 n <= 52, u32 n <= 52, u64 n <= 52, u128 n <= 52,
- *            big any n
- * Validated: partial, pass, 52 terms through n = 52 (2026-11-01)
+ * Range:     u8 n <= 24, u16 n <= 56, u32 n <= 120, u64 n <= 248,
+ *            u128 n <= 504, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

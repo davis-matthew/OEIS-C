@@ -10,7 +10,7 @@
  *            M, otherwise T(r,M) = 1
  * Range:     u8 n <= 11, u16 n <= 24, u32 n <= 52, u64 n <= 133,
  *            u128 n <= 348, big any n
- * Validated: standard, pass, 61 terms through n = 1271 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

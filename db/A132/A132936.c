@@ -11,7 +11,7 @@
  *            after * the required primes have been found
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 10, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 264 (2026-11-03)
+ * Validated: full, pass, 277 terms through n = 277 (2026-11-20)
  * Helpers:   is_prime_seq, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

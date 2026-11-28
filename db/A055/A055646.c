@@ -10,7 +10,7 @@
  *            and interpret the concatenation as a decimal integer
  * Range:     u8 n <= 44, u16 n <= 1574, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9493 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

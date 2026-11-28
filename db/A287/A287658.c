@@ -7,9 +7,9 @@
  * Formula:   a(n) = 2n - A005614(n-1), with A005614(m) = floor((m+2)u) -
  *            floor((m+1)u), u = (sqrt(5)-1)/2; floor(k*u) = (isqrt(5k^2)-k)/2
  *            computed exactly
- * Range:     u8 n <= 6, u16 n <= 833, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 113, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9120 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

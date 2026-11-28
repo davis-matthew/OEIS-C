@@ -8,7 +8,7 @@
  * Formula:   a(n) = (n-1)*(n^n - 1) for n even; a(n) = n^n - n + 1 for n odd
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 99 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            1), where d(n) = 1 if n mod 6 = 1, else 0
  * Range:     u8 n <= 27, u16 n <= 51, u32 n <= 99, u64 n <= 195,
  *            u128 n <= 387, big any n
- * Validated: standard, pass, 66 terms through n = 500 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

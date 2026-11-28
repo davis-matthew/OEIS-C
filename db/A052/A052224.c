@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   not stated
- * Range:     u8 n <= 25, u16 n <= 962, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 7358 (2026-11-01)
+ * Range:     u8 n <= 25, u16 n <= 962, u32 n <= 9509, u64 n <= 9333,
+ *            u128 n <= 9337, big n <= 9265
+ * Validated: full, timeout, 9265 terms through n = 9265 (2026-11-20)
  * Helpers:   digit_sum_u64_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

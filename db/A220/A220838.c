@@ -6,9 +6,9 @@
  * Keywords:  sign, easy
  * Formula:   a(n) = max(a(n-1)+a(n-3), 2*a(n-2)) - a(n-4); a(1) = -1, a(2)=0,
  *            a(3)=0, a(4)=0
- * Range:     i8 n <= 34, i16 n <= 724, i32 n <= 5000, i64 n <= 5000,
+ * Range:     i8 n <= 34, i16 n <= 514, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 78 terms through n = 4995 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

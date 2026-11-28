@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n in which no part is a multiple
  *            of 25
  * Range:     u8 n <= 16, u16 n <= 43, u32 n <= 128, u64 n <= 421,
- *            u128 n <= 1487, big any n
- * Validated: standard, pass, 62 terms through n = 9880 (2026-11-03)
+ *            u128 n <= 1487, big n <= 5374
+ * Validated: full, timeout, 5375 terms through n = 5374 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            5‑digit integers and testing the digit pattern and primality
  * Range:     u8 none, u16 n <= 177, u32 n <= 185, u64 n <= 185, u128 n <= 185,
  *            big any n
- * Validated: full, pass, 185 terms through n = 185 (2026-11-03)
+ * Validated: full, pass, 185 terms through n = 185 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

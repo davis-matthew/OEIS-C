@@ -9,7 +9,7 @@
  *            1/(1‑2*x^3+x^4)
  * Range:     i8 n <= 18, i16 n <= 35, i32 n <= 73, i64 n <= 145,
  *            i128 n <= 291, big any n
- * Validated: standard, pass, 66 terms through n = 884 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

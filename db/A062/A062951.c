@@ -6,9 +6,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = H(A005117(n)) = phi(A005117(n))/2 for n >= 3
- * Range:     u8 n <= 318, u16 n <= 10002, u32 n <= 10002, u64 n <= 10002,
+ * Range:     u8 n <= 157, u16 n <= 10002, u32 n <= 10002, u64 n <= 10002,
  *            u128 n <= 10002, big any n
- * Validated: standard, pass, 91 terms through n = 9729 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10002 (2026-11-20)
  * Helpers:   is_squarefree, mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

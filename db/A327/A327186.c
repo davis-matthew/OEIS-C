@@ -11,9 +11,9 @@
  *            * with values x (left part) and y (right part). a(n) is the
  *            minimum * possible value of (x | y). For n = 0 the value is 0.
  *            The implementation * evaluates all splits O(log₂ n) times
- * Range:     u8 n <= 274, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 101 terms through n = 7474 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

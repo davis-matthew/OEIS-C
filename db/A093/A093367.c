@@ -10,9 +10,9 @@
  *            summation is performed in unsigned * __int128 to avoid overflow
  *            before the final division. For larger * seq_t values (big‑int
  *            build) the summation uses the arbitrary‑precision * ari...
- * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 37, u64 n <= 70, u128 n <= 134,
+ * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 37, u64 n <= 70, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 941 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

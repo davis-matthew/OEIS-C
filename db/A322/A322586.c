@@ -11,7 +11,7 @@
  *            new maximum triggers a fresh recomputation up to that...
  * Range:     u8 n <= 83160, u16 n <= 83160, u32 n <= 83160, u64 n <= 83160,
  *            u128 n <= 83160, big any n
- * Validated: standard, pass, 136 terms through n = 9605 (2026-11-01)
+ * Validated: full, pass, 83160 terms through n = 83160 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,11 @@ ensure_cache(idx_t need)
     if (need <= max_n_cached)
         return; /* cache already sufficient */
 
-    /* Allocate new arrays of size need+1 (index 0 unused). */
+    /* free the old arrays and go to at least twice the old bound (the old
+       code reallocated per new n and leaked: abort at 21771) */
+    if (need < 2 * max_n_cached) need = 2 * max_n_cached;
+    free(divs);
+    free(hcn);
     idx_t new_size = need + 1;
     divs = (idx_t *)calloc((size_t)new_size, sizeof(idx_t));
     hcn = (unsigned char *)calloc((size_t)new_size, sizeof(unsigned char));

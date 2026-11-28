@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * [x^n] exp( Sum_{k=1..n, gcd(n,k)=1} x^k / k )
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 12, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 399 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

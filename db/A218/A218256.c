@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = tau(n^7-1)-tau(n-1) where tau is the divisor counting
  *            function
- * Range:     u8 n <= 140, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 8612 (2026-11-01)
+ * Range:     u8 n <= 140, u16 n <= 9190, u32 n <= 9190, u64 n <= 9447,
+ *            u128 n <= 9456, big n <= 9554
+ * Validated: full, timeout, 9554 terms through n = 9554 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

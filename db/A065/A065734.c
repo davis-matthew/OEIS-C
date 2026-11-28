@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = largest square ≤ σ(n) where σ(n) is the sum of divisors
  *            of n. The sequence is a(n) = A048760(σ(n))
- * Range:     u8 n <= 20, u16 n <= 818, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 20, u16 n <= 380, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 86 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

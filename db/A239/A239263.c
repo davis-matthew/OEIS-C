@@ -7,8 +7,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = \sum_{O=\lceil n/2\rceil}^{n} p_{odd}(O)\,p_{even}(n-O)
  * Range:     u8 n <= 18, u16 n <= 46, u32 n <= 133, u64 n <= 427,
- *            u128 n <= 1478, big any n
- * Validated: standard, pass, 65 terms through n = 9724 (2026-11-03)
+ *            u128 n <= 1478, big n <= 5674
+ * Validated: full, timeout, 5675 terms through n = 5674 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

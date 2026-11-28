@@ -5,94 +5,57 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign
- * Formula:   a(n) is the least k such that n + F_k is prime; a(n) = 0 iff n
- *            is prime; a(n) = -1 if n ≡ 14475 (mod 1647030)
- * Range:     i8 n <= 84, i16 n <= 7122, i32 n <= 7122, i64 n <= 7122,
- *            i128 n <= 7122, big any n
- * Validated: standard, pass, 103 terms through n = 7087 (2026-11-03)
- * Helpers:   is_prime_u64
+ * Formula:   least k >= 0 with n + F(k) prime; -1 for n == 14475 (mod 1647030) (Gerbicz covering set);
+ *            0 iff n is prime (exact; candidates sieved by the primes below 2^14)
+ * Range:     i8 n <= 152, i16 n <= 6312, i32 n <= 6312, i64 n <= 6312,
+ *            i128 n <= 6312, big any n
+ * Validated: full, timeout, 7123 terms through n = 7122 (2026-11-26)
+ * Helpers:   bignum_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
 #include <stdint.h>
-#include "../utils/is_prime_u64.h"
+#include <stdlib.h>
+#include "../utils/bignum_prime.h"
 
-/* Miller–Rabin primality test for seq_t (supports 8/16/32/64/128/ arbitrary-precision) */
-/* n fits in uint64_t (n >= 0 here) */
-static bool is_prime_big_fits_u64(seq_t v)
+/* F(k) mod p is carried for every small prime p, so most composite
+   candidates n + F(k) are rejected without forming them; the rest get a
+   probable-prime test (GMP's in the big build) */
+seq_t a(idx_t n)
 {
-    if (sizeof(seq_t) <= 8) return true;
-    return !((seq_t)UINT64_MAX < v);
-}
-
-static bool is_prime_big(seq_t n) {
-    if (n < 2) return false;
-    /* exact in 64 bits when n fits: the seq_t products below overflow at
-       u64/i64 once n passes 2^32, and are slow under big */
-    if (is_prime_big_fits_u64(n)) return is_prime_u64((uint64_t)n);
-    if (n == 2 || n == 3) return true;
-    if ((n & 1) == 0) return false;
-
-    /* write n-1 as d * 2^s with d odd */
-    seq_t d = n - 1;
-    unsigned s = 0;
-    while ((d & 1) == 0) {
-        d >>= 1;
-        s++;
-    }
-
-    /* deterministic bases covering 128‑bit values */
-    static const int base_list[] = {2,3,5,7,11,13,17,19,23,29,31,37};
-    const int num_bases = sizeof(base_list)/sizeof(base_list[0]);
-
-    for (int i = 0; i < num_bases; i++) {
-        seq_t a = (seq_t)base_list[i];
-        if (a >= n) continue;
-
-        /* compute a^d mod n */
-        seq_t x = 1;
-        seq_t pow = a % n;
-        seq_t exp = d;
-        while (exp > 0) {
-            if (exp & 1) x = (x * pow) % n;
-            pow = (pow * pow) % n;
-            exp >>= 1;
+    uint64_t N = (uint64_t)n;
+    if (N % 1647030 == 14475) return (seq_t)-1;
+    enum { LIM = 1 << 14 };
+    static uint32_t pr[2000];
+    static int np = 0;
+    if (!np) for (uint32_t p = 2; p < LIM; p++) { int ok = 1; for (int i = 0; i < np && pr[i] * pr[i] <= p; i++) if (p % pr[i] == 0) { ok = 0; break; } if (ok) pr[np++] = p; }
+    uint32_t *f0 = (uint32_t *)calloc(np, 4), *f1 = (uint32_t *)malloc(np * 4), *nm = (uint32_t *)malloc(np * 4);
+    for (int i = 0; i < np; i++) { f1[i] = 1 % pr[i]; nm[i] = (uint32_t)(N % pr[i]); }
+    bn F0 = {0}, F1 = {0}, t = {0};
+    bn_set_u64(&F0, 0); bn_set_u64(&F1, 1);
+    uint64_t k = 0;
+    for (;; k++) {
+        int cand = 1;
+        for (int i = 0; i < np && cand; i++) {
+            uint32_t r = (nm[i] + f0[i]) % pr[i];
+            if (r == 0) {                                  /* p | n + F(k): prime only if equal to p */
+                bn_copy(&t, &F0); bn_add_u64(&t, N);
+                if (bn_cmp_u64(&t, pr[i]) != 0) cand = 0;
+            }
         }
-
-        if (x == 1 || x == n-1) continue;
-
-        bool cont = false;
-        for (unsigned r = 1; r < s; r++) {
-            x = (x * x) % n;
-            if (x == n-1) { cont = true; break; }
+        if (cand) {
+            bn_copy(&t, &F0); bn_add_u64(&t, N);
+#ifdef __cplusplus
+            seq_t v = bn_to_seq(&t);
+            if (v >= (seq_t)2 && mpz_probab_prime_p(v.mpz().get_mpz_t(), 25)) break;
+#else
+            if (bn_isprime(&t)) break;
+#endif
         }
-        if (!cont) return false;
+        for (int i = 0; i < np; i++) { uint32_t s = (f0[i] + f1[i]) % pr[i]; f0[i] = f1[i]; f1[i] = s; }
+        bn_add(&F0, &F0, &F1); bn tmp = F0; F0 = F1; F1 = tmp;
     }
-    return true;
-}
-
-seq_t a(idx_t n) {
-    /* Check trivial prime case */
-    if (is_prime_big((seq_t)n))
-        return (seq_t)0;
-
-    /* Forbidden residue class -> no such k */
-    const idx_t M = 1647030ULL;
-    if (n % M == 14475ULL)
-        return (seq_t)-1;
-
-    /* Iterate Fibonacci indices starting from 1 */
-    seq_t f_prev = 0; /* F_0 */
-    seq_t f_curr = 1; /* F_1 */
-    for (idx_t k = 1; ; ++k) {
-        seq_t candidate = (seq_t)n + f_curr;
-        if (is_prime_big(candidate))
-            return (seq_t)k;
-        /* Next Fibonacci number: F_{k+1} = F_k + F_{k-1} */
-        seq_t f_next = f_prev + f_curr;
-        f_prev = f_curr;
-        f_curr = f_next;
-    }
+    free(f0); free(f1); free(nm); bn_free(&F0); bn_free(&F1); bn_free(&t);
+    return (seq_t)k;
 }

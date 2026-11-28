@@ -12,7 +12,7 @@
  *            * directly by evaluating the closed form
  * Range:     u8 n <= 10, u16 n <= 27, u32 n <= 85, u64 n <= 297,
  *            u128 n <= 1136, big any n
- * Validated: standard, pass, 52 terms through n = 2428 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2501 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

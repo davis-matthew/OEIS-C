@@ -8,7 +8,7 @@
  *            32*a(n-3) - 16*a(n-4) for n>3
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 22, u64 n <= 51, u128 n <= 112,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 290 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

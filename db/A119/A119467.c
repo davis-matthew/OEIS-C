@@ -8,7 +8,7 @@
  *            T(r,k) = C(r,k) if (r-k) even, else 0
  * Range:     u8 n <= 70, u16 n <= 198, u32 n <= 646, u64 n <= 2377,
  *            u128 n <= 8000, big any n
- * Validated: standard, pass, 101 terms through n = 7409 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

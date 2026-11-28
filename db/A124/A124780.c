@@ -9,9 +9,9 @@
  *            Using the recurrence A(n+2) = (n+2)(n+1) * A(n) + (n+3), * we
  *            only need A(n) modulo (n+3) to compute the gcd. * * Complexity:
  *            O(n) per call, n up to ~10000 works well
- * Range:     u8 n <= 16, u16 n <= 721, u32 n <= 4096, u64 n <= 4096,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 4096, u64 n <= 4096,
  *            u128 n <= 4096, big any n
- * Validated: standard, pass, 113 terms through n = 3928 (2026-11-01)
+ * Validated: full, pass, 4097 terms through n = 4096 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            = ((-7)^n - 1) * a(n‑1) / (-8)
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 5, i64 n <= 7, i128 n <= 9,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 40 (2026-11-03)
+ * Validated: full, pass, 41 terms through n = 40 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -33,7 +33,6 @@ seq_t a(idx_t n)
             return (seq_t)0;
         cache[0]  = (seq_t)1;   /* a(0) = 1 */
         cache_size = 1;         /* we have a(0) stored */
-        return n == 0 ? cache[0] : 0; /* for n == 0 just return the value */
     }
 
     /* if n is already cached, return it immediately */

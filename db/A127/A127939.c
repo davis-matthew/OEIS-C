@@ -9,7 +9,7 @@
  *            b(n) in lowest terms
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 15, u64 n <= 21, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 66 (2026-11-03)
+ * Validated: full, pass, 68 terms through n = 68 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

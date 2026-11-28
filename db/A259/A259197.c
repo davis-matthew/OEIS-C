@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = [x^n y^7] ∏_{k≥1} 1/(1 - y·x^prime(k))
  * Range:     u8 n <= 70, u16 n <= 296, u32 n <= 3382, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9945 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5673
+ * Validated: full, timeout, 5660 terms through n = 5673 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

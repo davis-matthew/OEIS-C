@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least positive integer x such that x^2 - n = y^3 + z^3
  *            for some positive integers y and z; 0 if no such x exists
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8239 (2026-11-01)
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 634, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 2090
+ * Validated: full, timeout, 2090 terms through n = 2090 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

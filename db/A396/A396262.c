@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = Sum_{d|n, d < sqrt(n)} (-1)^(n/d) * d^2
- * Range:     i8 n <= 70, i16 n <= 70, i32 n <= 70, i64 n <= 70, i128 n <= 70,
- *            big any n
- * Validated: partial, pass, 70 terms through n = 70 (2026-11-01)
+ * Range:     i8 n <= 95, i16 n <= 7199, i32 n <= 10000, i64 n <= 10000,
+ *            i128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

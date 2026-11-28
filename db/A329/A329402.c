@@ -8,9 +8,9 @@
  * Formula:   a(n) = (d(4*n*n) + 1) / 2, where d(x) is the divisor count of x.
  *            Derived from (w-2n)(h-2n) = 4n^2, counting unordered factor
  *            pairs of 4n^2
- * Range:     u8 n <= 4619, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1259, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9633 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

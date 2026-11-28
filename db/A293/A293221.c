@@ -11,7 +11,7 @@
  *            digit position k of d whose digit is 1
  * Range:     u8 n <= 19, u16 n <= 59, u32 n <= 179, u64 n <= 599,
  *            u128 n <= 1679, big any n
- * Validated: standard, pass, 101 terms through n = 6433 (2026-11-08)
+ * Validated: full, pass, 6561 terms through n = 6561 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

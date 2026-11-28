@@ -12,7 +12,7 @@
  *            ≤ k ≤ σ(r))
  * Range:     u8 n <= 8299, u16 n <= 8299, u32 n <= 8299, u64 n <= 8299,
  *            u128 n <= 8299, big any n
- * Validated: standard, pass, 103 terms through n = 7750 (2026-11-03)
+ * Validated: full, pass, 8299 terms through n = 8299 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

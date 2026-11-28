@@ -8,9 +8,9 @@
  * Formula:   a(n) = first k ≥ 1 such that gcd(k, Σ_{i=1..k} d(i)) = 1 where
  *            d(i) is the number of divisors of i. Equivalent to the OEIS
  *            definition of A140221
- * Range:     u8 n <= 36, u16 n <= 4756, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 36, u16 n <= 4452, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9552 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

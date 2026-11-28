@@ -10,9 +10,9 @@
  *            (Fibonacci numbers at odd indices) needed to make change for n
  *            units. The greedy algorithm works, because each coin is more
  *            than twice the previous coin
- * Range:     u8 n <= 966, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 232, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 122 terms through n = 9049 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            ((n+4)*(n+5)*(n+6)*(n+7)), a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 13, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 420 (2026-11-01)
+ * Validated: full, pass, 432 terms through n = 431 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

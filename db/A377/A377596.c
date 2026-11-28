@@ -7,7 +7,7 @@
  * Formula:   a(n) = (a(n-1) + a(n-2))^5, with a(0) = 0, a(1) = 1
  * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 4, u64 n <= 4, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 8 terms through n = 7 (2026-11-03)
+ * Validated: full, pass, 8 terms through n = 7 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

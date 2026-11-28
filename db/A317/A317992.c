@@ -8,9 +8,9 @@
  * Formula:   a(n) = omega(A005117(n)) - 1 if A005117(n) ≡ 1 or 2 (mod 4) a(n)
  *            = omega(A005117(n)) if A005117(n) ≡ 3 (mod 4) (A005117(n) is the
  *            n‑th square‑free integer; omega counts distinct prime factors.)
- * Range:     u8 n <= 434, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 157, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9359 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega, is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

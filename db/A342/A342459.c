@@ -7,9 +7,9 @@
  * Formula:   a(n) = gcd(A048250(n), A342001(n)), where A048250(n) =
  *            Product_{p|n} (p+1) and A342001(n) = Sum_{p^v || n} v*rad(n)/p,
  *            with A342001(1) = 0
- * Range:     u8 n <= 1026, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 169, u16 n <= 28181, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9663 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

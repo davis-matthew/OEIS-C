@@ -13,7 +13,7 @@
  *            larger than every prime factor of m, then p^e must be the lar...
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 200, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 197 (2026-11-10)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (k+1)^k * (n+1)^(n-k-1) * C(n,k)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 90 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

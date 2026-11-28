@@ -6,10 +6,10 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor((2*n+3)*φ) - floor((n+3)*φ) - floor(n*φ)
- * Range:     u8 n <= 0, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9919 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -22,14 +22,14 @@
 #include <stdint.h>
 
 /* consecutive Fibonacci numbers that give a convergent of φ */
-static const seq_t PHI_NUM = 10946; /* F21 */
-static const seq_t PHI_DEN =  6765; /* F20 */
+#include <stdint.h>
+#include "../utils/beatty_u64.h"
 
-/* Helper to compute floor(k·φ) using the convergent */
+/* floor(k phi) = k + floor(k (phi-1)), exact from a convergent with
+   denominator near 2^64 (the old 10946/6765 drifted at k = 3381) */
 static seq_t floor_phi(idx_t k)
 {
-    /* k * PHI_NUM / PHI_DEN  : integer division yields floor */
-    return ((seq_t)k * PHI_NUM) / PHI_DEN;
+    return (seq_t)k + (seq_t)beatty_u64((uint64_t)k, 7540113804746346429ULL, 12200160415121876738ULL, 1);
 }
 
 seq_t a(idx_t n)

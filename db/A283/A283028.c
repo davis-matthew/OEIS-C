@@ -8,7 +8,7 @@
  * Formula:   a(n) = n^8 * (n^8 + 3)/4
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 17, u128 n <= 279,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 950 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            first few terms agree with the OEIS entries shown above
  * Range:     u8 n <= 15, u16 n <= 16, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 977 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, is_palindrome_base, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

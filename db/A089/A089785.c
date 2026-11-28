@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) is the smallest prime p = prime(k) for k ≥ n+1 such that
  *            concat(prime(k), prime(k−n)) is prime. The index k is 1‑based
- * Range:     u8 n <= 8, u16 n <= 222, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 104, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9154 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

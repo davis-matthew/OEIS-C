@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 144, u64 n <= 144, u128 n <= 144,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 144 (2026-11-01)
+ * Validated: full, pass, 144 terms through n = 144 (2026-11-20)
  * Helpers:   powmod_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = row value in the triangle where odd rows contain 1,2,…,n
  *            and even rows contain 2,4,…,2(n‑1),n. The row r containing n is
  *            the smallest r with r(r+1)/2 >= n
- * Range:     u8 n <= 44, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 44, u16 n <= 722, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 83 terms through n = 1233 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

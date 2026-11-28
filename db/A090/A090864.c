@@ -8,9 +8,9 @@
  *            pentagonal number * (complement of A001318). The implementation
  *            scans the natural numbers * and counts those that are not of the
  *            form k(3k±1)/2 for some integer k≥1
- * Range:     u8 n <= 229, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 223, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 86 terms through n = 972 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

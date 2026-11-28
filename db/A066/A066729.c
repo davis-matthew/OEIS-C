@@ -9,7 +9,7 @@
  *            all proper divisors of a composite number
  * Range:     u8 n <= 17, u16 n <= 35, u32 n <= 89, u64 n <= 239,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 73 terms through n = 9625 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32, ipow_idx, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

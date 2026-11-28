@@ -10,8 +10,8 @@
  *            1, then a = g^15 by truncated series multiplication (no
  *            cancellation, so no overflow)
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 10, i64 n <= 28, i128 n <= 88,
- *            big any n
- * Validated: standard, pass, 35 terms through n = 9260 (2026-11-03)
+ *            big n <= 7823
+ * Validated: full, timeout, 7824 terms through n = 7823 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            A003010(k) = A003010(k-1)^2 - 2
  * Range:     u8 n <= 10, u16 n <= 17, u32 n <= 32, u64 n <= 64, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 2970 (2026-11-08)
+ * Validated: full, pass, 3321 terms through n = 3322 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

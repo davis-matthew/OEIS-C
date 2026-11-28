@@ -12,7 +12,7 @@
  *            where k is the number of odd primes. - Power...
  * Range:     i8 n <= 100000, i16 n <= 100000, i32 n <= 100000,
  *            i64 n <= 100000, i128 n <= 100000, big any n
- * Validated: standard, pass, 124 terms through n = 9981 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

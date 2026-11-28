@@ -7,7 +7,7 @@
  * Formula:   Gaussian binomial coefficient [n,7] for q = -5
  * Range:     i8 none, i16 none, i32 n <= 7, i64 n <= 10, i128 n <= 14,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 191 (2026-11-01)
+ * Validated: full, pass, 194 terms through n = 200 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

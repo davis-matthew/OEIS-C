@@ -9,7 +9,7 @@
  *            segmented sieve for factorizations
  * Range:     u8 n <= 1, u16 n <= 29, u32 n <= 1751, u64 n <= 1751,
  *            u128 n <= 1751, big any n
- * Validated: standard, pass, 56 terms through n = 1683 (2026-11-07)
+ * Validated: full, pass, 1751 terms through n = 1751 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

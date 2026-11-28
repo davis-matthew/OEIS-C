@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} prime(k)^4
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 37, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 45 terms through n = 903 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

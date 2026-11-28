@@ -9,7 +9,7 @@
  *            each 2^k in the binary expansion of n with (−1)^k)
  * Range:     i8 n <= 65535, i16 n <= 65535, i32 n <= 65535, i64 n <= 65535,
  *            i128 n <= 65535, big any n
- * Validated: standard, pass, 123 terms through n = 9946 (2026-11-01)
+ * Validated: full, pass, 65536 terms through n = 65535 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

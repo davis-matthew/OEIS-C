@@ -10,9 +10,9 @@
  *            (n+k-2)*(-1)^(n+k))/2 * minus 1 if k = 1 and n odd. The index n
  *            is interpreted as a * position in the antidiagonal enumeration
  *            of the T table
- * Range:     u8 n <= 242, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 123, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 83 terms through n = 9619 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

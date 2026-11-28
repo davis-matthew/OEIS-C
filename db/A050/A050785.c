@@ -8,8 +8,8 @@
  * Formula:   a(n) = nth palindrome containing at least one pair of
  *            consecutive equal digits
  * Range:     u8 n <= 11, u16 n <= 208, u32 n <= 43569, u64 n <= 43569,
- *            u128 n <= 43569, big any n
- * Validated: standard, pass, 69 terms through n = 9275 (2026-11-01)
+ *            u128 n <= 43569, big n <= 11827
+ * Validated: full, timeout, 11827 terms through n = 11827 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

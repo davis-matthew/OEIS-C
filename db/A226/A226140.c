@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=1..floor(n/2)} (n-i)^i
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 19, u64 n <= 31, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 703 (2026-11-01)
+ * Validated: full, pass, 773 terms through n = 773 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

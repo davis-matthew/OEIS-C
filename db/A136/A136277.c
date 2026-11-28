@@ -8,7 +8,7 @@
  * Formula:   a(n) = binomial(number_of_ones(n), number_of_blocks_of_ones(n))
  * Range:     u8 n <= 8192, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 116 terms through n = 8170 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

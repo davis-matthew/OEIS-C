@@ -11,7 +11,7 @@
  *            the triangle flattened row by row (offset 1)
  * Range:     u8 n <= 29, u16 n <= 94, u32 n <= 330, u64 n <= 1188,
  *            u128 n <= 4581, big any n
- * Validated: standard, pass, 83 terms through n = 5064 (2026-11-03)
+ * Validated: full, pass, 5152 terms through n = 5152 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

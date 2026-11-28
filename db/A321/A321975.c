@@ -7,7 +7,7 @@
  * Formula:   a(n) = 0!*1!*2!*3!*4!*5! * (6*n)! / (n!*(n+1)!*…*(n+5)!)
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 220 (2026-11-01)
+ * Validated: full, pass, 223 terms through n = 222 (2026-11-20)
  * Helpers:   build_primes_upto, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

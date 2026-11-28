@@ -9,7 +9,7 @@
  *            mu(n/d)*2^floor(d/2)) / 2, a(0) = 1
  * Range:     u8 n <= 13, u16 n <= 22, u32 n <= 39, u64 n <= 72, u128 n <= 137,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 972 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = Σ_{d|n} Σ_{k|(n/d)} μ(d) μ(k) p(n/(d*k)) where p(m) is
  *            the ordinary partition function and μ is the Möbius function
  * Range:     u8 n <= 16, u16 n <= 43, u32 n <= 127, u64 n <= 416,
- *            u128 n <= 1458, big any n
- * Validated: standard, pass, 64 terms through n = 9407 (2026-11-03)
+ *            u128 n <= 1458, big n <= 5419
+ * Validated: full, timeout, 5420 terms through n = 5419 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

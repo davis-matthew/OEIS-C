@@ -8,9 +8,9 @@
  * Formula:   a(n) = Euler transform of the period‑6 sequence b(k) = 3, -3,
  *            -2, -3, 3, -4, 3, -3, … That is, let S(k) = Σ_{d|k} d·b(d) then
  *            a(0)=1 and for n≥1 a(n) = (1/n)·Σ_{k=1}^{n} S(k)·a(n−k)
- * Range:     i8 n <= 10, i16 n <= 123, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 10, i16 n <= 108, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 948 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

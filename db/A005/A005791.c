@@ -8,7 +8,7 @@
  *            ((n+1)*(n+2)*(n+3)*(n+4)), a(0) = 1
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 8, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 281 (2026-11-01)
+ * Validated: full, pass, 295 terms through n = 294 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            If this is 0 we return 1, else 0
  * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
  *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 145 terms through n = 9820 (2026-11-01)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{p|n, p prime} ( (n/p odd) ? pi(p) : -pi(p) )
  * Range:     i8 n <= 718, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9504 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   prime_pi, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

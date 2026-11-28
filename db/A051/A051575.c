@@ -7,7 +7,7 @@
  * Formula:   a(n) = LCM{ Catalan(0), Catalan(1), …, Catalan(n) }
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 23, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 386 (2026-11-03)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

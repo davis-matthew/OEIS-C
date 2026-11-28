@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   not stated
- * Range:     u8 n <= 6, u16 n <= 1384, u32 n <= 28070, u64 n <= 28070,
+ * Range:     u8 n <= 6, u16 n <= 1036, u32 n <= 28070, u64 n <= 28070,
  *            u128 n <= 28070, big any n
- * Validated: standard, pass, 68 terms through n = 8952 (2026-11-03)
+ * Validated: full, pass, 28070 terms through n = 28070 (2026-11-20)
  * Helpers:   bigomega_seq, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

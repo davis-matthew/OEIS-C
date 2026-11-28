@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = A023900(n) if n is a power of 2, else A023900(n)/2, where
  *            A023900(n) = Product_{p|n} (1-p)
- * Range:     i8 n <= 222, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 130, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 98 terms through n = 9754 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

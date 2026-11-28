@@ -11,9 +11,9 @@
  *            integer. A001157 is the sum of squares of divisors (sigma_2) and
  *            A000005 is the divisor count (tau). This implementation builds
  *            the sequence on demand by testing successive...
- * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 504, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 151, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9847 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

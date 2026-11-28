@@ -9,7 +9,7 @@
  *            a((n-k)/2) if (n-k) is even where p = {1, -3, 3, -1}
  * Range:     i8 n <= 30, i16 n <= 1022, i32 n <= 16400, i64 n <= 16400,
  *            i128 n <= 16400, big any n
- * Validated: standard, pass, 80 terms through n = 8590 (2026-11-03)
+ * Validated: full, pass, 16401 terms through n = 16400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

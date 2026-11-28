@@ -11,7 +11,7 @@
  *            second factor counts the conjugate partition)
  * Range:     u8 n <= 113, u16 n <= 853, u32 n <= 5262, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 114 terms through n = 9848 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   binomial, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

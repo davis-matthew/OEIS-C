@@ -10,7 +10,7 @@
  *            4
  * Range:     u8 none, u16 n <= 1, u32 n <= 3, u64 n <= 9, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 205 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -52,6 +52,11 @@ seq_t a(idx_t n)
     if (n == 1) { cache[1] = A1; return A1; }
     if (n == 2) { cache[2] = A2; return A2; }
     if (n == 3) { cache[3] = A3; return A3; }
+
+    /* the initial values, which a first call with n > 3 has not set */
+    cache[1] = A1;
+    cache[2] = A2;
+    cache[3] = A3;
 
     /* If already computed, return stored value */
     if (cache[n] != 0) return cache[n];

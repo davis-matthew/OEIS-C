@@ -11,7 +11,7 @@
  *            the flattened triangular array of m^(n-m) + (n-m)^m
  * Range:     u8 n <= 23, u16 n <= 58, u32 n <= 157, u64 n <= 412,
  *            u128 n <= 1092, big any n
- * Validated: standard, pass, 74 terms through n = 2862 (2026-11-01)
+ * Validated: full, pass, 3003 terms through n = 3003 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

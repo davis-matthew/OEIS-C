@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th k such that A349474(k) = A349474(k+1); found by
  *            incremental scan with memoized terms
- * Range:     u8 n <= 6, u16 n <= 649, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 320, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9881 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

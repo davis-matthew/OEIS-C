@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = |{12^k mod n : k ≥ 0}| (number of distinct powers of 12
  *            modulo n)
- * Range:     u8 n <= 199, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 105 terms through n = 8128 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

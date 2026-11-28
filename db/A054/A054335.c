@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nice, nonn, tabl
  * Formula:   not stated
- * Range:     u8 n <= 15, u16 n <= 45, u32 n <= 152, u64 n <= 561,
- *            u128 n <= 2082, big any n
- * Validated: standard, pass, 71 terms through n = 4943 (2026-11-01)
+ * Range:     u8 n <= 15, u16 n <= 45, u32 n <= 135, u64 n <= 561,
+ *            u128 n <= 1894, big any n
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

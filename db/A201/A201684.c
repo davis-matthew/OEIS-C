@@ -10,7 +10,7 @@
  *            A052186(k)*A052186(n-2-k)
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 12, i64 n <= 20, i128 n <= 33,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 436 (2026-11-07)
+ * Validated: full, pass, 447 terms through n = 446 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

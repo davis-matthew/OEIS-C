@@ -10,7 +10,7 @@
  *            numbers of parts over all partitions of m
  * Range:     u8 n <= 5, u16 n <= 15, u32 n <= 50, u64 n <= 177, u128 n <= 659,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 989 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

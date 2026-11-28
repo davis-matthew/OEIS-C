@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(n+6, 6)*(4*n+7)/7 (OEIS A050483)
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 62, u64 n <= 1564,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 50 terms through n = 8942 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

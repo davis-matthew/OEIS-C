@@ -8,9 +8,9 @@
  * Formula:   T(n,k) = n*k*(gcd(n,k)+2)/gcd(n,k)^2 The sequence a(n) is
  *            obtained by reading the triangular array T(n,k) row by row, left
  *            to right, top to bottom with 1‑based indexes
- * Range:     u8 n <= 20, u16 n <= 5049, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 20, u16 n <= 819, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 82 terms through n = 4849 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

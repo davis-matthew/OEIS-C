@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = pi( T(n+1) ) - pi( T(n) ), where T(k) = k*(k+1)/2 is the
  *            k‑th triangular number
- * Range:     u8 n <= 21, u16 n <= 900, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 9599 (2026-11-01)
+ * Range:     u8 n <= 21, u16 n <= 360, u32 n <= 6084, u64 n <= 6358,
+ *            u128 n <= 6428, big n <= 6805
+ * Validated: full, timeout, 6806 terms through n = 6805 (2026-11-20)
  * Helpers:   sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

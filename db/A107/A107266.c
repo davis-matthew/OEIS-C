@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   not stated
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 38,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 172 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -48,7 +48,8 @@ static void ensure_capacity(idx_t n)
     if (dp_cap == 0) {
         dp_cap = 8;
         dp = mem_new(seq_t, dp_cap);
-    } else {
+    }
+    {
         while (dp_cap <= n) {
             dp_cap <<= 1;
             dp = mem_resize(seq_t, dp, dp_cap);

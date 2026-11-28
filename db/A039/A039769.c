@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   not stated
  * Range:     u8 n <= 94, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 8092, big any n
- * Validated: standard, pass, 75 terms through n = 9868 (2026-11-03)
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, is_prime, mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -59,6 +59,13 @@ seq_t a(idx_t n) {
 
         if (g > 1) {
             /* Store the term */
+            if (seq_len == seq_cap) {      /* a cold call may need many terms */
+                size_t new_cap = seq_cap ? seq_cap << 1 : 16;
+                seq_t *tmp = mem_resize(seq_t, seq, new_cap);
+                if (!tmp) exit(EXIT_FAILURE);
+                seq = tmp;
+                seq_cap = new_cap;
+            }
             seq[seq_len++] = (seq_t)next;
         }
         ++next;

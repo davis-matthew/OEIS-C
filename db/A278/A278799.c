@@ -9,7 +9,7 @@
  *            of two non‑prime decimal numbers
  * Range:     u8 n <= 21, u16 n <= 5269, u32 n <= 7135, u64 n <= 7135,
  *            u128 n <= 7135, big any n
- * Validated: standard, pass, 74 terms through n = 7107 (2026-11-01)
+ * Validated: full, pass, 7135 terms through n = 7135 (2026-11-20)
  * Helpers:   is_prime_seq, next_prime, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

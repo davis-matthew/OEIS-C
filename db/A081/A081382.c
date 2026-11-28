@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = min{x > n : A008472(x) = A008472(n)}
- * Range:     u8 n <= 10, u16 n <= 910, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 8868 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 310, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6718
+ * Validated: full, timeout, 6718 terms through n = 6718 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            is, a(n) = product of (q – 1) for each distinct i-divisor q of n
  * Range:     u8 n <= 256, u16 n <= 21011, u32 n <= 21011, u64 n <= 21011,
  *            u128 n <= 21011, big any n
- * Validated: standard, pass, 91 terms through n = 9958 (2026-11-01)
+ * Validated: full, pass, 21011 terms through n = 21011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

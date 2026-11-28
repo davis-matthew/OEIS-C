@@ -10,7 +10,7 @@
  *            with v_p(m) for m = 1..n
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 26, u64 n <= 56, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 249 (2026-11-08)
+ * Validated: full, pass, 257 terms through n = 256 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

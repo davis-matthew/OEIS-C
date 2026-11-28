@@ -7,9 +7,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = 1 if sigma(n) is 3‑smooth (product of powers of 2 and 3),
  *            else 0
- * Range:     u8 n <= 107, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 107, u16 n <= 23087, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 143 terms through n = 9764 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Σ_{p|n} Π_{q|n, q≠p} (1 + q) (sum over the distinct prime
  *            divisors of n. For n = 1 the value is 0
- * Range:     u8 n <= 209, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 137, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 98 terms through n = 8641 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            antidiagonal sums of the triangular array T
  * Range:     u8 n <= 18, u16 n <= 32, u32 n <= 66, u64 n <= 128,
  *            u128 n <= 258, big any n
- * Validated: standard, pass, 59 terms through n = 5986 (2026-11-03)
+ * Validated: full, pass, 6644 terms through n = 6644 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

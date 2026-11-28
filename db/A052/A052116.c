@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = # of nonnegative integer pairs (i,j) such that
  *            C(i+3,3)+C(j+3,3) <= C(n+3,3) (with r=3)
- * Range:     u8 n <= 9, u16 n <= 271, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 71, u32 n <= 2950, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 8953 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

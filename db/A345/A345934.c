@@ -6,9 +6,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = #{k : 1<=k<=n, A002034(k) = A002034(n)}, where A002034 is
  *            the Kempner function (computed by direct counting)
- * Range:     u8 n <= 15639, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9659 (2026-11-10)
+ * Range:     u8 n <= 15639, u16 n <= 49745, u32 n <= 49886, u64 n <= 49572,
+ *            u128 n <= 49628, big n <= 50194
+ * Validated: full, timeout, 50194 terms through n = 50194 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

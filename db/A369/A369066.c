@@ -7,9 +7,9 @@
  * Keywords:  sign, look
  * Formula:   a(n) = A369069(A005940(1+n)), where A369069(m) = Sum_{d|m}
  *            lambda(m/d) * d'/gcd(d,d'), d' = arithmetic derivative of d
- * Range:     i8 n <= 43, i16 n <= 1738, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 43, i16 n <= 439, i32 n <= 8175, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 109 terms through n = 9624 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

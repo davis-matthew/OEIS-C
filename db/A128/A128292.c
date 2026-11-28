@@ -10,7 +10,7 @@
  *            cache. Any call to a(n) retrieves the precomputed value
  * Range:     u8 n <= 19, u16 n <= 186, u32 n <= 231, u64 n <= 231,
  *            u128 n <= 231, big any n
- * Validated: standard, pass, 67 terms through n = 223 (2026-11-03)
+ * Validated: full, pass, 231 terms through n = 231 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

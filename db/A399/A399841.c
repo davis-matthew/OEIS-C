@@ -7,9 +7,9 @@
  * Formula:   a(n) = A087935(n) mod n, where A087935(n) = A087935(n-4) +
  *            A087935(n-5), A087935(0)=5, A087935(1)=A087935(2)=A087935(3)=0,
  *            A087935(4)=4 (computed mod n)
- * Range:     u8 n <= 253, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 134, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9663 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

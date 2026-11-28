@@ -11,7 +11,7 @@
  *            (complete binary tree with nodes 1..n)
  * Range:     u8 n <= 12, u16 n <= 26, u32 n <= 53, u64 n <= 108,
  *            u128 n <= 216, big any n
- * Validated: standard, pass, 56 terms through n = 5547 (2026-11-03)
+ * Validated: full, pass, 5651 terms through n = 5651 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

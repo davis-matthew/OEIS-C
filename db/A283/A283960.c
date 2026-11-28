@@ -10,7 +10,7 @@
  *            = 399*a(n‑5) - 399*a(n‑10) + a(n‑15) * (h = 6)
  * Range:     u8 n <= 10, u16 n <= 13, u32 n <= 24, u64 n <= 42, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1775 (2026-11-03)
+ * Validated: full, pass, 1929 terms through n = 1929 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

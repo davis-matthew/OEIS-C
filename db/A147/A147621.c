@@ -10,7 +10,7 @@
  *            a(n-k) = N[n], a(m)=0 (m<0) * with Q[0..20] and N[0..10] below
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 37, u64 n <= 303,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 47 terms through n = 999 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

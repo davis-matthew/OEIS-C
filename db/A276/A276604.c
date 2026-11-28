@@ -11,7 +11,7 @@
  *            A276623(0..m). It uses a large enough k
  * Range:     u8 n <= 6250, u16 n <= 6250, u32 n <= 6250, u64 n <= 6250,
  *            u128 n <= 6250, big any n
- * Validated: standard, pass, 130 terms through n = 6178 (2026-11-08)
+ * Validated: full, pass, 6251 terms through n = 6250 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

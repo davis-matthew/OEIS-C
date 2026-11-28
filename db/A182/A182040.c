@@ -11,7 +11,7 @@
  *            twice, and one three times (leading zero is forbidden)
  * Range:     u8 none, u16 none, u32 n <= 38880, u64 n <= 38880,
  *            u128 n <= 38880, big any n
- * Validated: full, pass, 38880 terms through n = 38880 (2026-11-03)
+ * Validated: full, pass, 38880 terms through n = 38880 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

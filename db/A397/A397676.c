@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{k=1}^{n-2} | n/gcd(n,k+1) - n/gcd(n,k) |
  * Range:     u8 n <= 23, u16 n <= 327, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9437 (2026-11-02)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

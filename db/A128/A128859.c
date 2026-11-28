@@ -9,9 +9,9 @@
  *            that g ≤ (p-1)/2. * Computation: get the n‑th odd prime via
  *            get_prime(n+1), find a * primitive root g, then count all powers
  *            g^k with 1≤k<p‑1, gcd(k,p‑1)=1, * that fall in [1,(p‑1)/2]
- * Range:     u8 n <= 53, u16 n <= 6829, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9775 (2026-11-01)
+ * Range:     u8 n <= 53, u16 n <= 6541, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7665
+ * Validated: full, timeout, 7665 terms through n = 7665 (2026-11-20)
  * Helpers:   factorize, gcd, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

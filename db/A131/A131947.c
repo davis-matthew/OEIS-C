@@ -8,9 +8,9 @@
  * Formula:   a(n) is multiplicative with a(2^e) = 3 - 2^(e+1), a(3^e) = 1,
  *            a(p^e) = (p^(e+1)-1)/(p-1) for p>3. (Implement by
  *            prime‑factorising n.)
- * Range:     i8 n <= 12, i16 n <= 445, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9075 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

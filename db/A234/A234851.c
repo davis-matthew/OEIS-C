@@ -8,9 +8,9 @@
  * Formula:   a(n) is the n‑th integer k such that prime(k) − k + 1 is prime.
  *            The routine builds the list of qualifying indices on demand,
  *            memoizing results so that calls in any order remain fast
- * Range:     u8 n <= 15, u16 n <= 2086, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 725, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9652 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

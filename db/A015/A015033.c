@@ -8,7 +8,7 @@
  *            (q^(2n-k)-1)/(q^(k+1)-1) with q=3
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 6, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 43 (2026-11-01)
+ * Validated: full, pass, 47 terms through n = 46 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

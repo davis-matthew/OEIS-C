@@ -9,9 +9,9 @@
  * Formula:   a(n) = A049419(A130897(n)) - A278908(A130897(n)); search over k
  *            >= 2 for numbers with a non-squarefree exponent, and for each
  *            one compute Product tau(e) - Product 2^omega(e) over p^e || k
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9336 (2026-11-10)
+ * Range:     u8 n <= 8579, u16 n <= 8549, u32 n <= 8526, u64 n <= 6904,
+ *            u128 n <= 7985, big n <= 7001
+ * Validated: full, timeout, 7001 terms through n = 7001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

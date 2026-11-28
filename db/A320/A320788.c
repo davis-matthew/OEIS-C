@@ -11,7 +11,7 @@
  *            1/(1-y*x^j)^{A000009(j)}
  * Range:     u8 n <= 14, u16 n <= 31, u32 n <= 87, u64 n <= 278,
  *            u128 n <= 968, big any n
- * Validated: standard, pass, 58 terms through n = 950 (2026-11-03)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

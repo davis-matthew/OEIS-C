@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = n-th smallest integer k such that A048720(m,k)=3*k
  *            (carryless base‑2 multiplication)
- * Range:     u8 n <= 50, u16 n <= 3192, u32 n <= 10001, u64 n <= 10001,
- *            u128 n <= 10001, big any n
- * Validated: standard, pass, 94 terms through n = 8903 (2026-11-01)
+ * Range:     u8 n <= 50, u16 n <= 2394, u32 n <= 10001, u64 n <= 10001,
+ *            u128 n <= 10001, big n <= 5849
+ * Validated: full, timeout, 5849 terms through n = 5849 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

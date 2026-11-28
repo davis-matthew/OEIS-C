@@ -8,8 +8,8 @@
  *            a(n) = coefficient of x^n in Product_{j>=1} (1 - x^(2^j)) /
  *            Product_{i>=2} (1 - x^i)
  * Range:     u8 n <= 34, u16 n <= 77, u32 n <= 199, u64 n <= 578,
- *            u128 n <= 1843, big any n
- * Validated: standard, pass, 76 terms through n = 8090 (2026-11-03)
+ *            u128 n <= 1843, big n <= 5475
+ * Validated: full, timeout, 5476 terms through n = 5475 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

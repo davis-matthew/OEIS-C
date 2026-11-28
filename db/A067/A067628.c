@@ -8,9 +8,9 @@
  *            sequence satisfies a(n) = whichever of ceil(sqrt(6n)) or
  *            ceil(sqrt(6n)) + 1 has the same parity as n. We compute
  *            ceil(sqrt(6n)) using integer arithmetic
- * Range:     u8 n <= 10, u16 n <= 1948, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 120, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9887 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

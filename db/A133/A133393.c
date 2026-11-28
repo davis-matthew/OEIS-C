@@ -9,7 +9,7 @@
  *            n‑th digit of sqrt(2) (if k <= 0 then a(k) = 0)
  * Range:     u8 n <= 21, u16 n <= 41, u32 n <= 80, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 64 terms through n = 97 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

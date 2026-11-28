@@ -8,7 +8,7 @@
  *            Fibonacci(1)=1. The sequence is indexed from n=0
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 12, u64 n <= 23, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 1169 (2026-11-01)
+ * Validated: full, pass, 1197 terms through n = 1196 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

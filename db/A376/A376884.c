@@ -8,8 +8,8 @@
  * Formula:   a(n) = Sum_{k=1..⌊(n+1)/3⌋} binomial(2*k-1, k) * binomial(n-2*k,
  *            k-1)
  * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 36, u64 n <= 68, u128 n <= 133,
- *            big any n
- * Validated: standard, pass, 53 terms through n = 3323 (2026-11-01)
+ *            big n <= 2671
+ * Validated: full, timeout, 2672 terms through n = 2671 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

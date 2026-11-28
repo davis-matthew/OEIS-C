@@ -8,9 +8,9 @@
  * Formula:   a(n) = phi(n*(n+1)/2)/phi(n) Efficient computation: Let n = 2^k
  *            * m with gcd(m,2)=1. Then a(n) = phi((n+1)/2) if k == 0,
  *            phi(n+1) if k == 1, phi(n+1)/2 if k > 1
- * Range:     u8 n <= 261, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 93 terms through n = 829 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ctz_idx_to_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

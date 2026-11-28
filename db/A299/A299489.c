@@ -10,9 +10,9 @@
  *            positive integer not in {a(0),…,a(n)}∪{b(0),…,b(n‑1)}, with
  *            a(n)=b(n‑1)+b(n‑2)+b(n‑3) (n>2). The returned value is b(n) for
  *            all n≥0
- * Range:     u8 n <= 188, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 97, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 917 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

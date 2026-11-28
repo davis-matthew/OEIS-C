@@ -7,7 +7,7 @@
  * Formula:   a(n) = digits of n! sorted ascending, zeros omitted
  * Range:     u8 n <= 8, u16 n <= 10, u32 n <= 16, u64 n <= 28, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 189 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

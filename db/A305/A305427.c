@@ -9,7 +9,7 @@
  *            (GF(2)[X] arithmetic)
  * Range:     u8 n <= 34, u16 n <= 262, u32 n <= 4126, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 97 terms through n = 9051 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

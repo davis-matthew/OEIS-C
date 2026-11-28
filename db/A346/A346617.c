@@ -13,7 +13,7 @@
  *            m in that row
  * Range:     u8 n <= 1678, u16 n <= 47448, u32 n <= 47448, u64 n <= 47448,
  *            u128 n <= 47448, big any n
- * Validated: standard, pass, 96 terms through n = 7831 (2026-11-03)
+ * Validated: full, pass, 47448 terms through n = 47448 (2026-11-20)
  * Helpers:   mem, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   not stated
- * Range:     u8 n <= 120, u16 n <= 10011, u32 n <= 10011, u64 n <= 10011,
+ * Range:     u8 n <= 255, u16 n <= 10011, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 102 terms through n = 9565 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

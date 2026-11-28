@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (2*12^(n+3)-9*10^(n+3)+8*9^(n+3)-6^(n+3))/72 (OEIS
  *            A028217, offset 0)
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 16, u128 n <= 33,
+ * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 16, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 839 (2026-11-01)
+ * Validated: full, pass, 926 terms through n = 925 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

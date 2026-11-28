@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n‑th non‑negative integer m such that the first and
  *            last decimal digits of m and m² are equal. Computed by linear
  *            search with memoization
- * Range:     u8 n <= 4, u16 n <= 24, u32 n <= 3083, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 24, u32 n <= 2096, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9447 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

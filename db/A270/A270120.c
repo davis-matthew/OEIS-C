@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = #{ k ∈ [1, n−1] : k^n ≡ 1 (mod n) and k^k ≡ k (mod n) }
- * Range:     u8 n <= 595, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9572 (2026-11-01)
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 9749
+ * Validated: full, timeout, 9749 terms through n = 9749 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

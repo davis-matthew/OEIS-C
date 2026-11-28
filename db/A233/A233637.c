@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*a(n-1)+6*a(n-2); a(1)=24, a(2)=90
  * Range:     u8 n <= 2, u16 n <= 7, u32 n <= 15, u64 n <= 32, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 179 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

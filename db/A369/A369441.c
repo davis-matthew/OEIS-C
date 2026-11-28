@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/(n+1)) * Sum_{k=0..floor(n/2)} binomial(2*n+2,k) *
  *            binomial(2*n+2,n-2*k)
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 14, u64 n <= 26, u128 n <= 49,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 14, u64 n <= 26, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 1143 (2026-11-02)
+ * Validated: full, pass, 1225 terms through n = 1224 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = lcm_{k=0..n} (k! + 1)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 43 (2026-11-01)
+ * Validated: full, pass, 44 terms through n = 43 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

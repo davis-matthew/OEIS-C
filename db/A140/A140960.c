@@ -8,7 +8,7 @@
  *            a(1)=0, a(2)=2; a(n) = 3*a(n-1) - 4*a(n-3) for n >= 3
  * Range:     u8 n <= 6, u16 n <= 13, u32 n <= 28, u64 n <= 59, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

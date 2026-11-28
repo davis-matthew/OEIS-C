@@ -11,7 +11,7 @@
  *            A276086(k) is divisible by 3
  * Range:     u8 n <= 83, u16 n <= 20020, u32 n <= 20020, u64 n <= 20020,
  *            u128 n <= 20020, big any n
- * Validated: standard, pass, 86 terms through n = 9802 (2026-11-01)
+ * Validated: full, pass, 20020 terms through n = 20020 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

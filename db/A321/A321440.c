@@ -9,8 +9,8 @@
  *            singletons except the largest. Computation by enumerating
  *            triples (i,j,t) where i <= j and t >= 1
  * Range:     u8 n <= 3428, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9287 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9877
+ * Validated: full, timeout, 9878 terms through n = 9877 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

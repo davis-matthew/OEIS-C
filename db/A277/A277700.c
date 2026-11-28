@@ -10,7 +10,7 @@
  *            A264977(n+1)
  * Range:     u8 n <= 8193, u16 n <= 8193, u32 n <= 8193, u64 n <= 8193,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 137 terms through n = 7762 (2026-11-08)
+ * Validated: full, pass, 8194 terms through n = 8193 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

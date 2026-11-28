@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Prod(if n>d^2 then 1 else 1-a(d) : d<n and n mod d = 0);
  *            a(1)=0
- * Range:     u8 n <= 33, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9990 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            factors that occur to an odd exponent in its prime factorization
  * Range:     u8 n <= 85, u16 n <= 19999, u32 n <= 19999, u64 n <= 19999,
  *            u128 n <= 19999, big any n
- * Validated: standard, pass, 72 terms through n = 9468 (2026-11-01)
+ * Validated: full, pass, 19999 terms through n = 19999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

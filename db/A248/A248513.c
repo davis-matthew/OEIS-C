@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabl, easy
  * Formula:   a(n) is the n-th element of the dispersion of odious numbers
  *            A181155, enumerated by antidiagonals
- * Range:     u8 n <= 29, u16 n <= 61, u32 n <= 399, u64 n <= 1830,
+ * Range:     u8 n <= 29, u16 n <= 121, u32 n <= 497, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 77 terms through n = 1785 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

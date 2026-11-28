@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 17, u64 n <= 23, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 45 (2026-11-01)
+ * Validated: full, pass, 45 terms through n = 45 (2026-11-20)
  * Helpers:   ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

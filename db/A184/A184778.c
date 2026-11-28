@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = k such that 2*k + floor(k*sqrt(2)) is prime, listed in
  *            increasing order of k (OEIS offset 1)
- * Range:     u8 n <= 3, u16 n <= 19, u32 n <= 1944, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 19, u32 n <= 2305, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9023 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

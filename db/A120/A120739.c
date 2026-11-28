@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2^n - A001316(n))/2, where A001316(n)=2^{popcount(n)}
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 3299 (2026-11-01)
+ * Validated: full, pass, 3323 terms through n = 3322 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

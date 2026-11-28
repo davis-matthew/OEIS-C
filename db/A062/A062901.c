@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = the n-th positive integer k such that k % 7 == 0 and
  *            reverse(k) % 7 == 0
- * Range:     u8 n <= 3, u16 n <= 215, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9772 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 206, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6674
+ * Validated: full, timeout, 6674 terms through n = 6674 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

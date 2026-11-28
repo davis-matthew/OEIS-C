@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4*((n-1)! + 1) + n
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 434 (2026-11-03)
+ * Validated: full, pass, 449 terms through n = 449 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

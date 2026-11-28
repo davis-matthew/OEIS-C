@@ -12,7 +12,7 @@
  *            large d = n term never * overflows before the division by n
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 18, u64 n <= 35, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 197 (2026-11-07)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

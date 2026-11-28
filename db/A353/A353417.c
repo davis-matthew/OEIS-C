@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (d(m) + sigma(m))/2 over odd divisors of m = A252463(n);
  *            A252463(1)=1, A252463(2k)=k, A252463(odd) = prod prev_prime(p)^e
- * Range:     u8 n <= 520, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 262, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 106 terms through n = 9503 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

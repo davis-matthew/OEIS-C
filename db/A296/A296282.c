@@ -12,7 +12,7 @@
  *            complementary increasing integer sequences
  * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 35, u64 n <= 81, u128 n <= 173,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 929 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -88,7 +88,7 @@ seq_t a(idx_t n)
         /* find next b(i) not appearing in a_cache[0..max_computed] */
         seq_t cand = next_candidate;
         for (;;) {
-            idx_t lo = 0, hi = max_computed;
+            idx_t lo = 0, hi = i - 1;          /* every a-value found so far */
             bool present = false;
             while (lo <= hi) {
                 idx_t mid = lo + ((hi - lo) >> 1);

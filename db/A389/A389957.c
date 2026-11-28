@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A075090(n) + 1 where A075090(n) is the n‑th even perfect
  *            power (m^k, m even, k ≥ 2)
- * Range:     u8 none, u16 none, u32 n <= 987, u64 n <= 10000, u128 n <= 10000,
- *            big any n
- * Validated: standard, pass, 65 terms through n = 9884 (2026-11-03)
+ * Range:     u8 none, u16 none, u32 n <= 1082, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^A001222(n) (n^Omega(n))
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 63, u64 n <= 255,
  *            u128 n <= 4095, big any n
- * Validated: standard, pass, 63 terms through n = 8585 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

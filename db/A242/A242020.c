@@ -12,7 +12,7 @@
  *            descent through the prefix lengths
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 5, u64 n <= 5, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 6 terms through n = 6 (2026-11-07)
+ * Validated: full, pass, 6 terms through n = 6 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

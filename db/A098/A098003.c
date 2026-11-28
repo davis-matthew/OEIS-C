@@ -12,8 +12,8 @@
  *            routine simulates the process up to the m‑th step and returns
  *            a(n)
  * Range:     u8 n <= 191, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9711 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6483
+ * Validated: full, timeout, 6483 terms through n = 6483 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

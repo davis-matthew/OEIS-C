@@ -7,8 +7,8 @@
  * Formula:   a(n) = p(n) if n is odd a(n) = p(n) – p(n/2) if n is even where
  *            p(k) is the ordinary partition function (p(0)=1)
  * Range:     u8 n <= 16, u16 n <= 43, u32 n <= 127, u64 n <= 416,
- *            u128 n <= 1458, big any n
- * Validated: standard, pass, 67 terms through n = 8982 (2026-11-03)
+ *            u128 n <= 1458, big n <= 5376
+ * Validated: full, timeout, 5377 terms through n = 5376 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

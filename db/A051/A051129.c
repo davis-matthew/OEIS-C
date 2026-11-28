@@ -8,7 +8,7 @@
  *            + sqrt(2*n)) = min{b | b(b+1)/2 >= n}
  * Range:     u8 n <= 24, u16 n <= 58, u32 n <= 157, u64 n <= 412,
  *            u128 n <= 1092, big any n
- * Validated: standard, pass, 82 terms through n = 1210 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

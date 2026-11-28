@@ -9,7 +9,7 @@
  *            the binary representation of n
  * Range:     u8 n <= 510, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 104 terms through n = 7940 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

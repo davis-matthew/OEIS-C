@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = prime(n)^3 mod (n^2 + prime(n)^2)
- * Range:     u8 n <= 6, u16 n <= 53, u32 n <= 6623, u64 n <= 9592,
+ * Range:     u8 n <= 6, u16 n <= 53, u32 n <= 6516, u64 n <= 9592,
  *            u128 n <= 9592, big any n
- * Validated: standard, pass, 78 terms through n = 7358 (2026-11-01)
+ * Validated: full, pass, 9592 terms through n = 9592 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

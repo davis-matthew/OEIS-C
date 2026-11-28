@@ -9,7 +9,7 @@
  *            first n primes. P_0 = 1, so a(0) = 2
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 15, u64 n <= 25, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 581 (2026-11-01)
+ * Validated: full, pass, 633 terms through n = 632 (2026-11-20)
  * Helpers:   ipow_i32, sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   Numbers that are the sum of ten cubes in exactly three ways
  * Range:     u8 n <= 4, u16 n <= 93, u32 n <= 93, u64 n <= 93, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 68 terms through n = 91 (2026-11-03)
+ * Validated: full, pass, 93 terms through n = 93 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

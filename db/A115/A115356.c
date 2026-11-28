@@ -11,7 +11,7 @@
  *            n = 2k+1, 0 otherwise
  * Range:     u8 n <= 101474, u16 n <= 101474, u32 n <= 101474,
  *            u64 n <= 101474, u128 n <= 101474, big any n
- * Validated: standard, pass, 121 terms through n = 9143 (2026-11-01)
+ * Validated: full, pass, 101475 terms through n = 101474 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = #{k : A078496(k) = prime(n)}; computed by search over k
  *            in [(p+2)/2, p-1], p = prime(n)
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8010 (2026-11-07)
+ * Range:     u8 n <= 6235, u16 n <= 6252, u32 n <= 6206, u64 n <= 6187,
+ *            u128 n <= 6157, big n <= 6200
+ * Validated: full, timeout, 6200 terms through n = 6200 (2026-11-20)
  * Helpers:   is_prime, nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

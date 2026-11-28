@@ -11,7 +11,7 @@
  *            correctness for all n ≥ 1
  * Range:     u8 n <= 53, u16 n <= 13696, u32 n <= 20899, u64 n <= 20899,
  *            u128 n <= 20899, big any n
- * Validated: standard, pass, 66 terms through n = 9781 (2026-11-01)
+ * Validated: full, pass, 20899 terms through n = 20899 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

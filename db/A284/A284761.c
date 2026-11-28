@@ -4,58 +4,43 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = gcd( product_{p|n} (p * exponent_of_p_in_n), *
- *            product_{q|(n+1)} (q * exponent_of_q_in_(n+1)) )
- * Range:     u8 n <= 5326, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Formula:   a(n) = gcd(b(n), b(n+1)), b = A279513 multiplicative with b(p^k) =
+ *            p b(k)
+ * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9705 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/gcd.h"
 
-/* compute A279513(m) = prod_{p|m} (p * exponent_of_p_in_m) */
-static seq_t prime_tower_factorization(idx_t m)
+/* A279513 is multiplicative with b(p^k) = p * b(k), b(1) = 1 (the primes of
+   the prime tower factorisation, multiplied). The old code got b(p^k) wrong
+   for k > 1 with composite k, e.g. a(255) = gcd(b(255), b(256)) =
+   gcd(255, 12) = 3. */
+static uint64_t A284761_b(uint64_t n)
 {
-    seq_t prod = 1;
-    idx_t tmp = m;
-
-    /* handle factor 2 */
-    idx_t exp2 = 0;
-    while ((tmp & 1ULL) == 0 && tmp > 0) {
-        exp2++;
-        tmp >>= 1;
+    uint64_t r = 1, p;
+    for (p = 2; p * p <= n; p++) {
+        uint64_t e = 0;
+        while (n % p == 0) { n /= p; e++; }
+        if (e) r *= p * A284761_b(e);
     }
-    if (exp2 > 0) {
-        prod *= (seq_t)2 * exp2;
-    }
+    if (n > 1) r *= n;
+    return r;
+}
 
-    /* handle odd primes */
-    for (idx_t p = 3; (seq_t)p * p <= tmp; p += 2) {
-        if (tmp % p == 0) {
-            idx_t exp = 0;
-            while (tmp % p == 0) {
-                tmp /= p;
-                exp++;
-            }
-            prod *= (seq_t)p * exp;
-        }
-    }
-
-    /* remaining prime > sqrt(m) */
-    if (tmp > 1) {
-        prod *= (seq_t)tmp * (seq_t)1;
-    }
-
-    return prod;
+static uint64_t A284761_gcd(uint64_t a, uint64_t b)
+{
+    while (b) { uint64_t t = a % b; a = b; b = t; }
+    return a;
 }
 
 seq_t a(idx_t n)
 {
-    seq_t v1 = prime_tower_factorization(n);
-    seq_t v2 = prime_tower_factorization(n + 1ULL);
-    return gcd(v1, v2);
+    uint64_t m = (uint64_t)n;
+    if (m < 1) return (seq_t)0;
+    return (seq_t)A284761_gcd(A284761_b(m), A284761_b(m + 1));
 }

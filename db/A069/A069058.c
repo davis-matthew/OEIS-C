@@ -9,7 +9,7 @@
  *            enumerated by Hamming merge
  * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 53, u64 n <= 81, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 81 (2026-11-07)
+ * Validated: full, pass, 81 terms through n = 81 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

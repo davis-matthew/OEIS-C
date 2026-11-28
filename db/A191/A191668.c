@@ -7,10 +7,10 @@
  * Formula:   a(n) = a(i,j) = (8 + (3*floor((4*i+1)/3)-2)*4^j)/12 where (i,j)
  *            are the coordinates of the nth element in the anti‑diagonal
  *            ordering of the infinite table a(i,j) with i,j ≥ 1
- * Range:     u8 n <= 6, u16 n <= 28, u32 n <= 153, u64 n <= 561,
+ * Range:     u8 n <= 15, u16 n <= 45, u32 n <= 153, u64 n <= 561,
  *            u128 n <= 2145, big any n
- * Validated: standard, pass, 69 terms through n = 4899 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -26,6 +26,9 @@ static inline seq_t pow4(idx_t exp) {
     }
     return result;
 }
+
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
@@ -52,10 +55,14 @@ seq_t a(idx_t n)
     idx_t j = d - pos + 1;
 
     /* Compute the table value a(i,j). */
-    seq_t row = (seq_t)i;
-    seq_t floor_val = (seq_t)((4 * row + 1) / 3);
-    seq_t factor = 3 * floor_val - 2;
-    seq_t pow4j = pow4(j);
-    seq_t numerator = 8 + factor * pow4j;
-    return numerator / 12;
+    /* (8 + (3 floor((4i+1)/3) - 2) 4^j)/12, formed exactly (multi-limb) */
+    uint64_t factor = 3 * ((4 * (uint64_t)i + 1) / 3) - 2;
+    bn x = {0};
+    bn_pow_u64(&x, 4, (uint64_t)j);
+    bn_mul_u64(&x, factor);
+    bn_add_u64(&x, 8);
+    bn_divmod_u32(&x, 12);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

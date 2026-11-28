@@ -8,9 +8,9 @@
  * Formula:   a(n) is the reduced numerator of 1/i² – 1/j² where (i,j) are
  *            obtained by enumerating the array A(i,j) (A(0,k)=1, A(n,0)=-1)
  *            along antidiagonals
- * Range:     i8 n <= 30, i16 n <= 449, i32 n <= 1325, i64 n <= 1325,
+ * Range:     i8 n <= 30, i16 n <= 390, i32 n <= 1325, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1312 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

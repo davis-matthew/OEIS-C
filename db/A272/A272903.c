@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least nonnegative integer x such that n^2 + n*x - 2*n - x
  *            is prime. Offset: 2 (so a(2) = 2)
- * Range:     u8 n <= 16, u16 n <= 795, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 247, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9308 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

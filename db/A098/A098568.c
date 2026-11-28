@@ -10,7 +10,7 @@
  *            sequence is read by rows of a triangular array
  * Range:     u8 n <= 30, u16 n <= 69, u32 n <= 160, u64 n <= 446,
  *            u128 n <= 1080, big any n
- * Validated: standard, pass, 79 terms through n = 1009 (2026-11-01)
+ * Validated: full, pass, 1081 terms through n = 1080 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

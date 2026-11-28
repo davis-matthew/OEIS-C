@@ -8,7 +8,7 @@
  *            2*Fibonacci((n-1)/2 + 2) - 2 if n odd
  * Range:     u8 n <= 20, u16 n <= 43, u32 n <= 89, u64 n <= 181,
  *            u128 n <= 366, big any n
- * Validated: standard, pass, 65 terms through n = 851 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

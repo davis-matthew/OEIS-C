@@ -11,7 +11,7 @@
  *            from OEIS A187251
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 23, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 500 (2026-11-01)
+ * Validated: full, pass, 529 terms through n = 528 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -58,6 +58,7 @@ seq_t a(idx_t n)
     }
 
     init_pow2();
+    cache[0] = 1;                  /* a(0), also when the first call has n > 0 */
 
     /* compute all missing values up to n */
     for (idx_t cur = last_computed + 1; cur <= n; ++cur) {

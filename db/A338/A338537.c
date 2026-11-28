@@ -11,7 +11,7 @@
  *            with multiplicity >= 2 collected; V is enlarged until eno...
  * Range:     u8 none, u16 n <= 2, u32 n <= 609, u64 n <= 609, u128 n <= 609,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 587 (2026-11-08)
+ * Validated: full, pass, 609 terms through n = 609 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

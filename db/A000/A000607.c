@@ -6,8 +6,8 @@
  * Keywords:  easy, nonn, nice
  * Formula:   G.f. 1/Product_{k>=1} (1-x^prime(k)) computed via partition DP
  * Range:     u8 n <= 38, u16 n <= 107, u32 n <= 353, u64 n <= 1327,
- *            u128 n <= 5442, big any n
- * Validated: standard, pass, 83 terms through n = 9931 (2026-11-03)
+ *            u128 n <= 5442, big n <= 10947
+ * Validated: full, timeout, 10948 terms through n = 10947 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

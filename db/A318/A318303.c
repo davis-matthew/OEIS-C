@@ -9,7 +9,7 @@
  *            is even
  * Range:     i8 n <= 20, i16 n <= 647, i32 n <= 32767, i64 n <= 32767,
  *            i128 n <= 32767, big any n
- * Validated: standard, pass, 83 terms through n = 8906 (2026-11-03)
+ * Validated: full, pass, 32768 terms through n = 32767 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

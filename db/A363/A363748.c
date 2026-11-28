@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k≥1, k⁴≤n} a(n−k⁴); a(0)=1
  * Range:     u8 n <= 50, u16 n <= 92, u32 n <= 177, u64 n <= 346,
  *            u128 n <= 684, big any n
- * Validated: standard, pass, 98 terms through n = 9770 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

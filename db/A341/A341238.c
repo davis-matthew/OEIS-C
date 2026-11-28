@@ -11,7 +11,7 @@
  *            incrementally
  * Range:     u8 n <= 83, u16 n <= 351, u32 n <= 351, u64 n <= 351,
  *            u128 n <= 351, big any n
- * Validated: standard, pass, 84 terms through n = 320 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 351 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

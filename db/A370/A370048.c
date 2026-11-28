@@ -9,7 +9,7 @@
  *            + binom(2m+1, m)·binom(n−2−2m, m) ] * Base cases: a(0)=0, a(1)=0
  * Range:     u8 n <= 10, u16 n <= 19, u32 n <= 35, u64 n <= 67, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 1855 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

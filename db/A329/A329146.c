@@ -11,7 +11,7 @@
  *            T(n-k,k) otherwise
  * Range:     u8 n <= 28, u16 n <= 120, u32 n <= 496, u64 n <= 2016,
  *            u128 n <= 8128, big any n
- * Validated: standard, pass, 85 terms through n = 9807 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

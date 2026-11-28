@@ -7,7 +7,7 @@
  * Formula:   a(n) = (7*2^n - 4(-1)^n)/3
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 62, u128 n <= 125,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 231 (2026-11-01)
+ * Validated: full, pass, 239 terms through n = 238 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

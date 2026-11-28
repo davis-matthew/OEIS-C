@@ -7,8 +7,8 @@
  * Formula:   a(n) = Σ_{k≥1, 7*k² ≤ n} p_{≤7k-1}(n-7k²) where p_{≤m}(r) is the
  *            number of partitions of r whose parts do not exceed m
  * Range:     u8 n <= 26, u16 n <= 70, u32 n <= 193, u64 n <= 616,
- *            u128 n <= 2144, big any n
- * Validated: standard, pass, 72 terms through n = 8154 (2026-11-03)
+ *            u128 n <= 2144, big n <= 6437
+ * Validated: full, timeout, 6438 terms through n = 6437 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

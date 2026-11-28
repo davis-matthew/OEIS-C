@@ -7,9 +7,9 @@
  * Formula:   a(n) = A000005(A289508(n)) - the number of divisors of the *
  *            greatest common divisor of the indices of the prime factors of
  *            n. * For n=1, a(1)=0
- * Range:     u8 n <= 87, u16 n <= 87, u32 n <= 87, u64 n <= 87, u128 n <= 87,
- *            big any n
- * Validated: partial, pass, 87 terms through n = 87 (2026-11-01)
+ * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            a(n)=a(n-1)*12*(2*n-1)/n (for n>0)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 390 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

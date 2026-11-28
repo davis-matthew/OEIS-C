@@ -9,9 +9,9 @@
  *            d/3) / 2 <= n <= 3 * d * (d-1) / 2 * This is equivalent to the
  *            integer inequalities: * d * (d + 3) <= 6 * n * 2 * n <= 3 * d *
  *            (d - 1)
- * Range:     u8 n <= 14, u16 n <= 5086, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 254, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9049 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 99*(n+1)*binomial(n+5,12)
  * Range:     u8 none, u16 n <= 8, u32 n <= 18, u64 n <= 99, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 821 (2026-11-01)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

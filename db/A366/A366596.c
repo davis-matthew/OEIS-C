@@ -9,7 +9,7 @@
  *            (r-4) * (10^(6(k+1)) - 1) / 9
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 18, u64 n <= 44, u128 n <= 87,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 2018 (2026-11-01)
+ * Validated: full, pass, 2329 terms through n = 2329 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

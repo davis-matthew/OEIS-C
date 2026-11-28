@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor((n^2 - 2*n + 3)/2)
  * Range:     u8 n <= 23, u16 n <= 363, u32 n <= 10010, u64 n <= 10010,
  *            u128 n <= 10010, big any n
- * Validated: standard, pass, 70 terms through n = 9591 (2026-11-01)
+ * Validated: full, pass, 10010 terms through n = 10010 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

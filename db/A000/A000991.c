@@ -10,7 +10,7 @@
  *            Product (1-x^k)^3 = Sum_{m>=0} (-1)^m (2m+1) x^(m(m+1)/2))
  * Range:     u8 n <= 9, u16 n <= 22, u32 n <= 61, u64 n <= 181, u128 n <= 585,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 5795 (2026-11-03)
+ * Validated: full, pass, 6001 terms through n = 6000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

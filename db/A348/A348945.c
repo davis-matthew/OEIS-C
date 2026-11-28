@@ -8,9 +8,9 @@
  * Formula:   a(n) = (A003959(n) + A034448(n))/2 - sigma(n), all
  *            multiplicative: A003959(p^e)=(p+1)^e, A034448(p^e)=p^e+1,
  *            sigma(p^e)=1+p+...+p^e
- * Range:     u8 n <= 47, u16 n <= 2047, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 116 terms through n = 9859 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

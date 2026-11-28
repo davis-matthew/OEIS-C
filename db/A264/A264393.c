@@ -10,8 +10,8 @@
  *            are * stored in a static array and recomputed from scratch
  *            whenever a * larger n is requested. The computatio...
  * Range:     u8 n <= 23, u16 n <= 57, u32 n <= 158, u64 n <= 489,
- *            u128 n <= 1638, big any n
- * Validated: standard, pass, 68 terms through n = 9458 (2026-11-03)
+ *            u128 n <= 1638, big n <= 5501
+ * Validated: full, timeout, 5502 terms through n = 5501 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = n-th k such that A363331(k) > 2*k, where A363331 is
  *            multiplicative with A363331(p^e) = (Product over bits 2^j of e
  *            of (1 + p^(2^j))) - 1; found by sieve search
- * Range:     u8 none, u16 n <= 188, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 69, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9725 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

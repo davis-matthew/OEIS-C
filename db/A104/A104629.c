@@ -8,9 +8,9 @@
  *            (7*n+9)*a(n-1) + 2*(2*n+3)*a(n-2) Initial values: a(0)=1,
  *            a(1)=2, a(2)=6 This implementation caches computed values for
  *            O(n) time per new call
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 34, u128 n <= 66,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 34, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 940 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime of the form 4*m^3-7 (OEIS A200733)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 102, u64 n <= 700, u128 n <= 700,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 687 (2026-11-01)
+ * Validated: full, pass, 700 terms through n = 700 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

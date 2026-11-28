@@ -11,7 +11,7 @@
  *            Σ_{p=0}^{k} a(p) * b(k‑p), b(k) = Σ_{i=0}^...
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 20, u64 n <= 37, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 445 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            n‑th (0‑based) entry of T read in row‑major order
  * Range:     i8 n <= 5, i16 n <= 20, i32 n <= 54, i64 n <= 152, i128 n <= 495,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 7738 (2026-11-03)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

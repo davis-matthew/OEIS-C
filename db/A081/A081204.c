@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(ceil(n/2) + n, n)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 24, u64 n <= 48, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

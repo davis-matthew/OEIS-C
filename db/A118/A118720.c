@@ -8,8 +8,8 @@
  *            decimal digits. * It is defined as the n-th term m^3 such that
  *            m^3 % sum_of_decimal_digits(m^3) == 0
  * Range:     u8 n <= 4, u16 n <= 18, u32 n <= 308, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 8840 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6399
+ * Validated: full, timeout, 6399 terms through n = 6399 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

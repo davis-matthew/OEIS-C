@@ -8,9 +8,9 @@
  * Formula:   a(n) = ((6 - 7*n - 9*n^2 - 2*n^3) / 6) if n≡0 (mod 3) * -(n +
  *            2)^2 if n≡1 (mod 3) * ((36 + 62*n + 30*n^2 + 4*n^3) / 12) if n≡2
  *            (mod 3)
- * Range:     i8 n <= 1, i16 n <= 19, i32 n <= 835, i64 n <= 1000,
+ * Range:     i8 n <= 1, i16 n <= 19, i32 n <= 811, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 53 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

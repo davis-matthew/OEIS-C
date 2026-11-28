@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = (∏_{k≥2} (1 + x^{F_k}) + ∏_{k≥2} (1 - x^{F_k}))/2
- * Range:     u8 n <= 104, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
+ * Range:     u8 n <= 232, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 121 terms through n = 8813 (2026-11-03)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

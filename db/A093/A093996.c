@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, sign
  * Formula:   not stated
- * Range:     i8 n <= 2659, i16 n <= 10946, i32 n <= 10946, i64 n <= 10946,
+ * Range:     i8 n <= 143, i16 n <= 10946, i32 n <= 10946, i64 n <= 10946,
  *            i128 n <= 10946, big any n
- * Validated: standard, pass, 121 terms through n = 9292 (2026-11-03)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

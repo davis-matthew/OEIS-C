@@ -9,10 +9,10 @@
  *            partition in the global list of all integer partitions (ordered
  *            by the integer being partitioned and, for each integer, by
  *            Mathematica lexicographic order)
- * Range:     u8 n <= 42, u16 n <= 1964, u32 n <= 3498, u64 n <= 11731,
+ * Range:     u8 n <= 361, u16 n <= 5682, u32 n <= 11731, u64 n <= 11731,
  *            u128 n <= 11731, big any n
- * Validated: standard, pass, 113 terms through n = 9554 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 11732 terms through n = 11731 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -21,6 +21,8 @@
 #include <stdbool.h>     /* bool */
 #include <string.h>      /* memcpy, memset */
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 /* Helper: compute factorials iteratively.
    For built‑in integer types the result may overflow for large n,
@@ -131,11 +133,15 @@ seq_t a(idx_t n)
     }
     counts[count_len++] = dup;   /* last group */
 
-    /* Multinomial: (total_parts)! / product(counts[i]!) */
-    seq_t result = factorial(total_parts);
-    for (size_t i = 0; i < count_len; ++i) {
-        result /= factorial(counts[i]);
-    }
-
+    /* Multinomial: (total_parts)! / product(counts[i]!), as the product of
+       binomials C(t + c_i, c_i) built exactly in multi-limb arithmetic
+       (each step x * (t+j) / j stays an integer) */
+    bn x = {0};
+    bn_set_u64(&x, 1);
+    uint64_t t = 0;
+    for (size_t i = 0; i < count_len; ++i)
+        for (uint64_t j = 1; j <= counts[i]; ++j) { bn_mul_u64(&x, t + j); bn_divmod_u32(&x, (uint32_t)j); if (j == counts[i]) t += counts[i]; }
+    seq_t result = bn_to_seq(&x);
+    bn_free(&x);
     return result;
 }

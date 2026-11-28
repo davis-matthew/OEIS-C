@@ -5,43 +5,31 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn, tabl
- * Formula:   T(k,n) = (k*(2*k+3)^n + 1)/(k+1) read by antidiagonals
- * Range:     u8 n <= 17, u16 n <= 41, u32 n <= 113, u64 n <= 291,
+ * Formula:   T(n,k) = (k (2k+3)^n + 1)/(k+1); antidiagonal s lists T(t, s-t), t = 0..s (exact)
+ * Range:     u8 n <= 18, u16 n <= 41, u32 n <= 113, u64 n <= 291,
  *            u128 n <= 806, big any n
- * Validated: standard, pass, 82 terms through n = 4837 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    /* Find the diagonal s such that s*(s+1)/2 <= n < (s+1)*(s+2)/2 */
-    idx_t s = 0;
-    while ((s * (s + 1)) / 2 <= n) {
-        ++s;
-    }
-    --s; /* now s satisfies the inequality */
-
-    /* t is the offset inside diagonal s */
-    idx_t t = n - (s * (s + 1)) / 2;
-
-    /* k is the row index (starts from 0) */
-    idx_t k = s - t;
-
-    /* Compute base = 2*k + 3 */
-    seq_t base = (seq_t)(2 * k + 3);
-
-    /* Compute pow_val = base^t */
-    seq_t pow_val = ipow(base, (seq_t)t);
-
-    /* Use the simplified formula to avoid overflow:
-       T = pow_val - (pow_val - 1) / (k + 1)   */
-    seq_t denom = (seq_t)k + 1;
-    seq_t result = pow_val - (pow_val - 1) / denom;
-
-    return result;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, s = 0;
+    while ((s + 1) * (s + 2) / 2 <= N) s++;
+    uint64_t t = N - s * (s + 1) / 2, k = s - t;
+    bn x = {0}, d = {0}, q = {0};
+    bn_pow_u64(&x, 2 * k + 3, t);
+    bn_mul_u64(&x, k);
+    bn_add_u64(&x, 1);
+    bn_set_u64(&d, k + 1);
+    bn_divmod(&q, NULL, &x, &d);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&x); bn_free(&d); bn_free(&q);
+    return v;
 }

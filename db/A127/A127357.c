@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2*a(n-1) - 9*a(n-2) with a(0)=1, a(1)=2
  * Range:     i8 n <= 4, i16 n <= 9, i32 n <= 19, i64 n <= 40, i128 n <= 80,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 877 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -43,7 +43,8 @@ seq_t a(idx_t n)
         cache[0] = (seq_t)1;
         cache[1] = (seq_t)2;
         cache_len = 2;
-    } else if ((size_t)n + 1 > cache_cap) {
+    }
+    if ((size_t)n + 1 > cache_cap) {
         size_t new_cap = cache_cap;
         while (new_cap < (size_t)n + 1) new_cap <<= 1;
         seq_t *new_cache = alloc_seq_array(new_cap);

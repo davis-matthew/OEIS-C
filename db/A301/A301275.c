@@ -9,7 +9,7 @@
  *            is the numerator of the sample variance of the first n primes
  * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 190, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9851 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

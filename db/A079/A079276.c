@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (product of the first n‑1 primes modulo prime(n))⁻¹ in
  *            F(prime(n)) (a(1)=1)
- * Range:     u8 n <= 54, u16 n <= 5025, u32 n <= 6903, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 4801, u32 n <= 6542, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9257 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

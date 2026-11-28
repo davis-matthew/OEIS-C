@@ -9,9 +9,9 @@
  *            contains the decimal representation of the n-th prime as a
  *            substring. The sequence is computed by brute‑force searching for
  *            k
- * Range:     u8 n <= 9, u16 n <= 320, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9792 (2026-11-01)
+ * Range:     u8 n <= 9, u16 n <= 107, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6575
+ * Validated: full, timeout, 6575 terms through n = 6575 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

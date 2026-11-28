@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+4)*(n+9) * 2^(n-2) - 8
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 24, u64 n <= 54, u128 n <= 116,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1812 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

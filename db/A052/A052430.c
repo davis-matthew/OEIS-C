@@ -12,7 +12,7 @@
  *            digit p is that p + (k‑1) is also prime. The n‑th term...
  * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 74, u64 n <= 251, u128 n <= 828,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 976 (2026-11-03)
+ * Validated: full, pass, 994 terms through n = 994 (2026-11-20)
  * Helpers:   is_prime_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

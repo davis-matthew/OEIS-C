@@ -9,9 +9,9 @@
  *            with 12t < e set e_t = e - 12t. The number of distinct residues
  *            of 12th powers modulo p^e is g(p^e) = 1 + Σ_{t≥0, 12t<e}
  *            φ(p^{e_t}) / gcd(12, φ(p^{e_t})). For p = 2 the unit...
- * Range:     u8 n <= 525, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 8019 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

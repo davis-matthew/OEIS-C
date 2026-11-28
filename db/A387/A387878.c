@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1 + 16*64^n - 9*(-27)^n)/6
  * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 490 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

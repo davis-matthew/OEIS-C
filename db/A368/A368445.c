@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Σ_{k=1..n} 3^k · (k‑1)! · binomial(n,k) · a(n‑k)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 331 (2026-11-03)
+ * Validated: full, pass, 358 terms through n = 357 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

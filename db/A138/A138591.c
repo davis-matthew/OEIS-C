@@ -7,9 +7,9 @@
  * Formula:   a(n) = n + A000523(n + A000523(n)) Equivalently: for n > 1, let
  *            m = ⌊log₂(n‑1)⌋ + 1. Then a(n) = n + m if (n + m) > 2ᵐ = n + m –
  *            1 otherwise. a(1) = 1
- * Range:     u8 n <= 248, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 128, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9945 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

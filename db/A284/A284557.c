@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n XOR 2n XOR 4n) mod 3, i.e. A048727(n) mod 3
  * Range:     u8 n <= 63, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 137 terms through n = 8187 (2026-11-08)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

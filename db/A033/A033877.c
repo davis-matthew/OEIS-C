@@ -13,7 +13,7 @@
  *            = T(c,k)
  * Range:     u8 n <= 19, u16 n <= 52, u32 n <= 149, u64 n <= 461,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 71 terms through n = 1263 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

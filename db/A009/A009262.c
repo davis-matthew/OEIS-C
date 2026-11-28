@@ -7,7 +7,7 @@
  * Formula:   a(n) = lcm(n,phi(n))
  * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 75 terms through n = 4978 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   gcd, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

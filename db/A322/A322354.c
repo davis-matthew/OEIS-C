@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(rad(n), ∏_{p|n}(p+2)) where rad(n) = ∏_{p|n} p
  *            (product of distinct prime factors)
- * Range:     u8 n <= 77, u16 n <= 15015, u32 n <= 15015, u64 n <= 15015,
+ * Range:     u8 n <= 77, u16 n <= 11129, u32 n <= 15015, u64 n <= 15015,
  *            u128 n <= 15015, big any n
- * Validated: standard, pass, 121 terms through n = 9827 (2026-11-02)
+ * Validated: full, pass, 15015 terms through n = 15015 (2026-11-20)
  * Helpers:   build_primes_upto, gcd, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

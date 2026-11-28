@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, look
  * Formula:   a(n) = minimal sum of k_i such that Σ (k_i)² = n (OEIS A138554)
- * Range:     u8 n <= 294, u16 n <= 20163, u32 n <= 20163, u64 n <= 20163,
+ * Range:     u8 n <= 255, u16 n <= 20163, u32 n <= 20163, u64 n <= 20163,
  *            u128 n <= 20163, big any n
- * Validated: standard, pass, 102 terms through n = 9521 (2026-11-03)
+ * Validated: full, pass, 20164 terms through n = 20163 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

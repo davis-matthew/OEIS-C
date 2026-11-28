@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if the reduced arithmetic derivative n′/gcd(n,n′) is a
  *            multiple of 3, otherwise a(n) = 0. The arithmetic derivative is
  *            n′ = Σ e·(n/p) over all distinct prime factors p^e of n
- * Range:     u8 n <= 338, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 127, u16 n <= 13311, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 8472 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

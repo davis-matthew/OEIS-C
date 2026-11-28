@@ -8,9 +8,9 @@
  *            divisors of n. It is computed by factorising n, forming the
  *            product of the sums Σ_{k=0}^{e} σ(p^k)/p^k for each prime power
  *            and then dividing by τ(n)
- * Range:     u8 n <= 12, u16 n <= 2759, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 168, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9405 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

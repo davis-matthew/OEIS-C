@@ -7,9 +7,9 @@
  * Formula:   a(n) = min{ x : x^4 + n^4 ≡ 0 (mod x + n – 1) } Equivalently
  *            (from comments): a(n)+n-1 is the least divisor of (n-1)^4 + n^4
  *            that is not less than n. Return a(n) for n ≥ 1
- * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 216, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 215, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9592 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

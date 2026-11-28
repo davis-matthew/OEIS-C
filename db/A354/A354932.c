@@ -8,7 +8,7 @@
  *            A345992(k) = n; found by searching k = n*j for j = 1, 2,
  * Range:     u8 n <= 599, u16 n <= 3349, u32 n <= 3349, u64 n <= 3349,
  *            u128 n <= 3349, big any n
- * Validated: standard, pass, 110 terms through n = 3129 (2026-11-10)
+ * Validated: full, pass, 3349 terms through n = 3349 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

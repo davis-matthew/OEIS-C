@@ -13,7 +13,7 @@
  *            r(r+1)/2 ≤ n, k = n – r(r+1)/2. Thus a(n) = T(r,k)...
  * Range:     u8 n <= 28, u16 n <= 56, u32 n <= 121, u64 n <= 300,
  *            u128 n <= 705, big any n
- * Validated: standard, pass, 82 terms through n = 2431 (2026-11-03)
+ * Validated: full, pass, 2556 terms through n = 2555 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

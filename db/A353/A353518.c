@@ -12,7 +12,7 @@
  *            is odd. The empty product (n = 1) counts as 1
  * Range:     u8 n <= 103680, u16 n <= 103680, u32 n <= 103680,
  *            u64 n <= 103680, u128 n <= 103680, big any n
- * Validated: standard, pass, 144 terms through n = 9599 (2026-11-03)
+ * Validated: full, pass, 103680 terms through n = 103680 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

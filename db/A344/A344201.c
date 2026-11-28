@@ -10,7 +10,7 @@
  *            b(d,n) = (∑_{t|d} μ(d/t) t^n)/φ(d) with b multiplicativity
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 383 (2026-11-01)
+ * Validated: full, pass, 387 terms through n = 387 (2026-11-20)
  * Helpers:   build_spf, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) are the integers m such that the absolute value of the
  *            deficiency ** of m is a deficient number. The function generates
  *            terms on demand
- * Range:     u8 n <= 61, u16 n <= 7727, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 61, u16 n <= 5520, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9276 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

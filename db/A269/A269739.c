@@ -9,7 +9,7 @@
  *            recording the index each time the score reaches a new maximum
  * Range:     u8 n <= 17, u16 n <= 93, u32 n <= 3608, u64 n <= 3608,
  *            u128 n <= 3608, big any n
- * Validated: standard, pass, 72 terms through n = 2668 (2026-11-07)
+ * Validated: full, pass, 3609 terms through n = 3608 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

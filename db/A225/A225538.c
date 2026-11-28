@@ -7,43 +7,47 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
- * Formula:   not stated
- * Range:     u8 n <= 37, u16 n <= 67, u32 n <= 5000, u64 n <= 5000,
+ * Formula:   x_1 = n + 1 + R(n+1), x_m = x_(m-1) + 1 + R(x_(m-1) + 1); a(n) = least m with x_m a
+ *            palindrome, 0 if none within 2000 steps (the entry's conjectured zeros, e.g. 1895)
+ * Range:     u8 n <= 5000, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 103 terms through n = 4842 (2026-11-01)
- * Helpers:   is_palindrome_base, reverse_digits
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * A225538:  a(n) = the least m such that n_m is a palindrome, where
- *           n_1 = n + 1 + rev(n+1) and n_m = n_(m-1) + 1 + rev(n_(m-1)+1).
- *           Returns 0 if no palindrome is reached within the search limit.
- */
-
-#include <stdbool.h>
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/is_palindrome_base.h"
-#include "../utils/reverse_digits.h"
 
-/* Search limit: sufficient to cover the known values for n up to ~10 000. */
-static const idx_t MAX_STEPS = 2000;
+/* decimal digit arrays (least significant first): exact at any length */
+static int step(unsigned char *d, int len)          /* d = d + 1 + R(d + 1) */
+{
+    int i = 0, c = 1;
+    while (c) { if (i == len) d[len++] = 0; int s = d[i] + c; d[i] = (unsigned char)(s % 10); c = s / 10; i++; }
+    unsigned char t[8192];
+    for (int j = 0; j < len; j++) t[j] = d[len - 1 - j];
+    c = 0;
+    for (int j = 0; j < len; j++) { int s = d[j] + t[j] + c; d[j] = (unsigned char)(s % 10); c = s / 10; }
+    if (c) d[len++] = (unsigned char)c;
+    return len;
+}
 
-/* Compute a(n) for the OEIS sequence A225538 */
-seq_t a(idx_t n) {
-    /* First term: n_1 = n + 1 + rev(n+1) */
-    seq_t cur = ((seq_t)n) + 1 + reverse_digits((seq_t)n + 1);
+static int pal(const unsigned char *d, int len)
+{
+    for (int i = 0; i < len / 2; i++) if (d[i] != d[len - 1 - i]) return 0;
+    return 1;
+}
 
-    if (is_palindrome_base(cur, 10))
-        return (seq_t)1;
-
-    for (idx_t step = 2; step <= MAX_STEPS; ++step) {
-        cur = cur + 1 + reverse_digits(cur + 1);
-        if (is_palindrome_base(cur, 10))
-            return (seq_t)step;
+seq_t a(idx_t n)
+{
+    unsigned char d[8192];
+    int len = 0;
+    uint64_t v = (uint64_t)n;
+    do { d[len++] = (unsigned char)(v % 10); v /= 10; } while (v);
+    for (int m = 1; m <= 2000; m++) {                 /* about 1 digit per 2 steps: < 8192 */
+        len = step(d, len);
+        if (pal(d, len)) return (seq_t)m;
     }
-
-    /* No palindrome found within the search limit */
-    return (seq_t)0;
+    return 0;
 }

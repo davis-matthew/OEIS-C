@@ -8,8 +8,8 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1, k mod 3 ≠ 0} (1 − x^k)
  *            (OEIS A137569)
  * Range:     i8 n <= 53, i16 n <= 155, i32 n <= 500, i64 n <= 1718,
- *            i128 n <= 6227, big any n
- * Validated: standard, pass, 76 terms through n = 9313 (2026-11-03)
+ *            i128 n <= 6227, big n <= 6062
+ * Validated: full, timeout, 6063 terms through n = 6062 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

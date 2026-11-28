@@ -7,7 +7,7 @@
  * Formula:   a(n) = binom(n,9) * derangement(n - 9)
  * Range:     u8 n <= 11, u16 n <= 13, u32 n <= 17, u64 n <= 25, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 194 (2026-11-01)
+ * Validated: full, pass, 192 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            a(2m) = (4*m^3 + 6*m^2 + 5*m)/3 * * where m = floor((n+1)/2) for
  *            odd n, m = n/2 for even n. * This implementation uses the closed
  *            form to obtain O(1) time
- * Range:     u8 n <= 7, u16 n <= 72, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 7, u16 n <= 49, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 946 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

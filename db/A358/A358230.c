@@ -14,7 +14,7 @@
  *            of all prime factors >3
  * Range:     u8 n <= 10239, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 8919 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -78,8 +78,9 @@ static void compute_triple(idx_t n, Triple *out)
     uint64_t m = tmp;
     size_t sp_cnt = sizeof(small_primes) / sizeof(small_primes[0]);
 
-    for (size_t i = 0; i < sp_cnt && (uint64_t)small_primes[i] * small_primes[i] <= m; ++i) {
-        uint32_t p = small_primes[i];
+    /* trial division by every candidate up to sqrt (the old loop used a table of small primes only, so e.g. 101^2 = 10201 was taken for a prime) */
+    (void)sp_cnt;
+    for (uint64_t p = 2; p * p <= m; p += (p == 2 ? 1 : 2)) {
         if (m % p == 0) {
             uint8_t cnt = 0;
             while (m % p == 0) {

@@ -8,9 +8,9 @@
  * Formula:   a(0)=1, a(1)=1, a(2)=5, a(3)=10, a(4)=21 For n>=5: (n-3)*n*a(n)
  *            = (2*n^2 - 7*n + 4)*a(n-1) + (n-4)*n*a(n-2) + (2*n^2 - 9*n +
  *            8)*a(n-3) - (n-4)*(n-1)*a(n-4)
- * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 24, u64 n <= 48, u128 n <= 88,
+ * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 24, u64 n <= 48, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 971 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

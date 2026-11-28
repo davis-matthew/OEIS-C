@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{m=0..floor(n/2)} binomial(4+n-m, 4)*binomial(n-m, m)
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 27, u64 n <= 66, u128 n <= 152,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 498 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

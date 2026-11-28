@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (3*n^2+6-(n^2-2)*(-1)^n)/8 Simplified: a(n) = (n^2+4)/4
  *            for n even, a(n) = (n^2+1)/2 for n odd (n ≥ 3)
- * Range:     u8 n <= 15, u16 n <= 361, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9610 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

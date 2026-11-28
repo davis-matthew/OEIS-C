@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2*n - 1 for n <= 11360; a(n) = n + 11360 for n > 11360
  * Range:     u8 n <= 128, u16 n <= 50966, u32 n <= 245051, u64 n <= 245051,
  *            u128 n <= 245051, big any n
- * Validated: standard, pass, 81 terms through n = 9408 (2026-11-03)
+ * Validated: full, pass, 245051 terms through n = 245051 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

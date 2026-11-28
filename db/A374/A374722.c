@@ -8,7 +8,7 @@
  * Formula:   a(n) = (3/2)*(3*5^(n-2) + 5^floor((n-2)/2)) for n>1, a(1)=1
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 14, u64 n <= 28, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 443 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

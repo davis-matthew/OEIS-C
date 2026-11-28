@@ -11,7 +11,7 @@
  *            symmetric sums of f and g. Here f(i)=g(i)=i², so e_k(f)=e_k(g)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 8, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 36 (2026-11-03)
+ * Validated: full, pass, 167 terms through n = 166 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,8 @@ static void init_arrays(idx_t n)
         fact[0] = (seq_t)1;
         cur_n   = 0;
         initialized = 1;
-    } else if (n > cur_n) {                            /* extend to larger n */
+    }
+    if (n > cur_n) {                                   /* extend to larger n */
         size_t new_cap = (size_t)(n + 1);
         seq_t *e_new    = mem_resize(seq_t, e, new_cap);
         seq_t *fact_new = mem_resize(seq_t, fact, new_cap);

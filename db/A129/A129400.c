@@ -7,9 +7,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, walk, easy
  * Formula:   not stated
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 14, u64 n <= 27, u128 n <= 51,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 14, u64 n <= 27, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 270 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

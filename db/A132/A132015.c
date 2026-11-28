@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of partitions of n into distinct parts such that
  *            for all pairs of parts u < v we have u^2 < v
  * Range:     u8 n <= 1264, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9025 (2026-11-03)
+ *            u128 n <= 10000, big n <= 6860
+ * Validated: full, timeout, 6860 terms through n = 6860 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

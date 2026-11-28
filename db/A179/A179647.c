@@ -13,7 +13,7 @@
  *            >= n, pos = n - (m-1)m/2 - 1
  * Range:     u8 n <= 87, u16 n <= 227, u32 n <= 736, u64 n <= 2550,
  *            u128 n <= 9309, big any n
- * Validated: standard, pass, 94 terms through n = 9054 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

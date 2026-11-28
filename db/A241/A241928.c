@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest k such that λ(n + k) = λ(k) (λ = Carmichael
  *            lambda)
- * Range:     u8 n <= 35, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 9630, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9414 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, gcd, ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

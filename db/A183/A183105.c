@@ -9,7 +9,7 @@
  *            perfect‑power ones, and multiplies the remaining ones together
  * Range:     u8 n <= 11, u16 n <= 29, u32 n <= 59, u64 n <= 239,
  *            u128 n <= 839, big any n
- * Validated: standard, pass, 88 terms through n = 9750 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

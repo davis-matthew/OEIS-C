@@ -7,8 +7,8 @@
  * Keywords:  sign
  * Formula:   a(n) = 2*A111932(n) - sigma(n) (OEIS A224976)
  * Range:     i8 n <= 71, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9550 (2026-11-03)
+ *            i128 n <= 10000, big n <= 6604
+ * Validated: full, timeout, 6604 terms through n = 6604 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

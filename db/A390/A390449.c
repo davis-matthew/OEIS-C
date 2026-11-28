@@ -6,9 +6,9 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) is the Heinz number of the first sums of prime indices of n
  *            (definition as in OEIS A390449)
- * Range:     u8 n <= 70, u16 n <= 70, u32 n <= 70, u64 n <= 70, u128 n <= 70,
- *            big any n
- * Validated: partial, pass, 70 terms through n = 70 (2026-11-01)
+ * Range:     u8 n <= 71, u16 n <= 1457, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

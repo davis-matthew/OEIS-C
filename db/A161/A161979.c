@@ -13,7 +13,7 @@
  *            of n as a substring
  * Range:     u8 n <= 56, u16 n <= 736, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 79 terms through n = 1800 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

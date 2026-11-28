@@ -12,7 +12,7 @@
  *            the triangular array T(n,k) = 1 + gcd(n-1,k-1) by rows)
  * Range:     u8 n <= 20100, u16 n <= 20100, u32 n <= 20100, u64 n <= 20100,
  *            u128 n <= 20100, big any n
- * Validated: standard, pass, 107 terms through n = 9379 (2026-11-01)
+ * Validated: full, pass, 20100 terms through n = 20100 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

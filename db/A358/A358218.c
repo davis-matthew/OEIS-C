@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = bigomega(A328478(n)), where A328478(n) is the fixed point
  *            of repeatedly dividing n by its largest dividing primorial
- * Range:     u8 n <= 1832, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 256, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 8888 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

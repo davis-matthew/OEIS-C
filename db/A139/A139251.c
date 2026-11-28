@@ -6,8 +6,8 @@
  * Keywords:  nonn, tabf, look
  * Formula:   not stated
  * Range:     u8 n <= 61, u16 n <= 4087, u32 n <= 65535, u64 n <= 65535,
- *            u128 n <= 65535, big any n
- * Validated: standard, pass, 91 terms through n = 9923 (2026-11-03)
+ *            u128 n <= 65535, big n <= 55597
+ * Validated: full, timeout, 55598 terms through n = 55597 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

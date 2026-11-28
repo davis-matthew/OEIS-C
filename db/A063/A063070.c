@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, sign
  * Formula:   a(n) = phi(n) - d(n) (Euler's totient minus number of divisors)
- * Range:     i8 n <= 129, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 127, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 108 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

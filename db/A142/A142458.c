@@ -12,7 +12,7 @@
  *            = n - r*(r-1)/2 (column index, 1‑based)
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 59, u64 n <= 142,
  *            u128 n <= 388, big any n
- * Validated: standard, pass, 61 terms through n = 1097 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

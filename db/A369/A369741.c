@@ -7,7 +7,7 @@
  * Formula:   a(n) = \sum_{p|n,\;p\text{ prime}}\,p^{\Omega(n/p)}
  * Range:     u8 n <= 55, u16 n <= 271, u32 n <= 2623, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 90 terms through n = 9794 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

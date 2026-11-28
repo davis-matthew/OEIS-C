@@ -11,7 +11,7 @@
  *            (u+v+w)/2. The computation uses only integer arithmetic
  * Range:     u8 n <= 972, u16 n <= 972, u32 n <= 972, u64 n <= 972,
  *            u128 n <= 972, big any n
- * Validated: standard, pass, 91 terms through n = 968 (2026-11-01)
+ * Validated: full, pass, 972 terms through n = 972 (2026-11-20)
  * Helpers:   isqrt_u128_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

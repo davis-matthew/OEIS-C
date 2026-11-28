@@ -8,7 +8,7 @@
  * Formula:   a(n+1) = a(n)*4*(4*n+1)*(4*n+2)*(4*n+3)/((n+1)^2*(n+4)); a(0)=1
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 354 (2026-11-01)
+ * Validated: full, pass, 361 terms through n = 360 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

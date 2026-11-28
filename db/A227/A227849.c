@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = 2 * floor(3/14 * n^2) if n even, a(n) = 2 * round(3/14 *
  *            n^2) - 1 if n odd
- * Range:     i8 n <= 6, i16 n <= 275, i32 n <= 5000, i64 n <= 5000,
+ * Range:     i8 n <= 6, i16 n <= 104, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 71 terms through n = 4689 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

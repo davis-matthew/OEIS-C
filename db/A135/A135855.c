@@ -8,9 +8,9 @@
  * Formula:   T(n,k) = binomial(n,k) * ( n^2 + (2*k+7)*n - 2*(k^2 + 2*k -1) )
  *            / ((k+1)*(k+2)), T(n,0) = 1 + n(n+7)/2; a(n) is the triangle
  *            read row‑by‑row (row 0 first, then row 1, …)
- * Range:     u8 n <= 37, u16 n <= 141, u32 n <= 449, u64 n <= 1325,
+ * Range:     u8 n <= 37, u16 n <= 141, u32 n <= 335, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 71 terms through n = 1310 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

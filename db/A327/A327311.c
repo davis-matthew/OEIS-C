@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = position of n-th k>=1 with floor(3*k*sqrt(8)) -
  *            3*floor(k*sqrt(8)) = 0; computed by a linear scan
- * Range:     u8 none, u16 n <= 10, u32 n <= 3273, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 8674 (2026-11-08)
+ * Range:     u8 none, u16 n <= 10, u32 n <= 2570, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4339
+ * Validated: full, timeout, 4339 terms through n = 4339 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

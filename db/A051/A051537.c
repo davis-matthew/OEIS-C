@@ -6,9 +6,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = i*j / gcd(i,j)^2, where (i,j) are the row and column
  *            indices such that n = i(i−1)/2 + j (rows and columns start at 1)
- * Range:     u8 n <= 151, u16 n <= 7260, u32 n <= 7260, u64 n <= 7260,
+ * Range:     u8 n <= 135, u16 n <= 7260, u32 n <= 7260, u64 n <= 7260,
  *            u128 n <= 7260, big any n
- * Validated: standard, pass, 97 terms through n = 7151 (2026-11-01)
+ * Validated: full, pass, 7260 terms through n = 7260 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

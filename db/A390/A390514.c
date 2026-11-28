@@ -9,9 +9,9 @@
  * Formula:   a(n) = T(r(k),c(n)) where T(N,K) = min{ (N*x) % K : 0 <= x < K ,
  *            gcd(K-x, floor(N*x/K)) = 1 } (OEIS A390514). The sequence is
  *            read by rows of the triangle
- * Range:     u8 n <= 810, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 226, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 103 terms through n = 4420 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

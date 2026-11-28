@@ -7,8 +7,8 @@
  * Formula:   G.f. = Phi^4 where Phi = Sum_{x,y in Z} q^(2x^2+x*y+3y^2)
  *            (A028930); computed by direct counting and truncated convolution
  * Range:     u8 n <= 7, u16 n <= 51, u32 n <= 2003, u64 n <= 5000,
- *            u128 n <= 5000, big any n
- * Validated: standard, pass, 59 terms through n = 3826 (2026-11-08)
+ *            u128 n <= 5000, big n <= 3505
+ * Validated: full, timeout, 3506 terms through n = 3505 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

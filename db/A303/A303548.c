@@ -8,9 +8,9 @@
  * Keywords:  nonn, base, look
  * Formula:   a(n) = Sum_{i>0} d_i(n) where d_i(n) is the distance from n * to
  *            the nearest integer whose binary Hamming weight is ≤ i
- * Range:     u8 n <= 646, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 640, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9475 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

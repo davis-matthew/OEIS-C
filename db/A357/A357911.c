@@ -6,8 +6,8 @@
  * Keywords:  sign, look
  * Formula:   not stated
  * Range:     i8 n <= 311, i16 n <= 864, i32 n <= 2673, i64 n <= 8909,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 8553 (2026-11-03)
+ *            i128 n <= 10000, big n <= 6908
+ * Validated: full, timeout, 6909 terms through n = 6908 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

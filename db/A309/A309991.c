@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 129, i16 n <= 15624, i32 n <= 15624, i64 n <= 15624,
  *            i128 n <= 15624, big any n
- * Validated: standard, pass, 83 terms through n = 9176 (2026-11-01)
+ * Validated: full, pass, 15625 terms through n = 15624 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

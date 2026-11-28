@@ -8,7 +8,7 @@
  *            divisor count σ₀
  * Range:     i8 n <= 7, i16 n <= 12, i32 n <= 21, i64 n <= 36, i128 n <= 66,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 735 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

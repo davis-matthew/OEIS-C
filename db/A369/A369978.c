@@ -9,9 +9,9 @@
  * Formula:   a(n) is the Dirichlet inverse of b(n)=1+A083345(n), where
  *            A083345(n) = n' / gcd(n,n') (arithmetic derivative). a(1)=1; for
  *            n>1, a(n) = -∑_{d|n, d<n} (1+A083345(n/d)) * a(d)
- * Range:     i8 n <= 63, i16 n <= 8959, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 63, i16 n <= 6143, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 94 terms through n = 9845 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

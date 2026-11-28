@@ -9,7 +9,7 @@
  *            as the sum of fewer than 6 such powers
  * Range:     u8 n <= 18, u16 n <= 7762, u32 n <= 26675, u64 n <= 26675,
  *            u128 n <= 26675, big any n
- * Validated: standard, pass, 69 terms through n = 9892 (2026-11-03)
+ * Validated: full, pass, 26675 terms through n = 26675 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{k=0..floor(n/2)} k^(n - 2*k)/k!
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 10, u64 n <= 17, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 304 (2026-11-01)
+ * Validated: full, pass, 316 terms through n = 315 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

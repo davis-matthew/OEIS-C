@@ -11,7 +11,7 @@
  *            for m > 0, Bell[m] = Σ_{k=0}^{m-1} binom(m-1,k) * Bell[k]
  * Range:     u8 n <= 212, u16 n <= 1705, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 101 terms through n = 6614 (2026-11-03)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

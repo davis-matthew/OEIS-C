@@ -6,9 +6,9 @@
  * Keywords:  easy, sign
  * Formula:   a(n) = 0 if n % 3 == 0; otherwise let k = (n + 2) / 3. a(3k-2) =
  *            (-1)^(k+1) * k*(3k-1)/2 a(3k-1) = (-1)^(k+1) * k*(3k+1)/2
- * Range:     i8 n <= 18, i16 n <= 318, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 18, i16 n <= 312, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 878 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            S(0)=2, S(1)=1, S(n)=S(n-1)S(n-2)
  * Range:     u8 n <= 10945, u16 n <= 10945, u32 n <= 10945, u64 n <= 10945,
  *            u128 n <= 10945, big any n
- * Validated: standard, pass, 121 terms through n = 9527 (2026-11-01)
+ * Validated: full, pass, 10946 terms through n = 10945 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

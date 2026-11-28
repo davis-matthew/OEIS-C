@@ -9,7 +9,7 @@
  *            11^n-10*10^n+45*9^n-120*8^n+210*7^n-252*6^n+210*5^n-120*4^n+45*3^n-10*2^n+1
  * Range:     u8 n <= 9, u16 n <= 9, u32 n <= 11, u64 n <= 19, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 802 (2026-11-01)
+ * Validated: full, pass, 961 terms through n = 960 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

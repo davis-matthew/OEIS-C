@@ -12,7 +12,7 @@
  *            leading q^(−1) factor, so...
  * Range:     i8 n <= 94, i16 n <= 256, i32 n <= 780, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 100 terms through n = 990 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            F_n)
  * Range:     u8 n <= 27, u16 n <= 49, u32 n <= 95, u64 n <= 187,
  *            u128 n <= 373, big any n
- * Validated: standard, pass, 77 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 987 terms through n = 987 (2026-11-20)
  * Helpers:   fib_fast
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

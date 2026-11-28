@@ -9,9 +9,9 @@
  * Formula:   a(n) is the least k < n such that floor(10^m*k/n) = n for some m
  *            (m must be at least the number of decimal digits of n). If no
  *            such k exists, a(n) = 0
- * Range:     u8 n <= 14, u16 n <= 3025, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 195, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9691 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

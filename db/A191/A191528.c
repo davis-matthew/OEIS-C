@@ -10,7 +10,7 @@
  *            row. For r = 0 the value is 1
  * Range:     u8 n <= 41, u16 n <= 109, u32 n <= 341, u64 n <= 1224,
  *            u128 n <= 2600, big any n
- * Validated: standard, pass, 97 terms through n = 2400 (2026-11-01)
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

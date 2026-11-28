@@ -8,9 +8,9 @@
  * Formula:   a(n) is the least m > 0 such that gcd(Fibonacci(n+1+m), n-m) >
  *            1. The algorithm checks m=1,2,… until this condition holds,
  *            computing Fibonacci numbers modulo (n-m) using fast doubling
- * Range:     u8 n <= 386, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 256, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 115 terms through n = 987 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 5*a(n-1) - Σ_{k=0}^{n-1} binomial(n-1,k)*a(k), a(0)=1
  * Range:     i8 n <= 3, i16 n <= 7, i32 n <= 14, i64 n <= 26, i128 n <= 43,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 533 (2026-11-03)
+ * Validated: full, pass, 590 terms through n = 589 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

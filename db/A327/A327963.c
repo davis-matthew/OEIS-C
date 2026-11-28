@@ -8,7 +8,7 @@
  *            else a(n) = A003415(n) = n' (arithmetic derivative)
  * Range:     u8 n <= 19, u16 n <= 86, u32 n <= 619, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 102 terms through n = 2276 (2026-11-08)
+ * Validated: full, pass, 2310 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

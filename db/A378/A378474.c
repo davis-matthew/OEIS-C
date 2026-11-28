@@ -8,7 +8,7 @@
  * Formula:   a(n) = (1/48)*(n^48 + 19*n^24 + 8*n^16 + 12*n^12 + 8*n^8)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 1, u64 n <= 2, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 997 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

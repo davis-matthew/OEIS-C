@@ -7,8 +7,8 @@
  * Formula:   a(n) is the coefficient of x^n in ∏_{k≥1} (1 + x^{3k}) / (1 –
  *            x^k)
  * Range:     u8 n <= 14, u16 n <= 37, u32 n <= 110, u64 n <= 358,
- *            u128 n <= 1252, big any n
- * Validated: standard, pass, 67 terms through n = 4845 (2026-11-03)
+ *            u128 n <= 1252, big n <= 4918
+ * Validated: full, timeout, 4919 terms through n = 4918 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

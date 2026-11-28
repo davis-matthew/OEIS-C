@@ -7,9 +7,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  hard, nice, nonn
  * Formula:   not stated
- * Range:     u8 n <= 23, u16 n <= 49, u32 n <= 1056, u64 n <= 2000,
+ * Range:     u8 n <= 23, u16 n <= 49, u32 n <= 618, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 96 terms through n = 1989 (2026-11-01)
+ * Validated: full, pass, 1998 terms through n = 2000 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -127,7 +127,9 @@ static bool max_z_for_x(idx_t n, idx_t x, seq_t *out_z)
     };
 
     /* stack for manual recursion (max depth k+1).  k ≤ 32. */
-    struct RecParams stack[36];
+    /* each level pushes 2e+1 children: up to sum (2e+1) <= 2*64 + 16
+       entries for a 64-bit B (the old 36 slots overflowed at n = 1024) */
+    struct RecParams stack[160];
     size_t sp = 0;
 
     stack[sp++] = (struct RecParams){0, 1};

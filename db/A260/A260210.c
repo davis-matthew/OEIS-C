@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ((C(2p-1, p-1) - 1)/p^3) mod p where C denotes the
  *            binomial coefficient and p = prime(n) (nth prime)
- * Range:     u8 n <= 55, u16 n <= 6639, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9722 (2026-11-01)
+ * Range:     u8 n <= 55, u16 n <= 6639, u32 n <= 6849, u64 n <= 6828,
+ *            u128 n <= 6851, big n <= 6721
+ * Validated: full, timeout, 6719 terms through n = 6721 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

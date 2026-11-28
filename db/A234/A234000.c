@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = numbers of the form 4^i · (8 j + 1) in increasing order
  *            (OEIS A234000)
- * Range:     u8 n <= 12, u16 n <= 2976, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 2732, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9914 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -124,7 +124,6 @@ static void extend_powers(idx_t n)
         pow4[0] = (seq_t)1;
         inc[0]  = (seq_t)8;
         heap_push((node_t){pow4[0], 0});
-        return;
     }
 
     /* compute next powers until we exceed the limit */

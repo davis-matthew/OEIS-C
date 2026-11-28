@@ -10,7 +10,7 @@
  *            a(n) is returned as 0 (this never happens for n ≥ 4)
  * Range:     u8 n <= 42, u16 n <= 5130, u32 n <= 60000, u64 n <= 60000,
  *            u128 n <= 60000, big any n
- * Validated: standard, pass, 87 terms through n = 9491 (2026-11-03)
+ * Validated: full, pass, 59997 terms through n = 60000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

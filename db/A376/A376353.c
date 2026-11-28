@@ -13,9 +13,9 @@
  *            (k-pyramidal numbers); with S(j-1)=sum of earlier lengths, row j
  *            lists S(j-1)+v where v runs through the outside-in order
  *            1,L,2,L-1,3,... of 1..L reversed
- * Range:     u8 n <= 9870, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 8447, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 128 terms through n = 9317 (2026-11-10)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

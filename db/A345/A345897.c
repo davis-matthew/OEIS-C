@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 2*n^4/3 - 4*n^3/3 + 11*n^2/6 - 13*n/6 + 1 Equivalent
  *            integer form: a(n) = (4*n^4 - 8*n^3 + 11*n^2 - 13*n + 6) / 6
- * Range:     u8 n <= 3, u16 n <= 11, u32 n <= 282, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 11, u32 n <= 181, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9575 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

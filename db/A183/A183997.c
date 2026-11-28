@@ -12,7 +12,7 @@
  *            1): a(1)=361, a(2)=579, a(3)=977, a(4)=1887, a...
  * Range:     u8 none, u16 n <= 8, u32 n <= 19, u64 n <= 39, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

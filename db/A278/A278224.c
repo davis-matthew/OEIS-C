@@ -7,9 +7,9 @@
  * Formula:   a(n) = A046523(A048673(n)), where A048673(n) = (A003961(n)+1)/2
  *            and A046523(m) is the least number with the same prime signature
  *            as m
- * Range:     u8 n <= 47, u16 n <= 2429, u32 n <= 10500, u64 n <= 10500,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 10500, u64 n <= 10500,
  *            u128 n <= 10500, big any n
- * Validated: standard, pass, 123 terms through n = 9559 (2026-11-08)
+ * Validated: full, pass, 10500 terms through n = 10500 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

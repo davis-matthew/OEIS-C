@@ -10,7 +10,7 @@
  *            rows of the coefficients of (1 + x + 2x^2)^n
  * Range:     u8 n <= 40, u16 n <= 109, u32 n <= 342, u64 n <= 1195,
  *            u128 n <= 4561, big any n
- * Validated: standard, pass, 83 terms through n = 8663 (2026-11-03)
+ * Validated: full, pass, 10201 terms through n = 10200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

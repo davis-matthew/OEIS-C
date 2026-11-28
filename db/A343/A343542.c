@@ -10,7 +10,7 @@
  *            ∏_{k≥5} (1 + x^k/k!) a(n) = n! · [x^n] G(x)
  * Range:     u8 n <= 10, u16 n <= 15, u32 n <= 22, u64 n <= 34, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 657 (2026-11-03)
+ * Validated: full, pass, 701 terms through n = 700 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

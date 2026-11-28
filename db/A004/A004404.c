@@ -11,7 +11,7 @@
  *            b2/theta_3
  * Range:     i8 n <= 3, i16 n <= 9, i32 n <= 29, i64 n <= 97, i128 n <= 336,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 9746 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

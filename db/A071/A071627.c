@@ -11,7 +11,7 @@
  *            a(n) = ∏_{j=1}^{n} pj^{expA(pj) – expF(pj)}, whe...
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 6, u64 n <= 7, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 36 (2026-11-01)
+ * Validated: full, pass, 38 terms through n = 37 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

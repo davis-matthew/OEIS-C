@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest m>0 such that s_2(m*(n-1)) is even and
  *            [s_n(2*m*(n-1))/(n-1)] is even (return 0 if no such m exists)
- * Range:     u8 n <= 11, u16 n <= 185, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9289 (2026-11-01)
+ * Range:     u8 n <= 11, u16 n <= 140, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 9764
+ * Validated: full, timeout, 9763 terms through n = 9764 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

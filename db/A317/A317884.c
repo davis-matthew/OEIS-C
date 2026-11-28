@@ -9,7 +9,7 @@
  *            (n-k-1), d < n-k-1} a(d)
  * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 39, u64 n <= 75, u128 n <= 148,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 496 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

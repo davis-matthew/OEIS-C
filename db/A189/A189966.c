@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, cons
  * Formula:   a(n) is the nth decimal digit of (3+√33)/4
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 136 terms through n = 9579 (2026-11-01)
+ * Range:     u8 n <= 7370, u16 n <= 7376, u32 n <= 7385, u64 n <= 7378,
+ *            u128 n <= 7406, big n <= 7393
+ * Validated: full, timeout, 7393 terms through n = 7393 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

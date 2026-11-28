@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of squarefree prime indices of n * A prime index
  *            of n is the position of a prime that divides n. * The sequence
  *            counts, with multiplicity, each such index that is squarefree
- * Range:     u8 n <= 7078, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8935 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, is_squarefree, sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

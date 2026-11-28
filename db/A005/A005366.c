@@ -9,7 +9,7 @@
  *            terms of Hypergeometric8F7([-7-n,...,-n],[2,...,8],1)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 427 (2026-11-01)
+ * Validated: full, pass, 439 terms through n = 438 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

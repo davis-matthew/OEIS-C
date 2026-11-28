@@ -9,8 +9,8 @@
  * Formula:   a(n) = smallest prime of the form prime(n) * 2^k ± 1 (k ≥ 0) or
  *            0 if no such prime exists
  * Range:     u8 n <= 13, u16 n <= 52, u32 n <= 219, u64 n <= 228,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 923 (2026-11-03)
+ *            u128 n <= 228, big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   bit_length, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  frac, nonn
  * Formula:   a(n) = τ(n)/gcd(σ(n), τ(n)) where τ is the divisor‑count and σ
  *            the sum of divisors
- * Range:     u8 n <= 18, u16 n <= 2237, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 262, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8653 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

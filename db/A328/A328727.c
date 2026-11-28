@@ -12,7 +12,7 @@
  *            strings in length‑increasing order and uses unra...
  * Range:     u8 n <= 51, u16 n <= 1706, u32 n <= 10923, u64 n <= 10923,
  *            u128 n <= 10923, big any n
- * Validated: standard, pass, 75 terms through n = 9850 (2026-11-01)
+ * Validated: full, pass, 10923 terms through n = 10923 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

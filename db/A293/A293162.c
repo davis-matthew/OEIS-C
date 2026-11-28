@@ -8,7 +8,7 @@
  * Formula:   a(n) = A000120(3*n) mod 2
  * Range:     u8 n <= 21846, u16 n <= 21846, u32 n <= 21846, u64 n <= 21846,
  *            u128 n <= 21846, big any n
- * Validated: standard, pass, 117 terms through n = 9277 (2026-11-01)
+ * Validated: full, pass, 21847 terms through n = 21846 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

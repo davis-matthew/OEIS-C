@@ -8,7 +8,7 @@
  * Formula:   a(4k-3) = 6*(10^(58k)-1)/59, a(4k-2) = 7*(10^(58k)-1)/59,
  *            a(4k-1) = 8*(10^(58k)-1)/59, a(4k) = 9*(10^(58k)-1)/59
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 none, big any n
- * Validated: standard, pass, 19 terms through n = 68 (2026-11-01)
+ * Validated: full, pass, 68 terms through n = 68 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

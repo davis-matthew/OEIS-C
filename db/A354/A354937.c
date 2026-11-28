@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th number t (in increasing order) with A345992(7*t) =
  *            7; t is searched among 7j+1, 7j+4, 7j+5
- * Range:     u8 n <= 52, u16 n <= 7075, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9793 (2026-11-10)
+ * Range:     u8 n <= 52, u16 n <= 7075, u32 n <= 8247, u64 n <= 8035,
+ *            u128 n <= 8036, big n <= 8222
+ * Validated: full, timeout, 8222 terms through n = 8222 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

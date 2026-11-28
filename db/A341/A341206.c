@@ -11,8 +11,8 @@
  *            10 layers (k = 0…9) to accumulate the convolution. An internal
  *            cache holds the DP tables for the largest...
  * Range:     u8 n <= 12, u16 n <= 19, u32 n <= 286, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 9839 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7227
+ * Validated: full, timeout, 7219 terms through n = 7227 (2026-11-20)
  * Helpers:   is_palindrome_base, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

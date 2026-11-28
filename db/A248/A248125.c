@@ -8,8 +8,8 @@
  * Formula:   a(n) = least positive integer m such that m + n divides
  *            C(2m,m)+C(2n,n)
  * Range:     u8 n <= 55, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 8407 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9019
+ * Validated: full, timeout, 9019 terms through n = 9019 (2026-11-20)
  * Helpers:   build_primes, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

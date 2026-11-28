@@ -9,7 +9,7 @@
  *            of k, * ψ(k) = ∏_{p^e||k} p^{e‑1}·(p+1)
  * Range:     i8 n <= 31, i16 n <= 1023, i32 n <= 12000, i64 n <= 12000,
  *            i128 n <= 12000, big any n
- * Validated: standard, pass, 85 terms through n = 9713 (2026-11-03)
+ * Validated: full, pass, 12000 terms through n = 12000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

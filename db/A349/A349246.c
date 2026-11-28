@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   Number of solutions to n = w^8 + x^4 + 2*y^4 + 4*z^4 + t*(t+1)
  *            with w,x,y,z,t ≥ 0. The function returns a(n)
- * Range:     u8 n <= 0, u16 n <= 7293, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 6560, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9450 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

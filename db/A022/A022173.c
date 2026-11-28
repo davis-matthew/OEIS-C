@@ -4,53 +4,36 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 23, u64 n <= 57, u128 n <= 95,
+ * Formula:   [n,k]_q = [n-1,k-1]_q + q^k [n-1,k]_q, [n,0] = [n,n] = 1; row n, k = 0..n
+ * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 30, u64 n <= 57, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1170 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  A022173:  Triangle of Gaussian binomial coefficients [n,k] for q = 9.
-    a(n) is obtained by concatenating the rows of the triangle
-    T(n,k) which satisfies
-          T(0,0) = 1
-          T(n,k) = T(n-1,k-1) + 9^k * T(n-1,k)   (0 ≤ k ≤ n)
-    The sequence is the list of T(n,k) for n = 0,1,2,… and k = 0,…,n.  */
+#include <stdint.h>
+#include "../utils/mem.h"
 
-#include <stdint.h>          /* for uint64_t */
-
+/* Row r of the q-Pascal triangle from [i,k] = [i-1,k-1] + q^k [i-1,k]
+   (additions and multiplications only: exact mod 2^w in fixed widths, exact
+   in the big build). */
 seq_t a(idx_t n)
 {
-    /* Find the row r such that n lies in row r.  */
-    idx_t r = 0;
-    while (/* compute C(r) = (r+1)(r+2)/2 – 1 */ 1 &&
-           n > ((r + 1) * (r + 2)) / 2 - 1) {
-        ++r;
+    const int64_t Q = 9;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2;
+    seq_t *T = mem_new(seq_t, r + 1), *qp = mem_new(seq_t, r + 1);
+    qp[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) qp[i] = qp[i - 1] * (seq_t)Q;
+    T[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) {
+        T[i] = 1;
+        for (uint64_t j = i - 1; j >= 1; j--) T[j] = T[j - 1] + qp[j] * T[j];
     }
-
-    /* k is the position within the row (0‑based).  */
-    idx_t first = r * (r + 1) / 2;       /* first index of row r   */
-    idx_t k     = n - first;             /* 0 ≤ k ≤ r              */
-
-    /* Edge cases.  */
-    if (k == 0 || k == r)
-        return (seq_t)1;
-
-    /* Pre‑compute powers of 9 up to r (q = 9).  */
-    static seq_t pow9[200];
-    pow9[0] = (seq_t)1;
-    for (idx_t i = 1; i <= r; ++i)
-        pow9[i] = pow9[i - 1] * (seq_t)9;
-
-    /* Compute Gaussian binomial [r,k]_9 multiplicatively.  */
-    seq_t result = (seq_t)1;
-    for (idx_t i = 1; i <= k; ++i) {
-        seq_t numerator   = pow9[r - i + 1] - (seq_t)1;  /* 9^{r-i+1} – 1 */
-        seq_t denominator = pow9[i]     - (seq_t)1;      /* 9^{i}   – 1 */
-        result = (result * numerator) / denominator;
-    }
-    return result;
+    seq_t v = T[k];
+    mem_free(T); mem_free(qp);
+    return v;
 }

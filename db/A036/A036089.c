@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)^11 + n^11
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 6, u64 n <= 52, u128 n <= 2988,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 8453 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

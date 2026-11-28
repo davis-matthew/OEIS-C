@@ -7,7 +7,7 @@
  * Formula:   a(n) = denominator of n * sum_{k = 1 .. n} 1/(n + k)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 12, u64 n <= 24, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 1134 (2026-11-01)
+ * Validated: full, pass, 1155 terms through n = 1155 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

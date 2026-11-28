@@ -9,7 +9,7 @@
  *            A342002(d)*b(n/d) = 0 for n>1); computed by a divisor sieve
  * Range:     i8 n <= 26, i16 n <= 582, i32 n <= 11550, i64 n <= 11550,
  *            i128 n <= 11550, big any n
- * Validated: standard, pass, 96 terms through n = 9918 (2026-11-10)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

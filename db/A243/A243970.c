@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Smallest positive integer m such that n can be expressed
  *            as a partial sum of the divisors of m taken in decreasing order
- * Range:     u8 n <= 255, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 85 terms through n = 9851 (2026-11-03)
+ * Range:     u8 n <= 145, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ *            u128 n <= 20000, big n <= 17269
+ * Validated: full, timeout, 17270 terms through n = 17269 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

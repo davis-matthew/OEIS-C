@@ -9,9 +9,9 @@
  *            otherwise a(p^e) = a(p)*a(p^(e-1)) - p*a(p^(e-2)), where a(p) =
  *            -∑_{x=0}^{p-1} ((x+1)^2 + 4(x^3+x^2) | p) (Legendre symbol; p an
  *            odd prime. For p = 2, a(2) = -1)
- * Range:     i8 n <= 1800, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 130, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9809 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

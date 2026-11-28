@@ -7,9 +7,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = ∏_{p^e‖n, σ(p^e) prime} p^e (Multiplicative; σ(p^e)=
  *            (p^(e+1)-1)/(p-1))
- * Range:     u8 n <= 16, u16 n <= 65534, u32 n <= 65536, u64 n <= 65537,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 65536, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9696 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

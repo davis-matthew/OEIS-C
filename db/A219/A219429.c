@@ -9,9 +9,9 @@
  *            0 if none exists. This implementation builds all primes < p(n),
  *            factors p(n)-1 by simple trial division, and tests each
  *            candidate prime for the primitive‑root condition
- * Range:     u8 n <= 55, u16 n <= 6543, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 55, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9674 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  * Formula:   a(n) = 49*15^(n-2) - 60*7^(n-2) + 22*3^(n-2) - 2; a(3) = 379
  * Range:     u8 none, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 821 (2026-11-01)
+ * Validated: full, pass, 848 terms through n = 850 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

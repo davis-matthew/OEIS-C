@@ -7,7 +7,7 @@
  * Formula:   a(n) = A000069(A000069(n))
  * Range:     u8 n <= 65, u16 n <= 8193, u32 n <= 8193, u64 n <= 8193,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 80 terms through n = 7967 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

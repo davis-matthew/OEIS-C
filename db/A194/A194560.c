@@ -4,43 +4,35 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = Σ_{d|n} C(n,d)/(n-d+1)
- * Range:     u8 n <= 11, u16 n <= 19, u32 n <= 35, u64 n <= 73, u128 n <= 139,
+ * Formula:   a(n) = Sum_{d|n} C(n,d)/(n-d+1) = (1/(n+1)) Sum_{d|n} C(n+1,d) (exact)
+ * Range:     u8 n <= 13, u16 n <= 23, u32 n <= 39, u64 n <= 73, u128 n <= 139,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 918 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/binomial.h"
-#include <stdbool.h>
+#include "../utils/bignum.h"
+
+static void binom(bn *x, uint64_t m, uint64_t k)
+{
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
+}
 
 seq_t a(idx_t n)
 {
-    if (n < 1) return 0; /* undefined for n=0, return 0 for safety */
-
-    seq_t sum = 0;
-    for (idx_t d = 1; d * d <= n; ++d)
-    {
-        if (n % d == 0)
-        {
-            /* first divisor d */
-            seq_t term = binomial(n, d);
-            term /= (seq_t)(n - d + 1);
-            sum += term;
-
-            /* paired divisor n/d if distinct */
-            idx_t d2 = n / d;
-            if (d2 != d)
-            {
-                seq_t term2 = binomial(n, d2);
-                term2 /= (seq_t)(n - d2 + 1);
-                sum += term2;
-            }
-        }
-    }
-    return sum;
+    uint64_t N = (uint64_t)n;
+    bn s = {0}, t = {0};
+    bn_set_u64(&s, 0);
+    for (uint64_t d = 1; d <= N; d++) if (N % d == 0) { binom(&t, N + 1, d); bn_add(&s, &s, &t); }
+    bn_divmod_u32(&s, (uint32_t)(N + 1));
+    seq_t v = bn_to_seq(&s);
+    bn_free(&s); bn_free(&t);
+    return v;
 }

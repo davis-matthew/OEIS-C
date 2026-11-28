@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of x^n in 1/Product_{j>=1} (1-x^(j^3))
  * Range:     u8 n <= 215, u16 n <= 974, u32 n <= 5844, u64 n <= 45582,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 103 terms through n = 9804 (2026-11-03)
+ *            u128 n <= 100000, big n <= 24255
+ * Validated: full, timeout, 24256 terms through n = 24255 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

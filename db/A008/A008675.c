@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of partitions of n into parts 1, 3, 5, 7, 9, 11
  * Range:     u8 n <= 33, u16 n <= 134, u32 n <= 1380, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9740 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

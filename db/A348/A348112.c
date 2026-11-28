@@ -9,7 +9,7 @@
  *            t(n)=(-1)^{popcount(n)} (1 if popcount(n) even, -1 otherwise)
  * Range:     i8 n <= 33, i16 n <= 73, i32 n <= 153, i64 n <= 309,
  *            i128 n <= 621, big any n
- * Validated: standard, pass, 72 terms through n = 935 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

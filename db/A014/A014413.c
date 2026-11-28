@@ -12,7 +12,7 @@
  *            a(2)=1 (r=1). For n ≥ 3, let r start at 3 an...
  * Range:     u8 n <= 30, u16 n <= 90, u32 n <= 306, u64 n <= 1156,
  *            u128 n <= 4356, big any n
- * Validated: standard, pass, 80 terms through n = 9681 (2026-11-01)
+ * Validated: full, pass, 10201 terms through n = 10201 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

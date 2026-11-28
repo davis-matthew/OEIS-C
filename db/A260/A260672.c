@@ -9,7 +9,7 @@
  *            table read by rows (row r has A193832(r+1) terms)
  * Range:     u8 n <= 4458, u16 n <= 34475, u32 n <= 34475, u64 n <= 34475,
  *            u128 n <= 34475, big any n
- * Validated: standard, pass, 95 terms through n = 9676 (2026-11-07)
+ * Validated: full, pass, 34476 terms through n = 34475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

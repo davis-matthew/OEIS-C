@@ -12,8 +12,8 @@
  *            the number of subsets of size k whose prime parts sum to s. The
  *            answer for n...
  * Range:     u8 n <= 142, u16 n <= 377, u32 n <= 1185, u64 n <= 3500,
- *            u128 n <= 3500, big any n
- * Validated: standard, pass, 94 terms through n = 3280 (2026-11-03)
+ *            u128 n <= 3500, big n <= 3403
+ * Validated: full, timeout, 3404 terms through n = 3403 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

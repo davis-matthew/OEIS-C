@@ -7,7 +7,7 @@
  * Formula:   a(n) = F(n) * n*(n-1)/2
  * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 34, u64 n <= 77, u128 n <= 166,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 910 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

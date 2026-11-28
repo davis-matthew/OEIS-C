@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor(A344875(n) / A011772(n)); A344875 is multiplicative
  *            with f(2^e)=2^(e+1)-1 and f(p^e)=p^e-1 for odd p; A011772(n) is
  *            found by search (smallest m with n | m(m+1)/2)
- * Range:     u8 n <= 1963, u16 n <= 9977, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 151, u16 n <= 33343, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9977 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

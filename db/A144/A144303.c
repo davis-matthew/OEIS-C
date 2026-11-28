@@ -12,7 +12,7 @@
  *            * A(n,m) by anti‑diagonals
  * Range:     u8 n <= 24, u16 n <= 41, u32 n <= 87, u64 n <= 186,
  *            u128 n <= 462, big any n
- * Validated: standard, pass, 82 terms through n = 9135 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

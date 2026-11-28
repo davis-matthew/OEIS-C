@@ -10,9 +10,9 @@
  *            This implementation keeps a static cache of discovered terms.
  *            For * each new candidate prime p it computes the integer q
  *            obtained by * interpreting the base‑4 digits of p...
- * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 6496, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 5839, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9747 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length, is_prime, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

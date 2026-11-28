@@ -11,7 +11,7 @@
  *            floor(sqrt(8*n+1))
  * Range:     u8 n <= 58, u16 n <= 2638, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 82 terms through n = 9926 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

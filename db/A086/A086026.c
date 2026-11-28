@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=1..n} C(i+4,5)^3 (offset 1)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 9, u64 n <= 44, u128 n <= 744,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 4778 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

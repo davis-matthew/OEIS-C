@@ -11,7 +11,7 @@
  *            a(0)=1. Results are memoised
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 19, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

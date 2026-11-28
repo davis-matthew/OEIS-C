@@ -7,7 +7,7 @@
  * Formula:   primes of the form 9*n^3+5
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 49, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 41 terms through n = 1968 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

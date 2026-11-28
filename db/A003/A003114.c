@@ -9,7 +9,7 @@
  *            by the standard partition-counting DP
  * Range:     u8 n <= 36, u16 n <= 98, u32 n <= 297, u64 n <= 991,
  *            u128 n <= 3529, big any n
- * Validated: standard, pass, 77 terms through n = 9440 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

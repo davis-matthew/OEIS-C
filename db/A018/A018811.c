@@ -9,9 +9,9 @@
  *            |k·x| )( n - |k·y| ) over all integer pairs (x,y) with
  *            0<|x|,|y|<n/k and gcd(|x|,|y|)=1, plus horizontal/vertical
  *            contributions for |x|=0 or |y|=0
- * Range:     u8 n <= 11, u16 n <= 44, u32 n <= 737, u64 n <= 1000,
+ * Range:     u8 n <= 11, u16 n <= 44, u32 n <= 721, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 63 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

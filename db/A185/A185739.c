@@ -7,9 +7,9 @@
  * Formula:   a(n) = T(r,c)/2 where T(r,c) = c*(4*(2^r-1)+(c-3)*r) The
  *            sequence is obtained by enumerating the two‑dimensional array
  *            T(r,c) by antidiagonals starting with (r,c) = (1,1)
- * Range:     u8 n <= 24, u16 n <= 131, u32 n <= 523, u64 n <= 1275,
+ * Range:     u8 n <= 24, u16 n <= 116, u32 n <= 492, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 95 terms through n = 1256 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

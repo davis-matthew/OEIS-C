@@ -14,7 +14,7 @@
  *            A003961(k) (i.e., p ≠ nextprime(r) for any prime divisor r of k)
  * Range:     u8 n <= 81, u16 n <= 29825, u32 n <= 29826, u64 n <= 29826,
  *            u128 n <= 29826, big any n
- * Validated: standard, pass, 86 terms through n = 9435 (2026-11-03)
+ * Validated: full, pass, 29826 terms through n = 29826 (2026-11-20)
  * Helpers:   factor_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

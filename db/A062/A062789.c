@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nice, nonn
  * Formula:   a(n) = gcd(n, phi(n) * (phi(n) + 1))
- * Range:     u8 n <= 16, u16 n <= 316, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 100 terms through n = 1902 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   gcd, totient_u64_to_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(τ(n)-1, σ(n)-1) where τ is the divisor count and σ is
  *            the sum of divisors
- * Range:     u8 n <= 1330, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 125, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 8796 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

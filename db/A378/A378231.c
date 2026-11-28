@@ -9,8 +9,8 @@
  * Formula:   a(n) = 2*A003961(n^2) - sigma(A003961(n^2))
  * Range:     i8 n <= 7, i16 n <= 62, i32 n <= 2047, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 72 terms through n = 9403 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
+ * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -18,6 +18,7 @@
 #include <stdint.h>
 #include <stddef.h>
 #include <stdbool.h>
+#include "../utils/next_prime.h"
 
 /* Prime sieve limit – enough for all next‑prime lookups needed
    for n up to 10000. */
@@ -101,8 +102,8 @@ seq_t a(idx_t n)
 
     for (size_t i = 0; i < pf_cnt; ++i) {
         int e2 = 2 * exp[i];          /* exponent in n^2 */
-        int idx = find_prime_index(pf[i]);
-        uint32_t nextp = primes[idx + 1];   /* guaranteed to exist */
+        /* the next prime, which can be past the table (19997 -> 20011) */
+        uint64_t nextp = next_prime((uint64_t)pf[i]);
 
         seq_t pow_next = (seq_t)1;
         seq_t sum_next = (seq_t)1;

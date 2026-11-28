@@ -6,72 +6,42 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = 1 if gcd(n, A003415(n)) == gcd(n, A276086(n)), otherwise
- *            0 where A003415 is the arithmetic derivative and A276086 is the
- *            primorial base exp-function
- * Range:     u8 n <= 48, u16 n <= 86, u32 n <= 7897, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 145 terms through n = 9951 (2026-11-01)
- * Helpers:   factor_u64, gcd, ipow_u64_idx
+ * Formula:   a(n) = [gcd(n, A003415(n)) == gcd(n, A276086(n))]; gcd(n, A276086(n)) =
+ *            Prod_k prime(k+1)^min(v(n), d_k) for the primorial-base digits d_k of n (exact)
+ * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
+ *            u64 n <= 100000, u128 n <= 100000, big any n
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-26)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
 #include <stdint.h>
-#include <stdlib.h>
-#include "../utils/factor_u64.h"
-#include "../utils/gcd.h"
-#include "../utils/ipow_u64_idx.h"
 
-/* Some small primes – enough for all n that fit in the tests. */
-static const uint64_t SMALL_PRIMES[20] = {2,3,5,7,11,13,17,19,23,29,
-                                         31,37,41,43,47,53,59,61,67,71};
+static const unsigned A369961_pr[20] = {2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71};
+
+static unsigned __int128 A369961_gcd(unsigned __int128 x, unsigned __int128 y)
+{
+    while (y) { unsigned __int128 t = x % y; x = y; y = t; }
+    return x;
+}
 
 seq_t a(idx_t n)
 {
-    /* Special case n == 0 */
-    if (n == 0) {
-        seq_t deriv = 0;
-        seq_t prod  = 1;
-        seq_t gn = gcd((seq_t)n, deriv);   /* gcd(0,0) = 0 */
-        seq_t gp = gcd((seq_t)n, prod);    /* gcd(0,1) = 1 */
-        return (gn == gp) ? 1 : 0;
+    uint64_t N = (uint64_t)n;
+    if (N == 0) return 0;                       /* gcd(0,0) = 0 != gcd(0,1) = 1 */
+    unsigned __int128 dn = 0;
+    uint64_t t = N;
+    for (uint64_t p = 2; p * p <= t; ++p)
+        if (t % p == 0) { unsigned e = 0; while (t % p == 0) { ++e; t /= p; } dn += (unsigned __int128)e * (N / p); }
+    if (t > 1) dn += N / t;
+    unsigned __int128 gn = A369961_gcd(N, dn), gp = 1;
+    uint64_t r = N;
+    for (int k = 0; r; k++) {
+        unsigned d = (unsigned)(r % A369961_pr[k]);
+        r /= A369961_pr[k];
+        uint64_t x = N;
+        for (unsigned e = 0; e < d && x % A369961_pr[k] == 0; e++) { x /= A369961_pr[k]; gp *= A369961_pr[k]; }
     }
-
-    /* ---------- arithmetic derivative ----------------- */
-    /* Factor n */
-    uint64_t pr[32];
-    uint64_t ex[32];
-    size_t  cnt = 0;
-    factor_u64(n, pr, ex, &cnt);
-
-    seq_t deriv = 0;
-    for (size_t i = 0; i < cnt; ++i) {
-        seq_t term = ((seq_t)n / pr[i]) * ex[i];
-        deriv += term;
-    }
-
-    /* ---------- primorial base exp-function ------------ */
-    seq_t prod = 1;
-    idx_t temp = n;
-    size_t p_index = 0;
-
-    while (temp > 0 && p_index < (sizeof(SMALL_PRIMES)/sizeof(SMALL_PRIMES[0]))) {
-        uint64_t base  = SMALL_PRIMES[p_index];          /* radix for this digit */
-        uint64_t digit = temp % base;                    /* current digit */
-        temp /= base;                                    /* remaining value */
-
-        /* multiply by prime^digit */
-        prod *= ipow_u64_idx(SMALL_PRIMES[p_index], (idx_t)digit);
-        ++p_index;
-    }
-
-    /* If we ran out of primes (very large n), the remaining
-       digits would be zero – product unchanged, so we ignore it. */
-
-    /* ---------- compare the gcds ----------------------- */
-    seq_t gn = gcd((seq_t)n, deriv);
-    seq_t gp = gcd((seq_t)n, prod);
-    return (gn == gp) ? 1 : 0;
+    return gn == gp ? 1 : 0;
 }

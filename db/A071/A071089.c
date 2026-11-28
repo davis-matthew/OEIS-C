@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = sum of first n primes mod nth prime a(n) = s[n] –
  *            p[n]*floor(s[n]/p[n])
- * Range:     u8 n <= 13, u16 n <= 781, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 157, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9252 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

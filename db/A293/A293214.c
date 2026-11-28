@@ -8,7 +8,7 @@
  *            Product_{k in set bits of d} prime(k+1)
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 59, u64 n <= 119,
  *            u128 n <= 359, big any n
- * Validated: standard, pass, 78 terms through n = 1009 (2026-11-08)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

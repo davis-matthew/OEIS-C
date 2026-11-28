@@ -12,7 +12,7 @@
  *            (r! / c!) * binom(r+2, c+2)
  * Range:     i8 n <= 9, i16 n <= 21, i32 n <= 65, i64 n <= 172, i128 n <= 498,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 7589 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

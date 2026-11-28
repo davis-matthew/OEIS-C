@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)^24 - n^24
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 1, u64 n <= 5, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 970 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

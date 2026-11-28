@@ -10,7 +10,7 @@
  *            representation of its argument
  * Range:     u8 n <= 13, u16 n <= 31, u32 n <= 927, u64 n <= 927,
  *            u128 n <= 927, big any n
- * Validated: standard, pass, 63 terms through n = 821 (2026-11-01)
+ * Validated: full, pass, 927 terms through n = 927 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

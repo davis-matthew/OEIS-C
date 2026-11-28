@@ -10,7 +10,7 @@
  *            constant
  * Range:     u8 n <= 1, u16 n <= 30, u32 n <= 1878, u64 n <= 8739,
  *            u128 n <= 8739, big any n
- * Validated: full, pass, 8739 terms through n = 8739 (2026-11-03)
+ * Validated: full, pass, 8739 terms through n = 8739 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

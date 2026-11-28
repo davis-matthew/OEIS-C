@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th natural number (n ≥ 1) that is not divisible by
  *            3 and whose square, written in base 3, contains only digits 0
  *            and 1
- * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 74, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 68, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 195 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

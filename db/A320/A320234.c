@@ -8,8 +8,8 @@
  * Formula:   a(n) = coefficient of q^n in ∏_{k=1..8} θ₃(q^k), * equivalently
  *            the number of integer solutions to * a₁² + 2·a₂² + … + 8·a₈² = n
  * Range:     u8 n <= 14, u16 n <= 92, u32 n <= 3668, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9729 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7046
+ * Validated: full, timeout, 7047 terms through n = 7046 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

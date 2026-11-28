@@ -9,7 +9,7 @@
  *            Euler's totient and v_2(x) is the exponent of 2 in x
  * Range:     u8 n <= 50, u16 n <= 69, u32 n <= 90, u64 n <= 136,
  *            u128 n <= 204, big any n
- * Validated: standard, pass, 89 terms through n = 500 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

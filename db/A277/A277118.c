@@ -14,7 +14,7 @@
  *            40)
  * Range:     u8 n <= 5001, u16 n <= 5001, u32 n <= 5001, u64 n <= 5001,
  *            u128 n <= 5001, big any n
- * Validated: standard, pass, 100 terms through n = 4686 (2026-11-08)
+ * Validated: full, pass, 5000 terms through n = 5001 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

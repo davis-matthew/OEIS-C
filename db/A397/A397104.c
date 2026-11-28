@@ -11,7 +11,7 @@
  *            (A275314(k) = ∑_{p^e‖k} (e·p – e) + 1.)
  * Range:     u8 n <= 5152, u16 n <= 10060, u32 n <= 10060, u64 n <= 10060,
  *            u128 n <= 10060, big any n
- * Validated: standard, pass, 88 terms through n = 9754 (2026-11-03)
+ * Validated: full, pass, 10060 terms through n = 10060 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

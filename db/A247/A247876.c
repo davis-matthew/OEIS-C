@@ -7,9 +7,9 @@
  * Formula:   a(n) = least prime factor of A247682(n), where A247682 lists the
  *            odd composite numbers == 5 (mod 9); found by scanning 18k+5 with
  *            trial division
- * Range:     u8 n <= 8, u16 n <= 3932, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 9674 (2026-11-07)
+ * Range:     u8 n <= 8, u16 n <= 2547, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7298
+ * Validated: full, timeout, 7298 terms through n = 7298 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

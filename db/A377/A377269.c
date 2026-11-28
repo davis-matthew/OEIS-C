@@ -10,7 +10,7 @@
  *            is 0, which follows from the recurrence itself
  * Range:     i8 n <= 3, i16 n <= 8, i32 n <= 17, i64 n <= 30, i128 n <= 2,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 989 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

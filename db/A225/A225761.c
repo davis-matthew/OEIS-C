@@ -5,54 +5,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   numerator of Sum 1/x over the Collatz trajectory of n (exact)
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 26, u64 n <= 26, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 9960 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bigrat
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Sequence A225761: a(n) is the numerator of
-   the sum 1/x(1) + 1/x(2) + … + 1/x(L) of the Collatz
-   (3x+1) sequence that starts at n and ends at 1  */
-
 #include <stdint.h>
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bigrat.h"
+
+/* Sum of 1/x over the Collatz trajectory from n down to 1 (exact rationals) */
+static void collatz_sum(br *s, uint64_t n)
+{
+    br t = {{0}, {0}, 0};
+    br_set_i64(s, 0, 1);
+    for (uint64_t x = n;; x = (x & 1) ? 3 * x + 1 : x / 2) {
+        br_set_i64(&t, 1, x);
+        br_add(s, s, &t);
+        if (x == 1) break;
+    }
+    br_free(&t);
+}
 
 seq_t a(idx_t n)
 {
-    /* n is guaranteed to be ≥1 in the OEIS definition. */
-    if (n == 0)  /* defensive: not defined for 0 */
-        return 0;
-
-    seq_t num = 0;          /* current numerator */
-    seq_t den = 1;          /* current denominator */
-    seq_t cur = (seq_t)n;   /* current element of Collatz sequence */
-
-    while (1)
-    {
-        /* Add 1/cur to the running sum num/den.  */
-        seq_t g  = gcd(den, cur);          /* gcd(den, cur)        */
-        seq_t fact = cur / g;              /* cur/g to keep numbers small */
-        seq_t new_num = num * fact + den / g;
-        seq_t new_den = (den / g) * cur;   /* (den/g)*cur          */
-
-        /* Reduce the fraction.  */
-        seq_t g2  = gcd(new_num, new_den);
-        num = new_num / g2;
-        den = new_den / g2;
-
-        /* If we have processed the last element, exit.  */
-        if (cur == 1) break;
-
-        /* Next Collatz step: 3x+1 if odd, else x/2.  */
-        if ((cur & 1) != 0)
-            cur = cur * 3 + 1;
-        else
-            cur = cur >> 1;
-    }
-
-    return num;   /* the required numerator */
+    br s = {{0}, {0}, 0};
+    collatz_sum(&s, (uint64_t)n);
+    seq_t v = br_num_seq(&s);
+    br_free(&s);
+    return v;
 }

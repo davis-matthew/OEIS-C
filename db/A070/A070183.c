@@ -10,7 +10,7 @@
  *            residue modulo p (i.e., no x : x^36≡2 (mod p))
  * Range:     u8 n <= 3, u16 n <= 614, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 8664 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = prod_{p^e || n} a(p^e), where a(p^e) = sum_{k=0}^e
  *            f(p^k), and f(p^k) = p^{k-2⌊k/2⌋} * (p^{2(⌊k/2⌋+1)} - 1) / (p^2
  *            - 1)
- * Range:     u8 n <= 24, u16 n <= 12959, u32 n <= 7185, u64 n <= 20000,
+ * Range:     u8 n <= 24, u16 n <= 288, u32 n <= 1626, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 81 terms through n = 9155 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

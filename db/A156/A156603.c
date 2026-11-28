@@ -12,7 +12,7 @@
  *            defined by U_0=1, U_1=2x, U_{j+1}=2x U_j - U_{j-1}
  * Range:     i8 n <= 26, i16 n <= 43, i32 n <= 83, i64 n <= 112,
  *            i128 n <= 181, big any n
- * Validated: standard, pass, 82 terms through n = 1317 (2026-11-02)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   gcd, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            test m^2-1 and m^2 (and m^2, m^2+1)
  * Range:     u8 none, u16 none, u32 n <= 67, u64 n <= 10399, u128 n <= 10399,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 9793 (2026-11-10)
+ * Validated: full, pass, 10399 terms through n = 10399 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

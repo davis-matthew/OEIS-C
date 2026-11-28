@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{p^e‖n} p^((2*e) mod p)
  * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 89 terms through n = 9641 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

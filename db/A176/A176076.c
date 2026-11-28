@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1) = 0 a(n) = (1 + a(n-1-(n mod (a(n-1)+1))) - (-1)^n *
  *            a(n-1)) mod n (n≥2)
- * Range:     u8 n <= 95, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 111 terms through n = 9584 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

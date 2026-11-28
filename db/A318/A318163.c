@@ -9,7 +9,7 @@
  *            a(2*n+1) = -a(n-1)-a(n)
  * Range:     i8 n <= 3368, i16 n <= 20480, i32 n <= 20480, i64 n <= 20480,
  *            i128 n <= 20480, big any n
- * Validated: standard, pass, 117 terms through n = 9172 (2026-11-03)
+ * Validated: full, pass, 20481 terms through n = 20480 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

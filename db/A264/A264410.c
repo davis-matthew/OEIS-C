@@ -8,7 +8,7 @@
  *            j*k, k)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 29 (2026-11-01)
+ * Validated: full, pass, 31 terms through n = 30 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

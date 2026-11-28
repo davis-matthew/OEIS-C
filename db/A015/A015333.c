@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{i=1..6} |(-10)^{n+1-i} - 1| / |(-10)^i - 1|
  * Range:     u8 n <= 6, u16 n <= 6, u32 n <= 7, u64 n <= 9, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 170 (2026-11-01)
+ * Validated: full, pass, 165 terms through n = 170 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A386482(k)/2 where A386482(k) is the n-th even term of
  *            A386482; computed by direct simulation (search) of A386482
- * Range:     u8 n <= 115, u16 n <= 10306, u32 n <= 10306, u64 n <= 10306,
+ * Range:     u8 n <= 122, u16 n <= 10306, u32 n <= 10306, u64 n <= 10306,
  *            u128 n <= 10306, big any n
- * Validated: standard, pass, 83 terms through n = 9053 (2026-11-10)
+ * Validated: full, pass, 10306 terms through n = 10306 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            Then r = floor((x+1)/phi) = (isqrt(5*(x+1)^2) - (x+1)) / 2
  * Range:     u8 n <= 668, u16 n <= 17710, u32 n <= 17710, u64 n <= 17710,
  *            u128 n <= 17710, big any n
- * Validated: standard, pass, 101 terms through n = 9674 (2026-11-01)
+ * Validated: full, pass, 17710 terms through n = 17710 (2026-11-20)
  * Helpers:   isqrt_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

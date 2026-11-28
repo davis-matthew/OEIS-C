@@ -14,7 +14,7 @@
  *            digits). 0^0 is taken as 1. Single‑digit n is just that digit
  * Range:     u8 n <= 27, u16 n <= 47, u32 n <= 2498, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9474 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime of the form 3*n^3+10
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 51, u64 n <= 1500,
  *            u128 n <= 1500, big any n
- * Validated: standard, pass, 43 terms through n = 1488 (2026-11-01)
+ * Validated: full, pass, 1500 terms through n = 1500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

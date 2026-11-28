@@ -7,9 +7,9 @@
  * Keywords:  nonn, look
  * Formula:   a(0)=0, a(1)=1; for n>1 write n=2^i + j with 0≤j<2^i, then
  *            a(n)=2*a(j)+3*a(j+1)
- * Range:     u8 n <= 27, u16 n <= 250, u32 n <= 5443, u64 n <= 10000,
+ * Range:     u8 n <= 27, u16 n <= 250, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 8563 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, nice, easy
  * Formula:   not stated
- * Range:     u8 n <= 39, u16 n <= 9821, u32 n <= 143071, u64 n <= 143071,
- *            u128 n <= 143071, big any n
- * Validated: standard, pass, 70 terms through n = 9855 (2026-11-01)
+ * Range:     u8 n <= 39, u16 n <= 9821, u32 n <= 24823, u64 n <= 23422,
+ *            u128 n <= 13702, big n <= 2735
+ * Validated: full, timeout, 2735 terms through n = 2735 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

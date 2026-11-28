@@ -7,7 +7,7 @@
  * Formula:   a(n) = A005153(n+1) - A005153(n)
  * Range:     u8 n <= 9999, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 119 terms through n = 8081 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

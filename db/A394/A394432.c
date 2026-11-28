@@ -10,9 +10,9 @@
  *            scans r = 1,2,3,…, testing the order until the threshold is
  *            reached. The threshold is the integer ceil(log2(n)^2). For n = 2
  *            the sequence defines a(2) = 1
- * Range:     u8 n <= 563, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 8741 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, ilog2, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

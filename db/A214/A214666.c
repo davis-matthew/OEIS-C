@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, easy
  * Formula:   not stated
- * Range:     i8 n <= 31, i16 n <= 3657, i32 n <= 10077, i64 n <= 10077,
+ * Range:     i8 n <= 31, i16 n <= 3512, i32 n <= 10077, i64 n <= 10077,
  *            i128 n <= 10077, big any n
- * Validated: standard, pass, 91 terms through n = 9809 (2026-11-01)
+ * Validated: full, pass, 10077 terms through n = 10077 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

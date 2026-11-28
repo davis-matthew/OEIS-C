@@ -9,7 +9,7 @@
  *            from A306211's run structure
  * Range:     u8 n <= 16502, u16 n <= 16502, u32 n <= 16502, u64 n <= 16502,
  *            u128 n <= 16502, big any n
- * Validated: standard, pass, 103 terms through n = 9994 (2026-11-08)
+ * Validated: full, pass, 16502 terms through n = 16502 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

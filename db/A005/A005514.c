@@ -8,9 +8,9 @@
  * Formula:   a(n) = ((n+4)/32)*s(n,0,8) + ((n-4)/32)*s(n,4,8) + (48*C(n-1,7)
  *            + (n+1)*(n-2)*(n-4)*(n-6))/768 for even n >= 8; a(n) =
  *            (48*C(n-1,7) + (n-1)*(n-3)*(n-5)*(n-7))/768 for odd n >= 8
- * Range:     u8 none, u16 n <= 13, u32 n <= 91, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 n <= 13, u32 n <= 50, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 887 (2026-11-01)
+ * Validated: full, pass, 993 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

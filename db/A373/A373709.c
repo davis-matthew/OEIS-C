@@ -8,7 +8,7 @@
  *            floor_log2_uint64(n+1)+1 and p = popcount(n+1)
  * Range:     u8 n <= 73, u16 n <= 6699, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 77 terms through n = 8515 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   ilog2, popcount, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

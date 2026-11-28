@@ -9,7 +9,7 @@
  *            p_0 = 1, p_1 … p_11 = 2, p_12 = 1, and p_n = 0 for n > 12
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 435 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

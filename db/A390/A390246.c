@@ -10,9 +10,9 @@
  *            bipartite matching exists between the indices 1..n (left side)
  *            and the integers n+1..n+k-1 (right side), where an edge (i, v)
  *            exists iff v is divisible by i
- * Range:     u8 n <= 155, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9415 (2026-11-01)
+ * Range:     u8 n <= 155, u16 n <= 5660, u32 n <= 5749, u64 n <= 5794,
+ *            u128 n <= 5926, big n <= 5902
+ * Validated: full, timeout, 5902 terms through n = 5902 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

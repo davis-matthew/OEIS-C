@@ -9,7 +9,7 @@
  *            i*x^(m+1))^(m+1), where i^2 = -1
  * Range:     i8 n <= 21, i16 n <= 68, i32 n <= 214, i64 n <= 769,
  *            i128 n <= 2848, big any n
- * Validated: standard, pass, 113 terms through n = 4874 (2026-11-01)
+ * Validated: full, pass, 4971 terms through n = 4970 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

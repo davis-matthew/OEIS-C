@@ -8,7 +8,7 @@
  * Formula:   a(0) = 0, a(n) = a(n-1) + repunit of length of a(n-1) for n > 0
  * Range:     u8 n <= 20, u16 n <= 41, u32 n <= 84, u64 n <= 172,
  *            u128 n <= 345, big any n
- * Validated: standard, pass, 66 terms through n = 988 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            the genus g(k) = 1 + psi(k)/12 - nu2/4 - nu3/3 - cusps/2 over
  *            all k up to a bound that guarantees g(k) > n beyond it (k <=
  *            (6+sqrt(12n+38))^2), then counting
- * Range:     u8 n <= 100001, u16 n <= 100001, u32 n <= 100001,
- *            u64 n <= 100001, u128 n <= 100001, big any n
- * Validated: standard, pass, 88 terms through n = 9340 (2026-11-07)
+ * Range:     u8 n <= 24663, u16 n <= 24973, u32 n <= 24655, u64 n <= 24369,
+ *            u128 n <= 24379, big n <= 24301
+ * Validated: full, timeout, 24302 terms through n = 24301 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

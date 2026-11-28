@@ -11,7 +11,7 @@
  *            then evaluates the minimum in O(n) per call
  * Range:     u8 n <= 16385, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 121 terms through n = 9075 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16385 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

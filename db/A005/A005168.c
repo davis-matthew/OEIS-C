@@ -9,7 +9,7 @@
  *            (-1)^(k-1)*(k-1)! for k >= 1 (since (x^x)' = x^x*(1+log(x)))
  * Range:     i8 n <= 8, i16 n <= 10, i32 n <= 15, i64 n <= 23, i128 n <= 36,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 355 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

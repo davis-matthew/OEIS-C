@@ -12,9 +12,9 @@
  *            the number of steps if the * termination is 0, otherwise the
  *            negative of the number of steps to reach the * first qualifying
  *            number. a(0)=0, a(1)=1. The recurrence follows d...
- * Range:     i8 n <= 845, i16 n <= 65536, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 125, i16 n <= 13749, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 8208 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = Sum_{d|n} mu(d) * A325974(n/d)
- * Range:     u8 n <= 71, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 112 terms through n = 9921 (2026-11-03)
+ * Range:     u8 n <= 71, u16 n <= 11879, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 23579
+ * Validated: full, timeout, 23579 terms through n = 23579 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

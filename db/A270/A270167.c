@@ -9,7 +9,7 @@
  * Formula:   a(n) = -a(n-1)+2*a(n-2)+2*a(n-3)-a(n-4)-a(n-5) (n>12)
  * Range:     i8 n <= 5, i16 n <= 103, i32 n <= 127, i64 n <= 127,
  *            i128 n <= 127, big any n
- * Validated: standard, pass, 60 terms through n = 126 (2026-11-03)
+ * Validated: full, pass, 128 terms through n = 127 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

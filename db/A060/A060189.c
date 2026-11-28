@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5^(n-1) - n*3^(n-1) + n*(n-1)/2 (offset 3)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 28, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 919 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

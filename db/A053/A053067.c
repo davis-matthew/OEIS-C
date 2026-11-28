@@ -8,7 +8,7 @@
  *            inclusive (A000124(n) = n*(n-1)/2 + 1, A000217(n) = n*(n+1)/2)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 9, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   num_digits0_seq_to_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

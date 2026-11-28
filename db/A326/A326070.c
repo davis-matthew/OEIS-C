@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th positive integer k such that A325977(k) =
  *            (A034448(k)+A048250(k))/2 - k and A325978(k) = k - (σ(k) -
  *            (A034448(k)+A048250(k))/2) have the same (non‑zero) sign
- * Range:     u8 n <= 210, u16 n <= 5736, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 82, u16 n <= 5610, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9186 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

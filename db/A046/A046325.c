@@ -7,7 +7,7 @@
  * Formula:   a(n) = product of primes p_n · p_{n+1} · … · p_{n+6}
  * Range:     u8 none, u16 none, u32 n <= 6, u64 n <= 100, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 975 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

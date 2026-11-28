@@ -10,7 +10,7 @@
  *            (n*d(n)+sigma(n))/2
  * Range:     u8 n <= 50, u16 n <= 5312, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 9817 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

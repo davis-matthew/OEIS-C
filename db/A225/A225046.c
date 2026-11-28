@@ -10,7 +10,7 @@
  *            search cap)
  * Range:     u8 n <= 47, u16 n <= 240, u32 n <= 240, u64 n <= 240,
  *            u128 n <= 240, big any n
- * Validated: standard, pass, 77 terms through n = 233 (2026-11-07)
+ * Validated: full, pass, 237 terms through n = 240 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

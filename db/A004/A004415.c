@@ -10,8 +10,8 @@
  *            Fixed-width builds instead use a(n) = -Sum_{k=1..n} t(k)*a(n-k),
  *            t(k) = [x^k] theta_3(x)^14, which needs no division, so wr...
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 10, i64 n <= 29, i128 n <= 92,
- *            big any n
- * Validated: standard, pass, 35 terms through n = 9948 (2026-11-03)
+ *            big n <= 7773
+ * Validated: full, timeout, 7774 terms through n = 7773 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5^(5*n+1) + 4^(5*n+2) + 3^(5*n)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 2, u64 n <= 5, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 256 (2026-11-01)
+ * Validated: full, pass, 286 terms through n = 285 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (3n + 1)/2 if n is odd; (3n + 2)/2 if n ≡ 2 (mod 4); (3n
  *            + 4)/2 if n is a multiple of 4
- * Range:     u8 n <= 96, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 83, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 830 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

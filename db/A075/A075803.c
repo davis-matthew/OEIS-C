@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = difference between successive palindromic squarefree
  *            numbers, as defined in OEIS A075803
- * Range:     u8 n <= 26, u16 n <= 549, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 26, u16 n <= 448, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 86 terms through n = 966 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx, is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

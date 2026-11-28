@@ -9,7 +9,7 @@
  *            a running scan with memoization
  * Range:     u8 n <= 17, u16 n <= 158, u32 n <= 937, u64 n <= 937,
  *            u128 n <= 937, big any n
- * Validated: standard, pass, 66 terms through n = 909 (2026-11-07)
+ * Validated: full, pass, 937 terms through n = 937 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

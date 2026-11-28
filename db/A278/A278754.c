@@ -7,11 +7,10 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = (10^(k+1)-1)/9 * 10^k for n = 2k (even) (k ≥ 1) * a(n) =
- *            (10^k-1)/9 for n = 2k+1 (odd) (k ≥ 1) * with a(0) = 1, a(1) = 0
+ * Formula:   a(0) = 1, a(1) = 0; even n = 2k: (k+1 ones) then k zeros; odd n = 2k+1: k ones
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 123 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -19,37 +18,15 @@
 
 #include <stdint.h>
 
-/* Compute 10^e for a non‑negative integer exponent e */
-static seq_t pow10(idx_t e) {
-    seq_t res = 1;
-    while (e) {
-        res *= 10;
-        e--;
-    }
-    return res;
-}
+/* products and sums only (exact mod 2^w in fixed widths) */
+static seq_t p10(uint64_t e) { seq_t r = 1; for (uint64_t i = 0; i < e; i++) r *= (seq_t)10; return r; }
+static seq_t rep(uint64_t m) { seq_t r = 0; for (uint64_t i = 0; i < m; i++) r = r * (seq_t)10 + (seq_t)1; return r; }  /* 11...1, m ones */
 
 seq_t a(idx_t n)
 {
-    /* first two terms are special */
-    if (n == 0)
-        return (seq_t)1;
-    if (n == 1)
-        return (seq_t)0;
-
-    /* even index: n = 2k */
-    if ((n & (idx_t)1) == 0) {
-        idx_t k = n >> 1;                 /* k = n/2  */
-        seq_t ten_k_plus_1 = pow10(k + 1); /* 10^(k+1) */
-        seq_t ones = (ten_k_plus_1 - (seq_t)1) / (seq_t)9; /* k+1 ones */
-        seq_t result = ones * pow10(k);   /* append k zeros */
-        return result;
-    }
-
-    /* odd index: n = 2k+1 */
-    idx_t k = n >> 1;                     /* k = floor(n/2) */
-    /* k == 0 corresponds to n == 1, already handled above */
-    seq_t ten_k = pow10(k);               /* 10^k */
-    seq_t result = (ten_k - (seq_t)1) / (seq_t)9; /* k ones */
-    return result;
+    uint64_t k = (uint64_t)n / 2;
+    if (n == 0) return 1;
+    if (n == 1) return 0;
+    if ((n & 1) == 0) return rep(k + 1) * p10(k);
+    return rep(k);
 }

@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the number of 1‑digits in the primorial base expansion of
  *            n
- * Range:     u8 n <= 2318, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
+ * Range:     u8 n <= 211, u16 n <= 32768, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 122 terms through n = 9740 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

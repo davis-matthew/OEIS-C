@@ -11,7 +11,7 @@
  *            rebuilt by balanced mixed-radix CRT (Garner)
  * Range:     i8 n <= 2, i16 n <= 2, i32 n <= 3, i64 n <= 3, i128 n <= 4,
  *            big any n
- * Validated: standard, pass, 8 terms through n = 8 (2026-11-03)
+ * Validated: full, pass, 8 terms through n = 8 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

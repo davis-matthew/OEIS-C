@@ -11,7 +11,7 @@
  *            (missing indices are treated as 0)
  * Range:     u8 n <= 41, u16 n <= 76, u32 n <= 141, u64 n <= 276,
  *            u128 n <= 544, big any n
- * Validated: standard, pass, 77 terms through n = 953 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

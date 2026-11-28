@@ -8,7 +8,7 @@
  * Formula:   a(n) = a(n-1) + a(n-2) + a(n-4); a(0)=1, a(1)=1, a(2)=2, a(3)=3
  * Range:     u8 n <= 10, u16 n <= 20, u32 n <= 40, u64 n <= 79, u128 n <= 158,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 497 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -37,7 +37,7 @@ seq_t a(idx_t n)
         buf[3] = (seq_t)3;
         computed_upto = 3;
     }
-    else if (n + 1 > buf_sz) {
+    if (n + 1 > buf_sz) {
         /* grow buffer to accommodate index n */
         idx_t new_sz = n + 1;
         if (new_sz < buf_sz * 2) new_sz = buf_sz * 2;

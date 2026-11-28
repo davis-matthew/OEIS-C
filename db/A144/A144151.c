@@ -9,9 +9,9 @@
  * Formula:   T(n,k) = C(n,k) if k<=2, else T(n,k) = C(n,k)*(k-1)!/2. a(n) =
  *            T(r,k) where r is the row such that n < (r+1)(r+2)/2 and k = n -
  *            r(r+1)/2
- * Range:     u8 n <= 33, u16 n <= 62, u32 n <= 131, u64 n <= 273,
+ * Range:     u8 n <= 33, u16 n <= 62, u32 n <= 118, u64 n <= 273,
  *            u128 n <= 698, big any n
- * Validated: standard, pass, 82 terms through n = 8593 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

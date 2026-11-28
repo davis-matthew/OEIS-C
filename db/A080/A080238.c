@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A007947( sigma_3(n) ) = product of distinct prime factors
  *            of σ₃(n)
- * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 303, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 971, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9466 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

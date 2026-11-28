@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{i=0}^{2 n + 1} J(i, 4 n + 3) where J(i,m) is the
  *            Jacobi symbol
- * Range:     u8 n <= 5641, u16 n <= 269535, u32 n <= 269535, u64 n <= 269535,
- *            u128 n <= 269535, big any n
- * Validated: standard, pass, 103 terms through n = 9754 (2026-11-01)
+ * Range:     u8 n <= 5641, u16 n <= 44837, u32 n <= 45148, u64 n <= 45335,
+ *            u128 n <= 45448, big n <= 45383
+ * Validated: full, timeout, 45384 terms through n = 45383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

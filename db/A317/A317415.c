@@ -11,7 +11,7 @@
  *            unvisited square, starting from square 0
  * Range:     u8 n <= 112, u16 n <= 13102, u32 n <= 13102, u64 n <= 13102,
  *            u128 n <= 13102, big any n
- * Validated: full, pass, 13103 terms through n = 13102 (2026-11-02)
+ * Validated: full, pass, 13103 terms through n = 13102 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

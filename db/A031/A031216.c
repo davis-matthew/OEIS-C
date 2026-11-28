@@ -7,7 +7,7 @@
  * Formula:   a(n) = interpret decimal digits of prime(n) as base 11
  * Range:     u8 n <= 47, u16 n <= 4696, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 7364 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

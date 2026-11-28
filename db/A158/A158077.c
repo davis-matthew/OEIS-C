@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n - n%2) * 3^n * Π_{p prime, p>3, (p-1) | n} p
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 11, u64 n <= 23, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

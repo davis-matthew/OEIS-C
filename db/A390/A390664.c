@@ -7,9 +7,9 @@
  * Keywords:  nonn, mult, easy
  * Formula:   a(n) = A000203(A019555(n)) i.e. a(n) = product_{p^e||n}
  *            (p^(ceil(e/3)+1)-1)/(p-1)
- * Range:     u8 n <= 16, u16 n <= 3315, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9926 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 32, u64 n <= 11195, u128 n <= 11195,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 8993 (2026-11-03)
+ * Validated: full, pass, 11195 terms through n = 11195 (2026-11-20)
  * Helpers:   is_palindrome_base, mem, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

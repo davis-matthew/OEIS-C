@@ -11,7 +11,7 @@
  *            binomial(2m, m + j – i) – binomial(2m, m + i + j) if m...
  * Range:     u8 n <= 48, u16 n <= 274, u32 n <= 1784, u64 n <= 9455,
  *            u128 n <= 9455, big any n
- * Validated: standard, pass, 71 terms through n = 8554 (2026-11-01)
+ * Validated: full, pass, 9455 terms through n = 9455 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

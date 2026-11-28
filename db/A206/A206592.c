@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=0}^{⌊√n⌋} ( n! / (n–k²)! ) * k^(n–k²)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 19, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 422 (2026-11-01)
+ * Validated: full, pass, 441 terms through n = 440 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

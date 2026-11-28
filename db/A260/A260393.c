@@ -8,19 +8,16 @@
  * Formula:   not stated
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9728 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Recurrence: a(1)=0, a(2)=1.
-   For n>2: let k be the smallest integer with L_k = 3·2^(k‑1)−1 ≥ n.
-   Let center = (L_k+1)/2. Then
-       if n == center      →  a(n) = k mod 2  (0 or 1)
-       if n < center       →  a(n) = a(n) in the left half
-       if n > center       →  a(n) = a(L_{k‑1} – (n‑center) + 1)   (reflected right half)
-   This implements the palindromic construction from the OEIS entry. */
+/* w(1) = 01 (length L_1 = 2), w(k+1) = w(k) a(k) w(k)*, length L_{k+1} =
+   2 L_k + 1. Position n of the infinite word: find the first w(k) that
+   holds it; its middle letter is a(k-1), its right half mirrors its left
+   half, and its left half is w(k-1). */
 seq_t a(idx_t n)
 {
     if (n == 1) return (seq_t)0;
@@ -36,7 +33,9 @@ seq_t a(idx_t n)
     while (size > 2) {
         idx_t center = (size + 1) / 2;  /* middle position of the block */
         if (n == center) {
-            return (k & 1) ? (seq_t)1 : (seq_t)0;
+            /* the middle letter of w(k) is the midword a(k-1) (the old code
+               used k mod 2) */
+            return a(k - 1);
         }
         if (n < center) {
             size = (size - 1) / 2;

@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of solutions to 2*n = p + q with q>0, such that *
  *            p is prime, * p*(p+1) - prime(p) is prime, * prime(q) - q + 1 is
  *            prime
- * Range:     u8 n <= 9, u16 n <= 399, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 131, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9781 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

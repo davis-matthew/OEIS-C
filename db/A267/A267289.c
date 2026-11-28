@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the n-th prime p such that p + 3*2^k is also prime,
  *            where 2^k is the largest power of 2 smaller than p
- * Range:     u8 n <= 10, u16 n <= 886, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 517, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9828 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ilog2, is_prime_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

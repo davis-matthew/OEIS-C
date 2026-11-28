@@ -11,7 +11,7 @@
  *            D_n = A002445(n) is the product of the primes p with (p-1)...
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 13, i64 n <= 17, i128 n <= 29,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 245 (2026-11-03)
+ * Validated: full, pass, 250 terms through n = 249 (2026-11-20)
  * Helpers:   bit_length_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

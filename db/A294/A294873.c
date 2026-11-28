@@ -8,7 +8,7 @@
  * Formula:   a(n) = Π_{d|n, d>1, d = x^(2k-1) (maximal k ≥ 1)} prime(k)
  * Range:     u8 n <= 59, u16 n <= 239, u32 n <= 1259, u64 n <= 10079,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 119 terms through n = 9179 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

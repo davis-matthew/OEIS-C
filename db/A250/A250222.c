@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = phi(2*n+1) - phi(2*n)
- * Range:     u8 n <= 155, u16 n <= 156, u32 n <= 156, u64 n <= 156,
+ * Range:     u8 n <= 127, u16 n <= 156, u32 n <= 156, u64 n <= 156,
  *            u128 n <= 156, big any n
- * Validated: standard, pass, 88 terms through n = 9688 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

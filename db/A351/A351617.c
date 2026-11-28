@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of 4‑tuples (w,x,y,z) of non‑negative integers
  *            such that n = 11^w + x^2 + 2*y^2 + 3*z^2 + x*y*z. The function
  *            counts all distinct solutions
- * Range:     u8 n <= 16, u16 n <= 437, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 638, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9853 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

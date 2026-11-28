@@ -9,7 +9,7 @@
  *            n)/(n+1) * S(n,k) = k*S(n-1,k)+S(n-1,k-1) with S(0,0)=1
  * Range:     u8 none, u16 n <= 8, u32 n <= 11, u64 n <= 17, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 629 (2026-11-03)
+ * Validated: full, pass, 643 terms through n = 650 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

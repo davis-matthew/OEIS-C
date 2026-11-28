@@ -8,9 +8,9 @@
  * Formula:   a(n) = least k such that the k-th arithmetic derivative of n is
  *            zero, or 0 if no such k exists. Uses p^p detection as stopping
  *            criterion
- * Range:     u8 n <= 718, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 249, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9857 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

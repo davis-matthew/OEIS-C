@@ -11,7 +11,7 @@
  *            and * exactly two children of the root
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 30, u64 n <= 56, u128 n <= 106,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 2424 (2026-11-03)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = ((n^2 + k) * sigma_7(n)) mod 81 * where k = 9 if n % 3 ==
  *            2, otherwise k = 0. * sigma_7(n) is the sum of the 7th powers of
  *            the divisors of n
- * Range:     u8 n <= 560, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9521 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

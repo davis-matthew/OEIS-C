@@ -10,9 +10,9 @@
  *            (where k is odd). * The sequence a(n) is the maximal k for each
  *            distinct product. * Implementation enumerates odd k, computes
  *            products, sorts them, * collapses duplicates keepin...
- * Range:     u8 none, u16 none, u32 n <= 1559, u64 n <= 8347, u128 n <= 8347,
+ * Range:     u8 none, u16 none, u32 n <= 71, u64 n <= 8347, u128 n <= 8347,
  *            big any n
- * Validated: standard, pass, 75 terms through n = 8304 (2026-11-03)
+ * Validated: full, pass, 8347 terms through n = 8347 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

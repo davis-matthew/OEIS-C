@@ -13,7 +13,7 @@
  *            (2(k-i)+1)^n. Since f(n,0) = 2, we have T(n,k) = f(n,k) –...
  * Range:     u8 n <= 11, u16 n <= 29, u32 n <= 69, u64 n <= 160,
  *            u128 n <= 446, big any n
- * Validated: standard, pass, 71 terms through n = 1264 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

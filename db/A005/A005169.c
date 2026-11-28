@@ -10,7 +10,7 @@
  *            the last K+1 rows of prefix sums are kept, in a ring buffer
  * Range:     u8 n <= 12, u16 n <= 22, u32 n <= 42, u64 n <= 82, u128 n <= 163,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 3872 (2026-11-03)
+ * Validated: full, pass, 4179 terms through n = 4178 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

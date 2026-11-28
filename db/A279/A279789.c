@@ -9,7 +9,7 @@
  *            is the number of divisors of k
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 63, u64 n <= 127,
  *            u128 n <= 255, big any n
- * Validated: standard, pass, 67 terms through n = 6221 (2026-11-03)
+ * Validated: full, pass, 6644 terms through n = 6643 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

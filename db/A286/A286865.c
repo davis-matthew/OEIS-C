@@ -11,7 +11,7 @@
  *            1 where floor_log2(x) is the integer part of log2(x)
  * Range:     u8 n <= 31, u16 n <= 63, u32 n <= 126, u64 n <= 126,
  *            u128 n <= 126, big any n
- * Validated: standard, pass, 65 terms through n = 126 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-20)
  * Helpers:   ilog2, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            T(n,1)=T(n,n)=1. Offset is 1
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 48, u64 n <= 96, u128 n <= 179,
  *            big any n
- * Validated: standard, pass, 71 terms through n = 1241 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

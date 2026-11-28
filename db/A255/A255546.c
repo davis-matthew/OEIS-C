@@ -10,7 +10,7 @@
  *            and the k-th lucky number maps to T(k), where T(k)=k(k+1)/2
  * Range:     u8 n <= 45, u16 n <= 219, u32 n <= 219, u64 n <= 219,
  *            u128 n <= 219, big any n
- * Validated: standard, pass, 97 terms through n = 214 (2026-11-07)
+ * Validated: full, pass, 219 terms through n = 219 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

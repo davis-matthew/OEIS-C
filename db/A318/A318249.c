@@ -8,7 +8,7 @@
  * Formula:   a(n) = (n-1)! * d(n)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 445 (2026-11-01)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

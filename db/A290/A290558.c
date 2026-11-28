@@ -7,9 +7,9 @@
  * Formula:   a(n) is the n-th digit in the 7‑adic expansion of √2 (a(0)=4,
  *            for n>0 a(n)=(-c_n) mod 7 where c_n is the coefficient of 7^n in
  *            (x_n^2-2) with x_n the integer formed by the first n digits
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 9890 (2026-11-01)
+ * Range:     u8 n <= 7394, u16 n <= 7380, u32 n <= 7370, u64 n <= 7368,
+ *            u128 n <= 7344, big n <= 7371
+ * Validated: full, timeout, 7372 terms through n = 7371 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

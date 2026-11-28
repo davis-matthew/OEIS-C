@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1 + floor(sqrt(4*n-3)) for n>0, a(0)=0
  * Range:     u8 n <= 16, u16 n <= 484, u32 n <= 484, u64 n <= 484,
  *            u128 n <= 484, big any n
- * Validated: standard, pass, 92 terms through n = 471 (2026-11-01)
+ * Validated: full, pass, 485 terms through n = 484 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

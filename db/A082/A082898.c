@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor( ( floor(n/2) + σ(n) ) / n ) where σ(n) is the sum
  *            of all positive divisors of n (A000203)
- * Range:     u8 n <= 83, u16 n <= 99999, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 83, u16 n <= 15119, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 116 terms through n = 9451 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -15,7 +15,7 @@
  *            y-1) to (x, y) * we have (4*y <= 3*x) OR (4*(y...
  * Range:     u8 n <= 81, u16 n <= 237, u32 n <= 718, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 89 terms through n = 1208 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

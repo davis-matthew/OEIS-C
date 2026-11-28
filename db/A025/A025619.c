@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth smallest number of the form 4^i * 7^j (i,j>=0)
  * Range:     u8 n <= 9, u16 n <= 29, u32 n <= 104, u64 n <= 391,
  *            u128 n <= 1513, big any n
- * Validated: standard, pass, 57 terms through n = 9860 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

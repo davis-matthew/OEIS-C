@@ -9,7 +9,7 @@
  * Formula:   a(n) = Σ_{i=1..n} (-1)^{i+1} * prime(i)^2
  * Range:     i8 n <= 6, i16 n <= 50, i32 n <= 6486, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9589 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

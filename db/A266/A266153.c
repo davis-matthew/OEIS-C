@@ -10,9 +10,9 @@
  *            searches y from 1 upward, checking whether * y^3 - n can be
  *            expressed as a sum of a fourth power and a square. * It
  *            terminates when it finds the minimal y or when y exceeds...
- * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9829 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 201, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6952
+ * Validated: full, timeout, 6952 terms through n = 6952 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

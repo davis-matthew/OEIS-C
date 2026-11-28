@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 1 + a(log_2(n)) if n is a power of 2 except 1, 0
  *            otherwise; a(0)=0, a(1)=0
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 145 terms through n = 8888 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

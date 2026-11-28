@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=0..n-1} A023531(n-i) * p(i+1)
  * Range:     u8 n <= 24, u16 n <= 500, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 8798 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = lpf(n) - Ω(n) where lpf(n) is the smallest prime factor
  *            of n and Ω(n) is the number of prime factors of n with
  *            multiplicity
- * Range:     i8 n <= 130, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 127, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 96 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   bigomega_seq, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

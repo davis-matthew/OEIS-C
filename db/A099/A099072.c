@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A000960(n+1) - A000960(n))/2, where A000960(m) starts
  *            with m^2 and rounds down (strictly below) to a multiple of m-1,
  *            m-2, ..., 1
- * Range:     u8 n <= 14, u16 n <= 538, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 254, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9260 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

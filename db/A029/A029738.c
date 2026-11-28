@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 44, u64 n <= 58, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 57 (2026-11-03)
+ * Validated: full, pass, 58 terms through n = 58 (2026-11-20)
  * Helpers:   is_palindrome_base, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

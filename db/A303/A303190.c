@@ -11,7 +11,7 @@
  *            dp[i] -= c * dp[i - k] for all i ≥ k. The recurrence r...
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 9, i64 n <= 15, i128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 358 (2026-11-03)
+ * Validated: full, pass, 385 terms through n = 384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

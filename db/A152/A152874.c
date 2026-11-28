@@ -11,7 +11,7 @@
  *            changes. For n≥2 this gives the sequence A152874
  * Range:     u8 n <= 13, u16 n <= 31, u32 n <= 82, u64 n <= 217,
  *            u128 n <= 574, big any n
- * Validated: standard, pass, 61 terms through n = 8798 (2026-11-03)
+ * Validated: full, pass, 11175 terms through n = 11176 (2026-11-20)
  * Helpers:   binomial, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

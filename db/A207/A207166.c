@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (13*n^4 + 26*n^3 + 117*n^2 - 104*n)/4
- * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 151, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 134, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 209 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

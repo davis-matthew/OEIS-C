@@ -7,7 +7,7 @@
  * Formula:   a(1) = 0; a(n+1) = Σ_{d|n} a(d)^(n/d−1)
  * Range:     u8 n <= 42, u16 n <= 84, u32 n <= 154, u64 n <= 294,
  *            u128 n <= 574, big any n
- * Validated: standard, pass, 96 terms through n = 9467 (2026-11-03)
+ * Validated: full, pass, 14665 terms through n = 14665 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

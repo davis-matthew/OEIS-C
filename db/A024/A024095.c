@@ -7,7 +7,7 @@
  * Formula:   a(n) = 8^n - n^7
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 10, i64 n <= 21, i128 n <= 42,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 387 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

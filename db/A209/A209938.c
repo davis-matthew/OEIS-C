@@ -6,9 +6,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = gcd(prime(n)-1,4) + gcd(prime(n)-1,3) + 1
- * Range:     u8 n <= 54, u16 n <= 6862, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9197 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

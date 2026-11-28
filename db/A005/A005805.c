@@ -10,7 +10,7 @@
  *            binomial(m,k)*t(k)*t(m-k+1) for m >= 2
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 349 (2026-11-03)
+ * Validated: full, pass, 381 terms through n = 381 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

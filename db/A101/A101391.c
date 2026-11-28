@@ -11,8 +11,8 @@
  *            r‑th row of the triangle defined by T(n,k) = Σ_{d|n}
  *            binomial(d-1,k-1) * mobius(n/d)
  * Range:     u8 n <= 70, u16 n <= 198, u32 n <= 647, u64 n <= 2377,
- *            u128 n <= 8841, big any n
- * Validated: standard, pass, 107 terms through n = 9693 (2026-11-01)
+ *            u128 n <= 8062, big any n
+ * Validated: full, pass, 20100 terms through n = 20100 (2026-11-22)
  * Helpers:   mobius_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,10 +51,16 @@ static inline seq_t binom_small(idx_t n, idx_t k)
     if (k == 0 || k == n) return 1;
     if (k > n - k) k = n - k;   /* use symmetry */
 
-    __uint128_t res = 1;
+#ifdef __cplusplus
+typedef seq_t W128;          /* big: exact */
+#else
+typedef unsigned __int128 W128;   /* fixed widths: headroom for the u64 build */
+#endif
+    /* (under big the old unsigned __int128 intermediates cut values past 2^128) */
+    W128 res = 1;
     for (idx_t i = 1; i <= k; ++i) {
-        res *= (n - k + i);
-        res /= i;               /* exact division */
+        res *= (W128)(n - k + i);
+        res /= (W128)i;               /* exact division */
     }
     return (seq_t)res;
 }

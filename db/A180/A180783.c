@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 0 for n=1, otherwise a(n) = (phi(n) + A060594(n)) / 2
  *            where A060594(n) is the number of solutions of x^2 ≡ 1 (mod n)
- * Range:     u8 n <= 329, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9704 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

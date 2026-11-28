@@ -12,7 +12,7 @@
  *            number of 6‑tuples * (t1,…,t6) with t_j ≥ t_{j-1} for all j...
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 4, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 181 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            11*C(n+2,2) - 22*C(n+1,1) + 6*C(n,0)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 22, u64 n <= 136, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 972 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial_idx_to_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

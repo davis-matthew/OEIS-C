@@ -11,7 +11,7 @@
  *            builds as well
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 6, u64 n <= 9, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

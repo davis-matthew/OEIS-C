@@ -9,9 +9,9 @@
  * Formula:   a(n) is the smallest k such that b(k,n)+1 is prime, where b(k,n)
  *            is obtained by applying the map x → A002808(x) (the x‑th
  *            composite number) k times to n
- * Range:     u8 n <= 2, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 462, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 99 terms through n = 9713 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

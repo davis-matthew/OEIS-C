@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 42, u16 n <= 286, u32 n <= 1947, u64 n <= 1947,
  *            u128 n <= 1947, big any n
- * Validated: standard, pass, 89 terms through n = 1894 (2026-11-01)
+ * Validated: full, pass, 1947 terms through n = 1947 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

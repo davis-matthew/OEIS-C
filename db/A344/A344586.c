@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the n-th integer k for which the arithmetic derivative
  *            of k is at least the sum of its proper divisors
- * Range:     u8 n <= 57, u16 n <= 5791, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 57, u16 n <= 5443, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 8875 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   build_primes_upto, gcd, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

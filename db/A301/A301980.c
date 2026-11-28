@@ -9,7 +9,7 @@
  *            A065958(k) = k^2 * Product_{p|k} (1 + 1/p^2)
  * Range:     u8 n <= 5, u16 n <= 12, u32 n <= 27, u64 n <= 63, u128 n <= 152,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 876 (2026-11-08)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

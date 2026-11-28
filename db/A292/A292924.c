@@ -11,7 +11,7 @@
  *            that L. Branches are cut when an upper bound sho...
  * Range:     u8 n <= 21, u16 n <= 82, u32 n <= 288, u64 n <= 288,
  *            u128 n <= 288, big any n
- * Validated: standard, pass, 68 terms through n = 269 (2026-11-08)
+ * Validated: full, pass, 288 terms through n = 288 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

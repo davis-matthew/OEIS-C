@@ -7,7 +7,7 @@
  * Formula:   a(n) = -4*a(n-4) for n>3 with a(0)=0, a(1)=1, a(2)=2, a(3)=2
  * Range:     i8 n <= 16, i16 n <= 32, i32 n <= 64, i64 n <= 128,
  *            i128 n <= 256, big any n
- * Validated: standard, pass, 67 terms through n = 1955 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            quadratic residue modulo some power of 10. The function builds a
  *            union of square residues for 10¹, 10², … until it contains at
  *            least n distinct numbers
- * Range:     u8 n <= 24, u16 n <= 391, u32 n <= 1322, u64 n <= 9306,
+ * Range:     u8 n <= 24, u16 n <= 1101, u32 n <= 1101, u64 n <= 9306,
  *            u128 n <= 9306, big any n
- * Validated: standard, pass, 73 terms through n = 9161 (2026-11-03)
+ * Validated: full, pass, 9306 terms through n = 9306 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

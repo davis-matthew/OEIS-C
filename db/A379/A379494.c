@@ -9,7 +9,7 @@
  * Formula:   a(n) = 2*A276086(n) - A276086(A001065(n))
  * Range:     i8 n <= 10, i16 n <= 56, i32 n <= 208, i64 n <= 2059,
  *            i128 n <= 30030, big any n
- * Validated: standard, pass, 74 terms through n = 8316 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

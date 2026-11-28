@@ -7,9 +7,9 @@
  * Formula:   a(n) = A242251(n)/n, where A242251(n) is found by search: the
  *            smallest multiple of n not equal to any earlier term, sum
  *            a(i)+a(j), or |a(i)-a(j)| (i, j < n)
- * Range:     u8 n <= 20, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 20, u16 n <= 673, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 91 terms through n = 899 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

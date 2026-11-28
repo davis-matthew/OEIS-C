@@ -14,7 +14,7 @@
  *            primes. * The sequence is obtained by listing the areas...
  * Range:     u8 n <= 69, u16 n <= 10020, u32 n <= 10020, u64 n <= 10020,
  *            u128 n <= 10020, big any n
- * Validated: standard, pass, 89 terms through n = 9216 (2026-11-03)
+ * Validated: full, pass, 10020 terms through n = 10020 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

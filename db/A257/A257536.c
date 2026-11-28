@@ -10,9 +10,9 @@
  *            ]. That is, 1 + Σ_{n ≥ 1} a(n) x^n = ∏_{k ≥ 1} (1 -
  *            x^k)^(-b(k)). Equivalently, a(0)=1 and for n ≥ 1 n · a(n) =
  *            Σ_{k=1..n} ( Σ_{d|k} d·b(d) ) · a(n-k)
- * Range:     i8 n <= 15, i16 n <= 678, i32 n <= 2500, i64 n <= 2500,
+ * Range:     i8 n <= 15, i16 n <= 519, i32 n <= 2500, i64 n <= 2500,
  *            i128 n <= 2500, big any n
- * Validated: standard, pass, 92 terms through n = 2264 (2026-11-03)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

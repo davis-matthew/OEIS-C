@@ -9,9 +9,9 @@
  *            + 225*n^13 + 400*n^12 + 400*n^11 + 100*n^10 + 1600*n^9 +
  *            2300*n^8 + 1300*n^7 + 1200*n^6 + 1824*n^5 + 480*n^4 + 1680*n^3 +
  *            2400*n^2)
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 8, u128 n <= 48,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 8, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

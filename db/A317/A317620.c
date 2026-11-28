@@ -13,7 +13,7 @@
  *            (see OEIS entry). The sequence is generated on demand and mem...
  * Range:     u8 n <= 13, u16 n <= 2016, u32 n <= 2016, u64 n <= 2016,
  *            u128 n <= 2016, big any n
- * Validated: full, pass, 2016 terms through n = 2016 (2026-11-03)
+ * Validated: full, pass, 2016 terms through n = 2016 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

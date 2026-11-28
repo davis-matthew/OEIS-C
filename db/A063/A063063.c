@@ -7,8 +7,8 @@
  * Formula:   a(0) = 10563, a(n) = a(n‑1) + rev_decimal(a(n‑1)), for n ≥ 1
  *            where rev_decimal(v) is the decimal digit reversal of v
  * Range:     u8 none, u16 n <= 1, u32 n <= 11, u64 n <= 31, u128 n <= 72,
- *            big any n
- * Validated: standard, pass, 36 terms through n = 2222 (2026-11-01)
+ *            big n <= 2024
+ * Validated: full, timeout, 2025 terms through n = 2024 (2026-11-20)
  * Helpers:   reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

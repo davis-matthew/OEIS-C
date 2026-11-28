@@ -7,9 +7,9 @@
  * Keywords:  nice, nonn
  * Formula:   a(n) = number of triples (p,x,y) with p odd prime, x,y positive
  *            integers, and p + 2^x + 51·2^y = 2(n+50) – 1
- * Range:     u8 n <= 93, u16 n <= 199999, u32 n <= 200000, u64 n <= 200000,
+ * Range:     u8 n <= 78, u16 n <= 32718, u32 n <= 200000, u64 n <= 200000,
  *            u128 n <= 200000, big any n
- * Validated: standard, pass, 76 terms through n = 9091 (2026-11-03)
+ * Validated: full, pass, 200000 terms through n = 200000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

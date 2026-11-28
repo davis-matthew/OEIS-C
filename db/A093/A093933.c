@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 10, u16 n <= 253, u32 n <= 911, u64 n <= 911,
  *            u128 n <= 911, big any n
- * Validated: full, pass, 911 terms through n = 911 (2026-11-03)
+ * Validated: full, pass, 911 terms through n = 911 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

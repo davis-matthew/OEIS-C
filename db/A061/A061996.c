@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n-1)*(n-2)*(n^4 + 3*n^3 - 20*n^2 - 30*n + 132)/6 (for
  *            n≥3) a(0) = a(1) = a(2) = 0
- * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 53, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 40, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 44 terms through n = 876 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

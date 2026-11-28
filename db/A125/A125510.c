@@ -8,9 +8,9 @@
  *            = 3^(e+1) - 2, b(p^e) = (p^(e+1) - 1) / (p - 1) for p > 3 a(0) =
  *            1 The function factors n and evaluates the product of local
  *            terms
- * Range:     u8 n <= 16, u16 n <= 1995, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 78 terms through n = 4863 (2026-11-02)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

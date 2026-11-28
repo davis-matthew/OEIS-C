@@ -8,7 +8,7 @@
  *            C(k-1)*2*(2k-1)/(k+1)
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 19, u64 n <= 36, u128 n <= 69,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 443 (2026-11-01)
+ * Validated: full, pass, 499 terms through n = 500 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

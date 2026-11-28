@@ -11,7 +11,7 @@
  *            <S,T|S^3=T^3=(ST)^4=1>)
  * Range:     u8 n <= 7, u16 n <= 18, u32 n <= 38, u64 n <= 79, u128 n <= 161,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 977 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

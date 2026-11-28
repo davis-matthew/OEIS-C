@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(0)=0, a(1)=1, a(2)=2, a(n)=π((n+1)(n+2)/2) – π(n(n+1)/2) for
  *            n≥3 (π(x) = prime counting function)
- * Range:     u8 n <= 3620, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 100 terms through n = 9255 (2026-11-01)
+ * Range:     u8 n <= 3620, u16 n <= 6887, u32 n <= 6764, u64 n <= 6870,
+ *            u128 n <= 6816, big n <= 6929
+ * Validated: full, timeout, 6930 terms through n = 6929 (2026-11-20)
  * Helpers:   sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

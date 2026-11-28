@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{j=0..n-1} binomial(2*n, j)*(n-j)*(n-1)^j
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 303 (2026-11-01)
+ * Validated: full, pass, 323 terms through n = 322 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            n)
  * Range:     i8 n <= 7, i16 n <= 78, i32 n <= 5998, i64 n <= 9999,
  *            i128 n <= 9999, big any n
- * Validated: standard, pass, 77 terms through n = 9932 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   digit_sum_idx, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

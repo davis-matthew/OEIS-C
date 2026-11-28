@@ -8,7 +8,7 @@
  *            a(4*n+3) = -(n ) * 2^(2*n+1) (for all n ≥ 0)
  * Range:     i8 n <= 12, i16 n <= 26, i32 n <= 56, i64 n <= 118,
  *            i128 n <= 244, big any n
- * Validated: standard, pass, 61 terms through n = 2393 (2026-11-01)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

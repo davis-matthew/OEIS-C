@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor(15*n/4) - ((n + 1) mod 4)
- * Range:     u8 n <= 17, u16 n <= 4965, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 17, u16 n <= 4369, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 76 terms through n = 4966 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

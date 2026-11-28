@@ -8,7 +8,7 @@
  * Formula:   a(n) = 7 ^ (2*n-(n modulo 2)) * 91 ^ ((n*n-2*n+(n modulo 2))/4)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 5, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 30 (2026-11-01)
+ * Validated: full, pass, 30 terms through n = 30 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

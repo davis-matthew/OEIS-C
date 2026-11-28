@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (a(n-1)*a(n-10) + a(n-5)*a(n-6)) / a(n-11) with a(0) =
  *            a(1) = … = a(10) = 1
- * Range:     u8 n <= 21, u16 n <= 28, u32 n <= 38, u64 n <= 51, u128 n <= 60,
+ * Range:     u8 n <= 21, u16 n <= 28, u32 n <= 38, u64 n <= 51, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 303 (2026-11-03)
+ * Validated: full, pass, 344 terms through n = 343 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

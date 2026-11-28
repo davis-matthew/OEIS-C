@@ -11,7 +11,7 @@
  *            k = n - r(r-1)/2
  * Range:     u8 n <= 23220, u16 n <= 23220, u32 n <= 23220, u64 n <= 23220,
  *            u128 n <= 23220, big any n
- * Validated: standard, pass, 121 terms through n = 9896 (2026-11-01)
+ * Validated: full, pass, 23220 terms through n = 23220 (2026-11-20)
  * Helpers:   isqrt_u128_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

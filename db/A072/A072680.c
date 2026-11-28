@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = leastPrime≥n – greatestPrime≤n (difference between the
  *            least prime ≥ n and the largest prime ≤ n)
- * Range:     u8 n <= 793, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 251, u16 n <= 65521, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9441 (2026-11-03)
+ * Validated: full, pass, 65536 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  * Formula:   Count ways to write n as 0+1+2±3±4…±m with all partial sums
  *            non‑negative and minimal m. Uses DP on the partial sums
  * Range:     u8 n <= 346, u16 n <= 2206, u32 n <= 17761, u64 n <= 20099,
- *            u128 n <= 20099, big any n
- * Validated: standard, pass, 107 terms through n = 9543 (2026-11-03)
+ *            u128 n <= 20099, big n <= 12461
+ * Validated: full, timeout, 12462 terms through n = 12461 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

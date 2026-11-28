@@ -12,7 +12,7 @@
  *            n - (d−1)d/2 − 1 (0‑based in that diagonal)....
  * Range:     u8 n <= 12, u16 n <= 25, u32 n <= 73, u64 n <= 184,
  *            u128 n <= 520, big any n
- * Validated: standard, pass, 61 terms through n = 1138 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

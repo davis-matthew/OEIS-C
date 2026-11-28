@@ -9,7 +9,7 @@
  *            binomial(n^2+k+1,n)/(n^2+k+1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 11, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 285 (2026-11-01)
+ * Validated: full, pass, 298 terms through n = 297 (2026-11-20)
  * Helpers:   binomial, gcd, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

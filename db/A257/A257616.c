@@ -10,7 +10,7 @@
  *            (6*k+2) * T(n-1,k) + (6*(n-k)+2) * T(n-1,k-1) for k>0
  * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 38, u64 n <= 109, u128 n <= 285,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1273 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

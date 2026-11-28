@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = (n+2)*(7*n^3-8*n^2+12*n-3)/6
- * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 245, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 157, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 49 terms through n = 983 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

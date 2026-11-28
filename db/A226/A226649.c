@@ -8,7 +8,7 @@
  *            the standard Fibonacci number with F(0)=0, F(1)=1)
  * Range:     u8 n <= 24, u16 n <= 46, u32 n <= 92, u64 n <= 184,
  *            u128 n <= 370, big any n
- * Validated: standard, pass, 71 terms through n = 9206 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

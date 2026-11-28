@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(8n, n-11) = Product_{i=1..n-11} (7n+11+i)/i
  * Range:     u8 n <= 12, u16 n <= 13, u32 n <= 16, u64 n <= 23, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 770 (2026-11-01)
+ * Validated: full, pass, 761 terms through n = 771 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

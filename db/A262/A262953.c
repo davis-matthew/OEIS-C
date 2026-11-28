@@ -11,7 +11,7 @@
  *            x^{2k-1}) · ∏_{k≥1} (1 + x^{3k-2}) * * The imp...
  * Range:     u8 n <= 32, u16 n <= 90, u32 n <= 279, u64 n <= 939,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 975 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

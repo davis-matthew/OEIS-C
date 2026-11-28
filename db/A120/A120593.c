@@ -9,9 +9,9 @@
  *            64*(n+1)*(48n^2+96n+43)*a(n+1) + 6144*(2n+3)*(n+2)*(n+1)*a(n+2)
  *            ) / (491*(n+3)*(n+2)*(n+1)) Initial values: a(0)=1, a(1)=1,
  *            a(2)=6 The function below uses memoisation and works for...
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 27,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 658 (2026-11-03)
+ * Validated: full, pass, 715 terms through n = 714 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

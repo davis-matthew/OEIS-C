@@ -11,7 +11,7 @@
  *            24*Sum_{i=1..m-1} i^2*(35*i^2 - 52*i*m + 18*m^2)*sigma(...
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 10, u64 n <= 79, u128 n <= 4482,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 8944 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            (5*(k‑1)+1) (k ≥ 2)
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 8, i64 n <= 14, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 355 (2026-11-03)
+ * Validated: full, pass, 356 terms through n = 355 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

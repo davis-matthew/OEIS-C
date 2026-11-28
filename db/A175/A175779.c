@@ -7,9 +7,9 @@
  * Formula:   a(n) = flattened triangle T(n,m) where * 0 ≤ m ≤ n, T(n,0)=0 for
  *            n>0, T(n,n)=1, * otherwise T(n,m) = numerator of 1/(n‑m)² − 1/n²
  *            reduced to lowest terms
- * Range:     u8 n <= 15, u16 n <= 543, u32 n <= 5150, u64 n <= 5150,
+ * Range:     u8 n <= 15, u16 n <= 153, u32 n <= 5150, u64 n <= 5150,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 70 terms through n = 4903 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

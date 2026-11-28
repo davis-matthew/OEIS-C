@@ -8,7 +8,7 @@
  *            prime(n) / sin(k) ⌋, k in radians
  * Range:     u8 n <= 36, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 936 (2026-11-01)
+ * Validated: full, pass, 896 terms through n = 1000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -79,13 +79,14 @@ seq_t a(idx_t n)
 
     /* Search for the smallest integer k ≥ 1 satisfying the condition. */
     for (idx_t k = 1;; ++k) {
-        double s = sin((double)k);
-        if (s == 0.0)  /* sin(k) is (practically) zero: skip to avoid inf. */
+        /* long double: in double, sin(k) for k ~ 1e4 is not accurate enough
+           to fix floor(p / sin k) (a(154) came out 15791, not 16501); a
+           negative quotient is compared as such, not cast to unsigned */
+        long double s = sinl((long double)k);
+        if (s <= 0.0L)
             continue;
-
-        double val = floor((double)p / s);
-        /* Since floor returns a double, cast to uint32_t for comparison. */
-        if ((uint32_t)val == q)
+        long double val = floorl((long double)p / s);
+        if (val == (long double)q)
             return (seq_t)k;   /* found the smallest k */
     }
 }

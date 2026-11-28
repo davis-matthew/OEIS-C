@@ -11,7 +11,7 @@
  *            - 256*sigma_3(k/4). So a(n) = Sum_{i=1..n}...
  * Range:     i8 n <= 3, i16 n <= 14, i32 n <= 187, i64 n <= 500,
  *            i128 n <= 500, big any n
- * Validated: standard, pass, 49 terms through n = 470 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

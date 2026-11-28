@@ -10,9 +10,9 @@
  *            representation R(k) satisfies * * R(0) = 0 * R(1) = 1 * R(2) = 4
  *            – 2 * For k > 2 * let B(k) = smallest perfect square ≥ k (B(k) =
  *            ceil(sqrt(k))²) * then * R(k) = B(k) – R...
- * Range:     i8 n <= 150, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 177, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 87 terms through n = 913 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

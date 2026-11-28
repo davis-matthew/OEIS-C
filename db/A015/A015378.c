@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{i=1..9} ((-6)^(n-i+1)-1)/((-6)^i-1)
  * Range:     i8 n <= 9, i16 n <= 9, i32 n <= 10, i64 n <= 11, i128 n <= 14,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 149 (2026-11-01)
+ * Validated: full, pass, 142 terms through n = 150 (2026-11-20)
  * Helpers:   gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

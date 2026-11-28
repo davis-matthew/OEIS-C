@@ -9,7 +9,7 @@
  *            where b = 2 if n is even, b = 3 if n is odd
  * Range:     i8 n <= 3, i16 n <= 8, i32 n <= 16, i64 n <= 36, i128 n <= 76,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 944 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

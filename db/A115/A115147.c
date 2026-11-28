@@ -6,9 +6,9 @@
  * Keywords:  sign, easy
  * Formula:   for n>=8, a(n) = -8*binomial(2*n-9, n-8)/n. For n<8, a(0)=1,
  *            a(1)=-8, a(2)=20, a(3)=-16, a(4)=2, a(5)=0, a(6)=0, a(7)=0
- * Range:     i8 n <= 10, i16 n <= 14, i32 n <= 22, i64 n <= 39, i128 n <= 70,
+ * Range:     i8 n <= 10, i16 n <= 14, i32 n <= 22, i64 n <= 39, i128 n <= 68,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 1406 (2026-11-01)
+ * Validated: full, pass, 1671 terms through n = 1670 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

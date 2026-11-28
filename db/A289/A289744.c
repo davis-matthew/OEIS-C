@@ -8,7 +8,7 @@
  * Formula:   a(n) = 480 * n * sigma_7(n) where sigma_7(n) = Σ_{d|n} d^7
  * Range:     u8 none, u16 n <= 1, u32 n <= 7, u64 n <= 118, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 9904 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

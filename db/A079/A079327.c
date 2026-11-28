@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = smallest nonnegative integer x such that b^(n-1) == b^x
  *            (mod n) for all 0 < b < n
- * Range:     u8 n <= 368, u16 n <= 1024, u32 n <= 1024, u64 n <= 1024,
+ * Range:     u8 n <= 257, u16 n <= 1024, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 115 terms through n = 931 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   gcd, ipow_u64_idx, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            primes p occurring with multiplicity e_p>=1
  * Range:     u8 n <= 59, u16 n <= 119, u32 n <= 359, u64 n <= 1259,
  *            u128 n <= 5039, big any n
- * Validated: standard, pass, 117 terms through n = 8105 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

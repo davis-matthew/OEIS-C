@@ -12,7 +12,7 @@
  *            saturating partition-count DP
  * Range:     u8 n <= 24, u16 n <= 62, u32 n <= 99, u64 n <= 99, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 96 (2026-11-07)
+ * Validated: full, pass, 99 terms through n = 99 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            156x^2 + 215x^3 + 169x^4 + 65x^5 + 12x^6 + x^7) )^4 )
  * Range:     u8 n <= 3, u16 n <= 2, u32 n <= 7, u64 n <= 52, u128 n <= 52,
  *            big any n
- * Validated: full, pass, 52 terms through n = 52 (2026-11-02)
+ * Validated: full, pass, 52 terms through n = 52 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

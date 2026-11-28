@@ -9,7 +9,7 @@
  *            (See OEIS A062803 for details.)
  * Range:     u8 n <= 47, u16 n <= 2879, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9981 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

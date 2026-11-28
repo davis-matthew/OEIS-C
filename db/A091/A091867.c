@@ -5,78 +5,52 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,c) where r,c are determined by n = r*(r+1)/2 + c (0 ≤
- *            c ≤ r); T(r,c) = r(r−c) * C(r,c), r(m) = A005043(m) (Riordan
- *            numbers)
- * Range:     u8 n <= 35, u16 n <= 92, u32 n <= 235, u64 n <= 748,
+ * Formula:   T(n,k) = r(n-k) C(n,k), r = Riordan numbers (M(n) = r(n) + r(n+1)); rows n >= 0
+ * Range:     u8 n <= 36, u16 n <= 92, u32 n <= 235, u64 n <= 748,
  *            u128 n <= 2570, big any n
- * Validated: standard, pass, 94 terms through n = 8825 (2026-11-03)
- * Helpers:   binomial, catalan, mem
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
-#include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/binomial.h"
-#include "../utils/catalan.h"
+#include <stdint.h>
 #include "../utils/mem.h"
 
-/* cache for Riordan numbers r[0..] */
-static seq_t *riordan      = NULL;
-static idx_t   riordan_len = 0;   /* number of computed elements */
-static idx_t   riordan_cap = 0;   /* current allocation size */
+/* Pascal's triangle and the Motzkin, Riordan and Catalan numbers from their
+   additive recurrences (sums and products only: exact mod 2^w in fixed
+   widths, exact in the big build); tables grow by doubling. */
+static seq_t *PC = NULL, *MZ = NULL, *RD = NULL, *CT = NULL;
+static uint64_t R = 0;
 
-/* ensure riordan array has values up to index n (inclusive) */
-static void ensure_riordan_upto(idx_t n)
+static seq_t C(uint64_t n, uint64_t k) { return k > n ? (seq_t)0 : PC[n * (R + 1) + k]; }
+
+static void need(uint64_t m)
 {
-    if (riordan_len > n) return;
-
-    idx_t new_cap = riordan_cap ? riordan_cap : 1;
-    if (new_cap <= n) new_cap = n + 1;
-    while (new_cap <= n) new_cap <<= 1;
-
-    /* reallocate storage; cast to correct type for C/C++ */
-    seq_t *tmp = mem_resize(seq_t, riordan, new_cap);
-    if (!tmp) exit(1);              /* allocation failed */
-
-    riordan      = tmp;
-    riordan_cap  = new_cap;
-
-    /* compute new Riordan numbers */
-    for (idx_t i = riordan_len; i <= n; ++i) {
-        if (i == 0) {
-            riordan[0] = (seq_t)1;
-        } else {
-            seq_t sum = 0;
-            for (idx_t j = 0; j < i; ++j)
-                sum += riordan[j] * binomial(i, j);
-            seq_t cat = catalan(i);
-            riordan[i] = cat - sum;
-        }
+    if (m <= R && PC) return;
+    uint64_t NR = R ? R : 64;
+    while (NR < m) NR *= 2;
+    mem_free(PC); mem_free(MZ); mem_free(RD); mem_free(CT);
+    PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+    MZ = mem_new(seq_t, NR + 2); RD = mem_new(seq_t, NR + 2); CT = mem_new(seq_t, NR + 2);
+    for (uint64_t i = 0; i <= NR; i++) {
+        PC[i * (NR + 1)] = 1;
+        for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
     }
-    riordan_len = n + 1;
+    MZ[0] = 1; MZ[1] = 1;
+    for (uint64_t i = 2; i <= NR; i++) { seq_t s = MZ[i - 1]; for (uint64_t k = 0; k + 2 <= i; k++) s += MZ[k] * MZ[i - 2 - k]; MZ[i] = s; }
+    RD[0] = 1;                                   /* M(n) = r(n) + r(n+1) */
+    for (uint64_t i = 0; i < NR; i++) RD[i + 1] = MZ[i] - RD[i];
+    CT[0] = 1;
+    for (uint64_t i = 1; i <= NR; i++) { seq_t s = 0; for (uint64_t k = 0; k < i; k++) s += CT[k] * CT[i - 1 - k]; CT[i] = s; }
+    R = NR;
 }
 
-/* public function giving the sequence value at position n */
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* find the row (r) and column (c) corresponding to n
-       in the triangle read by rows */
-    idx_t row = 0;
-    idx_t rem = n;
-    while (rem >= row + 1) {
-        rem -= row + 1;
-        ++row;
-    }
-    idx_t col = rem;                /* 0 ≤ col ≤ row */
-
-    /* ensure we have Riordan numbers up to (row - col) */
-    ensure_riordan_upto(row);
-
-    /* T(row,col) = r(row-col) * C(row,col) */
-    seq_t bin = binomial(row, col);
-    seq_t res = riordan[row - col] * bin;
-    return res;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;
+    need(n + 2);
+    return RD[n - k] * C(n, k);
 }

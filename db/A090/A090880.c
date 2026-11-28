@@ -10,7 +10,7 @@
  *            factorisation, weighted by successive powers of 3)
  * Range:     u8 n <= 16, u16 n <= 36, u32 n <= 78, u64 n <= 180,
  *            u128 n <= 420, big any n
- * Validated: standard, pass, 73 terms through n = 467 (2026-11-01)
+ * Validated: full, pass, 512 terms through n = 512 (2026-11-20)
  * Helpers:   factor_u64, ipow, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

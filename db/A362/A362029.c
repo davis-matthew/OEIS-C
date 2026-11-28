@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..n} (-1)^(n-k) * k * mu(k)^2
  * Range:     i8 n <= 36, i16 n <= 572, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9695 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            smallest product that exceeds n+1; * 4. retur...
  * Range:     u8 n <= 17, u16 n <= 269, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 8889 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

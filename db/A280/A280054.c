@@ -10,7 +10,7 @@
  *            this is a direct iteration, not a search
  * Range:     u8 n <= 8, u16 n <= 10, u32 n <= 12, u64 n <= 14, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 24 (2026-11-08)
+ * Validated: full, pass, 24 terms through n = 24 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

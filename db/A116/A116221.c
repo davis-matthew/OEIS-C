@@ -9,7 +9,7 @@
  * Formula:   a(n) = Sum_{j=0..n} (-120)^j*binomial(n,j)*(5*n-5*j)!
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 4, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 89 (2026-11-03)
+ * Validated: full, pass, 89 terms through n = 89 (2026-11-20)
  * Helpers:   binomial, ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

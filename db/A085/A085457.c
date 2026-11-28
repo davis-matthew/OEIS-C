@@ -9,7 +9,7 @@
  *            a(n)=(-2*(5*n-2)*a(n-1)+11*(n-2)*a(n-2))/n)
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 9, i64 n <= 19, i128 n <= 36,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 787 (2026-11-03)
+ * Validated: full, pass, 961 terms through n = 960 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

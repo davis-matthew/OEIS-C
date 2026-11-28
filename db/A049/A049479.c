@@ -4,86 +4,54 @@
  *
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = smallest prime divisor of (2^n - 1)
- * Range:     u8 n <= 12, u16 n <= 16, u32 n <= 60, u64 n <= 88, u128 n <= 520,
- *            big any n
- * Validated: standard, pass, 80 terms through n = 1203 (2026-11-01)
- * Helpers:   build_primes_upto, ipow_idx, is_prime, powmod
+ * Formula:   a(n) = smallest prime divisor of 2^n - 1: 3 for even n; 2^n - 1
+ *            when n is a Mersenne exponent; otherwise the least q = 2kp + 1, p
+ *            a prime factor of n, with 2^n == 1 (mod q)
+ * Range:     u8 n <= 12, u16 n <= 16, u32 n <= 60, u64 n <= 88, u128 n <= 100,
+ *            big n <= 100
+ * Validated: full, timeout, 99 terms through n = 100 (2026-11-24)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stddef.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include <string.h>
-#include "../utils/build_primes_upto.h"
-#include "../utils/ipow_idx.h"
-#include "../utils/is_prime.h"
-#include "../utils/powmod.h"
+#include "../utils/powmod_u64.h"
 
-static uint64_t *prime_list = NULL;
-static size_t prime_cnt   = 0;
-
-/* Generate a static list of primes up to a fixed limit.
-   The limit is high enough for all tests up to n = 10000. */
-static void init_prime_list(void)
-{
-    if (prime_list == NULL) {
-        /* 1 000 000 covers more than 78 000 primes – plenty for the
-           expected small divisors of 2ⁿ‑1 with n ≤ 10 000. */
-        build_primes_upto(1000000, &prime_list, &prime_cnt);
-    }
-}
+/* The old code tried the primes below 10^6 and then returned 2^n - 1 for
+   every prime n (a(67) = 193707721, not 2^67 - 1). A prime q | 2^n - 1 has
+   order d | n, d > 1, so q == 1 (mod 2p) for a prime p | d; scanning those
+   q for each p | n and keeping the least hit gives the smallest prime (a
+   composite hit has a smaller prime factor that is also hit). No bound is
+   imposed: a large least factor means a long search. */
+static const uint32_t A049479_mexp[] = {   /* 2^p - 1 prime: all p < 57885161 */
+    2, 3, 5, 7, 13, 17, 19, 31, 61, 89, 107, 127, 521, 607, 1279, 2203, 2281,
+    3217, 4253, 4423, 9689, 9941, 11213, 19937, 21701, 23209, 44497, 86243,
+    110503, 132049, 216091, 756839, 859433, 1257787, 1398269, 2976221,
+    3021377, 6972593, 13466917, 20996011, 24036583, 25964951, 30402457,
+    32582657, 37156667, 42643801, 43112609};
 
 seq_t a(idx_t n)
 {
-    /* defined only for n ≥ 2 */
-    if (n < 2) {
-        return 0;
-    }
-
-    /* 3 always divides 2ⁿ‑1 for even n (2ⁿ ≡ 1 (mod 3) when n even) */
-    if ((n & 1) == 0) {
-        return (seq_t)3;
-    }
-
-    init_prime_list();
-
-    /* Search for the smallest prime factor among the pre‑computed primes. */
-    for (size_t i = 0; i < prime_cnt; ++i) {
-        uint64_t p = prime_list[i];
-        if (p == 2) {
-            continue;                 /* 2 never divides 2ⁿ‑1 for n ≥ 1 */
+    uint64_t N = (uint64_t)n, m = N, p, best = 0;
+    size_t i;
+    if (n < 2) return (seq_t)0;
+    if (N % 2 == 0) return (seq_t)3;
+    for (i = 0; i < sizeof A049479_mexp / sizeof A049479_mexp[0]; i++)
+        if (A049479_mexp[i] == N) {
+            seq_t r = 1;
+            uint64_t j;
+            for (j = 0; j < N; j++) r *= 2;
+            return r - 1;
         }
-        if (powmod((seq_t)2, n, (seq_t)p) == (seq_t)1) {
-            return (seq_t)p;          /* smallest divisor found */
-        }
+    for (p = 3; m > 1; p += 2) {
+        if (p > m / p) p = m;                  /* what is left is prime */
+        if (m % p) continue;
+        while (m % p == 0) m /= p;
+        uint64_t q;
+        for (q = 2 * p + 1; best == 0 || q < best; q += 2 * p)
+            if (powmod_u64(2, N, q) == 1) { best = q; break; }
     }
-
-    /* If no small divisor was found, n is (probably) prime and
-       2ⁿ‑1 might itself be prime (a Mersenne prime).  In this
-       case the smallest prime divisor equals the whole number.   */
-
-    if (is_prime(n)) {
-        seq_t M = ipow_idx((seq_t)2, n);
-        M -= (seq_t)1;
-        return M;
-    }
-
-    /* Fallback: continue searching beyond the pre‑computed list.
-       For the test range this is rarely needed, but it guarantees
-       correctness if an uncommon large factor occurs.           */
-    uint64_t candidate = prime_list[prime_cnt - 1] + 2;
-    while (candidate < UINT64_MAX) {
-        if (powmod((seq_t)2, n, (seq_t)candidate) == (seq_t)1) {
-            return (seq_t)candidate;
-        }
-        candidate += 2;  /* only odd candidates */
-    }
-
-    /* If we still cannot find a divisor, return 0 as a last resort.
-       This situation should not occur for n ≤ 10 000 under normal
-       assumptions. */
-    return 0;
+    return (seq_t)best;
 }

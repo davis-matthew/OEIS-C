@@ -9,7 +9,7 @@
  *            function of the 10th‑order mock theta function X(q))
  * Range:     i8 n <= 69, i16 n <= 210, i32 n <= 689, i64 n <= 2422,
  *            i128 n <= 8936, big any n
- * Validated: standard, pass, 90 terms through n = 9993 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

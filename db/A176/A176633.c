@@ -8,7 +8,7 @@
  * Formula:   a(0) = 83, a(n) = 6*(32*4^n-5*2^n) for n > 0
  * Range:     u8 n <= 0, u16 n <= 4, u32 n <= 12, u64 n <= 28, u128 n <= 60,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 898 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

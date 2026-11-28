@@ -8,7 +8,7 @@
  * Formula:   a(n) = floor(concatenation of n, n+1, …, n+8 divided by 9)
  * Range:     u8 none, u16 none, u32 n <= 3, u64 n <= 93, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 822 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   num_digits_idx_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

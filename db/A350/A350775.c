@@ -11,7 +11,7 @@
  *            ternary digits (−1,0,1) of n
  * Range:     i8 n <= 370, i16 n <= 9841, i32 n <= 9841, i64 n <= 9841,
  *            i128 n <= 9841, big any n
- * Validated: standard, pass, 80 terms through n = 8584 (2026-11-01)
+ * Validated: full, pass, 9842 terms through n = 9841 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            S_{k-1} = 1 + q^(2k-1) * S_k / (1+q^k)^2, f = S_0
  * Range:     i8 n <= 16, i16 n <= 54, i32 n <= 192, i64 n <= 699,
  *            i128 n <= 2629, big any n
- * Validated: standard, pass, 65 terms through n = 4848 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

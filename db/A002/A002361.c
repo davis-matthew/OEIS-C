@@ -11,7 +11,7 @@
  *            c, then reverses (x -> 1/x)
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 33, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 869 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

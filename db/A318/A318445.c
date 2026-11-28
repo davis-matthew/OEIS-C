@@ -8,7 +8,7 @@
  *            floor(m/2^k) = 2m - popcount(m)
  * Range:     u8 n <= 83, u16 n <= 12599, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 101 terms through n = 9920 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

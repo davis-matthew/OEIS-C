@@ -12,7 +12,7 @@
  *            244, 936, 733, 1513, 5788, 5148, 9643, 36...
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 33, u64 n <= 67, u128 n <= 137,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 204 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

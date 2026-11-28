@@ -8,9 +8,9 @@
  *            a number with a valid Luhn mod‑10 checksum (i.e. Luhn(k*10+7) ≡
  *            0 (mod 10)). The sequence is obtained by searching for such k;
  *            there is no closed formula
- * Range:     u8 n <= 2, u16 n <= 1367, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9331 (2026-11-01)
+ * Range:     u8 n <= 2, u16 n <= 655, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5310
+ * Validated: full, timeout, 5310 terms through n = 5310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

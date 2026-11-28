@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of triples (x,y,z) of positive integers such that
  *            x^2 + y^3 + z^4 = n^2
- * Range:     u8 n <= 8, u16 n <= 105, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9504 (2026-11-01)
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5983
+ * Validated: full, timeout, 5983 terms through n = 5983 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

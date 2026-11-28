@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^2 - k*(n+1) + 2*(2^k - 1), where k = floor(log2(n))
  * Range:     u8 n <= 17, u16 n <= 259, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 67 terms through n = 4733 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of x^n in Sum_{k>=0} x^{k*(k+1)/2} *
  *            Prod_{j=1..k} (1 + x^j)^2
  * Range:     u8 n <= 36, u16 n <= 105, u32 n <= 339, u64 n <= 1180,
- *            u128 n <= 4331, big any n
- * Validated: standard, pass, 75 terms through n = 9381 (2026-11-03)
+ *            u128 n <= 4331, big n <= 8705
+ * Validated: full, timeout, 8706 terms through n = 8705 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

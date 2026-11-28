@@ -9,9 +9,9 @@
  *            enumerating the array row‑by‑row starting at n = 2. The integer
  *            m = n-2 is zero‑based; find the smallest r such that r(r-1)/2 >
  *            m, let k = m - (r-2)(r-1)/2 + 1, and retur...
- * Range:     u8 n <= 1870, u16 n <= 10012, u32 n <= 10012, u64 n <= 10012,
+ * Range:     u8 n <= 1433, u16 n <= 10012, u32 n <= 10012, u64 n <= 10012,
  *            u128 n <= 10012, big any n
- * Validated: standard, pass, 108 terms through n = 9951 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10012 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

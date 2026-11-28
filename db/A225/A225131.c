@@ -12,7 +12,7 @@
  *            prime congruent to 1 (mod 6) (p_1 = 7). * * This im...
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 10, i64 n <= 21, i128 n <= 41,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 989 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

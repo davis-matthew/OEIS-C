@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} d * 3^(d-1)
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 18, u64 n <= 38, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 919 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

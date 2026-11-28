@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 10, u16 n <= 2157, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9366 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 164, u32 n <= 6759, u64 n <= 5487,
+ *            u128 n <= 6820, big n <= 5142
+ * Validated: full, timeout, 5142 terms through n = 5142 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

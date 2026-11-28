@@ -11,7 +11,7 @@
  *            0 ≤ n < 19 the terms are the explicit initial values:...
  * Range:     u8 n <= 2429, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 120 terms through n = 9168 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

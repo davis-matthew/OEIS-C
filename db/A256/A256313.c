@@ -7,9 +7,9 @@
  * Formula:   a(n) = if (n%2==0) { if ((n/2)%2==0) a = (6*n^3 + 6*n^2) / 32;
  *            else a = (6*n^3 + 6*n^2 - 8) / 32; } else { a = (6*n^3 + 6*n^2 -
  *            6*n - 6) / 32; } (Derived from the OEIS closed form.)
- * Range:     u8 n <= 3, u16 n <= 21, u32 n <= 983, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 21, u32 n <= 894, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 62 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

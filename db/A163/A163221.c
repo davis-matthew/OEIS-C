@@ -11,7 +11,7 @@
  *            a(4)=36*a(3)+36*a(2)+36*a(1)-666*a(0)+1 = 1924111
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 12, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 553 (2026-11-03)
+ * Validated: full, pass, 636 terms through n = 635 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

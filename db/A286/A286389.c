@@ -7,7 +7,7 @@
  * Formula:   a(0) = 0; a(n) = n - a(floor(a(n-1)/2))
  * Range:     u8 n <= 348, u16 n <= 400, u32 n <= 400, u64 n <= 400,
  *            u128 n <= 400, big any n
- * Validated: standard, pass, 96 terms through n = 398 (2026-11-03)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

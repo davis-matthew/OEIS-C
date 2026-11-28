@@ -13,7 +13,7 @@
  *            it reaches the required index
  * Range:     u8 n <= 10143, u16 n <= 10143, u32 n <= 10143, u64 n <= 10143,
  *            u128 n <= 10143, big any n
- * Validated: standard, pass, 117 terms through n = 9138 (2026-11-03)
+ * Validated: full, pass, 10143 terms through n = 10143 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd((sigma(n) - sigma(A032742(n))) - n, n -
  *            sigma(A032742(n)))
- * Range:     u8 n <= 209, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 107, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9982 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, smallest_prime_factor_idx_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

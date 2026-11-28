@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = A007814(n) + A000120(n^2), i.e. 2-adic valuation of n
  *            plus popcount of n^2
- * Range:     u8 n <= 15, u16 n <= 387, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 136 terms through n = 7018 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            first length block in which every k has A215244(k) > n
  * Range:     u8 n <= 19, u16 n <= 307, u32 n <= 307, u64 n <= 307,
  *            u128 n <= 307, big any n
- * Validated: standard, pass, 73 terms through n = 294 (2026-11-07)
+ * Validated: full, pass, 307 terms through n = 307 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

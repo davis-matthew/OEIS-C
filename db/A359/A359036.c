@@ -11,7 +11,7 @@
  *            consecutive numbers with equal divisor count in increasing order
  * Range:     u8 n <= 63, u16 n <= 4095, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 84 terms through n = 9803 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -89,9 +89,10 @@ static void ensure_limit(idx_t need)
 
 seq_t a(idx_t n)
 {
-    /* lazy initialisation / expansion */
+    /* lazy initialisation / expansion; n's partner (the next or previous
+       member of its divisor-count class) may lie far beyond n, so the range
+       is doubled until it is present */
     ensure_limit(n);
-
-    /* n should now be within the computed range */
+    while (perm[n] == (seq_t)0) init_up_to(computed_max * 2);
     return perm[n];
 }

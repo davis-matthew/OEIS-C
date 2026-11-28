@@ -11,8 +11,8 @@
  *            branch is skipped once the partial A276086 product is larger
  *            than...
  * Range:     u8 n <= 29, u16 n <= 397, u32 n <= 20490, u64 n <= 70825,
- *            u128 n <= 70825, big any n
- * Validated: standard, pass, 78 terms through n = 9744 (2026-11-10)
+ *            u128 n <= 20490, big n <= 20490
+ * Validated: full, timeout, 20490 terms through n = 20490 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

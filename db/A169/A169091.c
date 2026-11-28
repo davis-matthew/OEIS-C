@@ -12,7 +12,7 @@
  *            term: a(n)=28*sum_{i=1}^{min(24,n)}a(n-i)+2 (fo...
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 602 (2026-11-03)
+ * Validated: full, pass, 684 terms through n = 683 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

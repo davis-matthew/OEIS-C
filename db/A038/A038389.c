@@ -11,9 +11,9 @@
  *            square. f(n) = s if n is odd or s is even, otherwise f(n) = 4 *
  *            s, where s is the product of the distinct primes that divide n
  *            to an odd power (the squarefree part of n)
- * Range:     u8 n <= 234, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 128, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 94 terms through n = 980 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            f(j+1)/g(j)=(k-2j-1)^2/...
  * Range:     u8 n <= 102, u16 n <= 960, u32 n <= 960, u64 n <= 960,
  *            u128 n <= 960, big any n
- * Validated: standard, pass, 79 terms through n = 891 (2026-11-07)
+ * Validated: full, pass, 960 terms through n = 960 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

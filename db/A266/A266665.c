@@ -9,9 +9,9 @@
  * Formula:   a(0) = 0; a(n) = n*(n+1)/2 , for odd n > 0 a(n) = (n*n + 3*n -
  *            2)/2 , for even n > 0 (These are equivalent to the conjectured
  *            formula a(n) = (n^2+2*n+(-1)^n*(n-1)-1)/2 for n>0.)
- * Range:     u8 n <= 15, u16 n <= 289, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

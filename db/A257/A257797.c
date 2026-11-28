@@ -11,7 +11,7 @@
  *            else (n is nontriangular) → a(n) = 2 * a(n−k)
  * Range:     u8 n <= 3, u16 n <= 63, u32 n <= 528, u64 n <= 2080,
  *            u128 n <= 8256, big any n
- * Validated: standard, pass, 82 terms through n = 9850 (2026-11-03)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

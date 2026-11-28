@@ -9,7 +9,7 @@
  *            with d(d-1)/2 ≥ n, j = d - (n - (d-2)(d-1)/2) (j = 1 … d-1)
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 45, u64 n <= 190, u128 n <= 741,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 9761 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

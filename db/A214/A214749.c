@@ -8,9 +8,9 @@
  *            let d = n - m (1 ≤ d < n). Then d | n^2 + n. The largest divisor
  *            d of n^2 + n that is < n gives the minimal m as m = n - d. This
  *            implementation searches d from n-1 down to 1
- * Range:     u8 n <= 16, u16 n <= 297, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 92 terms through n = 997 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

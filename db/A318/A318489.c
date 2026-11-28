@@ -10,9 +10,9 @@
  *            x -> x / 2 * if x is odd and x ≡ 1 (mod 4): x -> 7*x + 1 * if x
  *            is odd and x ≡ 3 (mod 4): x -> 7*x – 1 * (Exactly one of 7*x±1
  *            is even and divisible by 4 for every odd x...
- * Range:     u8 n <= 10, u16 n <= 34, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 34, u32 n <= 700, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9987 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

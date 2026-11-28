@@ -9,9 +9,9 @@
  *            ((-4)^(e+1)-1)/5 b(3^e) = 1 for odd prime p>3, let s =
  *            Kronecker(-3,p) (±1) then b(p^e) = ( (p^2*s)^(e+1) - 1 ) /
  *            (p^2*s - 1)
- * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 1915, i64 n <= 10000,
+ * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 222, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9680 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

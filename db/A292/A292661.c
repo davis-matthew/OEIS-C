@@ -8,9 +8,9 @@
  * Formula:   a(n) = n + ⌊ n*√(3/2) ⌋ + ⌊ n*√(3/5) ⌋ Computed without floating
  *            point by using integer inequalities: floor(n*√(3/2)) = floor(
  *            √(3*n²/2) ) floor(n*√(3/5)) = floor( √(3*n²/5) )
- * Range:     u8 n <= 9, u16 n <= 184, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 147, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

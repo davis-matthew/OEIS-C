@@ -8,8 +8,8 @@
  * Formula:   a(n) = the nth integer x (in increasing order) such that the
  *            number of non‑zero digits in base 2 equals that in base 3
  * Range:     u8 n <= 67, u16 n <= 9886, u32 n <= 9999, u64 n <= 9999,
- *            u128 n <= 9999, big any n
- * Validated: standard, pass, 78 terms through n = 9854 (2026-11-01)
+ *            u128 n <= 9999, big n <= 4560
+ * Validated: full, timeout, 4560 terms through n = 4560 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

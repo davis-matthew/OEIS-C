@@ -8,7 +8,7 @@
  * Formula:   a(0) = 1186061987030929990 Recurrence: a(n+1) = a(n) + rev(a(n))
  *            (reverse decimal digits)
  * Range:     u8 none, u16 none, u32 none, u64 n <= 4, u128 n <= 56, big any n
- * Validated: standard, pass, 27 terms through n = 248 (2026-11-03)
+ * Validated: full, pass, 262 terms through n = 261 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

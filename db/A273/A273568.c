@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ordered tuples (w,x,y,z) with * w integer,
  *            x,y,z non‑negative, * w^2 + x^2 + y^2 + z^2 = n, * and w + x +
  *            2*y - 4*z = 2*c^3 for some non‑negative integer c
- * Range:     u8 n <= 5147, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9577 (2026-11-03)
+ * Range:     u8 n <= 5147, u16 n <= 6231, u32 n <= 6145, u64 n <= 6129,
+ *            u128 n <= 6244, big n <= 6028
+ * Validated: full, timeout, 6029 terms through n = 6028 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

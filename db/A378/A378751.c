@@ -6,9 +6,9 @@
  * Keywords:  sign
  * Formula:   a(n) = sigma(n) - (A003961(n)+1)/2, where A003961 replaces each
  *            prime p by the next prime
- * Range:     i8 n <= 23, i16 n <= 1535, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 23, i16 n <= 767, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 97 terms through n = 9807 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

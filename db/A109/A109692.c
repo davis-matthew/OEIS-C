@@ -12,7 +12,7 @@
  *            ; * T(r,c)=T(r-1,c)+(2r-1)*T(r-1,c-1). This fun...
  * Range:     u8 n <= 17, u16 n <= 32, u32 n <= 73, u64 n <= 183,
  *            u128 n <= 459, big any n
- * Validated: standard, pass, 61 terms through n = 9363 (2026-11-03)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   isqrt_u128_to_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

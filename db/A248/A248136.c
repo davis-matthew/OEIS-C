@@ -10,9 +10,9 @@
  *            Lucas congruence D(p*q+r) == D(q)*D(r) (mod p) and the
  *            reflection D(p-1-j) == D(j) (mod p). If m+n is not squarefree,
  *            the survivors are then checked exactly modulo m+n
- * Range:     u8 n <= 7, u16 n <= 1483, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9029 (2026-11-07)
+ * Range:     u8 n <= 7, u16 n <= 1483, u32 n <= 9174, u64 n <= 9311,
+ *            u128 n <= 9455, big n <= 9591
+ * Validated: full, timeout, 9591 terms through n = 9591 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

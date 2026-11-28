@@ -6,9 +6,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = smallest m > a(n‑1) such that concatenation nm is a prime
  *            (computed by searching forward for the next prime for each n)
- * Range:     u8 n <= 3, u16 n <= 1542, u32 n <= 6086, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 64, u32 n <= 5845, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9432 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

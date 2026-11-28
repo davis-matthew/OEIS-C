@@ -8,7 +8,7 @@
  * Formula:   a(n) = (1+v2(n))*2^(1+v2(n))
  * Range:     u8 n <= 31, u16 n <= 4095, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 109 terms through n = 9625 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

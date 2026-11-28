@@ -8,9 +8,9 @@
  *            * satisfying 3*r*(r+1) ≤ n < 3*(r+1)*(r+2), and * k = (n -
  *            3*r*(r+1)) mod (r+1). * This produces the triangle of binomial
  *            coefficients (A007318) * with each row repeated six times
- * Range:     u8 n <= 398, u16 n <= 1017, u32 n <= 3795, u64 n <= 7649,
+ * Range:     u8 n <= 219, u16 n <= 822, u32 n <= 2990, u64 n <= 7649,
  *            u128 n <= 7649, big any n
- * Validated: standard, pass, 119 terms through n = 6883 (2026-11-01)
+ * Validated: full, pass, 7650 terms through n = 7649 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

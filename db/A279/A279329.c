@@ -8,8 +8,8 @@
  *            dynamic programming on the generating function ∏_{k≥1} (1 +
  *            x^{k^3})
  * Range:     u8 n <= 19691, u16 n <= 93716, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 103 terms through n = 9882 (2026-11-03)
+ *            u128 n <= 100000, big n <= 25601
+ * Validated: full, timeout, 25602 terms through n = 25601 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

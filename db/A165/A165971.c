@@ -7,9 +7,9 @@
  * Formula:   a(n) = A014076(n) - A163300(n) * A014076(n) is the n‑th odd
  *            nonprime number (1, 9, 15, …), * A163300(n) is the n‑th even
  *            nonprime number (0, 4, 6, 8, …)
- * Range:     u8 n <= 237, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 75, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 86 terms through n = 4732 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

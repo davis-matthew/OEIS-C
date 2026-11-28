@@ -12,7 +12,7 @@
  *            and x' > q), so every d_i <= 2. Then v'' = Sum_...
  * Range:     u8 n <= 20, u16 n <= 190, u32 n <= 1217, u64 n <= 1217,
  *            u128 n <= 1217, big any n
- * Validated: standard, pass, 77 terms through n = 1180 (2026-11-08)
+ * Validated: full, pass, 1217 terms through n = 1217 (2026-11-20)
  * Helpers:   is_prime_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

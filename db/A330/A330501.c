@@ -9,7 +9,7 @@
  *            n; a(n) = 0 if no such prime exists (only n = 3)
  * Range:     u8 n <= 17, u16 n <= 632, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 80 terms through n = 8515 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

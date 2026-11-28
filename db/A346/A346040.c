@@ -10,9 +10,9 @@
  * Formula:   a(n) = delete(append(n)) with append(1) = 1; append(n>1) =
  *            2^(2+2s) * n + 13s where s = floor((n-2^k)/2^(k-1)) delete(n) =
  *            n - 2^t * (floor(n/2^t)-1), t = max(log2(n)-3,0)
- * Range:     u8 n <= 23, u16 n <= 7163, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 6143, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9178 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

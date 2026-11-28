@@ -9,7 +9,7 @@
  *            a(2) = -15
  * Range:     i8 n <= 4, i16 n <= 10, i32 n <= 21, i64 n <= 44, i128 n <= 90,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 970 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = (n+3)/2 if n is odd; * a(n) = (n+10)/2 if n is even and n
  *            >= 4; * a(0) = 2; * a(2) = 3;
- * Range:     u8 n <= 267, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9877 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

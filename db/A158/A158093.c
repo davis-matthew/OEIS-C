@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^n * ∏_{i=0}^{n-1} (1 - i*3^n) / n!
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 4, i64 n <= 6, i128 n <= 9,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 45 (2026-11-01)
+ * Validated: full, pass, 46 terms through n = 45 (2026-11-20)
  * Helpers:   gcd, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

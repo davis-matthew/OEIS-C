@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=1..n} Product_{j=(i-1)*n+1..i*n} j
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 212 (2026-11-01)
+ * Validated: full, pass, 214 terms through n = 214 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

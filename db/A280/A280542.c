@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 if n == 0; otherwise a(n) = Σ_{k≥2, k^2≤n} a(n−k^2)
  * Range:     u8 n <= 53, u16 n <= 94, u32 n <= 173, u64 n <= 331,
  *            u128 n <= 648, big any n
- * Validated: standard, pass, 92 terms through n = 9759 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

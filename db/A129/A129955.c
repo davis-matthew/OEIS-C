@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2, 3 for n = 0, 1; otherwise a(n) = (n + 6) * 2^(n-2)
  * Range:     u8 n <= 6, u16 n <= 13, u32 n <= 28, u64 n <= 59, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 986 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            exactly k parts
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 44, u64 n <= 172, u128 n <= 263,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 260 (2026-11-03)
+ * Validated: full, pass, 263 terms through n = 263 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

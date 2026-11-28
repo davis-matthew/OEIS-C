@@ -11,7 +11,7 @@
  *            b(k) is even b(k+1) = b(k) - k if b(k) is odd
  * Range:     u8 n <= 21, u16 n <= 2514, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 73 terms through n = 4132 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

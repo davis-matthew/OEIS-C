@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{i=1..floor(n/2)} i^(n-i)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 28, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 478 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(4*n) = n*(16*n^2-1)/3 * a(2*n+1) = n*(n+1)*(2*n+1)/6 *
  *            a(4*n+2) = (4*n+1)*(4*n+2)*(4*n+3)/6
- * Range:     u8 n <= 13, u16 n <= 73, u32 n <= 1797, u64 n <= 5000,
+ * Range:     u8 n <= 13, u16 n <= 73, u32 n <= 1625, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 64 terms through n = 4603 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

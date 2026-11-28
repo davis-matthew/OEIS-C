@@ -11,8 +11,8 @@
  *            factor (1 + 2*x^e + 2*x^(2e) + ...) where e = k*(k+3)/2, using *
  *            the recurrence * * new_a[n] = old_a[n] + 2 * Σ_{m=1....
  * Range:     u8 n <= 42, u16 n <= 127, u32 n <= 475, u64 n <= 2159,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9278 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5215
+ * Validated: full, timeout, 5216 terms through n = 5215 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

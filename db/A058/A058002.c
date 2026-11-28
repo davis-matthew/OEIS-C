@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = (n^16 + 12*n^12 + 36*n^10 + 67*n^8 + 160*n^6 + 204*n^4 +
  *            96*n^2) / 576
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 23, u128 n <= 288,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 23, u128 n <= 255,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 716 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

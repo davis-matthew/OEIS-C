@@ -8,8 +8,8 @@
  * Formula:   a(n) = the n‑th integer whose base‑6 representation contains an
  *            equal number of 1’s and 5’s (computed by brute‑force search)
  * Range:     u8 n <= 96, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9667 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9529
+ * Validated: full, timeout, 9529 terms through n = 9529 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

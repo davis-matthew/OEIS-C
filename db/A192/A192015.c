@@ -10,7 +10,7 @@
  *            e·p^(e–1), where the n‑th prime‑power is p^e
  * Range:     u8 n <= 44, u16 n <= 1961, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9766 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

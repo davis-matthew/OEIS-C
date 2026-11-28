@@ -11,7 +11,7 @@
  *            704*a(n-4) + 1024*a(n-5)
  * Range:     i8 n <= 6, i16 n <= 8, i32 n <= 16, i64 n <= 33, i128 n <= 67,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 486 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

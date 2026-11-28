@@ -7,7 +7,7 @@
  * Formula:   OEIS A261278 – coefficients of η(q³)⁸ + 4·η(q⁶)⁸
  * Range:     i8 n <= 25, i16 n <= 558, i32 n <= 2500, i64 n <= 2500,
  *            i128 n <= 2500, big any n
- * Validated: standard, pass, 87 terms through n = 2454 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

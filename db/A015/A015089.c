@@ -7,7 +7,7 @@
  * Formula:   a(n+1) = Σ_{i=0..n} 6^i * a(i) * a(n-i), with a(0) = 1
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 5, u64 n <= 7, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 50 (2026-11-01)
+ * Validated: full, pass, 52 terms through n = 51 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

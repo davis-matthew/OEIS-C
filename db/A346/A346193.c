@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1}^{⌊(n-1)/5⌋} sigma(k) * sigma(n-5*k)
  * Range:     u8 n <= 25, u16 n <= 149, u32 n <= 5759, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 8975 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

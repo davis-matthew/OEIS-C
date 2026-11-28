@@ -10,7 +10,7 @@
  *            Product_{i=1..n} (1-x^i)/(1-x)
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 21, u64 n <= 37, u128 n <= 69,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 996 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

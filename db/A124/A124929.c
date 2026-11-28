@@ -12,7 +12,7 @@
  *            (2^k-1) * binomial(r-1,k-1)
  * Range:     u8 n <= 24, u16 n <= 73, u32 n <= 265, u64 n <= 929,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 71 terms through n = 1098 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

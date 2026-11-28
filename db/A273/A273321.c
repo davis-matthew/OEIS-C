@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (25*n^3 + 60*n^2 + 71*n + 36) / 3, n >= 1
- * Range:     u8 n <= 1, u16 n <= 12, u32 n <= 623, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 12, u32 n <= 555, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 56 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

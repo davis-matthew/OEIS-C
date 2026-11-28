@@ -10,7 +10,7 @@
  *            fast doubling and then evaluates the formula
  * Range:     u8 n <= 78, u16 n <= 300, u32 n <= 1128, u64 n <= 4371,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 90 terms through n = 9896 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

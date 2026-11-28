@@ -7,14 +7,10 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) is the decimal number whose digits are the binary
- *            representation of the n-th stage of Rule 65. For even n = 2k:
- *            a(n) consists of k+1 ones a(n) = (10^(k+1) – 1) / 9 For odd n =
- *            2k+1: a(n) is k ones followed by k+2 zeros a(n) = [(10^k – 1) /
- *            9] * 10^(k+2)
+ * Formula:   even n: n/2+1 ones; odd n: (n-1)/2 ones followed by (n+3)/2 zeros (0 for n = 1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 10, u64 n <= 20, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 116 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -22,27 +18,14 @@
 
 #include <stdint.h>
 
-/* Compute 10^e for a non‑negative integer exponent e */
-static seq_t pow10(idx_t e) {
-    seq_t res = 1;
-    while (e) {
-        res *= 10;
-        e--;
-    }
-    return res;
-}
+/* products and sums only (exact mod 2^w in fixed widths) */
+static seq_t p10(uint64_t e) { seq_t r = 1; for (uint64_t i = 0; i < e; i++) r *= (seq_t)10; return r; }
+static seq_t rep(uint64_t m) { seq_t r = 0; for (uint64_t i = 0; i < m; i++) r = r * (seq_t)10 + (seq_t)1; return r; }  /* 11...1, m ones */
 
 seq_t a(idx_t n)
 {
-    if ((n & 1) == 0) {                /* even n */
-        idx_t m = n / 2 + 1;           /* number of ones   */
-        seq_t t = pow10(m);            /* 10^m               */
-        return (t - 1) / 9;            /* repunit of length m */
-    } else {                           /* odd n */
-        idx_t o = (n - 1) / 2;         /* number of ones   */
-        idx_t z = (n + 3) / 2;         /* number of zeros  */
-        if (o == 0) return 0;          /* special case n==1 */
-        seq_t rep = (pow10(o) - 1) / 9;/* repunit of length o */
-        return rep * pow10(z);        /* shift left by z zeros */
-    }
+    uint64_t N = (uint64_t)n;
+    if ((N & 1) == 0) return rep(N / 2 + 1);
+    if (N == 1) return 0;
+    return rep((N - 1) / 2) * p10((N + 3) / 2);
 }

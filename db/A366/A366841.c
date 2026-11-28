@@ -6,9 +6,9 @@
  * Offset:    5    (a(5) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = least positive integer whose odd prime factors sum to n
- * Range:     u8 n <= 17, u16 n <= 251, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 17, u16 n <= 97, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 74 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 996 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

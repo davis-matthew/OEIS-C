@@ -12,7 +12,7 @@
  *            suffixes that satisfy the constraints so far. If no suffix...
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 23, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 148 (2026-11-01)
+ * Validated: full, pass, 150 terms through n = 150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

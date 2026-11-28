@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{m=0..floor((n-1)/2)} prime((n-m)(n-m-1)/2 + m + 1)
  * Range:     u8 n <= 7, u16 n <= 39, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 903 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

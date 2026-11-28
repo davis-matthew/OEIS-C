@@ -10,7 +10,7 @@
  *            10*sqrt(m) for m in this range
  * Range:     u8 n <= 22, u16 n <= 360, u32 n <= 406, u64 n <= 406,
  *            u128 n <= 406, big any n
- * Validated: standard, pass, 82 terms through n = 382 (2026-11-07)
+ * Validated: full, pass, 406 terms through n = 406 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

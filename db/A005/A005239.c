@@ -13,7 +13,7 @@
  *            m in row n-v (row 0 = {1}). The composites are...
  * Range:     u8 n <= 47, u16 n <= 769, u32 n <= 4037, u64 n <= 4037,
  *            u128 n <= 4037, big any n
- * Validated: standard, pass, 71 terms through n = 3988 (2026-11-03)
+ * Validated: full, pass, 4037 terms through n = 4037 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

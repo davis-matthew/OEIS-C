@@ -6,9 +6,9 @@
  * Keywords:  sign, mult
  * Formula:   a(n) = tau(n) * (-1)^Omega(n), i.e., a(n) = sum_{d|n}
  *            lambda(d)*lambda(n/d) where lambda is the Liouville function
- * Range:     i8 n <= 2636, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 127, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9497 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega_seq, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

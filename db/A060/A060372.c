@@ -9,9 +9,9 @@
  *            ∈ A005836 with p−q = n and p+q ∈ A005836. Implementation:
  *            iterate over s = p+q (s ∈ A005836, s ≥ n) until both p = (s+n)/2
  *            and q = (s−n)/2 are integers in A005836. Then return p
- * Range:     u8 n <= 71, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 121, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9989 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

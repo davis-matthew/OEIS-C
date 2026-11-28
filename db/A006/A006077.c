@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   (n+1)^2*a(n+1) = (9n^2+9n+3)*a(n) - 27*n^2*a(n-1), a(0) = 1,
  *            a(1) = 3
- * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 16, i64 n <= 29, i128 n <= 54,
+ * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 16, i64 n <= 29, i128 n <= 44,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1259 (2026-11-03)
+ * Validated: full, pass, 1401 terms through n = 1400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

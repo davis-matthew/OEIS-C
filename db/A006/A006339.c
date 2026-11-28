@@ -11,7 +11,7 @@
  *            triangles, c' = part of c made of primes == 1 mod 4.)...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 28, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1350 (2026-11-01)
+ * Validated: full, pass, 1439 terms through n = 1438 (2026-11-20)
  * Helpers:   ipow_i64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

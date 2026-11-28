@@ -9,7 +9,7 @@
  *            partitions of an n-set into k odd blocks)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 28, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 583 (2026-11-03)
+ * Validated: full, pass, 593 terms through n = 592 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

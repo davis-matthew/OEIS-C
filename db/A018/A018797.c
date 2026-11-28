@@ -11,7 +11,7 @@
  *            the leading digits of * m^3 match n. No caching...
  * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 430, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9439 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

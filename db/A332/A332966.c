@@ -8,9 +8,9 @@
  * Formula:   a(n) = maximum value of the sequence defined by s(1) = 0, s(k+1)
  *            = (s(k)^2 + 1) mod n for k ≥ 1 a(1) = 0. The function works for
  *            any n ≥ 1
- * Range:     u8 n <= 261, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9415 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

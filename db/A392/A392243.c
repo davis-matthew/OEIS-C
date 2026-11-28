@@ -8,7 +8,7 @@
  *            floor(sqrt(n))
  * Range:     i8 n <= 33, i16 n <= 1023, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9792 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

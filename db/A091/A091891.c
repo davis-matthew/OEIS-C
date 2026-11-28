@@ -9,8 +9,8 @@
  * Formula:   a(n) = number of partitions of n into parts whose popcount
  *            equals popcount(n)
  * Range:     u8 n <= 47, u16 n <= 128, u32 n <= 512, u64 n <= 1536,
- *            u128 n <= 5631, big any n
- * Validated: standard, pass, 96 terms through n = 9304 (2026-11-03)
+ *            u128 n <= 5631, big n <= 5586
+ * Validated: full, timeout, 5587 terms through n = 5586 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

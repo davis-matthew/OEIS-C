@@ -7,7 +7,7 @@
  * Formula:   a(n) = (3*n - sigma(n)) / gcd( n, 3*n - sigma(n) )
  * Range:     i8 n <= 66, i16 n <= 16410, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 98 terms through n = 9769 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -38,6 +38,8 @@ seq_t a(idx_t n)
     seq_t sn   = (seq_t)n;
     seq_t sig  = sigma_of(n);
     seq_t num  = (seq_t)3 * sn - sig;
-    seq_t g    = gcd(num, sn);
+    /* gcd of |num| and n: num is negative for abundant-enough n, and the
+       gcd of a negative number flipped the sign (a(180) = -1, not 1) */
+    seq_t g    = gcd(num < 0 ? (seq_t)0 - num : num, sn);
     return num / g;
 }

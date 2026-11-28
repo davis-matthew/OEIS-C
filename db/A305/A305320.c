@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1}(1 - x^{σ(k)})
  * Range:     i8 n <= 168, i16 n <= 704, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 91 terms through n = 981 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

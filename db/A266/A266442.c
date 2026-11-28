@@ -9,9 +9,9 @@
  * Formula:   a(n) = 11101*10^(n/2) for even n>2 a(n) = (10*100^n -
  *            909999*10^((n+1)/2) - 1)/9 for odd n>3 Special cases:
  *            a(0)=a(1)=1, a(2)=1010, a(3)=1000011
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 966 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

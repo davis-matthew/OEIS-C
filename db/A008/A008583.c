@@ -8,7 +8,7 @@
  *            1/((1-x)*(1-x^3)*(1-x^4)*(1-x^5)*(1-x^6)*(1-x^7)*(1-x^9))
  * Range:     u8 n <= 23, u16 n <= 84, u32 n <= 624, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 60 terms through n = 906 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

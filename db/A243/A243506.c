@@ -9,8 +9,8 @@
  *            #{i_k >= j} for j=1..max, a(n) = (prod_j prime(c_j+1) + 1)/2
  * Range:     u8 n <= 12, u16 n <= 30, u32 n <= 72, u64 n <= 180,
  *            u128 n <= 420, big any n
- * Validated: standard, pass, 80 terms through n = 1017 (2026-11-07)
- * Helpers:   factor_u64, prime_pi
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-25)
+ * Helpers:   bignum, factor_u64, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -21,6 +21,9 @@
 #include <stdbool.h>
 #include "../utils/factor_u64.h"
 #include "../utils/prime_pi.h"
+
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
@@ -61,12 +64,17 @@ seq_t a(idx_t n)
     for (uint64_t j = maxidx; j >= 1; --j)
         cnt[j] += cnt[j + 1];
 
-    seq_t prod = (seq_t)1;
+    /* the product is formed exactly so that (prod + 1)/2 is exact */
+    bn prod = {0};
+    bn_set_u64(&prod, 1);
     for (uint64_t j = 1; j <= maxidx; ++j)
-        prod = prod * (seq_t)sp[cnt[j]];   /* prime number (c_j + 1) */
+        bn_mul_u32(&prod, sp[cnt[j]]);   /* prime number (c_j + 1) */
 
     free(cnt);
     free(pidx);
     (void)total;
-    return (prod + (seq_t)1) / (seq_t)2;
+    bn_add_u64(&prod, 1); bn_shr(&prod, 1);
+    seq_t v = bn_to_seq(&prod);
+    bn_free(&prod);
+    return v;
 }

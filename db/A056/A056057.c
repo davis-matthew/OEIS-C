@@ -8,7 +8,7 @@
  * Formula:   a(n) = largest square dividing binomial(n, floor(n/2))
  * Range:     u8 n <= 26, u16 n <= 125, u32 n <= 362, u64 n <= 1594,
  *            u128 n <= 6240, big any n
- * Validated: standard, pass, 88 terms through n = 9765 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

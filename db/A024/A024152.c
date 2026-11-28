@@ -7,7 +7,7 @@
  * Formula:   a(n) = 12^n - n^12
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 5, i64 n <= 17, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 290 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

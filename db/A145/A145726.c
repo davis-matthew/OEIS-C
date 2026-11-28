@@ -10,7 +10,7 @@
  *            series, i.e. ψ(-q) = Σ (-1)^{n(n+1)/2} q^{n(n+1)/2}
  * Range:     i8 n <= 97, i16 n <= 277, i32 n <= 865, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 103 terms through n = 861 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

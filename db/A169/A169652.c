@@ -7,7 +7,7 @@
  * Formula:   a(1) = 5 a(n+1) = (sum_{i=1}^n a(i))^2
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 11 terms through n = 11 (2026-11-03)
+ * Validated: full, pass, 11 terms through n = 11 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

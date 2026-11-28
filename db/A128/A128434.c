@@ -10,7 +10,7 @@
  *            r*(r+1)/2 (row‑major order)
  * Range:     u8 n <= 15, u16 n <= 28, u32 n <= 66, u64 n <= 153,
  *            u128 n <= 406, big any n
- * Validated: standard, pass, 71 terms through n = 1218 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow_u64_idx, valuation_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(n / sqrt(2)) - floor(6 / sqrt(2)) - floor((n-6) /
  *            sqrt(2))
- * Range:     u8 n <= 11, u16 n <= 133, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 181, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 149 terms through n = 9818 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

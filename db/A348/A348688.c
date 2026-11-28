@@ -8,7 +8,7 @@
  * Formula:   a(n) = sigma(n) + sigma(n+1) + sigma(n+2) - sigma(n+3)
  * Range:     i8 n <= 33, i16 n <= 6117, i32 n <= 11000, i64 n <= 11000,
  *            i128 n <= 11000, big any n
- * Validated: standard, pass, 81 terms through n = 9949 (2026-11-01)
+ * Validated: full, pass, 11000 terms through n = 11000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

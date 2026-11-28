@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^32 in (1 + x + x⁴ + x⁹ + x¹⁶ + x²⁵)^(n²)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 7, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 99 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

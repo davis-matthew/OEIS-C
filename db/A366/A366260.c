@@ -11,7 +11,7 @@
  *            f(2m,i,x)=f(m,i+1,x), f(2m+1,i,x)=f(m,i,x*prime(i))
  * Range:     u8 n <= 31, u16 n <= 482, u32 n <= 15864, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 92 terms through n = 9792 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

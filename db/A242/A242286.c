@@ -8,9 +8,9 @@
  * Formula:   a(n) gives the n‑th positive integer k such that the k‑th
  *            triangular number T(k)=k(k+1)/2 can be written as a sum of
  *            distinct earlier triangular numbers by the greedy algorithm
- * Range:     u8 n <= 15, u16 n <= 352, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 262, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 936 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

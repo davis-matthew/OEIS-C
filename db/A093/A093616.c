@@ -5,96 +5,65 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = smallest k such that the number of divisors of k*n equals
- *            * the number of divisors of n^2. * We factor n, then search all
- *            permutations of its exponent multiset * that satisfy 2*e_{σ(i)}
- *            ≥ e_i. The minimal k over these permutations * is returned
- * Range:     u8 n <= 67, u16 n <= 6883, u32 n <= 10000, u64 n <= 10000,
+ * Formula:   a(n) = least k >= 1 with d(k n) = d(n^2) = prod (2e+1); k <= n, so
+ *            k is searched from 1 using the factorisations of n and k
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9822 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
-#include <stdbool.h>
 #include <stdint.h>
+#include <stdlib.h>
 
-/* recursive helper to generate all permutations of the exponent indices */
-static void
-permute_rec(size_t depth, size_t m, int *perm, bool *used,
-            idx_t *primes, idx_t *exps, seq_t *best_out)
+/* a(n) = least k with d(k n) = d(n^2); k = n always works, so k runs from 1
+   to n, and d(k n) comes from the factorisations of n and k (smallest prime
+   factor sieve up to n). (The old code only tried k built from n's own
+   primes, missing, e.g., a(144) = 25.) */
+static uint32_t *A093616_spf = NULL;
+static uint64_t A093616_lim = 0;
+
+static void A093616_sieve(uint64_t L)
 {
-    if (depth == m) {
-        /* evaluate this permutation */
-        bool ok = true;
-        seq_t k = 1;
-        for (size_t i = 0; i < m; ++i) {
-            idx_t e  = exps[i];
-            idx_t te = exps[perm[i]];
-            if (2*te < e) { ok = false; break; }
-            idx_t f = 2*te - e;
-            for (idx_t t = 0; t < f; ++t)
-                k *= (seq_t)primes[i];
-        }
-        if (ok) {
-            if (*best_out == 0 || k < *best_out)
-                *best_out = k;
-        }
-        return;
-    }
-
-    for (size_t j = 0; j < m; ++j) {
-        if (!used[j]) {
-            used[j] = true;
-            perm[depth] = (int)j;
-            permute_rec(depth + 1, m, perm, used, primes, exps, best_out);
-            used[j] = false;
-        }
-    }
+    uint64_t i, j;
+    if (L <= A093616_lim) return;
+    free(A093616_spf);
+    A093616_spf = (uint32_t *)calloc(L + 1, sizeof(uint32_t));
+    if (!A093616_spf) exit(EXIT_FAILURE);
+    for (i = 2; i <= L; i++)
+        if (!A093616_spf[i])
+            for (j = i; j <= L; j += i)
+                if (!A093616_spf[j]) A093616_spf[j] = (uint32_t)i;
+    A093616_lim = L;
 }
 
-/* smallest primes up to 100 for trial division */
-static const uint32_t small_primes[25] = { 2,3,5,7,11,13,17,19,23,29,31,
-                                           37,41,43,47,53,59,61,67,71,73,
-                                           79,83,89,97 };
-
-/* Main sequence function */
 seq_t a(idx_t n)
 {
-    /* n must be >= 1 in the OEIS sense */
-    if (n == 0) return 0;   /* undefined, but safe */
-
-    /* factor n */
-    idx_t nn = n;
-    idx_t primes[10];
-    idx_t exps[10];
-    size_t m = 0;
-
-    for (size_t i = 0; i < 25 && (uint64_t)small_primes[i]*small_primes[i] <= nn; ++i) {
-        uint32_t p = small_primes[i];
-        if (nn % p == 0) {
-            primes[m] = p;
-            idx_t e = 0;
-            while (nn % p == 0) { nn /= p; ++e; }
-            exps[m] = e;
-            ++m;
+    uint64_t N = (uint64_t)n, x, k, T = 1;
+    uint64_t P[64], E[64];
+    int np = 0, i;
+    if (N < 1) return (seq_t)0;
+    A093616_sieve(N < 16 ? 16 : N);
+    for (x = N; x > 1; ) {                     /* n = prod P^E */
+        uint64_t q = A093616_spf[x];
+        P[np] = q; E[np] = 0;
+        while (x % q == 0) { x /= q; E[np]++; }
+        T *= 2 * E[np] + 1;
+        np++;
+    }
+    for (k = 1; k <= N; k++) {
+        uint64_t F[64], d = 1;
+        for (i = 0; i < np; i++) F[i] = E[i];
+        for (x = k; x > 1; ) {
+            uint64_t q = A093616_spf[x], c = 0;
+            while (x % q == 0) { x /= q; c++; }
+            for (i = 0; i < np && P[i] != q; i++) ;
+            if (i < np) F[i] += c; else d *= c + 1;
         }
+        for (i = 0; i < np; i++) d *= F[i] + 1;
+        if (d == T) return (seq_t)k;
     }
-    if (nn > 1) {            /* remaining prime factor */
-        primes[m] = nn;
-        exps[m]   = 1;
-        ++m;
-    }
-
-    if (m == 0) return (seq_t)1;    /* n == 1 */
-
-    bool used[10] = { false };
-    int  perm[10];
-    seq_t best = 0;
-
-    permute_rec(0, m, perm, used, primes, exps, &best);
-
-    return best;
+    return (seq_t)N;
 }

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(n, A064989(n)) A064989 is fully multiplicative, a(2)
  *            = 1, a(p) = prev_prime(p) for odd primes p
- * Range:     u8 n <= 1694, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 264, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8081 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, gcd, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

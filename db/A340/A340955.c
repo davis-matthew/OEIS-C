@@ -9,8 +9,8 @@
  *            triangular numbers (n ≥ 10). The values are computed by a
  *            dynamic‑programming recurrence
  * Range:     u8 n <= 18, u16 n <= 41, u32 n <= 400, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9366 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8850
+ * Validated: full, timeout, 8841 terms through n = 8850 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

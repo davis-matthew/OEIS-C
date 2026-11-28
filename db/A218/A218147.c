@@ -10,9 +10,9 @@
  *            2^(2e‑3) (e≥1; e=1 gives 1/2, cancelled by the 4‑factor) For a
  *            general n = ∏ p_i^{e_i} (prime factorisation), let t = number of
  *            distinct primes dividing n. a(n) = 4^(t‑1) · ∏ a...
- * Range:     u8 n <= 33, u16 n <= 516, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9922 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

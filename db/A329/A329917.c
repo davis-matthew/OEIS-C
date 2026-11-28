@@ -12,7 +12,7 @@
  *            converges if it reaches a fixed point or 0, or sur...
  * Range:     u8 none, u16 n <= 13047, u32 n <= 13047, u64 n <= 13047,
  *            u128 n <= 13047, big any n
- * Validated: standard, pass, 68 terms through n = 8822 (2026-11-03)
+ * Validated: full, pass, 13047 terms through n = 13047 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

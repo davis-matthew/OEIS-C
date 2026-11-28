@@ -8,9 +8,9 @@
  *            of the triangle definition: a(n) = (L-1)*(2L-1) + P(L,R) where L
  *            is the row containing n, R = n - (L-1)*(2L-1), and P(L,R) is
  *            defined piecewise below
- * Range:     u8 n <= 154, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 209, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 71 terms through n = 9127 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

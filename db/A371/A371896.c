@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = length of the longest prefix of primes produced by f(x) =
  *            x^2 + x + p, where p = the n‑th smaller twin prime
- * Range:     u8 n <= 17, u16 n <= 1414, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 8078, big any n
- * Validated: standard, pass, 102 terms through n = 9985 (2026-11-03)
+ * Range:     u8 n <= 17, u16 n <= 860, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

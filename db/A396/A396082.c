@@ -8,9 +8,9 @@
  *            where A381466(0)=4, A381466(m)=A381466(m-1)+m if
  *            gcd(A381466(m-1),m)=1 else m/gcd. Computed by simulating A381466
  *            incrementally
- * Range:     u8 n <= 9, u16 n <= 660, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 842, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9935 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

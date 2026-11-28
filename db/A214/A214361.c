@@ -10,9 +10,9 @@
  *            – 1) for primes p > 3 * * The function factors n using the
  *            provided helper * uint64_t smallest_prime_factor(uint64_t n) *
  *            (declared static in the header) and then evaluates e...
- * Range:     u8 n <= 16, u16 n <= 586, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 84 terms through n = 975 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64, ipow, is_prime_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

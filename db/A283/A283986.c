@@ -9,7 +9,7 @@
  *            sequence: s(0)=0, s(1)=1, * s(2k)=s(k), s(2k+1)=s(k)+s(k+1)
  * Range:     u8 n <= 4690, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 115 terms through n = 7385 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,7 +39,8 @@ static void ensure_stern(idx_t n)
         stern_vals[0] = 0;
         stern_vals[1] = 1;
         stern_size = 2;                        /* indices 0 and 1 are valid */
-    } else if (stern_cap <= n) {
+    }
+    if (stern_cap <= n) {
         idx_t new_cap = stern_cap * 2;
         /* prevent overflow: if doubling would overflow or be too small */
         if (new_cap <= stern_cap || new_cap <= n)

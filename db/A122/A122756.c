@@ -8,7 +8,7 @@
  * Formula:   a(0)=1, a(1)=2, a(2)=6, a(n)=4*a(n-2) for n>=3
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 938 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

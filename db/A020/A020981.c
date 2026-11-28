@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 16, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 182 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,8 +39,9 @@ seq_t a(idx_t n)
 
     /* grow the cache if necessary */
     if (n >= cache.size()) {
+        size_t old_size = cache.size();
         cache.resize(n + 1);                /* new slots default‑constructed */
-        for (idx_t i = cache.size() / 2; i <= n; ++i) { /* start from previous size */
+        for (idx_t i = old_size; i <= n; ++i) { /* start from previous size */
             /* compute the new term */
             cache[i] =
                 (seq_t)31 * cache[i - 1]

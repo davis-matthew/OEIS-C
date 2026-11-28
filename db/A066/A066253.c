@@ -8,7 +8,7 @@
  *            for even m and composite((m+1)/2) - 1 for odd m (sieve-based)
  * Range:     u8 n <= 59, u16 n <= 3113, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9117 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

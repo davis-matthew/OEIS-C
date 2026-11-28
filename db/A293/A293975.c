@@ -7,7 +7,7 @@
  * Formula:   a(n) = n/2 if n is even; otherwise a(n) = n + next_prime(n)
  * Range:     u8 n <= 126, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 85 terms through n = 9706 (2026-11-01)
+ * Validated: full, pass, 10002 terms through n = 10001 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

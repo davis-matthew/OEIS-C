@@ -9,9 +9,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = number of terms before the first power of 2 in the Euler
  *            phi‑iteration chain starting from the n‑th prime
- * Range:     u8 n <= 54, u16 n <= 6915, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9778 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_pow2, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = numerator of sum_{d|n} 1/d^3 = sigma_3(n) /
  *            gcd(sigma_3(n), n^3)
- * Range:     u8 n <= 6, u16 n <= 39, u32 n <= 1567, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 39, u32 n <= 1547, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9477 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

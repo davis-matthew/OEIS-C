@@ -10,9 +10,9 @@
  *            beads, turning over not allowed). The implementation uses a
  *            128‑bit intermediate when seq_t is a small native unsigned
  *            integer, and the arbitrary‑precision utilities oth...
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 34, u128 n <= 66,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 18, u64 n <= 34, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32_idx, pow2, pow3, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

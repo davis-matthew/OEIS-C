@@ -8,7 +8,7 @@
  *            Product_k prime(k+1)^(digit_k of d in primorial base)
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 47, u64 n <= 119,
  *            u128 n <= 335, big any n
- * Validated: standard, pass, 75 terms through n = 2220 (2026-11-08)
+ * Validated: full, pass, 2310 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            = 1 + 3x*G^4, [x^n] G^4)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 646 (2026-11-08)
+ * Validated: full, pass, 691 terms through n = 690 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

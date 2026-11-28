@@ -13,7 +13,7 @@
  *            index n in a(n) is obtained by stacking the rows of...
  * Range:     u8 n <= 28, u16 n <= 79, u32 n <= 192, u64 n <= 531,
  *            u128 n <= 1542, big any n
- * Validated: standard, pass, 92 terms through n = 2477 (2026-11-03)
+ * Validated: full, pass, 2850 terms through n = 2849 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

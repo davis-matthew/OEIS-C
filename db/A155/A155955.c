@@ -11,7 +11,7 @@
  *            numbers and then using * seq_pow to comput...
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 33, u64 n <= 64, u128 n <= 151,
  *            big any n
- * Validated: standard, pass, 59 terms through n = 4836 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

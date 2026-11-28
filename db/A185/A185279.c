@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = #{ 1 ≤ i ≤ ⌊n/2⌋ : gcd(i, n-i)=1 ∧ i not prime ∧ (n-i)
  *            not prime }
- * Range:     u8 n <= 785, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 264, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 100 terms through n = 4468 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   gcd, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

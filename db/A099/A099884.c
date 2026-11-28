@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 35, u16 n <= 135, u32 n <= 527, u64 n <= 1080,
  *            u128 n <= 1080, big any n
- * Validated: standard, pass, 75 terms through n = 1073 (2026-11-03)
+ * Validated: full, pass, 1081 terms through n = 1080 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -69,7 +69,7 @@ static void ensure_F_capacity(size_t needed) {
 static seq_t get_F(size_t t) {
     if (t >= F_size) {
         ensure_F_capacity(t + 1);
-        if (t == 0) {
+        if (F_size == 0) {
             F_cache[0] = (seq_t)1;
             F_size = 1;
         }

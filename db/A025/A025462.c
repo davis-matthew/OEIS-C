@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of partitions of n into 9 positive cubes; obtained
  *            by a DP equivalent to the coefficient of y^9 x^n in ∏_{k≥1} 1/(1
  *            - y x^{k^3})
- * Range:     u8 n <= 9639, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 124 terms through n = 9192 (2026-11-03)
+ * Range:     u8 n <= 9639, u16 n <= 59250, u32 n <= 59737, u64 n <= 57240,
+ *            u128 n <= 47838, big n <= 17377
+ * Validated: full, timeout, 17378 terms through n = 17377 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

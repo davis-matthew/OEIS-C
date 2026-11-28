@@ -11,7 +11,7 @@
  *            these k band by band in bit length, using b...
  * Range:     u8 n <= 11, u16 n <= 26, u32 n <= 65, u64 n <= 135,
  *            u128 n <= 283, big any n
- * Validated: standard, pass, 57 terms through n = 348 (2026-11-10)
+ * Validated: full, pass, 355 terms through n = 355 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

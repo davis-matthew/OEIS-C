@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n - m!, where m! is the largest factorial ≤ n
- * Range:     u8 n <= 374, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
+ * Range:     u8 n <= 207, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
  *            u128 n <= 5040, big any n
- * Validated: standard, pass, 106 terms through n = 4626 (2026-11-01)
+ * Validated: full, pass, 5040 terms through n = 5040 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of nonnegative integer solutions to x^3 + y^3 +
  *            z^3 <= n^3
- * Range:     u8 n <= 5, u16 n <= 39, u32 n <= 1317, u64 n <= 1500,
+ * Range:     u8 n <= 5, u16 n <= 39, u32 n <= 1290, u64 n <= 1500,
  *            u128 n <= 1500, big any n
- * Validated: standard, pass, 58 terms through n = 1401 (2026-11-03)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

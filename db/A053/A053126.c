@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(2*n-3, 4) for n >= 4, a(n) = 0 otherwise
  * Range:     u8 n <= 6, u16 n <= 19, u32 n <= 200, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 48 terms through n = 172 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

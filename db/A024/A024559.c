@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor( 1 / { n*sqrt(6) } ) where {x} = x - floor(x)
  * Range:     u8 n <= 3, u16 n <= 52, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 110 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

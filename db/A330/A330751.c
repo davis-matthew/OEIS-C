@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = #{k : 1 <= k <= n, A319626(k) = A319626(n)}, computed by
  *            direct counting (ordinal transform of A319626)
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9903 (2026-11-08)
+ * Range:     u8 n <= 40448, u16 n <= 40218, u32 n <= 40343, u64 n <= 40597,
+ *            u128 n <= 40517, big n <= 40480
+ * Validated: full, timeout, 40480 terms through n = 40480 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

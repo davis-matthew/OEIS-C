@@ -4,56 +4,36 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, tabl, easy
- * Formula:   not stated
- * Range:     i8 n <= 3, i16 n <= 15, i32 n <= 17, i64 n <= 47, i128 n <= 81,
+ * Formula:   [n,k]_q = [n-1,k-1]_q + q^k [n-1,k]_q, [n,0] = [n,n] = 1; row n, k = 0..n
+ * Range:     i8 n <= 6, i16 n <= 16, i32 n <= 23, i64 n <= 47, i128 n <= 82,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1293 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * Implements sequence A015129: the flattening of the triangle of Gaussian q-binomial
- * coefficients with q = -13.  For n ≥ 0 let (r,c) be the 0‑based row and column 
- * such that n = r(r+1)/2 + c, where r is the smallest integer with  
- * r(r+1)/2 > n.  Then
- *     a(n) = T(r,c)  where
- *     T(r,c) = ∏_{i=1..c} ((-13)^(1+r-i)-1)/((-13)^i-1).
- * The product is performed multiplicatively, using big integer arithmetic iff 
- * seq_t is an arbitrary‑precision type.
- */
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
+#include "../utils/mem.h"
 
+/* Row r of the q-Pascal triangle from [i,k] = [i-1,k-1] + q^k [i-1,k]
+   (additions and multiplications only: exact mod 2^w in fixed widths, exact
+   in the big build). */
 seq_t a(idx_t n)
 {
-    /* Find row r such that r(r+1)/2 ≤ n < (r+1)(r+2)/2  */
-    idx_t r = 0;
-    idx_t cum = 0;
-    while (cum + (r + 1) <= n) {
-        cum += r + 1;
-        ++r;
+    const int64_t Q = -13;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2;
+    seq_t *T = mem_new(seq_t, r + 1), *qp = mem_new(seq_t, r + 1);
+    qp[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) qp[i] = qp[i - 1] * (seq_t)Q;
+    T[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) {
+        T[i] = 1;
+        for (uint64_t j = i - 1; j >= 1; j--) T[j] = T[j - 1] + qp[j] * T[j];
     }
-    idx_t col = n - cum;                 /* column index within the row */
-
-    /* Handle the trivial case directly */
-    if (col == 0)
-        return (seq_t)1;
-
-    /* Prepare values for the multiplicative product */
-    seq_t pow_nk1 = ipow((seq_t)-13, (seq_t)r); /* = (-13)^r */
-    seq_t pow_k   = (seq_t)1;                     /* = (-13)^0 initially */
-    seq_t T       = (seq_t)1;
-
-    /* Iterate over k = 1 .. col */
-    for (idx_t k = 1; k <= col; ++k) {
-        pow_k   *= (seq_t)-13;      /* pow_k = (-13)^k   */
-        seq_t numerator   = pow_nk1 - (seq_t)1;
-        seq_t denominator = pow_k - (seq_t)1;
-        T = (T * numerator) / denominator;  /* exact division */
-        pow_nk1 /= (seq_t)-13;            /* prepare for next k */
-    }
-    return T;
+    seq_t v = T[k];
+    mem_free(T); mem_free(qp);
+    return v;
 }

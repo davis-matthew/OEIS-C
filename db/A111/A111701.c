@@ -9,9 +9,9 @@
  * Formula:   a(n) = n divided successively by 2,3,5,... until a prime does
  *            NOT divide the current value. Equivalent: a(n) = n divided by
  *            the largest primorial that divides n
- * Range:     u8 n <= 205, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 9927 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_trial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            3*a(n-4) - 2*a(n-5) - a(n-6) for n > 7 (see OEIS A300421)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 39, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 198 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -56,7 +56,7 @@ seq_t a(idx_t n)
         if (n >= 5) cache[4] = (seq_t)96;  /* a(5) */
         if (n >= 6) cache[5] = (seq_t)307; /* a(6) */
         if (n >= 7) cache[6] = (seq_t)981; /* a(7) */
-        current_max = (current_max < n) ? n : current_max;
+        current_max = n < 7 ? n : 7;   /* the loop below computes the rest */
     }
 
     /* Compute missing terms up to n using the recurrence */

@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = distance between the tetrahedral number T(n) =
  *            n*(n+1)*(n+2)/6 and the nearest triangular number
- * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 681, u64 n <= 9999,
+ * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 929, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 86 terms through n = 9790 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

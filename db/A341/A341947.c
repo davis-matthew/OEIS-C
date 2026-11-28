@@ -10,8 +10,8 @@
  *            primes is allowed). For each index n ≥ 4 it returns the exact
  *            value in seq_t. (Storing primes up to n lazily and...
  * Range:     u8 n <= 127, u16 n <= 1613, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9969 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7089
+ * Validated: full, timeout, 7086 terms through n = 7089 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

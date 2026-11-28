@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(1) = 0 for n > 1: a(n) = a(odd_part(phi(n))) + 1 where phi is
  *            Euler's totient and odd_part removes all 2‑factors
- * Range:     u8 n <= 937, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9358 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   odd_part, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

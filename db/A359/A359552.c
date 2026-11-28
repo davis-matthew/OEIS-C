@@ -8,7 +8,7 @@
  *            satisfies e ≡ 0 (mod p); otherwise 0
  * Range:     u8 n <= 110592, u16 n <= 110592, u32 n <= 110592,
  *            u64 n <= 110592, u128 n <= 110592, big any n
- * Validated: standard, pass, 124 terms through n = 9828 (2026-11-01)
+ * Validated: full, pass, 110592 terms through n = 110592 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

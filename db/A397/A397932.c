@@ -8,8 +8,8 @@
  * Formula:   Numbers k that are neither squarefree nor powerful such that
  *            rad(k)*omega(k) = k. The nth term is returned by a(idx_t n)
  * Range:     u8 n <= 21, u16 n <= 4136, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9756 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9443
+ * Validated: full, timeout, 9443 terms through n = 9443 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

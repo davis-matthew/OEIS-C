@@ -10,7 +10,7 @@
  *            (from g.f. 1/(1-13x-104x^2+260x^3+260x^4-104x^5-13x^6+x^7))
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

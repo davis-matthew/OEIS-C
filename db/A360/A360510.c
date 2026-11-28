@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{i=2..n} p(i) - p(n+1)^2
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 9, i64 n <= 15, i128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 300 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

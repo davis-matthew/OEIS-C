@@ -11,7 +11,7 @@
  *            1 among terms a(1) to a(n-1)
  * Range:     u8 n <= 41, u16 n <= 872, u32 n <= 10015, u64 n <= 10015,
  *            u128 n <= 10015, big any n
- * Validated: standard, pass, 86 terms through n = 9398 (2026-11-03)
+ * Validated: full, pass, 10015 terms through n = 10015 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -95,7 +95,8 @@ seq_t a(idx_t n)
             cache[0] = (seq_t)1;          /* a(1) = 1 */
             cap      = 1;
             ones     = 1;
-        } else {
+        }
+        {
             seq_t *tmp = mem_resize(seq_t, cache, (size_t)n);
             if (!tmp) abort();
             cache = tmp;

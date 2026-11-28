@@ -11,7 +11,7 @@
  *            a(4)=260, a(5)=604, a(6)=1436
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 22, u64 n <= 47, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 69 (2026-11-03)
+ * Validated: full, pass, 72 terms through n = 72 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

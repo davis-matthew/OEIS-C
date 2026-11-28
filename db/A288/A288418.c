@@ -4,67 +4,40 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
- * Formula:   a(n) = Sum_{d|n} d^2*A000593(n/d) Multiplicative form: a(1) = 1
- *            a(n) = ∏ g(p,e) for n = ∏ p^e g(2,e) = (4^(e+1)-1)/3 g(p>2,e) =
- *            ((p^(e+1)-1)*(p^(e+2)-1))/((p-1)*(p^2-1))
- * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 812, u64 n <= 10000,
+ * Formula:   multiplicative; a(2^e) = (4^(e+1) - 1)/3, a(p^e) = (p^(e+1) - 1)(p^(e+2) - 1)/((p-1)(p^2-1))
+ *            for odd p (each factor exact multi-limb)
+ * Range:     u8 n <= 11, u16 n <= 179, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9667 (2026-11-01)
- * Helpers:   factor_u64
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
 #include <stdlib.h>
-#include "../utils/factor_u64.h"
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    if (n < 1)
-        return 0;  /* undefined for n < 1; no effect on tests */
-
-    /* factorize n */
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t cnt = 0;
-    factor_u64((uint64_t)n, primes, exps, &cnt);
-
-    seq_t result = (seq_t)1;
-
-    for (size_t i = 0; i < cnt; ++i) {
-        uint64_t p = primes[i];
-        uint64_t e = exps[i];
-        seq_t term = 0;
-
-        if (p == 2) {
-            /* g(2,e) = (4^(e+1)-1)/3 */
-            seq_t pow4 = (seq_t)1;
-            for (uint64_t k = 0; k < e + 1; ++k)
-                pow4 *= (seq_t)4;
-            term = (pow4 - (seq_t)1) / (seq_t)3;
-        } else {
-            /* g(p>2,e) = ((p^(e+1)-1)*(p^(e+2)-1))/((p-1)*(p^2-1)) */
-            seq_t p_seq = (seq_t)p;
-            seq_t p_pow_e1 = (seq_t)1;
-            for (uint64_t k = 0; k < e + 1; ++k)
-                p_pow_e1 *= p_seq;          /* p^(e+1) */
-            seq_t p_pow_e2 = p_pow_e1 * p_seq;   /* p^(e+2) */
-
-            seq_t num1 = p_pow_e1 - (seq_t)1;
-            seq_t num2 = p_pow_e2 - (seq_t)1;
-            seq_t numerator = num1 * num2;
-
-            seq_t p2 = p_seq * p_seq;          /* p^2 */
-            seq_t denom = (seq_t)(p - 1) * (p2 - (seq_t)1);
-
-            term = numerator / denom;
+    uint64_t m = (uint64_t)n;
+    seq_t r = 1;
+    bn x = {0}, y = {0}, d = {0}, q = {0};
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        uint64_t e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        if (p == 2) { bn_pow_u64(&x, 4, e + 1); bn_sub_u64(&x, 1); bn_divmod_u32(&x, 3); }
+        else {
+            bn_pow_u64(&x, p, e + 1); bn_sub_u64(&x, 1);
+            bn_pow_u64(&y, p, e + 2); bn_sub_u64(&y, 1);
+            bn_mul(&x, &x, &y);
+            bn_set_u64(&d, p - 1); bn_mul_u64(&d, p * p - 1);
+            bn_divmod(&q, NULL, &x, &d); bn_copy(&x, &q);
         }
-
-        result *= term;
+        r *= bn_to_seq(&x);
     }
-
-    return result;
+    bn_free(&x); bn_free(&y); bn_free(&d); bn_free(&q);
+    return r;
 }

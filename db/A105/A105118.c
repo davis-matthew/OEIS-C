@@ -9,7 +9,7 @@
  *            prime(n)) / 2 (integer division, offset 2)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9853 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   prime_nth
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

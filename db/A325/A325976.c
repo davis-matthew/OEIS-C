@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = max{k ≤ n : gcd(k, |2n - sigma(n)|) = 1}
- * Range:     u8 n <= 255, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
+ * Range:     u8 n <= 119, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 102 terms through n = 9531 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

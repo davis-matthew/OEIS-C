@@ -7,7 +7,7 @@
  * Formula:   a(n) = f(5*n)/(f(n-2)*f(n-1)*f(n)*f(n+1)*f(n+2)) where f(k)=k!
  * Range:     u8 none, u16 n <= 2, u32 n <= 3, u64 n <= 6, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

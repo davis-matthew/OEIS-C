@@ -7,9 +7,9 @@
  * Formula:   a(n) = -( (1-5*n)*a(n-1) + 2*(2*n-1)*a(n-2) )/(n+1), with a(0) =
  *            1, a(1) = 0. This follows from the recurrence stated in the OEIS
  *            entry for A106271
- * Range:     i8 n <= 5, i16 n <= 10, i32 n <= 18, i64 n <= 35, i128 n <= 67,
+ * Range:     i8 n <= 5, i16 n <= 10, i32 n <= 18, i64 n <= 35, i128 n <= 65,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 1659 (2026-11-03)
+ * Validated: full, pass, 1670 terms through n = 1669 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

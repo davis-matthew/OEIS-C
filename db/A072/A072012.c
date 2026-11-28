@@ -7,9 +7,9 @@
  * Formula:   a(n) = A072010(A072010(n)), where A072010 is completely
  *            multiplicative with A072010(2) = 2, A072010(p) = p+2 for p == 1
  *            (mod 4), A072010(p) = p-2 for p == 3 (mod 4)
- * Range:     u8 n <= 126, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 124, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9541 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

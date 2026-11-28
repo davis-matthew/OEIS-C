@@ -10,7 +10,7 @@
  *            36*(145+33*2^(1+n))*n^2) / 4 (for n > 2), a(1)=10875, a(2)=31215
  * Range:     u8 none, u16 n <= 2, u32 n <= 13, u64 n <= 33, u128 n <= 73,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 207 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

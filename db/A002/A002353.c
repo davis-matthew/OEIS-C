@@ -10,7 +10,7 @@
  *            quotient (starting from x^3 - 3) and substituting x = c + 1/y
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 18, u64 n <= 40, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 997 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

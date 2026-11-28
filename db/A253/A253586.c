@@ -13,7 +13,7 @@
  *            integer such that d*(d+1)/2 ≤ n < (d+1)*(d+2)/2
  * Range:     u8 n <= 20300, u16 n <= 20300, u32 n <= 20300, u64 n <= 20300,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 107 terms through n = 9636 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

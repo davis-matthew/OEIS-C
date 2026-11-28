@@ -10,9 +10,9 @@
  *            * Σ_{k=0}^n s_2(k) - (n+1) * s_2(n) * v_3(P(n)) = (2 * Σ_{k=0}^n
  *            s_3(k) - (n+1) * s_3(n)) / 2 * * Here s_p(k) is the sum of the
  *            base‑p digits of k
- * Range:     u8 n <= 53, u16 n <= 7775, u32 n <= 7775, u64 n <= 7775,
+ * Range:     u8 n <= 53, u16 n <= 5831, u32 n <= 7775, u64 n <= 7775,
  *            u128 n <= 7775, big any n
- * Validated: standard, pass, 97 terms through n = 7368 (2026-11-01)
+ * Validated: full, pass, 7776 terms through n = 7775 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

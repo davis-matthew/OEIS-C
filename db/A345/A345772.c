@@ -8,7 +8,7 @@
  *            of six positive cubes in exactly ten unordered ways
  * Range:     u8 none, u16 n <= 1453, u32 n <= 1454, u64 n <= 1454,
  *            u128 n <= 1454, big any n
- * Validated: standard, pass, 59 terms through n = 1126 (2026-11-03)
+ * Validated: full, pass, 1454 terms through n = 1454 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

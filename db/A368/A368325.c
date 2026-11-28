@@ -8,7 +8,7 @@
  *            and primorials (product of the first k primes)
  * Range:     u8 n <= 11, u16 n <= 21, u32 n <= 40, u64 n <= 78, u128 n <= 153,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 3300 (2026-11-03)
+ * Validated: full, pass, 3671 terms through n = 3671 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            with A324106(p^e) = A005940(p^e)
  * Range:     i8 n <= 44, i16 n <= 440, i32 n <= 8176, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 111 terms through n = 9869 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

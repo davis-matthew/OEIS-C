@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of unordered integer triangles (a,b,c) with
  *            a+b+c=n, a≤b≤c, satisfying the triangle inequality a+b>c and the
  *            acute condition a²+b²>c²
- * Range:     u8 n <= 32, u16 n <= 559, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 32, u16 n <= 512, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 86 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

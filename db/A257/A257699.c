@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of steps needed to reach 0 by repeatedly applying:
  *            x -> floor(5*x/2) if x is odd, and x -> floor(2*x/5) if x is
  *            even
- * Range:     u8 n <= 10, u16 n <= 908, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 170, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9965 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

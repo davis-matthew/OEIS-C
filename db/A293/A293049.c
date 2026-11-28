@@ -9,7 +9,7 @@
  *            +6*C(n‑1,2)*a(n-3)-12*C(n‑1,3)*a(n-4)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 429 (2026-11-01)
+ * Validated: full, pass, 445 terms through n = 444 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            n^60) / 48
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 1, u64 n <= 2, u128 n <= 4,
  *            big any n
- * Validated: standard, pass, 22 terms through n = 30 (2026-11-01)
+ * Validated: full, pass, 30 terms through n = 30 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

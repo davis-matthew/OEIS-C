@@ -10,9 +10,9 @@
  *            A069359(n)] (index of first occurrence of each pair, numbered in
  *            order of first appearance); computed by incremental scan with
  *            memoization
- * Range:     u8 n <= 367, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 317, u16 n <= 51869, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 107 terms through n = 9620 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,16 +7,18 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = Least positive k such that n^3 + k^2 is a square,
  *            returning 0 if no such k exists
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1979, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1625, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 8935 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
 #include <stdbool.h>
+#include <stdlib.h>
+#include "../utils/mem.h"
 
 /* Helper to generate all divisors of n^3 from its prime factorisation. */
 static void gen_divs(idx_t idx, seq_t cur,
@@ -68,8 +70,11 @@ seq_t a(idx_t n)
     seq_t n3 = (seq_t)n * n * n;
 
     /* 3. Generate all divisors of n^3. */
-    const idx_t MAX_DIVS = 2000;   /* ample for n <= 10000 */
-    seq_t divs[MAX_DIVS];
+    /* d(n^3) divisors (2560 for n = 9240; the old fixed 2000 overflowed) */
+    size_t ndiv = 1;
+    for (idx_t i = 0; i < fcnt; ++i) ndiv *= (size_t)(exps[i] + 1);
+    seq_t *divs = mem_new(seq_t, ndiv);
+    if (!divs) abort();
     idx_t dcnt = 0;
     gen_divs(0, 1, primes, exps, fcnt, divs, &dcnt);
 
@@ -84,5 +89,6 @@ seq_t a(idx_t n)
         if (k == 0) continue;             /* need positive k */
         if (best == 0 || k < best) best = k;
     }
+    mem_free(divs);
     return best;
 }

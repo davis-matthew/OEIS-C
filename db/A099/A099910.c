@@ -9,9 +9,9 @@
  *            (prime(n)*(prime(n+1)-1)+(prime(n)-1)*prime(n+1))/2 a(n) =
  *            number of distinct prime factors of that value. The offset is 2:
  *            a(2) is the first listed term
- * Range:     u8 n <= 5, u16 n <= 42, u32 n <= 4809, u64 n <= 5000,
+ * Range:     u8 n <= 5, u16 n <= 42, u32 n <= 4791, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 121 terms through n = 4860 (2026-11-01)
+ * Validated: full, pass, 4999 terms through n = 5000 (2026-11-20)
  * Helpers:   omega_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

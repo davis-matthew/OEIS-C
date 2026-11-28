@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(n-1)^(n-3) for n>2; a(2) = 1
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 361 (2026-11-01)
+ * Validated: full, pass, 384 terms through n = 385 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

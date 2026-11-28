@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} mu(d) * binomial(d + n/d - 2, d-1)
  * Range:     i8 n <= 32, i16 n <= 89, i32 n <= 314, i64 n <= 1146,
  *            i128 n <= 4415, big any n
- * Validated: standard, pass, 82 terms through n = 9746 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

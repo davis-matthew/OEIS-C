@@ -9,7 +9,7 @@
  *            1 or entering a cycle. Return trajectory length
  * Range:     u8 n <= 29, u16 n <= 137, u32 n <= 137, u64 n <= 275,
  *            u128 n <= 275, big any n
- * Validated: standard, pass, 118 terms through n = 261 (2026-11-01)
+ * Validated: full, pass, 275 terms through n = 275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

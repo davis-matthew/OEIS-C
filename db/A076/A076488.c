@@ -9,9 +9,9 @@
  * Formula:   a(n) is the nth positive integer n such that gcd(σ(n),φ(n))
  *            equals gcd(σ(core(n)),φ(core(n))) with μ(n)=0 (i.e., n is not
  *            square‑free). See OEIS A076488
- * Range:     u8 n <= 14, u16 n <= 2308, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 1870, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9949 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

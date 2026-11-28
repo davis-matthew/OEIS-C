@@ -7,9 +7,9 @@
  * Formula:   a(n) counts subsets of {1..n} with pairwise disjoint binary
  *            1‑bits. Computation by dynamic programming over the bit mask of
  *            already used bits
- * Range:     u8 n <= 31, u16 n <= 271, u32 n <= 16383, u64 n <= 16383,
- *            u128 n <= 16383, big any n
- * Validated: standard, pass, 72 terms through n = 9974 (2026-11-03)
+ * Range:     u8 n <= 31, u16 n <= 271, u32 n <= 9705, u64 n <= 9652,
+ *            u128 n <= 9654, big n <= 8825
+ * Validated: full, timeout, 8826 terms through n = 8825 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

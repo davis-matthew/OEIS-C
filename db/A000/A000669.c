@@ -14,7 +14,7 @@
  *            Sum_{d|n,d<n} d*a(d) ) / n, where b(0) = 1, b...
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 22, u64 n <= 40, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 932 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-20)
  * Helpers:   gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

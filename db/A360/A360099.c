@@ -12,7 +12,7 @@
  *            d(d+1)/2 <= n }
  * Range:     i8 n <= 112, i16 n <= 480, i32 n <= 5214, i64 n <= 20300,
  *            i128 n <= 20300, big any n
- * Validated: standard, pass, 107 terms through n = 9221 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

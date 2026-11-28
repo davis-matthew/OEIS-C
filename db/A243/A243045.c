@@ -5,72 +5,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, look
- * Formula:   not stated
- * Range:     u8 n <= 39, u16 n <= 1299, u32 n <= 10079, u64 n <= 10080,
+ * Formula:   with g = gcd(k,n), k = g*a, n = g*b: both quotients are integers iff
+ *            (a+b) | g and |a-b| | g; so k = m*a for b | n, m = n/b, s = a+b | m,
+ *            lcm(s, |a-b|) | m, gcd(a,b) = 1, a >= 1, a != b; a(n) = max k, 0 if none
+ * Range:     u8 n <= 39, u16 n <= 1299, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 88 terms through n = 9763 (2026-11-01)
+ * Validated: full, pass, 10080 terms through n = 10080 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Largest k such that k*n/(k+n) and k*n/(k-n) are integers.  Sequence A243045. */
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
 
-/* Return the divisors of n in *divs.  The array is malloc'd and must be free'd by the caller. */
-static idx_t get_divisors(idx_t n, idx_t **divs) {
-    idx_t *tmp = (idx_t *)malloc(sizeof(idx_t) * 16);
-    if (!tmp) { *divs = NULL; return 0; }
-    size_t cap = 16, cnt = 0;
-    for (idx_t i = 1; i * i <= n; ++i) {
-        if (n % i == 0) {
-            if (cnt == cap) { cap <<= 1; tmp = (idx_t *)realloc(tmp, sizeof(idx_t) * cap); }
-            tmp[cnt++] = i;
-            idx_t q = n / i;
-            if (q != i) {
-                if (cnt == cap) { cap <<= 1; tmp = (idx_t *)realloc(tmp, sizeof(idx_t) * cap); }
-                tmp[cnt++] = q;
-            }
+static uint64_t g_gcd(uint64_t x, uint64_t y) { while (y) { uint64_t t = x % y; x = y; y = t; } return x; }
+
+/* k*n/(k+n) = g*a*b/(a+b) with gcd(ab, a+b) = 1, so (a+b) | g; likewise
+   k*n/(k-n) = g*a*b/(a-b) needs |a-b| | g (k != n).  Here g = n/b. */
+seq_t a(idx_t n)
+{
+    uint64_t N = (uint64_t)n, best = 0;
+    for (uint64_t b = 1; b <= N; b++) {
+        if (N % b) continue;
+        uint64_t m = N / b;
+        for (uint64_t s = b + 1; s <= m; s++) {          /* s = a + b, a >= 1 */
+            if (m % s) continue;
+            uint64_t a = s - b, d = a > b ? a - b : b - a;
+            if (d == 0 || m % d || g_gcd(a, b) != 1) continue;
+            uint64_t l = s / g_gcd(s, d) * d;
+            if (m % l) continue;
+            if (m * a > best) best = m * a;
         }
     }
-    *divs = tmp;
-    return (idx_t)cnt;
-}
-
-seq_t a(idx_t n) {
-    if (n < 1) return 0;
-
-    idx_t *divs = NULL;
-    idx_t dcnt = get_divisors(n, &divs);
-    if (!divs) return 0;
-
-    seq_t best = 0;
-    for (idx_t i = 0; i < dcnt; ++i) {
-        idx_t d1 = divs[i];
-        for (idx_t j = 0; j < dcnt; ++j) {
-            idx_t d2 = divs[j];
-            if (d1 <= d2) continue;          /* need d1 > d2 */
-            if ((d1 & 1) != (d2 & 1)) continue; /* same parity needed */
-
-            idx_t u = (d1 + d2) >> 1;        /* (d1+d2)/2 */
-            idx_t v = (d1 - d2) >> 1;        /* (d1-d2)/2 */
-            if (v == 0) continue;            /* avoid division by zero */
-
-            seq_t prod = (seq_t)n * (seq_t)u;
-            if (prod % v != 0) continue;     /* k must be integer */
-
-            seq_t k = prod / v;
-            if (k <= (seq_t)n) continue;     /* k must be > n to avoid division by zero */
-
-            /* Verify the two divisibility conditions (safety check) */
-            if ((k * (seq_t)n) % (k + (seq_t)n) != 0) continue;
-            if ((k * (seq_t)n) % (k - (seq_t)n) != 0) continue;
-
-            if (k > best) best = k;
-        }
-    }
-    free(divs);
-    return best;
+    return (seq_t)best;
 }

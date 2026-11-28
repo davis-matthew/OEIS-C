@@ -9,7 +9,7 @@
  * Formula:   a(n) = dpf(n)^tpf(n)
  * Range:     u8 n <= 209, u16 n <= 419, u32 n <= 419, u64 n <= 419,
  *            u128 n <= 419, big any n
- * Validated: standard, pass, 98 terms through n = 404 (2026-11-01)
+ * Validated: full, pass, 420 terms through n = 419 (2026-11-20)
  * Helpers:   bigomega_seq, ipow, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            where A377984(n) = 2*sigma(n) - A003961(n)
  * Range:     i8 n <= 80, i16 n <= 2047, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 90 terms through n = 8869 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

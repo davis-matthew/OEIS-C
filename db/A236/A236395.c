@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Fibonacci(prime(n)) mod prime(n)^2
- * Range:     u8 n <= 6, u16 n <= 54, u32 n <= 6152, u64 n <= 20000,
+ * Range:     u8 n <= 6, u16 n <= 54, u32 n <= 4863, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 75 terms through n = 9883 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

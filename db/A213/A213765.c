@@ -12,7 +12,7 @@
  *            sequence (F(0)=0, F(1)=1)
  * Range:     u8 n <= 36, u16 n <= 190, u32 n <= 903, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 75 terms through n = 1728 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   fibonacci
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

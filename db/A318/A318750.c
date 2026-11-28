@@ -10,8 +10,8 @@
  *            whenever a larger n is requested, which is fast enough for n up
  *            to ~10 000
  * Range:     u8 n <= 8, u16 n <= 89, u32 n <= 12319, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 62 terms through n = 8654 (2026-11-03)
+ *            u128 n <= 100000, big n <= 52196
+ * Validated: full, timeout, 52196 terms through n = 52196 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

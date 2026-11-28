@@ -9,7 +9,7 @@
  *            Fibonacci(row) if (row + col) is even, otherwise 0
  * Range:     u8 n <= 92, u16 n <= 300, u32 n <= 1129, u64 n <= 4372,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 71 terms through n = 4833 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            row(n) = ⌊(√(1+8n) – 1)/2⌋ col(n) = n – row(n)*(row(n)+1)/2
  * Range:     u8 n <= 191, u16 n <= 863, u32 n <= 1325, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 107 terms through n = 1248 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            squares or triangular numbers
  * Range:     u8 n <= 113, u16 n <= 250, u32 n <= 250, u64 n <= 250,
  *            u128 n <= 250, big any n
- * Validated: standard, pass, 87 terms through n = 241 (2026-11-03)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

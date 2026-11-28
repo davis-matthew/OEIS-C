@@ -12,7 +12,7 @@
  *            Delannoy(m,r) = Σ_{k=0}^{min(m,r)} binom(m,k) * binom(...
  * Range:     i8 n <= 3, i16 n <= 8, i32 n <= 15, i64 n <= 29, i128 n <= 54,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 175 (2026-11-01)
+ * Validated: full, pass, 181 terms through n = 180 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

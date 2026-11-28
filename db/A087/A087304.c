@@ -8,9 +8,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, look, nonn
  * Formula:   not stated
- * Range:     u8 n <= 2, u16 n <= 20, u32 n <= 206, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9953 (2026-11-01)
+ * Range:     u8 n <= 2, u16 n <= 20, u32 n <= 206, u64 n <= 7010,
+ *            u128 n <= 7010, big n <= 1070
+ * Validated: full, timeout, 1070 terms through n = 1070 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

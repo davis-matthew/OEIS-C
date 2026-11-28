@@ -9,7 +9,7 @@
  *            sqrt(1 + 8*n) which equals 2*k + 1 where * k(k+1)/2 = n
  * Range:     u8 n <= 8255, u16 n <= 10011, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 115 terms through n = 8265 (2026-11-01)
+ * Validated: full, pass, 10012 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

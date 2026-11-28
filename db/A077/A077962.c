@@ -8,7 +8,7 @@
  *            Recurrence derived from (1 + x² + x³) * Σ a(n) xⁿ = 1
  * Range:     i8 n <= 26, i16 n <= 55, i32 n <= 114, i64 n <= 231,
  *            i128 n <= 461, big any n
- * Validated: standard, pass, 76 terms through n = 986 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

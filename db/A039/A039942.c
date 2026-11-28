@@ -10,7 +10,7 @@
  *            a(7)=11, a(8)=17, a(9)=15 i.e. a(10*n+u) = a(n) + a(u)
  * Range:     u8 n <= 50000, u16 n <= 50000, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 85 terms through n = 9640 (2026-11-01)
+ * Validated: full, pass, 50001 terms through n = 50000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

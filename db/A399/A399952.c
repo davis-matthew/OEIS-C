@@ -9,7 +9,7 @@
  *            a(n-2), for n >= 2; a(0) = 0, a(1) = 1
  * Range:     i8 n <= 31, i16 n <= 51, i32 n <= 122, i64 n <= 300,
  *            i128 n <= 604, big any n
- * Validated: standard, pass, 70 terms through n = 8591 (2026-11-10)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} binomial(2*k,k)^3 (OEIS A079727)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 6, u64 n <= 11, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 542 (2026-11-03)
+ * Validated: full, pass, 557 terms through n = 556 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

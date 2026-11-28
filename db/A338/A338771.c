@@ -10,7 +10,7 @@
  *            to a growing limit
  * Range:     u8 n <= 8, u16 n <= 470, u32 n <= 3790, u64 n <= 3790,
  *            u128 n <= 3790, big any n
- * Validated: standard, pass, 70 terms through n = 3601 (2026-11-08)
+ * Validated: full, pass, 3790 terms through n = 3790 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

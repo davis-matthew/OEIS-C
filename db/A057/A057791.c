@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{1≤k≤n, gcd(k,n)=1} k^{n−k}
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 18, u64 n <= 28, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 181 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

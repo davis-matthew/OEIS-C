@@ -10,9 +10,9 @@
  * Formula:   a(1) = a(2) = 0; a(n+1) = the minimum positive integer m such
  *            that a(n-m-1) * a(n-m) = a(n-1) * a(n); a(n+1)=0 if no such m
  *            exists. (This is OEIS A333211.)
- * Range:     u8 n <= 113, u16 n <= 5359, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 95, u16 n <= 4967, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 8896 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

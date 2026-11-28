@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*Fibonacci(n+5) - (n^2 + 4*n + 10)
  * Range:     u8 n <= 7, u16 n <= 18, u32 n <= 41, u64 n <= 87, u128 n <= 179,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 770 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

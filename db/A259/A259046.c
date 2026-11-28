@@ -11,7 +11,7 @@
  *            (m = k is the single-digit case.)
  * Range:     u8 n <= 15, u16 n <= 44, u32 n <= 76, u64 n <= 76, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 76 (2026-11-07)
+ * Validated: full, pass, 77 terms through n = 76 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

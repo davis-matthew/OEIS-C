@@ -10,7 +10,7 @@
  *            4*a(n-3)+4*a(n-4)-4*a(n-6)+8*a(n-7)-4*a(n-8) (n>=8)
  * Range:     u8 n <= 12, u16 n <= 22, u32 n <= 40, u64 n <= 77, u128 n <= 150,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 964 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,7 +28,7 @@ seq_t a(idx_t n) {
 
     /* allocate or grow cache to accommodate n */
     if (cache_size <= n) {
-        idx_t new_size = (cache_size == 0 ? 8 : n + 1);
+        idx_t new_size = (n + 1 < 8 ? 8 : n + 1);
         seq_t *tmp = mem_resize(seq_t, cache, new_size);
         if (!tmp) return (seq_t)0;  /* allocation failed – return 0 */
         cache = tmp;

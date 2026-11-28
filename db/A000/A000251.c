@@ -11,7 +11,7 @@
  *            center: height-3 rooted trees minus those with f...
  * Range:     u8 n <= 12, u16 n <= 21, u32 n <= 43, u64 n <= 95, u128 n <= 214,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 8230 (2026-11-01)
+ * Validated: full, pass, 9280 terms through n = 9286 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

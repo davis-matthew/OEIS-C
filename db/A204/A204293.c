@@ -11,7 +11,7 @@
  *            in OEIS A204293.)
  * Range:     u8 n <= 260, u16 n <= 756, u32 n <= 2518, u64 n <= 5049,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 101 terms through n = 5043 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

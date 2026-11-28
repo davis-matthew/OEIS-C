@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of non-abelian groups of order prime(n)^6
  * Range:     u8 none, u16 n <= 34, u32 n <= 1229, u64 n <= 1229,
  *            u128 n <= 1229, big any n
- * Validated: standard, pass, 59 terms through n = 1120 (2026-11-01)
+ * Validated: full, pass, 1229 terms through n = 1229 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

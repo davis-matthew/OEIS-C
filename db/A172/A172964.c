@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*(n^3 - 9*n + 12)/2 (for n>=5); a(1)=0, a(2)=4, a(3)=18,
  *            a(4)=92
- * Range:     u8 n <= 5, u16 n <= 19, u32 n <= 264, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 19, u32 n <= 256, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 968 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

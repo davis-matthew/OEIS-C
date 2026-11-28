@@ -10,9 +10,9 @@
  *            order, and A124767(n) is the number of maximal runs in that
  *            composition. The compositions are obtained from the integer n
  *            itself: take the set of positions of 1's in the reve...
- * Range:     u8 n <= 86, u16 n <= 86, u32 n <= 86, u64 n <= 86, u128 n <= 86,
- *            big any n
- * Validated: partial, pass, 87 terms through n = 86 (2026-11-01)
+ * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

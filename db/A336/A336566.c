@@ -8,9 +8,9 @@
  * Formula:   a(n) = gcd(A057723(n)-n, n-A308135(n)), with A057723(n) =
  *            prod_{p^e||n} (p+...+p^e), A308135(n) = sigma(n) - A057723(n);
  *            gcd taken of absolute values
- * Range:     u8 n <= 256, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 209, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 105 terms through n = 9710 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

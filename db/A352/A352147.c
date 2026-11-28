@@ -7,7 +7,7 @@
  * Formula:   a(0)=1; a(n)=∑_{k=1..n} ((-1)^k*(k-1)!-1) * C(n,k) * a(n-k)
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 9, i64 n <= 16, i128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 398 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 399 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

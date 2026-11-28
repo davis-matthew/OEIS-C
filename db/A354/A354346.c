@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = 2*n - A064989( sigma( sigma( A003961(n) ) ) )
- * Range:     i8 n <= 11, i16 n <= 755, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 11, i16 n <= 383, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 91 terms through n = 9436 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, is_prime, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

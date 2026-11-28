@@ -11,7 +11,7 @@
  *            and b(p^e) = b(p)·b(p^(e−1)) − p²·b(p^(e−2)) for e≥2
  * Range:     i8 n <= 35, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 87 terms through n = 877 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   isqrt_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

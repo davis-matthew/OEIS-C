@@ -10,7 +10,7 @@
  *            (h,5)=1, eps(s) = Sum_{i=1..s} 1/5^i, eps(-1) = -∞
  * Range:     u8 n <= 9, u16 n <= 19, u32 n <= 49, u64 n <= 99, u128 n <= 224,
  *            big any n
- * Validated: standard, pass, 74 terms through n = 4665 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

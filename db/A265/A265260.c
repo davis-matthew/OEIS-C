@@ -11,7 +11,7 @@
  *            dynamic-programming sieve over square parts
  * Range:     u8 n <= 267, u16 n <= 831, u32 n <= 831, u64 n <= 831,
  *            u128 n <= 831, big any n
- * Validated: standard, pass, 122 terms through n = 801 (2026-11-03)
+ * Validated: full, pass, 832 terms through n = 831 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

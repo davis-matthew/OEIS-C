@@ -9,9 +9,9 @@
  *            2*n*(5*n-11)*a(n) = 3*(15*n^2-53*n+40)*a(n-1) -
  *            3*(5*n^2-21*n+20)*a(n-2) - 2*(2*n-5)*(5*n-6)*a(n-3) Initial
  *            values: a(0)=1, a(1)=1, a(2)=2
- * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 37, u128 n <= 69,
+ * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 37, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 989 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

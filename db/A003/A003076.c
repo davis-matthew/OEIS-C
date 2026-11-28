@@ -7,9 +7,9 @@
  * Formula:   a(n) = A000196(n*100^n) mod 10, computed by the decimal
  *            digit-by-digit (long-hand) square root algorithm on base-10^9
  *            limbs
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9534 (2026-11-01)
+ * Range:     u8 n <= 8210, u16 n <= 8291, u32 n <= 8311, u64 n <= 8317,
+ *            u128 n <= 8316, big n <= 8321
+ * Validated: full, timeout, 8321 terms through n = 8321 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

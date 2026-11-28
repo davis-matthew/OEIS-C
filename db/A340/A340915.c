@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of ways to write n as an ordered sum of 8 squares
  *            of positive integers
  * Range:     u8 n <= 24, u16 n <= 128, u32 n <= 4031, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 73 terms through n = 9979 (2026-11-03)
+ *            u128 n <= 20000, big n <= 14890
+ * Validated: full, timeout, 14883 terms through n = 14890 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

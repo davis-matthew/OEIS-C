@@ -8,7 +8,7 @@
  *            Σ_{s=1}^{⌊n/2⌋} [s is nonprime] * a(n-2s) (a(0)=1)
  * Range:     u8 n <= 27, u16 n <= 53, u32 n <= 105, u64 n <= 211,
  *            u128 n <= 419, big any n
- * Validated: standard, pass, 70 terms through n = 9836 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

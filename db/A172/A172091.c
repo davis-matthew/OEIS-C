@@ -11,7 +11,7 @@
  *            (2^{j+1}-1), * with c(0)=c(1)=1
  * Range:     i8 n <= 10, i16 n <= 21, i32 n <= 36, i64 n <= 66, i128 n <= 136,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1187 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

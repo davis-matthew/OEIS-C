@@ -11,7 +11,7 @@
  *            (100*m^2+132*m+41) + 9*(2*m+1)*(-1)^(m-3)
  * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 40, u64 n <= 100, u128 n <= 222,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 958 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

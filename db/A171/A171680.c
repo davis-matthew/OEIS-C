@@ -7,7 +7,7 @@
  * Formula:   a(n) = fibonacci(2*n)^3 - fibonacci(3*n-1)^2 - fibonacci(6*n-8)
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 9, i64 n <= 17, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 608 (2026-11-01)
+ * Validated: full, pass, 700 terms through n = 700 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

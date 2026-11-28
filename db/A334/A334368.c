@@ -8,9 +8,9 @@
  * Formula:   a(n) = ∑_{d|n, d<n} μ(d)² • μ(n/d)² • μ(n-d)² (i.e. count the
  *            proper divisors d of n such that d, n/d and n-d are all
  *            square‑free)
- * Range:     u8 n <= 774, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 108 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

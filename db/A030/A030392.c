@@ -11,7 +11,7 @@
  *            consecutive zeros, and returns the required length. It wo...
  * Range:     u8 n <= 761, u16 n <= 761, u32 n <= 761, u64 n <= 761,
  *            u128 n <= 761, big any n
- * Validated: standard, pass, 107 terms through n = 721 (2026-11-01)
+ * Validated: full, pass, 761 terms through n = 761 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

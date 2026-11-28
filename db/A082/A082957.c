@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the n‑th smallest integer k such that sigma(2*k) <
  *            sigma(2*k+1)
- * Range:     u8 n <= 3, u16 n <= 1365, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 483, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9984 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

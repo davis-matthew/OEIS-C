@@ -9,7 +9,7 @@
  *            counting the skipped values
  * Range:     u8 n <= 113, u16 n <= 14301, u32 n <= 14301, u64 n <= 14301,
  *            u128 n <= 14301, big any n
- * Validated: standard, pass, 78 terms through n = 9904 (2026-11-07)
+ * Validated: full, pass, 14301 terms through n = 14301 (2026-11-20)
  * Helpers:   omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

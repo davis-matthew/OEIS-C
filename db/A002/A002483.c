@@ -9,7 +9,7 @@
  *            2*x*Product_{k>0} (1 - x^(8*k))^3)
  * Range:     i8 n <= 4224, i16 n <= 10201, i32 n <= 10201, i64 n <= 10201,
  *            i128 n <= 10201, big any n
- * Validated: standard, pass, 101 terms through n = 9305 (2026-11-01)
+ * Validated: full, pass, 10202 terms through n = 10201 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

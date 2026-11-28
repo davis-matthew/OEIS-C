@@ -8,7 +8,7 @@
  *            m = 1, 2, ... and keep the new maxima)
  * Range:     u8 n <= 15, u16 n <= 69, u32 n <= 77, u64 n <= 77, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 77 (2026-11-07)
+ * Validated: full, pass, 77 terms through n = 77 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

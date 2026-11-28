@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = ((p-1)/2)! mod p, where p is the nth odd prime
- * Range:     u8 n <= 53, u16 n <= 6541, u32 n <= 9131, u64 n <= 9999,
+ * Range:     u8 n <= 53, u16 n <= 6541, u32 n <= 8953, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 83 terms through n = 9904 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

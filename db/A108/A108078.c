@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)! * Product_{i=1..n-1} (i+1)! * (n-i)!
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 6, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 30 (2026-11-01)
+ * Validated: full, pass, 33 terms through n = 32 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

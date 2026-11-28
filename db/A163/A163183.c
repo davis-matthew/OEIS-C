@@ -9,9 +9,9 @@
  *            ascending * order, tests each for the condition by computing the
  *            multiplicative * order of 2 modulo p, and caches the found
  *            terms. * * The algorithm uses a simple Sieve of Era...
- * Range:     u8 n <= 15, u16 n <= 1776, u32 n <= 2300, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 1419, u32 n <= 1894, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 8803 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

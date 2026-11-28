@@ -7,7 +7,7 @@
  * Formula:   a(n) = numerator of binomial(2n,n)^3 * (42n+5) / 2^(12n+4)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 11, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 542 (2026-11-01)
+ * Validated: full, pass, 556 terms through n = 555 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            expression, and returns the value
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 13, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 355 (2026-11-03)
+ * Validated: full, pass, 385 terms through n = 384 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            when r is even
  * Range:     u8 n <= 20, u16 n <= 54, u32 n <= 124, u64 n <= 299,
  *            u128 n <= 783, big any n
- * Validated: standard, pass, 71 terms through n = 7483 (2026-11-03)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            24*2^n - 50*3^n + 35*4^n - 10*5^n + 6^n
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 12, i64 n <= 24, i128 n <= 49,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 291 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

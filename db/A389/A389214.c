@@ -10,9 +10,9 @@
  *            p_i) * where σ is the sum of all divisors, * U is the sum of
  *            unitary divisors, and the product runs over all primes p_i
  *            dividing k
- * Range:     u8 n <= 8, u16 n <= 1202, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 453, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9960 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

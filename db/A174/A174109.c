@@ -8,9 +8,9 @@
  * Formula:   a(n) is the triangle entry T(r,k,8) read by rows. T(r,k,q) =
  *            c(r,q)/(c(k,q)*c(r-k,q)), c(n,q) = ∏_{j=1..n} (j+q)!/(j-1)! with
  *            q = 8. a(0) = 1
- * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 47, u64 n <= 111, u128 n <= 308,
+ * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 45, u64 n <= 111, u128 n <= 198,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 4952 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

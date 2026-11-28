@@ -10,7 +10,7 @@
  *            A(x)=1/(1‑x·B(x)) with B(x)=A(x/(1‑x))/(1‑x)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 23, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 526 (2026-11-03)
+ * Validated: full, pass, 575 terms through n = 574 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

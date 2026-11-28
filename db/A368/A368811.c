@@ -10,7 +10,7 @@
  *            k); a(n)=1 for odd n. Computed by search
  * Range:     u8 n <= 29, u16 n <= 59, u32 n <= 109, u64 n <= 197,
  *            u128 n <= 419, big any n
- * Validated: standard, pass, 116 terms through n = 9971 (2026-11-10)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

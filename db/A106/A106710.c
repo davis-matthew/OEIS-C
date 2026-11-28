@@ -8,7 +8,7 @@
  * Formula:   a(n) = 26^n - 26*25^(n-1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 692 (2026-11-01)
+ * Validated: full, pass, 706 terms through n = 706 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

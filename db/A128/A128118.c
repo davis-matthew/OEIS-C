@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 555, u16 n <= 555, u32 n <= 555, u64 n <= 555,
  *            u128 n <= 555, big any n
- * Validated: standard, pass, 121 terms through n = 518 (2026-11-03)
+ * Validated: full, pass, 555 terms through n = 555 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

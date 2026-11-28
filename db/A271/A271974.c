@@ -7,9 +7,9 @@
  * Keywords:  sign, easy
  * Formula:   a(n) = (prime(n) mod 4 == 1) ? (1 + prime(n))/2 : (1 -
  *            prime(n))/2
- * Range:     i8 n <= 31, i16 n <= 4080, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 31, i16 n <= 3512, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9652 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

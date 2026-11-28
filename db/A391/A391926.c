@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, tabl
  * Formula:   not stated
- * Range:     u8 n <= 764, u16 n <= 10440, u32 n <= 10440, u64 n <= 10440,
+ * Range:     u8 n <= 220, u16 n <= 5283, u32 n <= 10440, u64 n <= 10440,
  *            u128 n <= 10440, big any n
- * Validated: standard, pass, 121 terms through n = 9744 (2026-11-01)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

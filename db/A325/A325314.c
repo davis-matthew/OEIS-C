@@ -12,7 +12,7 @@
  *            formulas for sigma(n) and prod(1+p)
  * Range:     i8 n <= 95, i16 n <= 12599, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 99 terms through n = 8238 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

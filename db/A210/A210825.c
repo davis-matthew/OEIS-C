@@ -9,7 +9,7 @@
  *            else b(m) = 0
  * Range:     i8 n <= 1035, i16 n <= 1035, i32 n <= 1035, i64 n <= 1035,
  *            i128 n <= 1035, big any n
- * Validated: standard, pass, 99 terms through n = 942 (2026-11-01)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

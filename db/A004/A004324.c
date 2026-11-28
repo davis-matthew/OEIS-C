@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(3n, n-6) = Product_{i=0..n-7} (3n-i)/(i+1)
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 15, u64 n <= 27, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 1000 (2026-11-01)
+ * Validated: full, pass, 995 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

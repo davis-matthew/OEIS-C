@@ -10,7 +10,7 @@
  *            shifts each prime factor of its argument to the next prime
  * Range:     u8 n <= 46, u16 n <= 558, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 90 terms through n = 9805 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   ipow_i32, is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n-1} (3*k+1)*a(k)*a(n-k-1), a(0)=1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 367 (2026-11-03)
+ * Validated: full, pass, 379 terms through n = 378 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            of calls * is fast. Primality test uses the provided
  *            is_prime_big, which works for * all seq_t sizes (bytes, words,
  *            or arbitrary precision)
- * Range:     u8 n <= 4, u16 n <= 673, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 652, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 999 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

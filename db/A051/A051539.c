@@ -8,7 +8,7 @@
  * Formula:   a(n) = lcm{1, 5, 9, 13, …, 4n+1} (OEIS A051539)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 9, u64 n <= 17, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 849 (2026-11-03)
+ * Validated: full, pass, 867 terms through n = 866 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

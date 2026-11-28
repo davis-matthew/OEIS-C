@@ -11,9 +11,9 @@
  *            Each row n lists the partitions in decreasing order of the
  *            number of parts; within each partition the parts appear in
  *            increasing order
- * Range:     u8 n <= 1362, u16 n <= 10350, u32 n <= 10350, u64 n <= 10350,
+ * Range:     u8 n <= 1298, u16 n <= 10350, u32 n <= 10350, u64 n <= 10350,
  *            u128 n <= 10350, big any n
- * Validated: standard, pass, 115 terms through n = 8719 (2026-11-01)
+ * Validated: full, pass, 10350 terms through n = 10350 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

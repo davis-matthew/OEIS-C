@@ -10,7 +10,7 @@
  *            C(n,k)
  * Range:     u8 n <= 58, u16 n <= 178, u32 n <= 610, u64 n <= 2307,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 94 terms through n = 4938 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

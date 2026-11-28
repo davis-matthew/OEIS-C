@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{p^e||n} p^{ (∏ e_i) * (e+1)/2 }
  * Range:     u8 n <= 15, u16 n <= 47, u32 n <= 143, u64 n <= 431,
  *            u128 n <= 2591, big any n
- * Validated: standard, pass, 75 terms through n = 9282 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            k^2 mod n (for n ≥ 1, k = 0 … n–1) row by row. The function
  *            finds the triangle row containing the (1‑based) index n by
  *            binary search on the triangular partial sums m*(m+1)/2
- * Range:     u8 n <= 169, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 152, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 107 terms through n = 1275 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

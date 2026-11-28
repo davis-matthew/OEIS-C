@@ -12,7 +12,7 @@
  *            contributions are combined as real integers; all i...
  * Range:     i8 n <= 11, i16 n <= 44, i32 n <= 167, i64 n <= 666,
  *            i128 n <= 2599, big any n
- * Validated: standard, pass, 99 terms through n = 9176 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

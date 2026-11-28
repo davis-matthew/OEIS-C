@@ -9,7 +9,7 @@
  *            e>=3 (a(n) = product over prime powers in n of a(p^e))
  * Range:     i8 n <= 2, i16 n <= 9, i32 n <= 73, i64 n <= 6169,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 9785 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

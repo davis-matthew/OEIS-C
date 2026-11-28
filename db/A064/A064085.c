@@ -11,7 +11,7 @@
  *            over the divisors d of n that are not prime p...
  * Range:     u8 n <= 19, u16 n <= 27, u32 n <= 51, u64 n <= 83, u128 n <= 153,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 986 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

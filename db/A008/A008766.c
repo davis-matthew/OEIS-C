@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = round((2*(n+5)^3 - 15*(n+5)^2 + 60*(n+5) - (n+5 mod
  *            2==0?110:65))/144)
- * Range:     u8 n <= 1, u16 n <= 29, u32 n <= 1416, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 29, u32 n <= 1287, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9436 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

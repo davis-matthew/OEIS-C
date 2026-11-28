@@ -12,7 +12,7 @@
  *            a(11)=641775, a(12)=1736910
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 19, u64 n <= 41, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -52,9 +52,11 @@ seq_t a(idx_t n)
     }
 
     /* enlarge storage if required */
-    if (n > (idx_t)cache_cap) {
+    /* buf[n] is written, so the capacity must exceed n (the old check n > cap
+       let n == cap write one past the end and corrupt the heap) */
+    if (n >= (idx_t)cache_cap) {
         size_t new_cap = cache_cap;
-        while (new_cap < (size_t)n) new_cap <<= 1;      /* double until large enough */
+        while (new_cap <= (size_t)n) new_cap <<= 1;     /* double until large enough */
         seq_t *tmp = mem_resize(seq_t, cache, new_cap);
         if (!tmp) return 0;                                /* allocation failure */
         cache = tmp;

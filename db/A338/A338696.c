@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of triples (x,y,z) with x,y ≥ 0 integers, z any
  *            integer, such that n = x^3 + y^2 + z*(3*z+2)
- * Range:     u8 n <= 4, u16 n <= 995, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 1364, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9876 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

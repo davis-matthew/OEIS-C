@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1 + x^k)^2 (1 – x^{2k}) (1
  *            – x^{3k}) (1 – x^{6k})
- * Range:     u8 n <= 9065, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9930 (2026-11-01)
+ * Range:     u8 n <= 7866, u16 n <= 7875, u32 n <= 7890, u64 n <= 7983,
+ *            u128 n <= 7921, big n <= 7926
+ * Validated: full, timeout, 7927 terms through n = 7926 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

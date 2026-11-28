@@ -8,7 +8,7 @@
  *            Product_{i>0} (1-x^prime(i))/(1-x^i)
  * Range:     u8 n <= 29, u16 n <= 75, u32 n <= 210, u64 n <= 647,
  *            u128 n <= 2145, big any n
- * Validated: standard, pass, 72 terms through n = 4796 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

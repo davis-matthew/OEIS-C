@@ -9,7 +9,7 @@
  *            triple condition i>j<k or i<=j>=k
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 15, u64 n <= 24, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 473 (2026-11-03)
+ * Validated: full, pass, 486 terms through n = 485 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

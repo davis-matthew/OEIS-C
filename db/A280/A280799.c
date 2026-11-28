@@ -7,9 +7,9 @@
  * Formula:   a(n) = sum of positions of 1→0 transitions in the binary
  *            expansion of φ(n) (positions counted from 1 at the
  *            least‑significant bit)
- * Range:     u8 n <= 1318, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 257, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 125 terms through n = 9610 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

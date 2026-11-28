@@ -8,7 +8,7 @@
  *            n-1-m). a(0) = 1. See OEIS A295268
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 16, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 351 (2026-11-01)
+ * Validated: full, pass, 380 terms through n = 379 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

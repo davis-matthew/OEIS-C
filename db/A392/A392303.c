@@ -12,7 +12,7 @@
  *            or x<0 or y<0, N(0,0)=1, and returns a(n)=...
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 23, u64 n <= 42, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1830 (2026-11-03)
+ * Validated: full, pass, 1831 terms through n = 1830 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

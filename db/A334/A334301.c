@@ -11,7 +11,7 @@
  *            order)
  * Range:     u8 n <= 3615, u16 n <= 3615, u32 n <= 3615, u64 n <= 3615,
  *            u128 n <= 3615, big any n
- * Validated: standard, pass, 103 terms through n = 3551 (2026-11-03)
+ * Validated: full, pass, 3615 terms through n = 3615 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

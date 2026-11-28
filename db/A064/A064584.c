@@ -7,7 +7,7 @@
  * Formula:   a(n) = q^6*(q^2-1)*(q^6+1), where q^2 = 3^(2*n+1)
  * Range:     u8 none, u16 n <= 0, u32 n <= 0, u64 n <= 2, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 50 (2026-11-01)
+ * Validated: full, pass, 51 terms through n = 50 (2026-11-20)
  * Helpers:   ipow_u32_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

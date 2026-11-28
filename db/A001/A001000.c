@@ -9,8 +9,8 @@
  *            fraction pair (p/q, r/s) of order n, there exists integer k with
  *            p/q < k/m < r/s
  * Range:     u8 n <= 19, u16 n <= 271, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 953 (2026-11-01)
+ *            u128 n <= 1000, big n <= 827
+ * Validated: full, timeout, 827 terms through n = 827 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = length of transient part in iteration of the unitary
  *            proper divisor sum (A063919) starting at n
- * Range:     u8 n <= 1344, u16 n <= 87359, u32 n <= 87360, u64 n <= 87360,
- *            u128 n <= 87360, big any n
- * Validated: standard, pass, 121 terms through n = 9984 (2026-11-01)
+ * Range:     u8 n <= 209, u16 n <= 1397, u32 n <= 19865, u64 n <= 51041,
+ *            u128 n <= 52841, big n <= 51557
+ * Validated: full, timeout, 51557 terms through n = 51557 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

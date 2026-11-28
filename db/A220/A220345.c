@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = J_2(n) / λ(n) where J_2(n) = n^2∏_{p|n}(1‑1/p^2) (Jordan
  *            totient of order 2) and λ(n) is Carmichael’s λ-function
- * Range:     u8 n <= 16, u16 n <= 625, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9535 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

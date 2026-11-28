@@ -9,7 +9,7 @@
  *            smallest-prime-factor sieve
  * Range:     i8 n <= 3464, i16 n <= 10200, i32 n <= 10200, i64 n <= 10200,
  *            i128 n <= 10200, big any n
- * Validated: standard, pass, 114 terms through n = 9098 (2026-11-08)
+ * Validated: full, pass, 10200 terms through n = 10200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

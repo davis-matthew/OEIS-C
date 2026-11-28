@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n - 10*floor((n-1)/10))*(11^floor((n+9)/10) - 1)/10
  * Range:     u8 n <= 21, u16 n <= 44, u32 n <= 91, u64 n <= 183,
  *            u128 n <= 370, big any n
- * Validated: standard, pass, 65 terms through n = 968 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = numerator of n / ( sum_{k=1}^n 1/(k(2k-1)) ) * in lowest
  *            terms. The function reduces the fraction * n / S, where S = sum
  *            1/hk, and returns the reduced numerator
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 21, u128 n <= 43,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 21, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 975 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

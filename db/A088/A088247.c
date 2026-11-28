@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, nice
  * Formula:   a(n) = sorted list of all prime powers p^k with p prime, k >= 3,
  *            and p^k >= 16
- * Range:     u8 none, u16 none, u32 n <= 403, u64 n <= 10000, u128 n <= 10000,
+ * Range:     u8 none, u16 none, u32 n <= 42, u64 n <= 10000, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 9893 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            function) maps each bit k of n to bit 2k (i.e., inserts a zero
  *            bit between consecutive bits). PSF(n) can be computed by
  *            iterating over the set bits of n and accumulating 1ULL << (2*k)
- * Range:     u8 n <= 23, u16 n <= 425, u32 n <= 1023, u64 n <= 1023,
+ * Range:     u8 n <= 23, u16 n <= 369, u32 n <= 1023, u64 n <= 1023,
  *            u128 n <= 1023, big any n
- * Validated: standard, pass, 75 terms through n = 996 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1023 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

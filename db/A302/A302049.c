@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 if n = prime(k)*prime(k+1) for some k, else 0
  * Range:     u8 n <= 67591, u16 n <= 67591, u32 n <= 67591, u64 n <= 67591,
  *            u128 n <= 67591, big any n
- * Validated: standard, pass, 136 terms through n = 9738 (2026-11-01)
+ * Validated: full, pass, 67591 terms through n = 67591 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

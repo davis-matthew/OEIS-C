@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   not stated
- * Range:     u8 n <= 2, u16 n <= 28, u32 n <= 6266, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9691 (2026-11-01)
+ * Range:     u8 n <= 2, u16 n <= 28, u32 n <= 7328, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7486
+ * Validated: full, timeout, 7486 terms through n = 7486 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

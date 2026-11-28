@@ -9,9 +9,9 @@
  *            2*(17*n-39)*a(n-2) + 6*(-8*n+27)*a(n-3) + (25*n-114)*a(n-4) +
  *            2*(-n+6)*a(n-5) = 0, with initial values a(0)=1, a(1)=1, a(2)=2,
  *            a(3)=5, a(4)=14
- * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 33, u128 n <= 61,
+ * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 33, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 975 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            8(i–1) with b_1 ≤ b_2 ≤ … ≤ b_k, b_i ≥ 1
  * Range:     u8 n <= 67, u16 n <= 178, u32 n <= 534, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 87 terms through n = 956 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

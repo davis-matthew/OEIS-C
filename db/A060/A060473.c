@@ -7,9 +7,9 @@
  * Keywords:  easy, frac, nice, nonn
  * Formula:   a(n) = φ(n) / gcd(φ(n), n+1) (the numerator of the reduced
  *            fraction φ(n)/(n+1))
- * Range:     u8 n <= 257, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 99 terms through n = 883 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

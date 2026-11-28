@@ -11,7 +11,7 @@
  *            2n*a(n) = A'(n) + Sum + E with E = (2m+1)(m+1)A'(m),...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 287 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   central_binomial, gcd_u64, pow3, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            C(2m,2k+1) * T_{2k+1} * T_{2(m-1-k)+1} (m ≥ 1)
  * Range:     i8 n <= 6, i16 n <= 10, i32 n <= 16, i64 n <= 24, i128 n <= 38,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 98 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

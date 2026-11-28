@@ -11,7 +11,7 @@
  *            u_{n+1}=2u_n+3v_n, v_{n+1}=u_n+2v_n, starting from (8,4)
  * Range:     u8 none, u16 none, u32 n <= 1, u64 n <= 2, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 141 (2026-11-03)
+ * Validated: full, pass, 145 terms through n = 145 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

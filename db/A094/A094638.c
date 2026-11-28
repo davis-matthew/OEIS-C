@@ -13,7 +13,7 @@
  *            - (r-1)*r/2, and T(r,c) = |s(r,r+1-c)|
  * Range:     u8 n <= 19, u16 n <= 41, u32 n <= 100, u64 n <= 246,
  *            u128 n <= 623, big any n
- * Validated: standard, pass, 71 terms through n = 1299 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1326 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

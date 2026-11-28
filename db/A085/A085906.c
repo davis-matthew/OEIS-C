@@ -9,9 +9,9 @@
  *            = 0 for k >= 3 * p == 3: a(3) = 2 * a(9) = -3 * a(3^k) = 0 for k
  *            >= 3 * p >= 5: a(p) = -1 * a(p^k) = 0 for k >= 2 * The sequence
  *            is multiplicative: a(mn) = a(m)·a(n) f...
- * Range:     i8 n <= 65537, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 1282, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9692 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

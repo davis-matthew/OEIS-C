@@ -8,7 +8,7 @@
  *            computed by its Aitken array reduced mod n (search)
  * Range:     u8 n <= 73, u16 n <= 4900, u32 n <= 4900, u64 n <= 4900,
  *            u128 n <= 4900, big any n
- * Validated: standard, pass, 82 terms through n = 3897 (2026-11-08)
+ * Validated: full, pass, 4900 terms through n = 4900 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

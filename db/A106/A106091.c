@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   primes p such that 7p+12 and 12p+7 are primes
- * Range:     u8 n <= 19, u16 n <= 642, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9126 (2026-11-03)
+ * Range:     u8 n <= 19, u16 n <= 642, u32 n <= 3717, u64 n <= 3726,
+ *            u128 n <= 3767, big n <= 3689
+ * Validated: full, timeout, 3689 terms through n = 3689 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

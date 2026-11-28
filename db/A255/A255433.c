@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{k=0..n} (k^3+1) (OEIS A255433)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 116 (2026-11-01)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

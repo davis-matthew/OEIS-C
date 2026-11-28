@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma_3(n) - sigma_2(n) - sigma_1(n)
  * Range:     i8 n <= 5, i16 n <= 31, i32 n <= 1223, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 7200 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

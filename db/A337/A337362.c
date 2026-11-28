@@ -8,7 +8,7 @@
  * Formula:   a(n) = τ(n)(τ(n)+1)/2 - #{ d | n : d+1 | n }
  * Range:     u8 n <= 359, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 97 terms through n = 7543 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

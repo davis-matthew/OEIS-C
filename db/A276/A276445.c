@@ -12,7 +12,7 @@
  *            = n-A004001(n)+1), else a(n) = A000069(1+a(A004001(n)-1))
  * Range:     u8 n <= 255, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 98 terms through n = 6886 (2026-11-08)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

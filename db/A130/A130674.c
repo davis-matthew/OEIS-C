@@ -7,7 +7,7 @@
  * Formula:   a(n) = d(n)! where d(n) is the number of divisors of n
  * Range:     u8 n <= 11, u16 n <= 35, u32 n <= 119, u64 n <= 359,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

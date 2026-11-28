@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥0} (1 - x^(5k+1))^-(5k+1)
  * Range:     u8 n <= 21, u16 n <= 44, u32 n <= 107, u64 n <= 271,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 66 terms through n = 1976 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

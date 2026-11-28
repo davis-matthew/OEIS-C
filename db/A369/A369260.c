@@ -10,9 +10,9 @@
  *            [sigma(n), A342671(n)], where A342671(n) = gcd(sigma(n),
  *            A003961(n)); computed by scanning n = 1.. and numbering distinct
  *            pairs by first occurrence
- * Range:     u8 n <= 55, u16 n <= 2664, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 55, u16 n <= 2095, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 110 terms through n = 9863 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd, ipow_idx, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            v_p((2m+1)!) - v_p(m!) - v_p((m+2)!) for odd primes p
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 3028 (2026-11-01)
+ * Validated: full, pass, 3328 terms through n = 3327 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

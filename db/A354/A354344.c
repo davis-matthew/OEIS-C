@@ -9,7 +9,7 @@
  *            (p+1)/2 prime (p in A005383, p > 5); else 0
  * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
  *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 141 terms through n = 9796 (2026-11-10)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

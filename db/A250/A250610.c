@@ -9,7 +9,7 @@
  * Formula:   a(n) = 128 + 2^(7+n) + 410*n + 219*n^2
  * Range:     u8 none, u16 n <= 8, u32 n <= 24, u64 n <= 56, u128 n <= 120,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 171 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

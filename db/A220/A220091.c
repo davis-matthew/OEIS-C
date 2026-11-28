@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of pairs (p,q) of primes such that p > q, p, q,
  *            6*q-1, 6*q+1 are all prime, and n = p + q if n is even n = p +
  *            2*q if n is odd (i.e. n = p + q + (n mod 2)*q)
- * Range:     u8 n <= 99, u16 n <= 99999, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 116 terms through n = 9431 (2026-11-03)
+ * Range:     u8 n <= 99, u16 n <= 21951, u32 n <= 74016, u64 n <= 73809,
+ *            u128 n <= 72103, big n <= 50556
+ * Validated: full, timeout, 50556 terms through n = 50556 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

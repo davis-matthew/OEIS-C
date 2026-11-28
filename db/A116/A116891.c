@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = gcd(n! + 1, nⁿ + 1)
- * Range:     u8 n <= 130, u16 n <= 32774, u32 n <= 80001, u64 n <= 80001,
- *            u128 n <= 80001, big any n
- * Validated: standard, pass, 117 terms through n = 9488 (2026-11-01)
+ * Range:     u8 n <= 130, u16 n <= 6242, u32 n <= 6278, u64 n <= 6225,
+ *            u128 n <= 6320, big n <= 6310
+ * Validated: full, timeout, 6310 terms through n = 6310 (2026-11-20)
  * Helpers:   powmod_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

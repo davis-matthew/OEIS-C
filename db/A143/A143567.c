@@ -8,7 +8,7 @@
  *            a(n-1-3k) / (6^k * k! * (n-1-3k)! )
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 15, u64 n <= 24, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 97 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

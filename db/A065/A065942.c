@@ -8,7 +8,7 @@
  *            algorithm with cancellation of common factors using gcd
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 25, u64 n <= 49, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 2254 (2026-11-01)
+ * Validated: full, pass, 2417 terms through n = 2416 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into distinct parts ≥ 2
  *            (generating function ∏_{k≥2}(1+x^k))
  * Range:     u8 n <= 33, u16 n <= 85, u32 n <= 249, u64 n <= 813,
- *            u128 n <= 2862, big any n
- * Validated: standard, pass, 76 terms through n = 8720 (2026-11-01)
+ *            u128 n <= 2862, big n <= 5270
+ * Validated: full, timeout, 5271 terms through n = 5270 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

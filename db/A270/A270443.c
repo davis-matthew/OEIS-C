@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = Smallest integer m ≥ 1 such that τ(n^m) > n, where τ(x)
  *            is the number of divisors of x
- * Range:     u8 n <= 244, u16 n <= 500, u32 n <= 500, u64 n <= 500,
+ * Range:     u8 n <= 167, u16 n <= 500, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 96 terms through n = 472 (2026-11-01)
+ * Validated: full, pass, 499 terms through n = 500 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

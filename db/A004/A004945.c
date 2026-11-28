@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = round(n*(123+55*sqrt(5))/2) = floor((123*n + 1 +
  *            floor(sqrt(15125*n^2)))/2)
- * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 1305, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 532, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 8751 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

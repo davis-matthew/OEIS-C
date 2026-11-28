@@ -10,9 +10,9 @@
  *            that grows as needed. It is valid for any seq_t type that
  *            supports the required arithmetic and the gcd and floor_sqrt
  *            utilities
- * Range:     u8 n <= 37, u16 n <= 7395, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 37, u16 n <= 9917, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9985 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

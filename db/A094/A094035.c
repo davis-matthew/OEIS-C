@@ -9,7 +9,7 @@
  *            141*exp(2*n) + 50*exp(n) - 6) / 24
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 17, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 836 (2026-11-01)
+ * Validated: full, pass, 846 terms through n = 845 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

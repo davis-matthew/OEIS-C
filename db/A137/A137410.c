@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5*a(n-1)+6, a(0) = -1 (i.e. a(n) = (5^n‑3)/2)
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 13, i64 n <= 27, i128 n <= 55,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 100 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

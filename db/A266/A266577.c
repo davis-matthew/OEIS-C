@@ -5,46 +5,31 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = ((2^(row+1)+1)^(col-1)+1)/2 read by descending
- *            antidiagonals
- * Range:     u8 n <= 10, u16 n <= 23, u32 n <= 57, u64 n <= 124,
+ * Formula:   T(n,k) = ((2^(n+1) + 1)^(k-1) + 1)/2; descending antidiagonals, entry pos = 0..t-1
+ *            of antidiagonal t has n = pos + 1, k = t - pos (exact)
+ * Range:     u8 n <= 10, u16 n <= 29, u32 n <= 58, u64 n <= 124,
  *            u128 n <= 239, big any n
- * Validated: standard, pass, 71 terms through n = 1250 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* row = position in diagonal + 1, col = diagonal index - position */
-
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    if (n == 0) return 0;              /* offset is 1, so n=0 is unused */
-
-    /* Find the diagonal index t (number of elements in the diagonal).  */
-    idx_t t = 1;
-    while (t * (t + 1) / 2 < n) {
-        ++t;                           /* O(sqrt(n)) for n up to 10000 */
-    }
-
-    /* Elements preceding this diagonal */
-    idx_t prev = (t - 1) * t / 2;
-
-    /* Position within the diagonal (0‑based) */
-    idx_t pos = n - prev - 1;          /* 0 ≤ pos < t */
-
-    /* Map to (row, col) in the triangular array */
-    idx_t row = pos + 1;               /* 1 … t  */
-    idx_t col = t - pos;               /* 1 … t  */
-
-    /* Compute ((2^(row+1)+1)^(col-1)+1)/2 */
-    seq_t power_of_two = ((seq_t)1 << (row + 1));   /* 2^(row+1) */
-    seq_t base = power_of_two + (seq_t)1;           /* 2^(row+1)+1 */
-    seq_t power = ipow(base, (seq_t)(col - 1));
-    seq_t result = (power + (seq_t)1) / (seq_t)2;
-
-    return result;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, t = 1;
+    while (t * (t + 1) / 2 < N) t++;
+    uint64_t pos = N - (t - 1) * t / 2 - 1, row = pos + 1, col = t - pos;
+    bn b = {0}, x = {0};
+    bn_pow_u64(&b, 2, row + 1); bn_add_u64(&b, 1);
+    bn_set_u64(&x, 1);
+    for (uint64_t i = 1; i < col; i++) bn_mul(&x, &x, &b);
+    bn_add_u64(&x, 1); bn_shr(&x, 1);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&b); bn_free(&x);
+    return v;
 }

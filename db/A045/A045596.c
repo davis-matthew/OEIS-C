@@ -10,7 +10,7 @@
  *            any n are answered in O(1) after the initial search
  * Range:     u8 n <= 10, u16 n <= 39, u32 n <= 141, u64 n <= 141,
  *            u128 n <= 141, big any n
- * Validated: standard, pass, 58 terms through n = 137 (2026-11-03)
+ * Validated: full, pass, 141 terms through n = 141 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

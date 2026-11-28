@@ -12,7 +12,7 @@
  *            corresponding (i,j) and returns the appropriate value
  * Range:     i8 n <= 33540, i16 n <= 65703, i32 n <= 65703, i64 n <= 65703,
  *            i128 n <= 65703, big any n
- * Validated: standard, pass, 115 terms through n = 9865 (2026-11-01)
+ * Validated: full, pass, 65703 terms through n = 65703 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

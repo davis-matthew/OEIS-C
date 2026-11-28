@@ -8,7 +8,7 @@
  *            0's in binary expansion of all divisors of n)
  * Range:     u8 n <= 500, u16 n <= 500, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 97 terms through n = 493 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

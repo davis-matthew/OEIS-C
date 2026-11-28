@@ -10,7 +10,7 @@
  *            T(r,k) = (1+k)^(k-1) * (-k)^(r-k)
  * Range:     i8 n <= 17, i16 n <= 33, i32 n <= 64, i64 n <= 167,
  *            i128 n <= 431, big any n
- * Validated: standard, pass, 71 terms through n = 5082 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

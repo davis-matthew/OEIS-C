@@ -9,7 +9,7 @@
  *            m+1 not in S add m*(m+1); else skip m
  * Range:     u8 n <= 81, u16 n <= 971, u32 n <= 971, u64 n <= 971,
  *            u128 n <= 971, big any n
- * Validated: standard, pass, 80 terms through n = 852 (2026-11-08)
+ * Validated: full, pass, 971 terms through n = 971 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

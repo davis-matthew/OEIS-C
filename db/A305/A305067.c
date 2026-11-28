@@ -7,7 +7,7 @@
  * Formula:   a(n) = 282*2^n - 150
  * Range:     u8 n <= 0, u16 n <= 7, u32 n <= 23, u64 n <= 55, u128 n <= 119,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 599 (2026-11-01)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

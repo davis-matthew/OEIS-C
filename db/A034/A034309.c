@@ -11,7 +11,7 @@
  *            gives the first term of each run described in A034309
  * Range:     u8 n <= 3, u16 n <= 38, u32 n <= 100, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 55 terms through n = 94 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

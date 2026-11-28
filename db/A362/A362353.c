@@ -12,7 +12,7 @@
  *            row·(row+1)/2
  * Range:     i8 n <= 6, i16 n <= 17, i32 n <= 48, i64 n <= 127, i128 n <= 340,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 4855 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

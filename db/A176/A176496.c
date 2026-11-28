@@ -8,7 +8,7 @@
  *            nonprime integer (1,4,6,8,9,10,12,14,...)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 20, u64 n <= 45, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 455 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   is_prime, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

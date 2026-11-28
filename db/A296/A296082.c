@@ -8,9 +8,9 @@
  * Formula:   a(1) = 0; for n > 1, a(n) = (tau(n)-1) / gcd(sigma(n)-1,
  *            tau(n)-1), where tau = number of divisors, sigma = sum of
  *            divisors
- * Range:     u8 n <= 1267, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 125, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9831 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

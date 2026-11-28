@@ -8,7 +8,7 @@
  * Formula:   a(n) = n^n - ((n-1)*n*(2*n-1)/6)*n^(n-2) (n >= 1)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 9, i64 n <= 15, i128 n <= 26,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

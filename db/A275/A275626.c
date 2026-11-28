@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, frac
  * Formula:   a(n) = denominator of the sum \sum_{k=1}^n (k / 10^{digits(k)})
- * Range:     u8 n <= 9, u16 n <= 444, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 89 terms through n = 8730 (2026-11-01)
+ * Range:     u8 n <= 9, u16 n <= 183, u32 n <= 20000, u64 n <= 20000,
+ *            u128 n <= 20000, big n <= 16971
+ * Validated: full, timeout, 16971 terms through n = 16971 (2026-11-20)
  * Helpers:   gcd, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

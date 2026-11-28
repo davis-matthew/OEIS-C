@@ -5,9 +5,9 @@
  * Offset:    5    (a(5) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = J_2(n)/24
- * Range:     u8 n <= 15, u16 n <= 414, u32 n <= 785, u64 n <= 5000,
+ * Range:     u8 n <= 15, u16 n <= 222, u32 n <= 256, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 84 terms through n = 4992 (2026-11-01)
+ * Validated: full, pass, 4996 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

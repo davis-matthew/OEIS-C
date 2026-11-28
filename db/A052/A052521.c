@@ -7,7 +7,7 @@
  * Formula:   a(n) = 0 for n < 6, a(n) = (n-5) * n! for n ≥ 6
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 19, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 440 (2026-11-03)
+ * Validated: full, pass, 446 terms through n = 445 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

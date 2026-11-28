@@ -8,7 +8,7 @@
  *            a(n-12) for n >= 9, with a(8) = 1, a(n) = 0 for n < 8
  * Range:     u8 n <= 20, u16 n <= 34, u32 n <= 63, u64 n <= 121,
  *            u128 n <= 238, big any n
- * Validated: standard, pass, 59 terms through n = 5171 (2026-11-03)
+ * Validated: full, pass, 6022 terms through n = 6029 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

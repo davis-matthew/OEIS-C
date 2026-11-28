@@ -9,7 +9,7 @@
  *            Fib(2)=1. The sequence is read row‑wise
  * Range:     u8 n <= 103, u16 n <= 323, u32 n <= 1174, u64 n <= 4463,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 94 terms through n = 4987 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

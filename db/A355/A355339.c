@@ -9,9 +9,9 @@
  *            centred on the middle term of row n of A355320 (0 if the middle
  *            term is odd); computed on parities via T(n,i) = T(n-1,i-4) +
  *            T(n-1,i) + T(n-2,i-5) + T(n-2,i-3) mod 2, T(0,0) = 1
- * Range:     u8 n <= 382, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
- *            u128 n <= 8192, big any n
- * Validated: standard, pass, 93 terms through n = 8144 (2026-11-10)
+ * Range:     u8 n <= 382, u16 n <= 5985, u32 n <= 6004, u64 n <= 5998,
+ *            u128 n <= 6046, big n <= 5986
+ * Validated: full, timeout, 5987 terms through n = 5986 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

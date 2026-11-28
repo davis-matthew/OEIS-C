@@ -5,64 +5,53 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabf
- * Formula:   a(n) is the nth element of the irregular triangle read by rows,
- *            where T(r,k) = sum_{i=0..k} (-1)^i * binom(3r+1,i) *
- *            binom(k+3-i,3)^r and the flattening follows the order
- *            a(1)=T(1,0), a(2)=T(2,0), …
+ * Formula:   T(n,k) = Sum_{i=0..k} (-1)^i C(3n+1,i) C(k+3-i,3)^n (Voloshyn); row n >= 1 has
+ *            k = 0..3n-3
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 40, u64 n <= 101, u128 n <= 263,
  *            big any n
- * Validated: standard, pass, 67 terms through n = 1275 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 1335 terms through n = 1335 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
 #include <stdint.h>
-#include "../utils/binomial.h"
+#include "../utils/mem.h"
 
-/* fast exponentiation: base^exp in seq_t, exp is idx_t */
-static seq_t pow_seq(seq_t base, idx_t exp)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(uint64_t n, uint64_t k)
 {
-    seq_t result = 1;
-    while (exp)
-    {
-        if (exp & 1) result *= base;
-        base *= base;
-        exp >>= 1;
+    if (k > n) return 0;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-    return result;
+    return PC[n * (R + 1) + k];
 }
 
-seq_t a(idx_t n)
+/* sums and products only: exact mod 2^w in fixed widths */
+seq_t a(idx_t idx)
 {
-    if (n == 0) return 0;          /* out of range, return 0 (offset is 1) */
-
-    /* find row r such that r*(3r-1)/2 >= n  */
-    idx_t r = 1;
-    while ((r * (3 * r - 1)) / 2 < n) ++r;
-
-    /* cumulative length before row r */
-    idx_t prev = ((r - 1) * (3 * (r - 1) - 1)) / 2;
-
-    /* column index within the row */
-    idx_t k = n - prev - 1;
-
-    seq_t pos_sum = 0;
-    seq_t neg_sum = 0;
-
-    for (idx_t i = 0; i <= k; ++i)
-    {
-        seq_t bin1 = binomial(3 * r + 1, i);             /* binom(3r+1,i) */
-        seq_t bin3 = binomial(k + 3 - i, 3);             /* binom(k+3-i,3) */
-        seq_t pw   = pow_seq(bin3, r);                /* bin3^r    */
-        seq_t term = bin1 * pw;                       /* individual term */
-
-        if ((i & 1) == 0)
-            pos_sum += term;
-        else
-            neg_sum += term;
+    uint64_t N = (uint64_t)idx, n = 1, cum = 0;
+    while (cum + 3 * n - 2 < N) { cum += 3 * n - 2; n++; }
+    uint64_t k = N - cum - 1;
+    seq_t s = 0;
+    for (uint64_t i = 0; i <= k; i++) {
+        uint64_t m = k + 3 - i;
+        seq_t c3 = (seq_t)(m * (m - 1) * (m - 2) / 6), p = 1;
+        for (uint64_t e = 0; e < n; e++) p *= c3;
+        seq_t t = C(3 * n + 1, i) * p;
+        if (i & 1) s -= t; else s += t;
     }
-
-    return pos_sum - neg_sum;                         /* final non‑negative result */
+    return s;
 }

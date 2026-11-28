@@ -9,7 +9,7 @@
  *            is 1 or not a Fibonacci number)
  * Range:     i8 n <= 9, i16 n <= 21, i32 n <= 44, i64 n <= 90, i128 n <= 182,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

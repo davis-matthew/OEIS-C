@@ -8,7 +8,7 @@
  * Formula:   a(n) = C(n,2) * 2^C(n-2,2) (OEIS A182166)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 13, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 49 (2026-11-01)
+ * Validated: full, pass, 49 terms through n = 50 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

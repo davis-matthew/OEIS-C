@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 216, u16 n <= 577, u32 n <= 2368, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 116 terms through n = 4928 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   ipow, smallest_prime_factor, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (n-1)^(n-k)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 27, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 657 (2026-11-01)
+ * Validated: full, pass, 666 terms through n = 665 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

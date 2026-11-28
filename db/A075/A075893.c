@@ -6,9 +6,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = (prime(n)^2 + prime(n+1)^2 + prime(n+2)^2)/3
- * Range:     u8 n <= 3, u16 n <= 34, u32 n <= 4148, u64 n <= 5000,
+ * Range:     u8 n <= 3, u16 n <= 34, u32 n <= 4000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 55 terms through n = 4978 (2026-11-01)
+ * Validated: full, pass, 4998 terms through n = 5000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

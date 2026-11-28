@@ -9,9 +9,9 @@
  *            ≥ n and 2(r−1)²−(r−1) < n. Let the cumulative length up to row
  *            r−1 be S_prev. Then k = n−S_prev (1 ≤ k ≤ 4r−3). Set m = 2r−1
  *            and base = (r−1)(2r−3). The offset P is P =...
- * Range:     u8 n <= 253, u16 n <= 9730, u32 n <= 9730, u64 n <= 9730,
+ * Range:     u8 n <= 231, u16 n <= 9730, u32 n <= 9730, u64 n <= 9730,
  *            u128 n <= 9730, big any n
- * Validated: standard, pass, 82 terms through n = 8804 (2026-11-01)
+ * Validated: full, pass, 9730 terms through n = 9730 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

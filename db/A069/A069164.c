@@ -9,9 +9,9 @@
  *            by testing each integer k in ascending order and keeping those
  *            for which k * S(k) is integral. The function builds the sequence
  *            on demand, caching results for future calls
- * Range:     u8 n <= 6, u16 n <= 31, u32 n <= 3814, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 31, u32 n <= 3284, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 7766 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

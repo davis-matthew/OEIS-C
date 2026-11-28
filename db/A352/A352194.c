@@ -10,7 +10,7 @@
  *            simulating the EKG sequence
  * Range:     i8 n <= 232, i16 n <= 690, i32 n <= 690, i64 n <= 690,
  *            i128 n <= 690, big any n
- * Validated: standard, pass, 104 terms through n = 664 (2026-11-10)
+ * Validated: full, pass, 690 terms through n = 690 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

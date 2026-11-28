@@ -12,7 +12,7 @@
  *            n contains floor(n^2/4)+1 entries. The function...
  * Range:     u8 n <= 185, u16 n <= 889, u32 n <= 4943, u64 n <= 9548,
  *            u128 n <= 9548, big any n
- * Validated: standard, pass, 96 terms through n = 9396 (2026-11-03)
+ * Validated: full, pass, 9549 terms through n = 9548 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

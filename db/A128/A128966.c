@@ -11,7 +11,7 @@
  *            P[0] = 0, P[1] = x+1, P[n] = (x+1)*P[n-1] + x*P[n-2] (n ≥ 2)
  * Range:     u8 n <= 39, u16 n <= 126, u32 n <= 417, u64 n <= 1507,
  *            u128 n <= 5509, big any n
- * Validated: standard, pass, 85 terms through n = 7983 (2026-11-03)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

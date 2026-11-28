@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the nth non‑negative integer k such that 2*k+3 and 4*k+5
  *            are primes
- * Range:     u8 n <= 20, u16 n <= 1445, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9728 (2026-11-03)
+ * Range:     u8 n <= 20, u16 n <= 1445, u32 n <= 5025, u64 n <= 5024,
+ *            u128 n <= 5028, big n <= 4963
+ * Validated: full, timeout, 4963 terms through n = 4963 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

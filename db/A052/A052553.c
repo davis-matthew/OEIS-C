@@ -10,7 +10,7 @@
  *            (binomial is defined as 0 when c > r)
  * Range:     u8 n <= 123, u16 n <= 384, u32 n <= 1338, u64 n <= 4875,
  *            u128 n <= 5459, big any n
- * Validated: standard, pass, 110 terms through n = 5224 (2026-11-01)
+ * Validated: full, pass, 5460 terms through n = 5459 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

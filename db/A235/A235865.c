@@ -9,7 +9,7 @@
  *            by incremental search with memoization
  * Range:     u8 n <= 36, u16 n <= 1038, u32 n <= 1038, u64 n <= 1038,
  *            u128 n <= 1038, big any n
- * Validated: standard, pass, 71 terms through n = 1030 (2026-11-07)
+ * Validated: full, pass, 1038 terms through n = 1038 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

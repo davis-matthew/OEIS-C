@@ -8,7 +8,7 @@
  *            + 6^n + 5^n
  * Range:     u8 n <= 17, u16 n <= 105, u32 n <= 125, u64 n <= 125,
  *            u128 n <= 125, big any n
- * Validated: standard, pass, 66 terms through n = 124 (2026-11-03)
+ * Validated: full, pass, 125 terms through n = 125 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

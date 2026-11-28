@@ -10,7 +10,7 @@
  *            of size n×(n+3) with n-1 zeros not on a line
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 10, u64 n <= 18, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 380 (2026-11-03)
+ * Validated: full, pass, 446 terms through n = 446 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -47,6 +47,15 @@ seq_t a(idx_t n)
             cache_size = 2;
         }
         return cache[2];
+    }
+
+    /* the initial values, which a first call with n > 2 has not set */
+    if (cache_size < 2) {
+        cache = mem_resize(seq_t, cache, 3);
+        cache[0] = 0;
+        cache[1] = 4;
+        cache[2] = 16;
+        cache_size = 2;
     }
 
     /* Ensure the cache is large enough for all indices up to n. */

@@ -12,7 +12,7 @@
  *            by listing all pairs (i,k) in order of * increasi...
  * Range:     u8 n <= 17, u16 n <= 49, u32 n <= 129, u64 n <= 367,
  *            u128 n <= 1021, big any n
- * Validated: standard, pass, 68 terms through n = 9715 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

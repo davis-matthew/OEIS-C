@@ -9,7 +9,7 @@
  *            run-difference map)
  * Range:     u8 n <= 32, u16 n <= 520, u32 n <= 16704, u64 n <= 16704,
  *            u128 n <= 16704, big any n
- * Validated: standard, pass, 78 terms through n = 9784 (2026-11-10)
+ * Validated: full, pass, 16704 terms through n = 16704 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

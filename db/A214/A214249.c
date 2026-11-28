@@ -13,7 +13,7 @@
  *            s*(s+1)/2 j = s - i Then A(i,j) counts the comp...
  * Range:     u8 n <= 147, u16 n <= 399, u32 n <= 1217, u64 n <= 4086,
  *            u128 n <= 10010, big any n
- * Validated: standard, pass, 107 terms through n = 9525 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

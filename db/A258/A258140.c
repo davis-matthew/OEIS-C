@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of ways to write 6*n+2 as p^2 + q with p and q
  *            primes. Search over primes p <= sqrt(6*n+2), count each q =
  *            6*n+2 - p^2 that is prime
- * Range:     u8 n <= 10, u16 n <= 1822, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 2730, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9723 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   Runs of consecutive squarefree integers
  * Range:     u8 n <= 71, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9165 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5613
+ * Validated: full, timeout, 5613 terms through n = 5613 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

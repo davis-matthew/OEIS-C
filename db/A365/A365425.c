@@ -11,7 +11,7 @@
  *            descending go onto 2,3,5,
  * Range:     u8 n <= 256, u16 n <= 4680, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 113 terms through n = 9679 (2026-11-10)
+ * Validated: full, pass, 16386 terms through n = 16385 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            c(0)=1, c(1..11)=2, c(12)=1, c(n)=0 for n>12. Offset 0
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 488 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

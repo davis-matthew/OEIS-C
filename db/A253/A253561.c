@@ -9,7 +9,7 @@
  *            t, read by antidiagonals (row r = j+1, col c = d-j)
  * Range:     u8 n <= 25, u16 n <= 52, u32 n <= 150, u64 n <= 458,
  *            u128 n <= 466, big any n
- * Validated: standard, pass, 94 terms through n = 450 (2026-11-07)
+ * Validated: full, pass, 465 terms through n = 466 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

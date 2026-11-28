@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor(n/10) - 5*(n mod 10)
  * Range:     i8 n <= 1279, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9854 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

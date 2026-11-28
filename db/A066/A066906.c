@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th k >= 1 such that A006577(k) is prime; found by
  *            incremental search with cached results
- * Range:     u8 n <= 22, u16 n <= 626, u32 n <= 2201, u64 n <= 2201,
+ * Range:     u8 n <= 22, u16 n <= 207, u32 n <= 2201, u64 n <= 2201,
  *            u128 n <= 2201, big any n
- * Validated: standard, pass, 76 terms through n = 2175 (2026-11-07)
+ * Validated: full, pass, 2201 terms through n = 2201 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (including the trivial 1‑term factorization [m])
  * Range:     u8 n <= 35, u16 n <= 71, u32 n <= 143, u64 n <= 287,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 91 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(0) = 1 a(n) = 1100 * 10^((3*n)/2 - 3) for even n > 0 a(n) =
  *            (10^(2*n + 1) - 9*10^((3*n - 1)/2) - 1)/9 for odd n using
  *            pow10(idx_t e) from the utils library
- * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
+ * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 997 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

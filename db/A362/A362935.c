@@ -9,9 +9,9 @@
  *            A132188(n) counts ordered pairs with integer geometric mean. The
  *            algorithm enumerates all square‑free numbers f≤n and uses
  *            floor_sqrt(n/f) to count how many i and j have the s...
- * Range:     u8 n <= 22, u16 n <= 447, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 362, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 8575 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_spf, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

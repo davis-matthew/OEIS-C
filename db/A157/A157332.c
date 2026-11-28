@@ -10,7 +10,7 @@
  *            (triangular indexing)
  * Range:     i8 n <= 0, i16 n <= 2, i32 n <= 4, i64 n <= 8, i128 n <= 16,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 409 (2026-11-01)
+ * Validated: full, pass, 416 terms through n = 415 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+6,6)*(280*n^3+2436*n^2+5906*n+3843)/(7*9)
  * Range:     u8 none, u16 n <= 2, u32 n <= 17, u64 n <= 240, u128 n <= 5000,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 4582 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

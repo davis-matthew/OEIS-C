@@ -10,7 +10,7 @@
  *            lengths not coprime)
  * Range:     u8 n <= 116, u16 n <= 1900, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 86 terms through n = 2490 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

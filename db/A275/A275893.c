@@ -9,7 +9,7 @@
  *            simulating the greedy queens placement row by row
  * Range:     u8 n <= 96, u16 n <= 19097, u32 n <= 19097, u64 n <= 19097,
  *            u128 n <= 19097, big any n
- * Validated: standard, pass, 84 terms through n = 9915 (2026-11-08)
+ * Validated: full, pass, 19098 terms through n = 19097 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

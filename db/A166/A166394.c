@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) is the nth multiple of 7 for which rev_decimal(a(n)) - 1 is
  *            divisible by 7
- * Range:     u8 n <= 2, u16 n <= 975, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 227, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9632 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

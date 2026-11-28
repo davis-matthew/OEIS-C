@@ -8,9 +8,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = sigma(n) / gcd(sigma(n), A003961(n)) where A003961(n) =
  *            ∏_{p^e∥n} next_prime(p)^e (next prime after each prime factor)
- * Range:     u8 n <= 53, u16 n <= 22511, u32 n <= 22968, u64 n <= 22968,
+ * Range:     u8 n <= 53, u16 n <= 1535, u32 n <= 22968, u64 n <= 22968,
  *            u128 n <= 22968, big any n
- * Validated: standard, pass, 98 terms through n = 9932 (2026-11-01)
+ * Validated: full, pass, 22968 terms through n = 22968 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

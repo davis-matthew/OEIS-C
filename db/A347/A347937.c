@@ -11,7 +11,7 @@
  *            holds for every extension of the current prefi...
  * Range:     u8 none, u16 none, u32 n <= 1135, u64 n <= 2372, u128 n <= 2372,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 2177 (2026-11-10)
+ * Validated: full, pass, 2372 terms through n = 2372 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

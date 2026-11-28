@@ -8,7 +8,7 @@
  *            0 (derived from the generating‑function recurrence)
  * Range:     i8 n <= 254, i16 n <= 65534, i32 n <= 65534, i64 n <= 65534,
  *            i128 n <= 65534, big any n
- * Validated: standard, pass, 83 terms through n = 9677 (2026-11-03)
+ * Validated: full, pass, 65535 terms through n = 65534 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

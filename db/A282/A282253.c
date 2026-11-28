@@ -11,7 +11,7 @@
  *            use and memoises them for later calls
  * Range:     i8 n <= 0, i16 n <= 1, i32 n <= 3, i64 n <= 13, i128 n <= 181,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 940 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            chi(p)/p^4), where B_{4,chi} = (1/F) * Sum_{r=1...
  * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 567, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 52 terms through n = 9576 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   jacobi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

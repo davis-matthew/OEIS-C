@@ -9,7 +9,7 @@
  * Formula:   a(n) = A000898(floor(n/2))
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 29, u64 n <= 51, u128 n <= 91,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 95 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 99 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

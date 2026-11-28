@@ -11,7 +11,7 @@
  *            some e). Computed by search
  * Range:     u8 n <= 1563, u16 n <= 7412, u32 n <= 7412, u64 n <= 7412,
  *            u128 n <= 7412, big any n
- * Validated: standard, pass, 100 terms through n = 7325 (2026-11-10)
+ * Validated: full, pass, 7412 terms through n = 7412 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

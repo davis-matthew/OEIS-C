@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = k such that 2k–1 and 4k–1 are primes
- * Range:     u8 n <= 11, u16 n <= 885, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 11, u16 n <= 474, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 72 terms through n = 4663 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

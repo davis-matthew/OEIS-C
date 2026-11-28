@@ -9,9 +9,9 @@
  * Formula:   a(n) = n divided by the smallest divisor d of n for which
  *            A344005(d) = A344005(n), where A344005(k) is the smallest
  *            positive m such that k divides m*(m+1)
- * Range:     u8 n <= 1710, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8905 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

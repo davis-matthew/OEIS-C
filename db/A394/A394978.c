@@ -8,7 +8,7 @@
  *            / ( 2*(n+1)*(2n+1) )
  * Range:     i8 n <= 3, i16 n <= 7, i32 n <= 14, i64 n <= 26, i128 n <= 49,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1089 (2026-11-01)
+ * Validated: full, pass, 1207 terms through n = 1206 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

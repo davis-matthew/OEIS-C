@@ -9,7 +9,7 @@
  *            exact prime counting (Lucy_Hedgehog) plus a segmented sieve
  * Range:     u8 n <= 6, u16 n <= 44, u32 n <= 90, u64 n <= 99, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 96 (2026-11-07)
+ * Validated: full, pass, 100 terms through n = 99 (2026-11-20)
  * Helpers:   prime_pi_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

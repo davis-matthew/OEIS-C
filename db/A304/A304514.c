@@ -7,7 +7,7 @@
  * Formula:   a(n) = 33*2^n - 45 (n >= 1, offset 1)
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 26, u64 n <= 58, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 910 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

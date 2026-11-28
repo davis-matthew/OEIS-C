@@ -12,7 +12,7 @@
  *            indices (with multiplicity) in the prime factorisation of n
  * Range:     u8 n <= 2690, u16 n <= 12580, u32 n <= 12580, u64 n <= 12580,
  *            u128 n <= 12580, big any n
- * Validated: standard, pass, 114 terms through n = 8808 (2026-11-03)
+ * Validated: full, pass, 12580 terms through n = 12580 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

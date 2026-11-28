@@ -8,9 +8,9 @@
  * Formula:   Let m = n-1 (so a(1)=0). Then if m is even: a(n) = m*(4*m*m +
  *            6*m + 3)/2 otherwise: a(n) = -(m+1)*(4*m*m + 2*m + 1)/2 This
  *            matches the OEIS terms: a(1)=0, a(2)=-7, a(3)=31,
- * Range:     i8 n <= 3, i16 n <= 21, i32 n <= 842, i64 n <= 1000,
+ * Range:     i8 n <= 3, i16 n <= 21, i32 n <= 813, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 57 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

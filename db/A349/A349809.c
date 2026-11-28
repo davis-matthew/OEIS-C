@@ -5,9 +5,9 @@
  * Offset:    4    (a(4) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n^2 - largest odd semiprime < n^2 Sequence A349809
- * Range:     u8 n <= 8, u16 n <= 89, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9968 (2026-11-03)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

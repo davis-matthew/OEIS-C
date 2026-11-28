@@ -10,7 +10,7 @@
  *            1: a(p^e) = 0. The product over prime power factors gives a(n)
  * Range:     i8 n <= 7, i16 n <= 63, i32 n <= 2047, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 8351 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

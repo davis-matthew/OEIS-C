@@ -8,9 +8,9 @@
  * Formula:   a(n) = gcd(# earlier terms coprime to n, sum of those terms)
  *            a(0) = 1 The sequence is memoised so that calls may come in any
  *            order
- * Range:     u8 n <= 340, u16 n <= 1677, u32 n <= 1677, u64 n <= 1677,
+ * Range:     u8 n <= 255, u16 n <= 1677, u32 n <= 1677, u64 n <= 1677,
  *            u128 n <= 1677, big any n
- * Validated: standard, pass, 103 terms through n = 1402 (2026-11-03)
+ * Validated: full, pass, 1678 terms through n = 1677 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

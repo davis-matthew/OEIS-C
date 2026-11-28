@@ -11,9 +11,9 @@
  *            m*C_{m-1}/2 + m*(C_{m-1} + C_{m-2} + 3*T3(m-3)) ), m = n/2 +
  *            [4|n] 2*q*C_{q-1}, q = n/4 + [n odd] 2n*C_{(n-1)/2-1}, C_k =
  *            Catalan(k), T3(k) = [x^k] C(x)^3 = 3/(2k+3)*binomial(2k+3,...
- * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 20, u64 n <= 36, u128 n <= 67,
+ * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 20, u64 n <= 36, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 177 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

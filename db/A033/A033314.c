@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the least D such that the Pell equation x² – D·y² = 1 *
  *            has fundamental solution x = n. Sequence is defined for n ≥ 2
- * Range:     u8 n <= 8, u16 n <= 256, u32 n <= 1001, u64 n <= 1001,
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 1001, u64 n <= 1001,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 73 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1001 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

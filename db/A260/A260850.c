@@ -9,7 +9,7 @@
  *            v_{p_i}(a(n-1)), * v_i = -1 otherwise. Offset: 1, a(1) = 1
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 31, u64 n <= 66, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 3305 (2026-11-03)
+ * Validated: full, pass, 3365 terms through n = 3365 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

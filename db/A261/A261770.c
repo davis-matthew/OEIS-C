@@ -9,8 +9,8 @@
  *            dynamic‑programming method for the generating function
  *            ∏_{k≥1,k%6≠0} (1 + x^k)
  * Range:     u8 n <= 33, u16 n <= 92, u32 n <= 281, u64 n <= 943,
- *            u128 n <= 3374, big any n
- * Validated: standard, pass, 73 terms through n = 9442 (2026-11-03)
+ *            u128 n <= 3374, big n <= 5866
+ * Validated: full, timeout, 5867 terms through n = 5866 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

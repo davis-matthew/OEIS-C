@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = p(n) * (p(n) + 1) / 2, where p(n) is the n‑th prime
- * Range:     u8 n <= 8, u16 n <= 72, u32 n <= 6602, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 72, u32 n <= 6542, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9313 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

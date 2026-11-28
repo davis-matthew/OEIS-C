@@ -5,9 +5,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = the greatest twin prime ≤ n (starting at a(3)=3)
- * Range:     u8 n <= 74, u16 n <= 74, u32 n <= 74, u64 n <= 74, u128 n <= 74,
- *            big any n
- * Validated: partial, pass, 72 terms through n = 74 (2026-11-01)
+ * Range:     u8 n <= 268, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ *            u128 n <= 1000, big any n
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            over prime exponents, and add each 1 / tau(d) to a rational sum.
  *            The numerator of the reduced sum is returned. GCD reduction is
  *            performed after every addition
- * Range:     u8 n <= 31, u16 n <= 1023, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 31, u16 n <= 431, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 91 terms through n = 4732 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

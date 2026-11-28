@@ -7,9 +7,9 @@
  * Formula:   a(n) = least k such that A359194(k) = A359194(n), where
  *            A359194(n) = (2^L - 1) - 3n with L = max(1, bitlength(3n));
  *            found by searching L upward
- * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 85, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 86 terms through n = 8095 (2026-11-10)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

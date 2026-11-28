@@ -7,7 +7,7 @@
  * Formula:   a(n) = n * F(n) * F(n+1) (F is Fibonacci, F(0)=0, F(1)=1)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 21, u64 n <= 43, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 903 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

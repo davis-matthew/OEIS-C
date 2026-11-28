@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n^2*(n+1)^2/4)^n - n^n * (n!)^3
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 6, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 116 (2026-11-10)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

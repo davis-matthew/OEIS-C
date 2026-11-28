@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^6*phi(n)
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 24, u64 n <= 568,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 45 terms through n = 9739 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            T(6*m+3,6) = 14*m+8 * • otherwise = floor((n+1)(k+1)/3) - [
  *            (n+1)(k+1) mod 6 == 3 ] * and a(n) is the (n)th element of the
  *            triangle read by rows. * Indexing: a(1) = T(1,1)
- * Range:     u8 n <= 376, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 119, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 87 terms through n = 4635 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

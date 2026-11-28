@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = k where prime(k) = 2*prime(k+2) - prime(k+3)
- * Range:     u8 n <= 8, u16 n <= 483, u32 n <= 1192, u64 n <= 1192,
+ * Range:     u8 n <= 8, u16 n <= 482, u32 n <= 1192, u64 n <= 1192,
  *            u128 n <= 1192, big any n
- * Validated: standard, pass, 66 terms through n = 1154 (2026-11-01)
+ * Validated: full, pass, 1192 terms through n = 1192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

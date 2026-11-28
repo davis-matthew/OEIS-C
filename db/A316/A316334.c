@@ -9,9 +9,9 @@
  *            diagonally numbered quadrant board, starting at square 1 and
  *            always moving to the lowest-numbered unvisited square. The code
  *            finds the terms by simulating the walk
- * Range:     u8 n <= 139, u16 n <= 2401, u32 n <= 2401, u64 n <= 2401,
+ * Range:     u8 n <= 125, u16 n <= 2401, u32 n <= 2401, u64 n <= 2401,
  *            u128 n <= 2401, big any n
- * Validated: standard, pass, 90 terms through n = 2398 (2026-11-08)
+ * Validated: full, pass, 2402 terms through n = 2401 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

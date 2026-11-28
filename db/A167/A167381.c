@@ -9,9 +9,9 @@
  *            k = ceil((√(1+4n) – 1)/2)). Then a(n) = 1 + 2*(k-1)*k*(2k-1)/3 +
  *            (k-1) + (n - k*(k-1) - 1) * (2k) All arithmetic is performed in
  *            seq_t to avoid overflow
- * Range:     u8 n <= 30, u16 n <= 1341, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 30, u16 n <= 1056, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9753 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            the length of the composition. The index is determined by the
  *            binary expansion of k: take the positions of the 1‑bits
  *            (counting from 1 starting at the least significant bit),...
- * Range:     u8 n <= 10, u16 n <= 48, u32 n <= 48, u64 n <= 48, u128 n <= 48,
- *            big any n
- * Validated: partial, pass, 48 terms through n = 48 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 112, u32 n <= 774, u64 n <= 768,
+ *            u128 n <= 764, big n <= 434
+ * Validated: full, timeout, 434 terms through n = 434 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest non‑negative integer a such that a + T(n) is
  *            prime, where T(n) = n*(n+1)/2 is the n‑th triangular number
- * Range:     u8 n <= 21, u16 n <= 380, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 21, u16 n <= 361, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 115 terms through n = 976 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

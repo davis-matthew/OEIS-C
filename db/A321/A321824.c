@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, d==1 mod 4} d^8 - Sum_{d|n, d==3 mod 4} d^8
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 14, i64 n <= 234,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 42 terms through n = 9999 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

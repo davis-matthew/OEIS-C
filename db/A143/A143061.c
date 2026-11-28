@@ -9,7 +9,7 @@
  *            rows for OEIS A143061
  * Range:     u8 n <= 68, u16 n <= 257, u32 n <= 1039, u64 n <= 4191,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 81 terms through n = 9685 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

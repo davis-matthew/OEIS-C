@@ -10,8 +10,8 @@
  *            requiring 2*sum(P) ≡ n(n+1)/2 (mod n). For odd n this reduces to
  *            sum(P) ≡ 0 (mod n); for n ≡ 2 (mod 4) there ar...
  * Range:     u8 n <= 11, u16 n <= 22, u32 n <= 38, u64 n <= 71, u128 n <= 135,
- *            big any n
- * Validated: standard, pass, 56 terms through n = 3202 (2026-11-03)
+ *            big n <= 3266
+ * Validated: full, timeout, 3266 terms through n = 3266 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

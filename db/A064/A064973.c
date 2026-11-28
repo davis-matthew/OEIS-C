@@ -9,7 +9,7 @@
  *            +-1, so records are consecutive values 1,2,3,...)
  * Range:     u8 n <= 44, u16 n <= 617, u32 n <= 940, u64 n <= 940,
  *            u128 n <= 940, big any n
- * Validated: standard, pass, 70 terms through n = 871 (2026-11-07)
+ * Validated: full, pass, 940 terms through n = 940 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

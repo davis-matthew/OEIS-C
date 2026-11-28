@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest prime less than the smallest prime divisor of
  *            (2n−1) (a(2) is the first term, n ≥ 2)
- * Range:     u8 n <= 130, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 128, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9382 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

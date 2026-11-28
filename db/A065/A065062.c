@@ -9,7 +9,7 @@
  *            consecutive blocks of k with a segmented divisor sieve
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 80, u64 n <= 80, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 75 (2026-11-07)
+ * Validated: full, pass, 80 terms through n = 80 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

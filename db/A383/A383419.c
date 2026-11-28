@@ -9,9 +9,9 @@
  *            in the OEIS entry: if k < m (m = 2r-1) : if (k odd) P = m + k;
  *            else P = m + 1 - k; else (k >= m) : if (k odd) P = 3m - 1 - k;
  *            else P = 2m - 1 - k; This implements a(n)...
- * Range:     u8 n <= 22, u16 n <= 7563, u32 n <= 9730, u64 n <= 9730,
+ * Range:     u8 n <= 22, u16 n <= 626, u32 n <= 9730, u64 n <= 9730,
  *            u128 n <= 9730, big any n
- * Validated: standard, pass, 82 terms through n = 9449 (2026-11-01)
+ * Validated: full, pass, 9730 terms through n = 9730 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

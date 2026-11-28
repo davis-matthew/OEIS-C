@@ -7,7 +7,7 @@
  * Formula:   a(n) = Legendre symbol (n,514229)
  * Range:     i8 n <= 3, i16 n <= 3, i32 n <= 514229, i64 n <= 514229,
  *            i128 n <= 514229, big any n
- * Validated: standard, pass, 100 terms through n = 9342 (2026-11-01)
+ * Validated: full, pass, 514230 terms through n = 514229 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

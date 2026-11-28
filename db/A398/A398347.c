@@ -10,7 +10,7 @@
  *            Product_{w>=1} (1 + x^w)^A400564(w))
  * Range:     u8 n <= 9, u16 n <= 22, u32 n <= 57, u64 n <= 151, u128 n <= 407,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 9017 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

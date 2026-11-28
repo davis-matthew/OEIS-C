@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = sum of Jacobsthal numbers that divide n (A001045)
- * Range:     u8 n <= 105, u16 n <= 21845, u32 n <= 21845, u64 n <= 21845,
+ * Range:     u8 n <= 170, u16 n <= 21845, u32 n <= 21845, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 121 terms through n = 9736 (2026-11-01)
+ * Validated: full, pass, 21845 terms through n = 21845 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

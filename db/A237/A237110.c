@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = max{ ω(g)+ω(h) | g+h=n, 1≤g<h, gcd(g,h)=1 } where ω(m) is
  *            the number of distinct prime factors of m. (OEIS A237110)
- * Range:     u8 n <= 1549, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 272, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9864 (2026-11-03)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

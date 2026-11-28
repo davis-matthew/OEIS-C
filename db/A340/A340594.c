@@ -9,7 +9,7 @@
  *            (iterate A340592 until 0, 1 or a prime)
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 8444 (2026-11-10)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

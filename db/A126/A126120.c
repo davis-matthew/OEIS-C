@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n is even) ? Catalan(n/2) : 0
  * Range:     u8 n <= 13, u16 n <= 23, u32 n <= 39, u64 n <= 73, u128 n <= 139,
  *            big any n
- * Validated: standard, pass, 64 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

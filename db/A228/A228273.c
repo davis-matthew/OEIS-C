@@ -12,7 +12,7 @@
  *            (m-1) * m^(m-k) for 1 <= k <= m-1
  * Range:     u8 n <= 15, u16 n <= 28, u32 n <= 55, u64 n <= 153,
  *            u128 n <= 378, big any n
- * Validated: standard, pass, 71 terms through n = 9044 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

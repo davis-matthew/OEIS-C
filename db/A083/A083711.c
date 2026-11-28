@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, d<n} A000041(d-1)
  * Range:     u8 n <= 35, u16 n <= 89, u32 n <= 257, u64 n <= 835,
  *            u128 n <= 2919, big any n
- * Validated: standard, pass, 85 terms through n = 9921 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

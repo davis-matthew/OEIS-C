@@ -14,7 +14,7 @@
  *            T(n-1,k-2)+T(n-1,k) (odd n)
  * Range:     u8 n <= 70, u16 n <= 236, u32 n <= 805, u64 n <= 2855,
  *            u128 n <= 10200, big any n
- * Validated: standard, pass, 88 terms through n = 9348 (2026-11-03)
+ * Validated: full, pass, 10201 terms through n = 10200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

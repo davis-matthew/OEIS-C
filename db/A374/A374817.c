@@ -11,7 +11,7 @@
  *            row lengths A000005
  * Range:     u8 n <= 75, u16 n <= 2192, u32 n <= 7069, u64 n <= 7069,
  *            u128 n <= 7069, big any n
- * Validated: standard, pass, 82 terms through n = 6439 (2026-11-10)
+ * Validated: full, pass, 7069 terms through n = 7069 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

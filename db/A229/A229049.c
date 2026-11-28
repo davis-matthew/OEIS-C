@@ -8,7 +8,7 @@
  *            C(n+4k,k) * C(n+5k,k)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 2, u64 n <= 4, u128 n <= 9,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 97 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

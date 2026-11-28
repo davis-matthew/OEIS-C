@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = restricted growth transform of the pairs [A294898(n),
  *            A329697(n)]; computed by scanning first occurrences
- * Range:     u8 n <= 215, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 209, u16 n <= 29296, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 98 terms through n = 8178 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

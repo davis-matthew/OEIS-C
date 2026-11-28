@@ -12,7 +12,7 @@
  *            p(n-1)) / 2) so no intermediate exceeds a(n)
  * Range:     u8 n <= 14, u16 n <= 27, u32 n <= 55, u64 n <= 109,
  *            u128 n <= 219, big any n
- * Validated: standard, pass, 66 terms through n = 465 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabf, easy
  * Formula:   not stated
- * Range:     u8 n <= 395, u16 n <= 6441, u32 n <= 6441, u64 n <= 6441,
+ * Range:     u8 n <= 141, u16 n <= 6441, u32 n <= 6441, u64 n <= 6441,
  *            u128 n <= 6441, big any n
- * Validated: standard, pass, 98 terms through n = 5961 (2026-11-01)
+ * Validated: full, pass, 6442 terms through n = 6441 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 15, u64 n <= 32, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 694 (2026-11-03)
+ * Validated: full, pass, 720 terms through n = 720 (2026-11-20)
  * Helpers:   digit_sum, is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

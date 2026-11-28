@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2*n-1)*(3*n-1)*(4*n-1)*(5*n-1)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 77, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 47 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

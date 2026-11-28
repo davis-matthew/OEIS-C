@@ -6,9 +6,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = Sum_{d is square | d|n} φ(d) = Π_{p^e||n}
  *            (p^(e+1)+1)/(p+1) for even e, (p^e+1)/(p+1) for odd e
- * Range:     u8 n <= 48, u16 n <= 7920, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 48, u16 n <= 1680, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 113 terms through n = 9158 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

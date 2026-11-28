@@ -13,7 +13,7 @@
  *            number of nodes first reached at level n
  * Range:     u8 n <= 305, u16 n <= 4000, u32 n <= 4000, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 86 terms through n = 3807 (2026-11-10)
+ * Validated: full, pass, 4001 terms through n = 4000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

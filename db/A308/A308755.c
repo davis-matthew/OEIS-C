@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} d^(d-2) (OEIS A308755)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 356 (2026-11-01)
+ * Validated: full, pass, 388 terms through n = 388 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

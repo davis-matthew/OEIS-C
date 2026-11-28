@@ -7,7 +7,7 @@
  * Formula:   the nth prime whose digit sum is 64
  * Range:     u8 none, u16 none, u32 n <= 98133, u64 n <= 98133,
  *            u128 n <= 98133, big any n
- * Validated: standard, pass, 42 terms through n = 9789 (2026-11-03)
+ * Validated: full, pass, 98133 terms through n = 98133 (2026-11-20)
  * Helpers:   digit_sum_u64, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

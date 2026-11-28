@@ -7,9 +7,9 @@
  * Formula:   for n ≥ 5, a(n) = (3*n*n - 7*n)/2 + c, where c = 3 if n mod 4 is
  *            0 or 1, else c = 4 Special values: a(3) = 9, a(4) = 16. For n <
  *            3 the result is undefined (returns 0)
- * Range:     u8 n <= 10, u16 n <= 150, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 10, u16 n <= 148, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 63 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

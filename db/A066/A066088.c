@@ -10,9 +10,9 @@
  *            result is the number of distinct prime factors of that sum,
  *            computed by the helper function count_distinct_primes(uint64_t).
  *            For the standard 64‑bit build this is sufficien...
- * Range:     u8 n <= 14, u16 n <= 331, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 14, u16 n <= 215, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 121 terms through n = 983 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

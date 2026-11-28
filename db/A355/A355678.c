@@ -8,9 +8,9 @@
  * Keywords:  sign, base
  * Formula:   a(n) = Sum_{k>0} d_k * k! * (-1)^(Sum_{i<k} sign(d_i)), where
  *            the d_k are the factorial‑base digits of n
- * Range:     i8 n <= 238, i16 n <= 5040, i32 n <= 5040, i64 n <= 5040,
+ * Range:     i8 n <= 119, i16 n <= 5040, i32 n <= 5040, i64 n <= 5040,
  *            i128 n <= 5040, big any n
- * Validated: standard, pass, 78 terms through n = 4754 (2026-11-01)
+ * Validated: full, pass, 5041 terms through n = 5040 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

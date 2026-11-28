@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = prime(n*(n-1)/2 + 1) - prime(n*(n-1)/2) (a(1)=2)
- * Range:     u8 n <= 286, u16 n <= 287, u32 n <= 287, u64 n <= 287,
+ * Range:     u8 n <= 255, u16 n <= 287, u32 n <= 287, u64 n <= 287,
  *            u128 n <= 287, big any n
- * Validated: standard, pass, 99 terms through n = 244 (2026-11-01)
+ * Validated: full, pass, 287 terms through n = 287 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

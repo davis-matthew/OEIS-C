@@ -8,7 +8,7 @@
  *            C(m) = 1 for m = 0, otherwise C(m) = 2^{m-1}
  * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 29, u64 n <= 60, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 3249 (2026-11-03)
+ * Validated: full, pass, 3313 terms through n = 3312 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

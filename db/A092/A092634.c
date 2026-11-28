@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3 - (n+1)! (offset 2)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 19, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 406 (2026-11-03)
+ * Validated: full, pass, 444 terms through n = 445 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

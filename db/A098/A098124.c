@@ -3,12 +3,12 @@
  *          the number of parts.
  * https://oeis.org/A098124
  *
- * Offset:    1    (a(1) is the first term)
+ * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   not stated
- * Range:     u8 n <= 12, u16 n <= 23, u32 n <= 38, u64 n <= 38, u128 n <= 38,
+ * Range:     u8 n <= 12, u16 n <= 23, u32 n <= 39, u64 n <= 39, u128 n <= 39,
  *            big any n
- * Validated: partial, pass, 38 terms through n = 38 (2026-11-01)
+ * Validated: partial, pass, 40 terms through n = 39 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

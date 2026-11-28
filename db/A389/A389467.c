@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{k=n..A003961(n)-1} [gcd(k,n)=1], computed as
  *            C(A003961(n)-1) - C(n-1), where C(X) = Sum_{d|rad(n)}
  *            mu(d)*floor(X/d) counts 1<=k<=X coprime to n
- * Range:     u8 n <= 47, u16 n <= 2047, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 100 terms through n = 9411 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

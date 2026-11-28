@@ -7,7 +7,7 @@
  * Formula:   a(n) = product of all primes p such that floor(n/p) is odd
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 36, u64 n <= 68, u128 n <= 142,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 3275 (2026-11-01)
+ * Validated: full, pass, 3384 terms through n = 3384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,6 +40,13 @@ static struct {
 static void ensure_primes(idx_t n) {
     if (n <= prime_sieve.limit)
         return;                       /* nothing to do */
+
+    /* the primes up to sqrt(n) must be known before the new range can be
+     * sieved with them; a first call with a large n finds them first */
+    {
+        idx_t r = int_sqrt(n);
+        if (r >= 2 && r > prime_sieve.limit && r < n) ensure_primes(r);
+    }
 
     idx_t old_limit = prime_sieve.limit;
     prime_sieve.limit = n;

@@ -7,9 +7,9 @@
  * Formula:   a(n) = n / smallest_Fermi-Dirac_factor(n) Smallest Fermi-Dirac
  *            factor of n is the smallest divisor > 1 d of n such that n/d is
  *            an infinitary divisor of n
- * Range:     u8 n <= 510, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 113 terms through n = 8838 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   ipow_u64_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

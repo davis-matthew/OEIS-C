@@ -8,8 +8,8 @@
  *            floor((k+1)*sqrt(2)) - floor(k*sqrt(2)) = 0; found by linear
  *            search
  * Range:     u8 n <= 3, u16 n <= 43, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9364 (2026-11-08)
+ *            u128 n <= 10000, big n <= 4502
+ * Validated: full, timeout, 4502 terms through n = 4502 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

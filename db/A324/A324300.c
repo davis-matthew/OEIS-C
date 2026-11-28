@@ -11,7 +11,7 @@
  *            The inner sum yields b(m,k); a(n) is the sum...
  * Range:     i8 n <= 19, i16 n <= 58, i32 n <= 193, i64 n <= 723,
  *            i128 n <= 2701, big any n
- * Validated: standard, pass, 137 terms through n = 8599 (2026-11-01)
+ * Validated: full, pass, 10202 terms through n = 10201 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

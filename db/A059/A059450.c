@@ -9,7 +9,7 @@
  *            T(0,0)=1, T(n,k)=0 for k>n. a(n) is the triangle read by rows
  * Range:     u8 n <= 17, u16 n <= 41, u32 n <= 102, u64 n <= 298,
  *            u128 n <= 1032, big any n
- * Validated: standard, pass, 66 terms through n = 9422 (2026-11-03)
+ * Validated: full, pass, 10012 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

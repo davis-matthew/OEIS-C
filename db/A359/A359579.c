@@ -10,9 +10,9 @@
  *            else 1. For each odd prime factor p_i: if p_i + 1 is not a power
  *            of two → a(n) = 0; else if e_i is odd → s = –s. a(n) = s.
  *            (Equivalently, for each odd prime p, a(p^e) = (–1)^e...
- * Range:     i8 n <= 126, i16 n <= 107163, i32 n <= 107163, i64 n <= 107163,
+ * Range:     i8 n <= 126, i16 n <= 65536, i32 n <= 107163, i64 n <= 107163,
  *            i128 n <= 107163, big any n
- * Validated: standard, pass, 143 terms through n = 9850 (2026-11-01)
+ * Validated: full, pass, 107163 terms through n = 107163 (2026-11-20)
  * Helpers:   is_pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

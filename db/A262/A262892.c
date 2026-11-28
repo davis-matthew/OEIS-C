@@ -12,7 +12,7 @@
  *            exactly one child (A060990 = 1)
  * Range:     u8 n <= 103, u16 n <= 4085, u32 n <= 4085, u64 n <= 4085,
  *            u128 n <= 4085, big any n
- * Validated: standard, pass, 101 terms through n = 4027 (2026-11-07)
+ * Validated: full, pass, 4085 terms through n = 4085 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

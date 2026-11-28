@@ -8,9 +8,9 @@
  * Formula:   a(n) = floor(σ₁(n)/τ(n)) where σ₁ is the sum of divisors * and τ
  *            is the number of divisors. The implementation uses the *
  *            provided utilities `sigma_of` and `divisor_count_u64`
- * Range:     u8 n <= 237, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 107, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9790 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

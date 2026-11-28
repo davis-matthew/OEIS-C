@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, sign, easy
  * Formula:   a(n) = prime(n+1) mod 9 - prime(n) mod 9
- * Range:     i8 n <= 30, i16 n <= 6663, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 30, i16 n <= 3511, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 87 terms through n = 9234 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{1≤k≤n, gcd(k,n)=1} k / lcm_{1≤k≤n, gcd(k,n)=1} k
  * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 22, u64 n <= 30, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 188 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

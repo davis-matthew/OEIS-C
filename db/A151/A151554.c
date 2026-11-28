@@ -8,7 +8,7 @@
  *            ∏_{k≥1} (1 + x^{2^k-1} + x^{2^k}), with b(0)=1
  * Range:     u8 n <= 504, u16 n <= 16383, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 99 terms through n = 9731 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

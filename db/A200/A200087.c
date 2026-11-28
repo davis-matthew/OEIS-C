@@ -10,7 +10,7 @@
  *            recurrence)
  * Range:     u8 n <= 26, u16 n <= 36, u32 n <= 860, u64 n <= 860,
  *            u128 n <= 860, big any n
- * Validated: standard, pass, 76 terms through n = 849 (2026-11-07)
+ * Validated: full, pass, 860 terms through n = 860 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

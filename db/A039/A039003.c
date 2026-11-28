@@ -9,8 +9,8 @@
  *            contains the same number of digits 0 as digits 2. The function
  *            computes values by brute‑force enumeration
  * Range:     u8 n <= 78, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9794 (2026-11-01)
+ *            u128 n <= 10000, big n <= 8259
+ * Validated: full, timeout, 8259 terms through n = 8259 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

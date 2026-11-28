@@ -9,7 +9,7 @@
  *            25 coordinates. The function returns a(n) for any n ≥ 0
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 5, u64 n <= 34, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 948 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

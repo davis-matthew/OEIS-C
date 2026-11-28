@@ -8,7 +8,7 @@
  *            in base 3 with each digit 2 replaced by 0
  * Range:     i8 n <= 223, i16 n <= 29239, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 100 terms through n = 9840 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

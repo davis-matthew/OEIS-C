@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest difference b - a where a < prime(n)^3 < b and
  *            a,b are semiprimes (products of exactly two primes, counting
  *            multiplicity)
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9269 (2026-11-01)
+ * Range:     u8 n <= 7028, u16 n <= 7070, u32 n <= 6993, u64 n <= 7042,
+ *            u128 n <= 7060, big n <= 7039
+ * Validated: full, timeout, 7039 terms through n = 7039 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

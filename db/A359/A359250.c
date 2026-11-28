@@ -11,9 +11,9 @@
  *            Here r is the unique integer with * ∑_{i=1}^{r-1} popcount(i) ≤
  *            n < ∑_{i=1}^{r} popcount(i), * and k = n - ∑_{i=1}^{r-1}
  *            popcount(i)
- * Range:     u8 n <= 87, u16 n <= 11263, u32 n <= 11263, u64 n <= 11263,
+ * Range:     u8 n <= 192, u16 n <= 11263, u32 n <= 11263, u64 n <= 11263,
  *            u128 n <= 11263, big any n
- * Validated: standard, pass, 104 terms through n = 9766 (2026-11-01)
+ * Validated: full, pass, 11264 terms through n = 11263 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

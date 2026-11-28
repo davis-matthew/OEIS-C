@@ -10,9 +10,9 @@
  *            factors of k, i.e. the number of unitary divisors is 2^{ω(k)}.
  *            The function generates the sequence by scanning integers k in
  *            increasing order, testing the divisibility conditi...
- * Range:     u8 n <= 55, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 55, u16 n <= 9158, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9005 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

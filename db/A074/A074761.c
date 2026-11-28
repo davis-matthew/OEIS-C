@@ -7,7 +7,7 @@
  * Formula:   Number of partitions of n of order n
  * Range:     u8 n <= 29, u16 n <= 83, u32 n <= 239, u64 n <= 839,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 90 terms through n = 3785 (2026-11-03)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

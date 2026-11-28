@@ -8,7 +8,7 @@
  *            fraction of sqrt(761) (with a(0)=27)
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 20, u64 n <= 41, u128 n <= 83,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

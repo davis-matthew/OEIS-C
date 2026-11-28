@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of partitions of n into parts ≤ φ(n) (φ = Euler’s
  *            totient)
  * Range:     u8 n <= 16, u16 n <= 43, u32 n <= 127, u64 n <= 416,
- *            u128 n <= 1458, big any n
- * Validated: standard, pass, 64 terms through n = 9340 (2026-11-01)
+ *            u128 n <= 1458, big n <= 5752
+ * Validated: full, timeout, 5753 terms through n = 5752 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

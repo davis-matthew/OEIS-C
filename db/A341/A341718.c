@@ -8,7 +8,7 @@
  * Formula:   a(n) = reverse(2^n) - 1
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 63, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 3030 (2026-11-01)
+ * Validated: full, pass, 3319 terms through n = 3318 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

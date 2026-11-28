@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = the n‑th prime of the form x^2 - x*y + 17*y^2 (x,y ≥ 0)
- * Range:     u8 none, u16 n <= 2126, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 1652, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9018 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -46,7 +46,8 @@ static void recompute_primes(idx_t limit)
     /* Rough bounds for the loops */
     const double dlimit = (double)limit;
     const uint64_t y_max = (uint64_t)(2.0 * sqrt(dlimit / 67.0) + 2.0);
-    const uint64_t x_max = (uint64_t)(sqrt(dlimit) + 2.0);
+    /* x^2 - xy + 17y^2 >= 3x^2/4, so x <= sqrt(4 limit / 3) */
+    const uint64_t x_max = (uint64_t)(sqrt(4.0 * dlimit / 3.0) + 2.0);
 
     /* Temporary buffer for found primes */
     size_t cap = 256;
@@ -59,7 +60,10 @@ static void recompute_primes(idx_t limit)
             seq_t val = (seq_t)x * (seq_t)x
                       - (seq_t)x * (seq_t)y
                       + (seq_t)17 * (seq_t)y * (seq_t)y;
-            if (val > limit) break;
+            /* the form decreases in x up to x = y/2, so only stop past it
+               (the old loop stopped at x = 0 when 17y^2 > limit and missed
+               smaller values further on) */
+            if (val > limit) { if (2 * x >= y) break; else continue; }
             if (val < 2) continue;
             if (is_prime_u64((uint64_t)val)) {
                 if (tmp_cnt == cap) {

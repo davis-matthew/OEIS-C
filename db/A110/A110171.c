@@ -11,7 +11,7 @@
  *            Sum_{i=0}^{n-k} binomial(n,i) * binomial(2*n-k-i-1, n-k-i)
  * Range:     u8 n <= 14, u16 n <= 35, u32 n <= 104, u64 n <= 377,
  *            u128 n <= 1430, big any n
- * Validated: standard, pass, 71 terms through n = 5087 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

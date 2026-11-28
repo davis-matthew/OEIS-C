@@ -9,7 +9,7 @@
  * Formula:   a(n) = n * (coefficient of x^n in log(f(x)))
  * Range:     i8 n <= 20, i16 n <= 45, i32 n <= 94, i64 n <= 192,
  *            i128 n <= 387, big any n
- * Validated: standard, pass, 67 terms through n = 2810 (2026-11-03)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

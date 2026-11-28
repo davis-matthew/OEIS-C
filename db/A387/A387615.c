@@ -7,9 +7,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, tabl, base
  * Formula:   not stated
- * Range:     u8 n <= 278, u16 n <= 11326, u32 n <= 11326, u64 n <= 11326,
+ * Range:     u8 n <= 155, u16 n <= 3965, u32 n <= 11326, u64 n <= 11326,
  *            u128 n <= 11326, big any n
- * Validated: standard, pass, 107 terms through n = 9926 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11326 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            1 = m_1 < m_2 < … is the sequence of integers coprime to n
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 17, u64 n <= 36, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 738 (2026-11-01)
+ * Validated: full, pass, 748 terms through n = 748 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

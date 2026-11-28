@@ -9,7 +9,7 @@
  *            floor((sqrt(1+8*n)-1)/2), n_col = n - n_row*(n_row+1)/2
  * Range:     u8 n <= 8000, u16 n <= 8000, u32 n <= 8000, u64 n <= 8000,
  *            u128 n <= 8000, big any n
- * Validated: standard, pass, 102 terms through n = 7129 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

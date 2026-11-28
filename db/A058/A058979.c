@@ -4,94 +4,82 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = number of solutions to φ(m) = 4*n
+ * Formula:   a(n) = number of m with phi(m) = 4n, counted exactly by an
+ *            inverse-totient recursion over primes p with (p-1) | 4n
  * Range:     u8 n <= 6479, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 9840 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 249 = number of m up to a million with φ(m)<=1 million (used for size estimate) */
-/* This implementation precomputes Euler's totient function up to a limit that is
-   comfortably larger than 4*n for all calls, and counts occurrences.   */
-/* It uses a simple linear sieve to compute phi efficiently in O(L log log L).   */
-
+/* Exact inverse totient: m = prod p^e has phi(m) = prod p^(e-1) (p-1), so
+   the solutions of phi(m) = N are found by choosing, over primes p with
+   (p-1) | N in increasing order, the factors p^(e-1)(p-1) that multiply to
+   N. Counted by recursion; no table limit (the old code sieved phi up to a
+   fixed bound and missed the largest m, which can exceed 4N by far). */
 #include <stdint.h>
 #include <stdlib.h>
-#include <string.h>
-#include "../utils/mem.h"
+#include "../utils/is_prime_u64.h"
 
-/* Utility: ensure this array is at least size 'needed'.  Recompute phi if
-   necessary. */
-static void ensure_phi_and_counts(idx_t max_n);
+static uint64_t *INV_p = NULL;   /* primes p with (p-1) | N, increasing */
+static size_t INV_np = 0;
 
-/* Storage */
-static unsigned *phi_arr = NULL;      /* phi values, phi_arr[i] = φ(i)   */
-static size_t phi_cap = 0;            /* allocated size of phi array      */
-static size_t count_cap = 0;          /* allocated size of count array    */
-static seq_t *count_arr = NULL;       /* count_arr[k] = number of m with φ(m)=k  */
-static idx_t counted_upto_n = 0;      /* maximum n for which counts are ready  */
-
-/* Helper: linear sieve to compute phi up to limit L (exclusive) */
-static void compute_phi(size_t L)
+static int INV_cmp(const void *x, const void *y)
 {
-    if (L <= phi_cap) return; /* already enough */
+    uint64_t u = *(const uint64_t *)x, v = *(const uint64_t *)y;
+    return (u > v) - (u < v);
+}
 
-    /* Resize and initialize phi array up to L */
-    phi_arr = (unsigned *)realloc(phi_arr, L * sizeof(unsigned));
-    if (!phi_arr) exit(1);
-    for (size_t i = 0; i < L; ++i) phi_arr[i] = (unsigned)i;
-
-    /* Sieve */
-    for (size_t p = 2; p < L; ++p) {
-        if (phi_arr[p] == (unsigned)p) {          /* prime */
-            for (size_t k = p; k < L; k += p) {
-                phi_arr[k] -= phi_arr[k] / (unsigned)p;
+static void INV_primes(uint64_t N)
+{
+    uint64_t d;
+    size_t cap = 64;
+    INV_np = 0;
+    free(INV_p);
+    INV_p = (uint64_t *)malloc(cap * sizeof(uint64_t));
+    if (!INV_p) exit(EXIT_FAILURE);
+    for (d = 1; d * d <= N; d++) {
+        if (N % d) continue;
+        uint64_t ds[2] = {d, N / d};
+        int k;
+        for (k = 0; k < (d * d == N ? 1 : 2); k++) {
+            if (is_prime_u64(ds[k] + 1)) {
+                if (INV_np == cap) {
+                    cap *= 2;
+                    INV_p = (uint64_t *)realloc(INV_p, cap * sizeof(uint64_t));
+                    if (!INV_p) exit(EXIT_FAILURE);
+                }
+                INV_p[INV_np++] = ds[k] + 1;
             }
         }
     }
-
-    phi_cap = L;
+    qsort(INV_p, INV_np, sizeof(uint64_t), INV_cmp);
 }
 
-/* Helper: recompute counts for all k up to target_k (using current phi_arr) */
-static void recompute_counts(size_t target_k)
+/* number of ways to write N as a product of p^(e-1)(p-1) over distinct
+   primes INV_p[i..], in increasing order (m = 1 for the empty product) */
+static uint64_t INV_count(uint64_t N, size_t i)
 {
-    if (target_k + 1 <= count_cap) return; /* already computed */
-
-    /* Allocate or grow count array */
-    count_arr = mem_resize(seq_t, count_arr, (target_k + 1));
-    if (!count_arr) exit(1);
-    mem_set(count_arr, 0, (target_k + 1) * sizeof(seq_t));
-    count_cap = target_k + 1;
-
-    /* Count phi values */
-    for (size_t i = 1; i < phi_cap; ++i) {
-        unsigned k = phi_arr[i];
-        if ((size_t)k <= target_k)
-            count_arr[k] += 1;
+    uint64_t c = (N == 1) ? 1 : 0;
+    for (; i < INV_np; i++) {
+        uint64_t p = INV_p[i], f = p - 1;
+        if (f > N) break;
+        if (N % f) continue;
+        for (;;) {
+            c += INV_count(N / f, i + 1);
+            if ((N / f) % p) break;
+            f *= p;
+        }
     }
+    return c;
 }
 
-/* Main function called by the framework */
 seq_t a(idx_t n)
 {
-    if (n == 0) return 0; /* offset is 1 */
-
-    /* Determine needed maximum k = 4*n */
-    size_t target_k = 4 * (size_t)n;
-
-    /* Ensure phi array covers enough m to capture all m with φ(m)<=target_k.
-       Empirically, φ(m) ≥ m / log log m for large m, so m < 5*target_k
-       suffices for target_k up to at least 1e6.  For safety, we use 5x. */
-    size_t phi_limit = 5 * target_k;
-    compute_phi(phi_limit);
-
-    /* Recompute counts up to target_k if needed */
-    recompute_counts(target_k);
-
-    /* Return the count for φ(m)=4*n */
-    return count_arr[target_k];
+    uint64_t N = 4 * (uint64_t)n;
+    if (n < 1) return (seq_t)0;
+    INV_primes(N);
+    return (seq_t)INV_count(N, 0);
 }

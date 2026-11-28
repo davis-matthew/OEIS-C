@@ -8,9 +8,9 @@
  * Formula:   a(n) = difference between the (n+1)-th and n-th palindromic
  *            numbers that are square‑free products of an even number of
  *            distinct primes
- * Range:     u8 n <= 9, u16 n <= 266, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 220, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 76 terms through n = 994 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_palindrome_base, is_squarefree, mem, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

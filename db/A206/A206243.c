@@ -9,7 +9,7 @@
  *            computed via prime exponents
  * Range:     u8 n <= 13, u16 n <= 33, u32 n <= 81, u64 n <= 513,
  *            u128 n <= 4097, big any n
- * Validated: standard, pass, 74 terms through n = 9685 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = ⌊ Σ_{k=1}^n (k*φ − ⌊k*φ⌋) ⌋ Equivalent: a(n) =
  *            ⌊φ*n(n+1)/2⌋ – Σ_{k=1}^n ⌊k*φ⌋ where φ = (1+√5)/2 and ⌊x⌋ is
  *            floor(x)
- * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 128, u64 n <= 5000,
+ * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 170, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 89 terms through n = 4899 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

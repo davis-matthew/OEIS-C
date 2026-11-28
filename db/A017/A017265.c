@@ -7,7 +7,7 @@
  * Formula:   a(n) = (9*n + 8)^9
  * Range:     u8 none, u16 none, u32 n <= 0, u64 n <= 14, u128 n <= 2122,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 7273 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

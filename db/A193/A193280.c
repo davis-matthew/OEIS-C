@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabf
  * Formula:   a(n) is the nth term of the triangle read by rows where row k
  *            contains all distinct sums of distinct proper divisors of k
- * Range:     u8 n <= 5059, u16 n <= 5363, u32 n <= 5363, u64 n <= 5363,
+ * Range:     u8 n <= 4808, u16 n <= 5363, u32 n <= 5363, u64 n <= 5363,
  *            u128 n <= 5363, big any n
- * Validated: standard, pass, 94 terms through n = 5139 (2026-11-03)
+ * Validated: full, pass, 5363 terms through n = 5363 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

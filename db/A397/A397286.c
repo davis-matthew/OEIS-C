@@ -10,7 +10,7 @@
  *            binomial(r,k) * (2r-2k+1)^(r-k-1) for k < r, else 1
  * Range:     u8 n <= 9, u16 n <= 20, u32 n <= 44, u64 n <= 119, u128 n <= 299,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 9944 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, ipow_i32, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

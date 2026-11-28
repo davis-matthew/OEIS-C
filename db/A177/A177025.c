@@ -9,9 +9,9 @@
  *            represent n. Each n ≥ 3 is always represented as the n-gonal
  *            number with m = 2, so the result is always at least 1. The
  *            algorithm iterates over the possible values of m, derived fro...
- * Range:     u8 n <= 7, u16 n <= 1308, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 8366 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

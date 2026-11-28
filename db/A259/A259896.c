@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of pairs (i,j) with i≥0, j≥0 such that * i(i+1)/2
  *            + 3·j(j+1) = n * Equivalently, the number of positive odd
  *            solutions (x,y) to * x² + 6·y² = 8 n + 7
- * Range:     u8 n <= 373, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 215, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9809 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -15,7 +15,7 @@
  *            -2*a(n-22)-a(n-24)+a(n-26) with initial terms a(1)=0, a(2...
  * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 210, u64 n <= 210,
  *            u128 n <= 210, big any n
- * Validated: standard, pass, 68 terms through n = 207 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

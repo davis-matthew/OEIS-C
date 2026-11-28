@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} mu(d)*3^(n/d)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 40, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 1920 (2026-11-01)
+ * Validated: full, pass, 2096 terms through n = 2095 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

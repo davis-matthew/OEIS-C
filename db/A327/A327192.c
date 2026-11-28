@@ -9,9 +9,9 @@
  * Formula:   a(n) = minimum over all splits of the binary representation of n
  *            * of the maximum of the two parts (values of the left and right
  *            parts)
- * Range:     u8 n <= 544, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 103 terms through n = 7575 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

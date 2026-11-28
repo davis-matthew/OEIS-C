@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) - 4*a(n-2); a(0)=2, a(1)=1
  * Range:     i8 n <= 6, i16 n <= 14, i32 n <= 30, i64 n <= 63, i128 n <= 126,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 952 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -24,7 +24,7 @@ seq_t a(idx_t n)
     static size_t cache_cap = 0;          /* allocated size */
 
     /* Helper to grow cache capacity */
-    if (cache_last == 0 && n == 0) { /* first call, initialise a(0), a(1) */
+    if (cache == NULL) {             /* first call, initialise a(0), a(1) */
         cache_cap = 2;
         cache = mem_new(seq_t, cache_cap);
         if (!cache) return 0;          /* allocation failure, return 0 */

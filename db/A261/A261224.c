@@ -10,9 +10,9 @@
  * Formula:   a(n) = number of steps to reduce ((n+1)^2)-1 to (n^2)-1 using k
  *            → k – A053610(k) where A053610(k) is the number of squares in
  *            the greedy decomposition of k
- * Range:     u8 n <= 15, u16 n <= 338, u32 n <= 6000, u64 n <= 6000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 6000, u64 n <= 6000,
  *            u128 n <= 6000, big any n
- * Validated: standard, pass, 107 terms through n = 5179 (2026-11-01)
+ * Validated: full, pass, 6000 terms through n = 6000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

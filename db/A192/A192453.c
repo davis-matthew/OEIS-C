@@ -8,7 +8,7 @@
  *            all its odd prime factors are ≡ 1 (mod 8)
  * Range:     u8 n <= 18, u16 n <= 2946, u32 n <= 4380, u64 n <= 4380,
  *            u128 n <= 4380, big any n
- * Validated: standard, pass, 70 terms through n = 4008 (2026-11-03)
+ * Validated: full, pass, 4380 terms through n = 4380 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 1, i16 n <= 28657, i32 n <= 28657, i64 n <= 28657,
  *            i128 n <= 28657, big any n
- * Validated: standard, pass, 98 terms through n = 7572 (2026-11-01)
+ * Validated: full, pass, 28658 terms through n = 28657 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

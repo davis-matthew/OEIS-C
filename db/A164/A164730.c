@@ -10,7 +10,7 @@
  *            of 3, the block 2087, and n copies of 6
  * Range:     u8 none, u16 none, u32 n <= 2, u64 n <= 7, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 65 (2026-11-01)
+ * Validated: full, pass, 68 terms through n = 68 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

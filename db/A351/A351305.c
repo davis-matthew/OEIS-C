@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^10 * Product_{p|n, p prime} (1 + 1/p^10)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 9, u64 n <= 84, u128 n <= 7131,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 8777 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

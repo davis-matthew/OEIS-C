@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{d|n} 1_{Per( d )} (# of Perrin divisors of n)
- * Range:     u8 n <= 5148, u16 n <= 24914, u32 n <= 24914, u64 n <= 24914,
+ * Range:     u8 n <= 229, u16 n <= 24914, u32 n <= 24914, u64 n <= 24914,
  *            u128 n <= 24914, big any n
- * Validated: standard, pass, 121 terms through n = 9775 (2026-11-03)
+ * Validated: full, pass, 24914 terms through n = 24914 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

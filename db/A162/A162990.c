@@ -9,7 +9,7 @@
  *            k(k+1)/2 ≥ n and i = n – k(k−1)/2 (the column within that row)
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 28, u64 n <= 66, u128 n <= 190,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 5021 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

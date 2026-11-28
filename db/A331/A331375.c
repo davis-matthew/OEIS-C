@@ -8,9 +8,9 @@
  * Keywords:  sign, base
  * Formula:   a(n) = count_1(0..n) - max_{d≠1} count_d(0..n) (digit counts in
  *            concatenation of all integers from 0 to n)
- * Range:     i8 n <= 1111, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 269, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9557 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

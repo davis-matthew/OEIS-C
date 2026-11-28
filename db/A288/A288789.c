@@ -10,7 +10,7 @@
  *            any seq_t and idx_t that the build system supplies
  * Range:     u8 n <= 9, u16 n <= 12, u32 n <= 17, u64 n <= 26, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 571 (2026-11-03)
+ * Validated: full, pass, 569 terms through n = 575 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

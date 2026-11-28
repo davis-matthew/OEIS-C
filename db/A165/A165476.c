@@ -9,7 +9,7 @@
  *            returns a signed value –1, 0, or 1 for any n ≥ 0
  * Range:     i8 n <= 131071, i16 n <= 131071, i32 n <= 131071,
  *            i64 n <= 131071, i128 n <= 131071, big any n
- * Validated: standard, pass, 102 terms through n = 9522 (2026-11-01)
+ * Validated: full, pass, 131072 terms through n = 131071 (2026-11-20)
  * Helpers:   powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

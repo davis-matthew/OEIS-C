@@ -8,9 +8,9 @@
  * Formula:   a(n) = n-th k with k*A341117(k)-divisibility: k | A341117(k), k
  *            not a prime power; A341117(k) = Sum_{i+j>=m+1} d_i*d_j. Computed
  *            by a scan with an smallest-prime-factor sieve
- * Range:     u8 none, u16 n <= 7, u32 n <= 737, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 7, u32 n <= 882, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 8858 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

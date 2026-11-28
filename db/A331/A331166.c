@@ -9,7 +9,7 @@
  *            digits of the odd part of n, times the power of 2 dividing n
  * Range:     u8 n <= 255, u16 n <= 16383, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 115 terms through n = 9786 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

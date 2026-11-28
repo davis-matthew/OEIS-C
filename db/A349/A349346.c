@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(1) = 1; a(n) = -Sum_{d|n, d<n} A181988(n/d) * a(d), where
  *            A181988(n) = A001511(n)*A003602(n)
- * Range:     i8 n <= 252, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
- *            i128 n <= 20000, big any n
- * Validated: standard, pass, 98 terms through n = 8767 (2026-11-10)
+ * Range:     i8 n <= 128, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
+ *            i128 n <= 20000, big n <= 13929
+ * Validated: full, timeout, 13929 terms through n = 13929 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

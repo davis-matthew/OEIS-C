@@ -8,8 +8,8 @@
  * Formula:   a(n) = Σ_{m≥1, 4 m ≤ ⌊(n+1)/3⌋} binom(⌊(n+1)/3⌋, 4 m) *
  *            binom(n−⌊(n+1)/3⌋, m)
  * Range:     u8 n <= 19, u16 n <= 34, u32 n <= 61, u64 n <= 118,
- *            u128 n <= 229, big any n
- * Validated: standard, pass, 59 terms through n = 5653 (2026-11-01)
+ *            u128 n <= 229, big n <= 5554
+ * Validated: full, timeout, 5554 terms through n = 5554 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

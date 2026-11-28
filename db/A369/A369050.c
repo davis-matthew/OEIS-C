@@ -10,9 +10,9 @@
  *            f(n)=[A003415(n), n mod A003415(n)] (A369049(n)=n mod
  *            A003415(n)); computed by scanning m=1..n with a hash table of
  *            seen pairs
- * Range:     u8 n <= 91, u16 n <= 9450, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 107 terms through n = 9450 (2026-11-10)
+ * Range:     u8 n <= 255, u16 n <= 28799, u32 n <= 50841, u64 n <= 47586,
+ *            u128 n <= 42284, big n <= 10545
+ * Validated: full, timeout, 10545 terms through n = 10545 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

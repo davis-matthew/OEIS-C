@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = smallest non‑palindromic number in base n that shares the
  *            same set of prime divisors as its digit reversal in base n
- * Range:     u8 n <= 9, u16 n <= 41, u32 n <= 500, u64 n <= 500,
- *            u128 n <= 500, big any n
- * Validated: standard, pass, 79 terms through n = 469 (2026-11-01)
+ * Range:     u8 n <= 9, u16 n <= 41, u32 n <= 409, u64 n <= 409,
+ *            u128 n <= 409, big n <= 309
+ * Validated: full, timeout, 308 terms through n = 309 (2026-11-20)
  * Helpers:   is_palindrome_base, radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 175, u16 n <= 4401, u32 n <= 5439, u64 n <= 5439,
  *            u128 n <= 5439, big any n
- * Validated: standard, pass, 87 terms through n = 4789 (2026-11-03)
+ * Validated: full, pass, 5439 terms through n = 5439 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

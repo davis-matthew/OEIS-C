@@ -9,9 +9,9 @@
  *            of n and k is a prime. The implementation searches k = 1,3,5,…
  *            and tests each concatenation with the provided
  *            arbitrary‑precision primality routine
- * Range:     u8 n <= 19, u16 n <= 1426, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 19, u16 n <= 661, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9269 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

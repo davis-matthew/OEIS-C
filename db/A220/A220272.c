@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of pairs of positive integers (x, y) such that n =
  *            x^2 + y and 2*x*y - 1 is prime
- * Range:     u8 n <= 49, u16 n <= 2944, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 49, u16 n <= 1935, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 116 terms through n = 9661 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   is_prime_seq, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

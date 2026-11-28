@@ -8,7 +8,7 @@
  *            a(2*n) + a(2*n-1)
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 23, u64 n <= 38, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 639 (2026-11-03)
+ * Validated: full, pass, 898 terms through n = 897 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

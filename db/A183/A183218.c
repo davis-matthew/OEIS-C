@@ -7,7 +7,7 @@
  * Formula:   a(n) = n + Floor[1/2 + sqrt(n/2)]
  * Range:     u8 n <= 244, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 116 terms through n = 951 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

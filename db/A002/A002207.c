@@ -12,7 +12,7 @@
  *            v_p(L*N!)))
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 10, u64 n <= 18, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 96 (2026-11-01)
+ * Validated: full, pass, 102 terms through n = 100 (2026-11-20)
  * Helpers:   bit_length_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

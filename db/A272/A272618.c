@@ -13,7 +13,7 @@
  *            is the first element, etc.)
  * Range:     u8 n <= 1444, u16 n <= 10814, u32 n <= 10814, u64 n <= 10814,
  *            u128 n <= 10814, big any n
- * Validated: standard, pass, 104 terms through n = 9953 (2026-11-03)
+ * Validated: full, pass, 10814 terms through n = 10814 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

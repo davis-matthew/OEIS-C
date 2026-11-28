@@ -10,7 +10,7 @@
  *            (‑3)^(r‑k) · C_{r-1,k‑1}
  * Range:     i8 n <= 16, i16 n <= 29, i32 n <= 48, i64 n <= 95, i128 n <= 179,
  *            big any n
- * Validated: standard, pass, 65 terms through n = 989 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

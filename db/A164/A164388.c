@@ -10,7 +10,7 @@
  *            computed terms for efficiency
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 37, u64 n <= 76, u128 n <= 153,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1921 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

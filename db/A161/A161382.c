@@ -8,9 +8,9 @@
  *            number is the unique integer m such that sum_{i=1}^{m-1} i^2 < n
  *            <= sum_{i=1}^{m} i^2. Each run has length m^2 and the parity of
  *            the run determines the value
- * Range:     u8 n <= 306, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 257, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9771 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

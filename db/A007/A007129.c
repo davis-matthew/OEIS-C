@@ -12,7 +12,7 @@
  *            floor(L_i/2) + Sum_{i<j} gcd(L_i,L_j) is the number of...
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 9, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 22 terms through n = 22 (2026-11-01)
+ * Validated: full, pass, 22 terms through n = 22 (2026-11-20)
  * Helpers:   binomial, gcd_idx, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

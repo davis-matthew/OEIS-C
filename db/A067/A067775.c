@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime p for which p + 4 is composite
  * Range:     u8 n <= 38, u16 n <= 1026, u32 n <= 1026, u64 n <= 1026,
  *            u128 n <= 1026, big any n
- * Validated: standard, pass, 72 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1026 terms through n = 1026 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

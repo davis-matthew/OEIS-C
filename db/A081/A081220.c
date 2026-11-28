@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 3, u16 n <= 33, u32 n <= 1500, u64 n <= 1500,
  *            u128 n <= 1500, big any n
- * Validated: standard, pass, 56 terms through n = 1437 (2026-11-03)
+ * Validated: full, pass, 1500 terms through n = 1500 (2026-11-20)
  * Helpers:   ipow_idx, is_prime_u64, mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

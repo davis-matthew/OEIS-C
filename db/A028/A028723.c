@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, changed
  * Formula:   a(n) =
  *            (1/4)*floor(n/2)*floor((n-1)/2)*floor((n-2)/2)*floor((n-3)/2)
- * Range:     u8 n <= 6, u16 n <= 18, u32 n <= 310, u64 n <= 1000,
+ * Range:     u8 n <= 6, u16 n <= 18, u32 n <= 258, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 63 terms through n = 880 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

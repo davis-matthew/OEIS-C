@@ -7,8 +7,8 @@
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^n in ∏_{k>0, k mod 7 ≠ 0} (1 - x^k)
  * Range:     i8 n <= 90, i16 n <= 272, i32 n <= 888, i64 n <= 3079,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9389 (2026-11-03)
+ *            i128 n <= 10000, big n <= 5722
+ * Validated: full, timeout, 5723 terms through n = 5722 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

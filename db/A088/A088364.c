@@ -9,9 +9,9 @@
  *            or * A053707(i-1) > A053707(i)), where A053707(i) = A025475(i+1)
  *            - A025475(i). * A025475 (prime powers p^k, k >= 2, with 1) comes
  *            from a min-heap into * which each prime'...
- * Range:     u8 n <= 5, u16 n <= 31, u32 n <= 5635, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 31, u32 n <= 2340, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9628 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

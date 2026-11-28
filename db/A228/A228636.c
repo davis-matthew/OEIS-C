@@ -9,7 +9,7 @@
  *            Σ_{k=1}^{⌊n/L⌋} C(n - L*k + k - 1, k - 1) * n * (n-1)^(k-1)
  * Range:     u8 n <= 19, u16 n <= 30, u32 n <= 51, u64 n <= 87, u128 n <= 155,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 168 (2026-11-01)
+ * Validated: full, pass, 171 terms through n = 180 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            zero_count(n), * gcd(m,n) > 1, and n % m != 0 * (zero_count
  *            counts the number of 0 bits in the binary representation * of
  *            the number, excluding the leading 1)
- * Range:     u8 n <= 28, u16 n <= 190, u32 n <= 190, u64 n <= 2038,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9394 (2026-11-01)
+ * Range:     u8 n <= 28, u16 n <= 190, u32 n <= 190, u64 n <= 190,
+ *            u128 n <= 190, big n <= 190
+ * Validated: full, timeout, 189 terms through n = 190 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

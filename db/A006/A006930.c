@@ -9,7 +9,7 @@
  *            (Sum_{d|k} d*A000081(d)) * A000081(m-k+1)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 18, u64 n <= 35, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 539 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

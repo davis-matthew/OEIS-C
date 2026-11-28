@@ -5,9 +5,9 @@
  * Offset:    8    (a(8) is the first term)
  * Keywords:  sign, easy
  * Formula:   a(n) = (n-5)*(n-6)*(n-7)*(n-16)/24
- * Range:     i8 n <= 8, i16 n <= 22, i32 n <= 278, i64 n <= 1000,
+ * Range:     i8 n <= 8, i16 n <= 22, i32 n <= 223, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 993 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

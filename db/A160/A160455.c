@@ -8,9 +8,9 @@
  * Formula:   a(n) = A005044(n*(n+1)/2) where for perimeter p: if p mod 2 ==
  *            0: A005044(p) = (p*p + 24)/48 else : A005044(p) = ((p+3)*(p+3) +
  *            24)/48 (This rounds p²/48 for even p and (p+3)²/48 for odd p.)
- * Range:     u8 n <= 14, u16 n <= 59, u32 n <= 371, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 59, u32 n <= 361, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9598 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            the factors
  * Range:     u8 n <= 5183, u16 n <= 20736, u32 n <= 20736, u64 n <= 20736,
  *            u128 n <= 20736, big any n
- * Validated: standard, pass, 121 terms through n = 9558 (2026-11-03)
+ * Validated: full, pass, 20736 terms through n = 20736 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

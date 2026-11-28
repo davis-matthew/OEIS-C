@@ -11,7 +11,7 @@
  *            builds the required row using combinatorial * unr...
  * Range:     u8 n <= 25, u16 n <= 119, u32 n <= 1022, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 73 terms through n = 9687 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least k >= 2 such that A078899(k) = n (found by sieving
  *            gpf and counting; search with doubling limit)
- * Range:     u8 n <= 25, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9102 (2026-11-10)
+ * Range:     u8 n <= 25, u16 n <= 702, u32 n <= 7041, u64 n <= 6862,
+ *            u128 n <= 6487, big n <= 6552
+ * Validated: full, timeout, 6552 terms through n = 6552 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

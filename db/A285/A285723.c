@@ -11,7 +11,7 @@
  *            prev // row index (1-based) * Let j = s - i // column ind...
  * Range:     u8 n <= 276, u16 n <= 7260, u32 n <= 7260, u64 n <= 7260,
  *            u128 n <= 7260, big any n
- * Validated: standard, pass, 121 terms through n = 5802 (2026-11-01)
+ * Validated: full, pass, 7260 terms through n = 7260 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

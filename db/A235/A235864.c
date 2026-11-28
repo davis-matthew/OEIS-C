@@ -12,7 +12,7 @@
  *            u_x = -1 if x == 1 (mod 4) and +1 if x == 3 (mod 4). T...
  * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 466, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 943 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

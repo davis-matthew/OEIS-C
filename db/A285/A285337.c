@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = n / gcd(n, A065642(n)), the denominator of A065642(n)/n;
  *            A065642 found by search over multiples of rad(n)
- * Range:     u8 n <= 16, u16 n <= 7078, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 136 terms through n = 9932 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

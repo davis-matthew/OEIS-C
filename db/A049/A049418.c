@@ -10,9 +10,9 @@
  * Formula:   a(n) = Π over prime powers p^e in n of Π_{k≥0} (p^(3^k*(d_k+1))
  *            – 1)/(p^(3^k) – 1), where the base‑3 digits d_k of e are used.
  *            This implements the definition of the 3‑infinitary divisor sum
- * Range:     u8 n <= 16, u16 n <= 1008, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9478 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            a(n) = row-major flattening, built by direct divisor enumeration
  * Range:     u8 n <= 234, u16 n <= 10607, u32 n <= 10607, u64 n <= 10607,
  *            u128 n <= 10607, big any n
- * Validated: standard, pass, 111 terms through n = 9312 (2026-11-10)
+ * Validated: full, pass, 10607 terms through n = 10607 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

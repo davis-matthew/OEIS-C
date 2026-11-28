@@ -8,7 +8,7 @@
  *            d<n} f(n/d)*b(d), computed over the divisors of n
  * Range:     i8 n <= 29, i16 n <= 1189, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 85 terms through n = 8997 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

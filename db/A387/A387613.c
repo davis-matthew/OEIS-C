@@ -11,7 +11,7 @@
  *            the k with gcd(A386482(k), A386482(k+2)) = 1
  * Range:     u8 n <= 61, u16 n <= 3251, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9330 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

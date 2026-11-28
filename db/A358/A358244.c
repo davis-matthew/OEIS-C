@@ -8,9 +8,9 @@
  * Formula:   a(n) = (30*n + 3*(-1)^n - 73)/2 for n ≥ 6 Initial values:
  *            a(1)=1, a(2)=6, a(3)=13, a(4)=27, a(5)=38 (The recurrence
  *            a(n)=a(n-1)+a(n-2)-a(n-3) holds for n≥9.)
- * Range:     u8 n <= 11, u16 n <= 3406, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 2187, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9725 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

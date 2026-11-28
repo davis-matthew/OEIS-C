@@ -9,9 +9,9 @@
  *            (2*(n+1)) * with a(0)=0, a(1)=1, a(2)=2, a(3)=6. * The
  *            implementation uses a memoised cache; recursion is evaluated
  *            with * appropriate arithmetic to avoid overflow on 64‑bit builds
- * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 19, u64 n <= 35, u128 n <= 67,
+ * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 19, u64 n <= 35, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 188 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

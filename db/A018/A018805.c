@@ -7,8 +7,8 @@
  * Formula:   a(n) = 2 * Sum_{k=1..n} phi(k) - 1 where phi(k) is Euler's
  *            totient function
  * Range:     u8 n <= 20, u16 n <= 328, u32 n <= 84052, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 69 terms through n = 8973 (2026-11-03)
+ *            u128 n <= 100000, big n <= 27999
+ * Validated: full, timeout, 27999 terms through n = 27999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

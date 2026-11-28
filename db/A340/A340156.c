@@ -12,7 +12,7 @@
  *            cumPrev = (t-1)*(t-2)/2 p = idx - cumPrev...
  * Range:     u8 n <= 20, u16 n <= 52, u32 n <= 147, u64 n <= 371,
  *            u128 n <= 1067, big any n
- * Validated: standard, pass, 71 terms through n = 4191 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4951 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

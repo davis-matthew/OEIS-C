@@ -7,7 +7,7 @@
  * Formula:   a(n) = 7^n - n^7
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 11, i64 n <= 22, i128 n <= 45,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = Möbius transform of A379108. Multiplicative: a(2^e) =
  *            2^(e-1); For odd prime p, a(p^e) = (p^(e+1) + (-1)^e)/(p+1) if p
  *            is a Mersenne prime, a(p^e) = p^e otherwise
- * Range:     u8 n <= 30, u16 n <= 32769, u32 n <= 32769, u64 n <= 32769,
+ * Range:     u8 n <= 30, u16 n <= 8190, u32 n <= 32769, u64 n <= 32769,
  *            u128 n <= 32769, big any n
- * Validated: standard, pass, 100 terms through n = 9246 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

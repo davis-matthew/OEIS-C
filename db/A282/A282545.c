@@ -10,8 +10,8 @@
  *            w^2 where y > 0 and y^2 + 64 z^2 + 1024 y z is a perfect square.
  *            All variables are non‑negative integers
  * Range:     u8 n <= 1, u16 n <= 31, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9471 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5108
+ * Validated: full, timeout, 5108 terms through n = 5108 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

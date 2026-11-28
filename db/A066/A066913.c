@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (Sum of primes p < n with n mod p ≠ 0) mod n (OEIS
  *            A066913)
- * Range:     u8 n <= 43, u16 n <= 965, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 43, u16 n <= 929, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 95 terms through n = 988 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

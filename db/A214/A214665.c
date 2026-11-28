@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 6521, i16 n <= 10077, i32 n <= 10077, i64 n <= 10077,
  *            i128 n <= 10077, big any n
- * Validated: standard, pass, 92 terms through n = 9359 (2026-11-03)
+ * Validated: full, pass, 10077 terms through n = 10077 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

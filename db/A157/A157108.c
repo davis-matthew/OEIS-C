@@ -4,71 +4,44 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 39, u64 n <= 71, u128 n <= 128,
+ * Formula:   T(n,k) = C(n C(n,k), k) (exact)
+ * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 40, u64 n <= 71, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1279 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-static seq_t binom_seq_Nk(seq_t N, idx_t k) {
-    if (k == 0) return 1;
-    seq_t result = 1;
-    for (idx_t i = 1; i <= k; ++i) {
-        result = result * (N - (seq_t)(k - i));
-        result = result / (seq_t)i;
-    }
-    return result;
-}
-/* The AC-Leet sequence A157108:  T(n,k) = binomial(n*binomial(n,k),k),
- * flattened row‑by‑row (offset 0).  The function computes a(n),
- * where n is the flattened index. */
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* ------------------------------------------------------------------ */
-/*  Minimal helpers for binomial coefficients in seq_t arithmetic      */
-static seq_t binom_small(idx_t n, idx_t k) {
-    if (k > n) return 0;
-    if (k == 0 || k == n) return 1;
-    if (k > n - k) k = n - k;
-    seq_t result = 1;
-    for (idx_t i = 1; i <= k; ++i) {
-        result = result * (seq_t)(n - k + i);
-        result = result / (seq_t)i;
-    }
-    return result;
+static void binom(bn *x, uint64_t m, uint64_t k)
+{
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-/* ------------------------------------------------------------------ */
-/*  Find the row r such that r*(r+1)/2 <= n < (r+1)*(r+2)/2, 0‑based. */
-static idx_t find_row(idx_t n) {
-    idx_t low = 0, high = 1;
-    while ((high * (high + 1)) / 2 <= n) high <<= 1;   /* grow limit      */
-    while (low + 1 < high) {                          /* binary search   */
-        idx_t mid = low + (high - low) / 2;
-        if ((mid * (mid + 1)) / 2 <= n)
-            low = mid;
-        else
-            high = mid;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    bn M = {0}, x = {0}, t = {0};
+    binom(&M, n, k);
+    bn_mul_u64(&M, n);                                  /* top m = n C(n,k) */
+    bn_set_u64(&x, 1);
+    for (uint64_t i = 1; i <= k; i++) {                 /* x = C(m, i) after step i */
+        bn_copy(&t, &M);
+        bn_sub_u64(&t, k - i);                          /* m - k + i */
+        bn_mul(&x, &x, &t);
+        bn_divmod_u32(&x, (uint32_t)i);
     }
-    return low;
-}
-
-/* ------------------------------------------------------------------ */
-/*  Main sequence function                                            */
-seq_t a(idx_t n) {
-    /* Determine row r and column c from flattened index n. */
-    idx_t r = find_row(n);
-    idx_t before = (r * (r + 1)) / 2;
-    idx_t c = n - before;          /* 0 <= c <= r */
-
-    /* binomial(r, c)  (small arguments, fit in idx_t). */
-    seq_t binom_rc = binom_small(r, c);
-
-    /* N = r * binom_rc  (N may be large, use seq_t arithmetic). */
-    seq_t N = (seq_t)r * binom_rc;
-
-    /* T(r,c) = binomial(N, c). */
-    return binom_seq_Nk(N, c);
+    if (k > 0 && bn_cmp_u64(&M, k) < 0) bn_set_u64(&x, 0);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&M); bn_free(&x); bn_free(&t);
+    return v;
 }

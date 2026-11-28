@@ -11,7 +11,7 @@
  *            the standard binomial coefficient)
  * Range:     u8 n <= 142, u16 n <= 416, u32 n <= 1080, u64 n <= 1080,
  *            u128 n <= 1080, big any n
- * Validated: standard, pass, 107 terms through n = 966 (2026-11-01)
+ * Validated: full, pass, 1081 terms through n = 1080 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

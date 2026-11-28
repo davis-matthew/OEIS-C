@@ -14,7 +14,7 @@
  *            can be made from an n × k * sheet of paper. Th...
  * Range:     u8 n <= 105, u16 n <= 4466, u32 n <= 9872, u64 n <= 9872,
  *            u128 n <= 9872, big any n
- * Validated: standard, pass, 84 terms through n = 9751 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9872 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

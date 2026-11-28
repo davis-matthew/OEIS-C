@@ -10,7 +10,7 @@
  *            of the image allowed), or -1 if none is found
  * Range:     i8 n <= 9, i16 n <= 22, i32 n <= 1533, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9922 (2026-11-10)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

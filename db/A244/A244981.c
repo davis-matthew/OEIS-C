@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A122111(A102750(n)) / 2; A102750(n) found by search (n-th
  *            number whose largest prime factor has exponent 1)
- * Range:     u8 n <= 12, u16 n <= 40, u32 n <= 113, u64 n <= 271,
+ * Range:     u8 n <= 16, u16 n <= 45, u32 n <= 113, u64 n <= 271,
  *            u128 n <= 655, big any n
- * Validated: standard, pass, 83 terms through n = 943 (2026-11-07)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-25)
  * Helpers:   factor_u64, ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -71,7 +71,9 @@ static int A122111_cmp_idx(const void *a, const void *b)
     return (va > vb) - (va < vb);
 }
 
-static seq_t A122111_a(idx_t n)
+/* A122111(n), or A122111(n)/2 when halve != 0: the even value's single factor 2
+   is dropped from its exponent instead of dividing a possibly wrapped product */
+static seq_t A122111_a(idx_t n, int halve)
 {
     if (n == 1) return (seq_t)1;
 
@@ -104,8 +106,9 @@ static seq_t A122111_a(idx_t n)
             ++pos;
         }
         idx_t length = current - last_part + 1;
-        seq_t prime_val = (seq_t)A122111_get_prime(remaining);
-        seq_t term = ipow_idx(prime_val, length);
+        uint32_t pv = A122111_get_prime(remaining);
+        seq_t prime_val = (seq_t)pv;
+        seq_t term = ipow_idx(prime_val, (halve && pv == 2) ? length - 1 : length);
         result = result * term;
         remaining -= freq;
         last_part = current + 1;
@@ -145,6 +148,5 @@ static uint64_t A102750_a(idx_t n)
 seq_t a(idx_t n)
 {
     uint64_t m = A102750_a(n);
-    seq_t r = A122111_a((idx_t)m);
-    return r / 2;
+    return A122111_a((idx_t)m, 1);
 }

@@ -6,127 +6,59 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 3, u16 n <= 16, u32 n <= 48, u64 n <= 142, u128 n <= 416,
+ * Formula:   T(n,k) = (65/2) C(n,k) - 81 S1 + (135/2) S2, S1 = Sum_{j<=k} (-1)^(k-j) C(n+2,k-j)(j+1)^(n+1),
+ *            S2 = Sum_{j<=k} (-1)^(k-j) C(n+1,k-j)(2j+1)^n (coefficients of the g.f.; exact)
+ * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 48, u64 n <= 142, u128 n <= 417,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1300 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  OEIS A168525
- *
- *  The triangle T(r,k) is given by the coefficient of x^k in
- *      (65/2)*(1+x)^r
- *    + (-162/2)*(1-x)^(r+2)*polylog(-r-1, x)/x
- *    + 2^r*(135/2)*(1-x)^(r+1)*LerchPhi(x, -r, 1/2)
- *
- *  with a = 65/2, b = -162/2, c = 135/2.
- *
- *  The nth term of the flattened row‑major triangle is returned.
- *
- *  Formula used (derived from the generating function):
- *
- *      T(r,k) = (65*C(r,k)+135*S)/(2) - 81*U
- *
- *      S = Σ_{t=0}^{min(k,r+1)} (-1)^t * C(r+1,t) * (2(k‑t)+1)^r
- *      U = Σ_{t=0}^{min(k,r+2)} (-1)^t * C(r+2,t) * (k‑t+1)^(r+1)
- *
- *  Row r is given by r = ⌊½(⌊√(8n+1)⌋‑1)⌋,
- *  column k = n – r(r+1)/2.  The implementation computes r by an
- *  integer binary search to avoid floating‑point operations.
- */
-
-#include <stdbool.h>
 #include <stdint.h>
-#include "../utils/ipow.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* ---- helper: column from flattened index and row --------------------- */
-static inline idx_t _col_from_index(idx_t n, idx_t r)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    return n - r * (r + 1) / 2;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-/* ---- helper: row from flattened index --------------------------------- */
-static inline idx_t _row_from_index(idx_t n)
+/* signed multi-limb accumulator: value = pos - neg */
+static void sadd(bn *pos, bn *neg, const bn *t, int negative) { if (negative) bn_add(neg, neg, t); else bn_add(pos, pos, t); }
+/* fold pos - neg (any sign) into seq_t */
+static seq_t sfold(bn *pos, bn *neg)
 {
-    /* find largest r with r*(r+1)/2 <= n */
-    idx_t low = 0, high = 1;
-    while ((high * (high + 1) / 2) <= n)
-        high <<= 1;            /* increase range exponentially */
-
-    while (low + 1 < high) {
-        idx_t mid = (low + high) >> 1;
-        if ((mid * (mid + 1) / 2) <= n)
-            low = mid;
-        else
-            high = mid;
-    }
-    return low;
+    if (bn_cmp(pos, neg) >= 0) { bn_sub(pos, pos, neg); return bn_to_seq(pos); }
+    bn_sub(neg, neg, pos); return (seq_t)0 - bn_to_seq(neg);
 }
 
-/* ---- helper: multiplicative binomial C(n,k) --------------------------- */
-static inline seq_t _binom_n_k(idx_t n, idx_t k)
+/* T(n,k) = (A C(n,k) + B S1 + D S2) / 2 with S1 = Sum_{j<=k} (-1)^(k-j) C(n+2,k-j) (j+1)^(n+1),
+   S2 = Sum_{j<=k} (-1)^(k-j) C(n+1,k-j) (2j+1)^n; A = 65, B = -162, D = 135 (exact) */
+seq_t a(idx_t idx)
 {
-    if (k > n) return 0;
-    if (k > n - k) k = n - k;
-    seq_t res = 1;
-    for (idx_t i = 1; i <= k; ++i) {
-        res = res * (n - k + i);
-        res = res / i;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    const int64_t A = 65, B = -162, D = 135;
+    bn pos = {0}, neg = {0}, t = {0}, u = {0};
+    bn_set_u64(&pos, 0); bn_set_u64(&neg, 0);
+    binom(&t, n, k); bn_mul_u64(&t, (uint64_t)(A < 0 ? -A : A)); sadd(&pos, &neg, &t, A < 0);
+    for (uint64_t j = 0; j <= k; j++) {
+        int s = (int)((k - j) & 1);
+        binom(&t, n + 2, k - j); bn_pow_u64(&u, j + 1, n + 1); bn_mul(&t, &t, &u);
+        bn_mul_u64(&t, (uint64_t)(B < 0 ? -B : B)); sadd(&pos, &neg, &t, s ^ (B < 0));
+        binom(&t, n + 1, k - j); bn_pow_u64(&u, 2 * j + 1, n); bn_mul(&t, &t, &u);
+        bn_mul_u64(&t, (uint64_t)(D < 0 ? -D : D)); sadd(&pos, &neg, &t, s ^ (D < 0));
     }
-    return res;
-}
-
-/* ---- main sequence function ------------------------------------------ */
-seq_t a(idx_t n)
-{
-    /* locate (row r, column k) */
-    idx_t r = _row_from_index(n);
-    idx_t k = _col_from_index(n, r);
-
-    /* binomial C(r,k) */
-    seq_t binom_r_k = _binom_n_k(r, k);
-
-    /* coefficient S_{r,k} */
-    seq_t S = 0;
-    seq_t binom_sp = 1;       /* C(r+1,0) */
-    int sign = 1;             /* (-1)^t */
-    idx_t max_tS = k < r + 1 ? k : r + 1;
-    for (idx_t t = 0; t <= max_tS; ++t) {
-        idx_t m = k - t;                     /* m = k-t */
-        seq_t base = 2 * m + 1;              /* integer base */
-        seq_t pwr = ipow((seq_t)base, (seq_t)r);
-        seq_t term = binom_sp * pwr;
-        if (sign > 0) S += term; else S -= term;
-        /* update binomial for next t */
-        if (t < max_tS) {
-            binom_sp = binom_sp * (r + 1 - t) / (t + 1);
-        }
-        sign = -sign;
-    }
-
-    /* coefficient U_{r,k} */
-    seq_t U = 0;
-    seq_t binom_up = 1;       /* C(r+2,0) */
-    sign = 1;
-    idx_t max_tU = k < r + 2 ? k : r + 2;
-    for (idx_t t = 0; t <= max_tU; ++t) {
-        idx_t p = k - t + 1;               /* base for power */
-        seq_t pwr = ipow((seq_t)p, (seq_t)(r + 1));
-        seq_t term = binom_up * pwr;
-        if (sign > 0) U += term; else U -= term;
-        /* update binomial for next t */
-        if (t < max_tU) {
-            binom_up = binom_up * (r + 2 - t) / (t + 1);
-        }
-        sign = -sign;
-    }
-
-    /* final value */
-    seq_t num = 65 * binom_r_k + 135 * S;
-    seq_t part = num / 2;          /* exact division */
-    seq_t result = part - 81 * U;
-    return result;
+    int sgn = bn_cmp(&pos, &neg) < 0;
+    if (sgn) bn_sub(&t, &neg, &pos); else bn_sub(&t, &pos, &neg);
+    bn_shr(&t, 1);
+    seq_t v = bn_to_seq(&t);
+    bn_free(&pos); bn_free(&neg); bn_free(&t); bn_free(&u);
+    return sgn ? (seq_t)0 - v : v;
 }

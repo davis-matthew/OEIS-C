@@ -13,7 +13,7 @@
  *            with x = rank(L), y = rank(R); the Dyck word is read as 1 L 0 R
  * Range:     u8 n <= 22, u16 n <= 64, u32 n <= 196, u64 n <= 625,
  *            u128 n <= 2055, big any n
- * Validated: standard, pass, 80 terms through n = 2052 (2026-11-07)
+ * Validated: full, pass, 2056 terms through n = 2055 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -47,15 +47,23 @@ static void A071653_setup(void)
     A071653_init = 1;
 }
 
-static seq_t A071653_parse(const unsigned char *bits, int len, int *pos)
+#ifdef __cplusplus
+typedef seq_t A071653_val;          /* exact in the big build */
+#else
+typedef A071653_u128 A071653_val;   /* 128 bits: every term that fits a fixed width is exact */
+#endif
+static A071653_val A071653_parse(const unsigned char *bits, int len, int *pos)
 {
-    if (*pos >= len || bits[*pos] == 0) return (seq_t)0;
+    if (*pos >= len || bits[*pos] == 0) return (A071653_val)0;
     (*pos)++;                       /* the 1 */
-    seq_t x = A071653_parse(bits, len, pos);
+    A071653_val x = A071653_parse(bits, len, pos);
     (*pos)++;                       /* the matching 0 */
-    seq_t y = A071653_parse(bits, len, pos);
-    seq_t s = x + y;
-    return s * (s + 1) / 2 + y + 1;
+    A071653_val y = A071653_parse(bits, len, pos);
+    A071653_val s = x + y;
+    /* s(s+1)/2 with the halving done on the even factor */
+    A071653_val tri = ((s & (A071653_val)1) == (A071653_val)0) ? (s / (A071653_val)2) * (s + (A071653_val)1)
+                                                                : s * ((s + (A071653_val)1) / (A071653_val)2);
+    return tri + y + (A071653_val)1;
 }
 
 seq_t a(idx_t n)
@@ -83,5 +91,5 @@ seq_t a(idx_t n)
         bal++;
     }
     int pos = 0;
-    return A071653_parse(bits, L, &pos);
+    return (seq_t)A071653_parse(bits, L, &pos);
 }

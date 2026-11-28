@@ -8,9 +8,9 @@
  * Formula:   a(n) = arithmetic_derivative( sigma( d ) ) where d is the
  *            largest unitary divisor of n that is a square (i.e. the product
  *            of all prime powers of n with even exponent)
- * Range:     u8 n <= 323, u16 n <= 44099, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 143, u16 n <= 22499, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9932 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

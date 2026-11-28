@@ -11,9 +11,9 @@
  *            the two fractions to a common denominator 48: a(n) = [ n^6 -
  *            5*n^4 + 14*n^3 - 14*n^2 + 4*n + 3*(2*n^3 - 3*n^2 + 1) * I(n odd)
  *            ] / 48 where I(n odd) is 1 when n is odd an...
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 52, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 40, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 930 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

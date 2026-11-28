@@ -7,7 +7,7 @@
  * Formula:   G.f.: (1 + 2x) * Product_{n>=1} (1 + x^(2^n-1) + 2*x^(2^n))
  * Range:     u8 n <= 60, u16 n <= 4086, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 88 terms through n = 9283 (2026-11-03)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            Collatz_steps(n)
  * Range:     u8 n <= 14259, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 103 terms through n = 9458 (2026-11-03)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

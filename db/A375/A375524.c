@@ -11,7 +11,7 @@
  *            E - v_p(X_p), or 0 when X_p == 0. The nume...
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 22, u64 n <= 48, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 1962 (2026-11-10)
+ * Validated: full, pass, 2082 terms through n = 2082 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

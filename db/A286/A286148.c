@@ -7,9 +7,9 @@
  * Formula:   a(n) = T(r,r+1-k), where r = least integer with r(r+1)/2 >= n, k
  *            = n - r(r-1)/2, and T(r,k) = (2 + (g+l)^2 - g - 3*l)/2 with g =
  *            gcd(r,k), l = lcm(r,k) (A286146 rows reversed)
- * Range:     u8 n <= 11, u16 n <= 191, u32 n <= 10585, u64 n <= 10585,
+ * Range:     u8 n <= 11, u16 n <= 137, u32 n <= 10585, u64 n <= 10585,
  *            u128 n <= 10585, big any n
- * Validated: standard, pass, 94 terms through n = 9786 (2026-11-08)
+ * Validated: full, pass, 10585 terms through n = 10585 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

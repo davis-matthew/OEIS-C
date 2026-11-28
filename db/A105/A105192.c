@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = number of divisors of (n × 1000 + 101)
- * Range:     u8 n <= 111, u16 n <= 111, u32 n <= 111, u64 n <= 111,
- *            u128 n <= 111, big any n
- * Validated: partial, pass, 112 terms through n = 111 (2026-11-01)
+ * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   num_divisors_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

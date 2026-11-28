@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1..5) = 1, a(n) = (1 + a(n-1)+a(n-2)+a(n-3)+a(n-4) +
  *            a(n-1)*a(n-4)) / a(n-5) (K = 5)
- * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 22, u64 n <= 40, u128 n <= 74,
+ * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 22, u64 n <= 40, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1798 (2026-11-03)
+ * Validated: full, pass, 1838 terms through n = 1838 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

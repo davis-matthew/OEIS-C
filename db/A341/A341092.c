@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (2*n^2 + 22*n + 37 + (2*n + 3)*(-1)^n) / 8
- * Range:     u8 n <= 5, u16 n <= 506, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 175, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9199 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

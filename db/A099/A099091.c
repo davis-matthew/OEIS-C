@@ -11,7 +11,7 @@
  *            array (1, 2+3x).)
  * Range:     u8 n <= 32, u16 n <= 85, u32 n <= 268, u64 n <= 975,
  *            u128 n <= 3546, big any n
- * Validated: standard, pass, 82 terms through n = 9646 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

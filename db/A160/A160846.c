@@ -8,9 +8,9 @@
  * Formula:   a(n) = (1/2)*(f(6,n,1)-f(6,n,2)) where f(m,n,k) =
  *            Σ_{(x,y)≠(0,0), gcd(x,y)=1} (n-|kx|)*(m-|ky|) 1 ≤ |x| < n/k, 1 ≤
  *            |y| < m/k. Here m = 6
- * Range:     u8 n <= 3, u16 n <= 88, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 54, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 956 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

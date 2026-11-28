@@ -9,9 +9,9 @@
  * Formula:   a(n) = restricted growth transform of [A007814(n), A007949(n),
  *            A343029(n), A343030(n)]; computed by scanning 1..n and numbering
  *            each new quadruple in order of first appearance
- * Range:     u8 n <= 983, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 105 terms through n = 9809 (2026-11-10)
+ * Range:     u8 n <= 983, u16 n <= 58230, u32 n <= 58139, u64 n <= 59173,
+ *            u128 n <= 60879, big n <= 61045
+ * Validated: full, timeout, 61045 terms through n = 61045 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

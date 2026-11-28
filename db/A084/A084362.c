@@ -12,8 +12,8 @@
  *            largest part m while building the partition numbers with a 1‑D
  *            DP
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 27, u64 n <= 58, u128 n <= 121,
- *            big any n
- * Validated: standard, pass, 47 terms through n = 3289 (2026-11-03)
+ *            big n <= 3246
+ * Validated: full, timeout, 3246 terms through n = 3246 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

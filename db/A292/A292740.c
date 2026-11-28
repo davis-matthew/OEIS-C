@@ -9,7 +9,7 @@
  *            (conjecturally no terms beyond 212594)
  * Range:     u8 n <= 248, u16 n <= 44414, u32 n <= 54766, u64 n <= 54766,
  *            u128 n <= 54766, big any n
- * Validated: standard, pass, 83 terms through n = 9753 (2026-11-08)
+ * Validated: full, pass, 54766 terms through n = 54766 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

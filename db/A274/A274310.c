@@ -9,7 +9,7 @@
  *            Stirling2(floor((r+2)/2), i+1) * Stirling2(floor((r+1)/2), k-i)
  * Range:     u8 n <= 31, u16 n <= 82, u32 n <= 196, u64 n <= 476,
  *            u128 n <= 1292, big any n
- * Validated: standard, pass, 82 terms through n = 10000 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

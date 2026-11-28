@@ -12,7 +12,7 @@
  *            where A001263(n,k) = (1/k)*C(n-1,k-1)*C(n,k-1)
  * Range:     i8 n <= 7, i16 n <= 16, i32 n <= 48, i64 n <= 177, i128 n <= 609,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 4638 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

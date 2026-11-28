@@ -8,7 +8,7 @@
  * Formula:   a(n) = lcm(n, A030101(n)) – binary reverse of n
  * Range:     u8 n <= 18, u16 n <= 262, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 76 terms through n = 7602 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   gcd, reverse_bits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

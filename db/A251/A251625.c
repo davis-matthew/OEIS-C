@@ -9,7 +9,7 @@
  *            1,2,3): a(1) = 483 a(2) = 1304163 a(3) = 3523847043
  * Range:     u8 none, u16 n <= 1, u32 n <= 3, u64 n <= 5, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 287 (2026-11-03)
+ * Validated: full, pass, 291 terms through n = 291 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

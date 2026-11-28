@@ -7,7 +7,7 @@
  * Formula:   a(n) = n*(2*n + 3)
  * Range:     u8 n <= 10, u16 n <= 180, u32 n <= 920, u64 n <= 920,
  *            u128 n <= 920, big any n
- * Validated: standard, pass, 63 terms through n = 817 (2026-11-01)
+ * Validated: full, pass, 921 terms through n = 920 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

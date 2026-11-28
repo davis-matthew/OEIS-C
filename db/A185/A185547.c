@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n‑th positive integer NOT of the form
  *            floor((1/2)(k+1)^(3/2))
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 753, u64 n <= 5000,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 193, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 87 terms through n = 4855 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

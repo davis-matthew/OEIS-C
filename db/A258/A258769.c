@@ -10,9 +10,9 @@
  *            modified Collatz trajectory of n equals k. Trajectory: T(1)=n,
  *            T(i+1)=A014682(T(i)), where A014682(m) = (m/2) if m even,
  *            ((3m+1)/2) if m odd. Termination when the value reaches 1
- * Range:     u8 n <= 26, u16 n <= 9981, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 1262, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 123 terms through n = 9982 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            nth element (1‑based) we find the row m such that Σ_{i=1}^{m-1}
  *            p_i < n ≤ Σ_{i=1}^{m} p_i, let k = n - (Σ_{i=1}^{m-1} p_i + 1)
  *            (offset within the row), and a(n)=Legendre(p_m -...
- * Range:     i8 n <= 2587, i16 n <= 5117, i32 n <= 5117, i64 n <= 5117,
+ * Range:     i8 n <= 1721, i16 n <= 5117, i32 n <= 5117, i64 n <= 5117,
  *            i128 n <= 5117, big any n
- * Validated: standard, pass, 93 terms through n = 4520 (2026-11-01)
+ * Validated: full, pass, 5117 terms through n = 5117 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

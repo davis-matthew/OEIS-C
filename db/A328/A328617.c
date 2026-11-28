@@ -9,7 +9,7 @@
  *            p*floor(e/p) + (inverse of (e mod p) modulo p); multiplicative
  * Range:     u8 n <= 48, u16 n <= 120, u32 n <= 288, u64 n <= 840,
  *            u128 n <= 2208, big any n
- * Validated: standard, pass, 97 terms through n = 9139 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

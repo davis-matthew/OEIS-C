@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n into deficient numbers
  * Range:     u8 n <= 17, u16 n <= 47, u32 n <= 145, u64 n <= 494,
- *            u128 n <= 1796, big any n
- * Validated: standard, pass, 63 terms through n = 9368 (2026-11-03)
+ *            u128 n <= 1796, big n <= 5881
+ * Validated: full, timeout, 5881 terms through n = 5881 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            observation that in every 3‑consecutive window t...
  * Range:     u8 none, u16 n <= 2, u32 n <= 5, u64 n <= 11, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 20 terms through n = 20 (2026-11-01)
+ * Validated: full, pass, 20 terms through n = 20 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

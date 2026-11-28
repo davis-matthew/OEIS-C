@@ -8,7 +8,7 @@
  * Formula:   a(n) = 5*5^n + 1016*4^n + 18150*3^n + 105340*2^n + 266114
  * Range:     u8 none, u16 none, u32 n <= 10, u64 n <= 26, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

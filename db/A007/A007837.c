@@ -10,7 +10,7 @@
  *            extraction of E.g.f. Product_{m>=1} (1+x^m/m!)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 29, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 654 (2026-11-03)
+ * Validated: full, pass, 701 terms through n = 700 (2026-11-20)
  * Helpers:   gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

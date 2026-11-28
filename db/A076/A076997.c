@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(1)=1; a(n+1) = floor( sqrt( n * a(n) ) )^2 (largest square ≤
  *            n·a(n))
- * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 14, u64 n <= 22, u128 n <= 34,
+ * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 14, u64 n <= 22, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 395 (2026-11-01)
+ * Validated: full, pass, 451 terms through n = 451 (2026-11-20)
  * Helpers:   isqrt_i128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

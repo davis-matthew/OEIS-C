@@ -7,7 +7,7 @@
  * Formula:   a(n) is the n-th prime of the form 3k³+1 (k ≥ 1)
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 131, u64 n <= 3400,
  *            u128 n <= 3400, big any n
- * Validated: standard, pass, 44 terms through n = 2807 (2026-11-01)
+ * Validated: full, pass, 3400 terms through n = 3400 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

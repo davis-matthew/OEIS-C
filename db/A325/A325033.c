@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = SUM over prime factors p^e of n of e * SUM over prime *
  *            factors q^f of index(p) of f * index(q)
- * Range:     u8 n <= 4176, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9006 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

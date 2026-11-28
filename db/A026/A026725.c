@@ -13,7 +13,7 @@
  *            (Read the triangle row‑by‑row, a(0) is the first entry of row 0)
  * Range:     u8 n <= 48, u16 n <= 160, u32 n <= 575, u64 n <= 2046,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 86 terms through n = 4984 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

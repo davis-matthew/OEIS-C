@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{k=1..n-1} Product_{j=1..k} (2^(k+1) - 2^j)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 4, u64 n <= 6, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 21 terms through n = 21 (2026-11-03)
+ * Validated: full, pass, 21 terms through n = 21 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

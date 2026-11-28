@@ -11,9 +11,9 @@
  *            appears as a substring in the infinite binary expansion of 1/k
  *            (ignore the radix point, add trailing zeros if 1/k terminates).
  *            All values a(n) are odd
- * Range:     u8 n <= 73, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 253, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 89 terms through n = 7216 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

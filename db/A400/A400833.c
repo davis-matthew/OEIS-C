@@ -10,7 +10,7 @@
  *            A400173(m) = Sum_{e|m} A003415(e)*lambda(m/e)
  * Range:     u8 n <= 11, u16 n <= 15, u32 n <= 47, u64 n <= 167,
  *            u128 n <= 629, big any n
- * Validated: standard, pass, 74 terms through n = 8760 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            The nth term of a(n) equals the table entry * corresponding to
  *            the unique (row, column) pair with * cumulative index n. Row 0
  *            has length 1, row n>0 has length * 3^(n‑1)+1
- * Range:     u8 n <= 369, u16 n <= 3288, u32 n <= 3288, u64 n <= 3288,
+ * Range:     u8 n <= 126, u16 n <= 3288, u32 n <= 3288, u64 n <= 3288,
  *            u128 n <= 3288, big any n
- * Validated: standard, pass, 143 terms through n = 3265 (2026-11-01)
+ * Validated: full, pass, 3289 terms through n = 3288 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

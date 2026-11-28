@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 21, u16 n <= 1370, u32 n <= 1370, u64 n <= 1370,
  *            u128 n <= 1370, big any n
- * Validated: standard, pass, 71 terms through n = 1355 (2026-11-03)
+ * Validated: full, pass, 1370 terms through n = 1370 (2026-11-20)
  * Helpers:   is_prime, mem, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

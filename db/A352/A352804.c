@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = nth integer k ≥ 2 such that 4*k*k - 5 is prime
- * Range:     u8 n <= 6, u16 n <= 48, u32 n <= 5927, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 48, u32 n <= 5862, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9978 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

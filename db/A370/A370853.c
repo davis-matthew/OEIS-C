@@ -9,8 +9,8 @@
  *            < c2(m), where cj(m) is the number of digit j in the ternary
  *            representation of m
  * Range:     u8 n <= 22, u16 n <= 7326, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 7328 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5068
+ * Validated: full, timeout, 5068 terms through n = 5068 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

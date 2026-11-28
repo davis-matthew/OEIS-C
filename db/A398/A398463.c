@@ -7,7 +7,7 @@
  * Formula:   a(n) = n * ∏_{p^e || n} e^2 (multiplicative, a(p^e) = e^2 * p^e)
  * Range:     u8 n <= 15, u16 n <= 575, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9153 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

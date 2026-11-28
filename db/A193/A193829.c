@@ -10,7 +10,7 @@
  *            starting with 2)
  * Range:     u8 n <= 1211, u16 n <= 10469, u32 n <= 10469, u64 n <= 10469,
  *            u128 n <= 10469, big any n
- * Validated: standard, pass, 98 terms through n = 9810 (2026-11-03)
+ * Validated: full, pass, 10468 terms through n = 10469 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

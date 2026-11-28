@@ -9,9 +9,9 @@
  *            (mod 12) : (p-13)/12 - p ≡ 5 (mod 12) : (p-5)/12 - p ≡ 7 (mod
  *            12) : (p-7)/12 - p ≡ 11 (mod 12): (p+1)/12 For p = 2,3 the
  *            result is 0
- * Range:     u8 n <= 438, u16 n <= 7058, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 66 terms through n = 8646 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

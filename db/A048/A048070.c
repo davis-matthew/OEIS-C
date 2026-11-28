@@ -9,7 +9,7 @@
  *            constraints 5m ≤ ⌊(n-4)/2⌋ and m ≤ n-⌊(n-4)/2⌋
  * Range:     u8 n <= 19, u16 n <= 30, u32 n <= 51, u64 n <= 95, u128 n <= 181,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 2820 (2026-11-01)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

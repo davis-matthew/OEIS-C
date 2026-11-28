@@ -9,7 +9,7 @@
  *            a(0)=2, a(1)=4, a(2)=8, a(3)=13, a(4)=26 (OEIS sequence A288925)
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 34, u64 n <= 71, u128 n <= 143,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 1973 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

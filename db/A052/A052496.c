@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{i=0}^{n-1} (8^n - 8^i)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 4, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 28 (2026-11-03)
+ * Validated: full, pass, 31 terms through n = 30 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

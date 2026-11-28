@@ -7,9 +7,9 @@
  * Formula:   a(n) = A325825(2*n, sigma(n)): the monic gcd over GF(3)[X] of
  *            the polynomials whose ternary digits are 2n and sigma(n), read
  *            back as a ternary number
- * Range:     u8 n <= 257, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9924 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   sigma
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

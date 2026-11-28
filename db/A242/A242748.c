@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ordered pairs (k,m) with 0 < k <= m, * k + m =
  *            n, and both k and m are primitive roots modulo * prime(k) and
  *            prime(m), respectively
- * Range:     u8 n <= 2195, u16 n <= 8000, u32 n <= 8000, u64 n <= 8000,
+ * Range:     u8 n <= 235, u16 n <= 8000, u32 n <= 8000, u64 n <= 8000,
  *            u128 n <= 8000, big any n
- * Validated: standard, pass, 96 terms through n = 7602 (2026-11-01)
+ * Validated: full, pass, 8000 terms through n = 8000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

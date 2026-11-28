@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 8*(4*n^4-36*n^3+170*n^2-450*n+537)/3 for n ≥ 6 Initial
  *            values: a(1)=1, a(2)=16, a(3)=84, a(4)=412, a(5)=1416
- * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 125, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 109, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 41 terms through n = 825 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

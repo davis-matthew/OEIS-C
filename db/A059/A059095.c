@@ -12,7 +12,7 @@
  *            infinite sequence. a(n) is that sequence’s n‑th term
  * Range:     i8 n <= 4560, i16 n <= 4560, i32 n <= 4560, i64 n <= 4560,
  *            i128 n <= 4560, big any n
- * Validated: standard, pass, 126 terms through n = 4032 (2026-11-03)
+ * Validated: full, pass, 4560 terms through n = 4560 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

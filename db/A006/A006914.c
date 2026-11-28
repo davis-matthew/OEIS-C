@@ -11,8 +11,8 @@
  *            8*sigma(k) for odd k, 0 for even k; [q^k] A^2 = r_8(k) =
  *            16*s(k),...
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 47, u64 n <= 3905,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 45 terms through n = 9090 (2026-11-03)
+ *            u128 n <= 20000, big n <= 19598
+ * Validated: full, timeout, 19599 terms through n = 19598 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

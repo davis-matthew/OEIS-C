@@ -9,7 +9,7 @@
  *            = -(p+1), a(p^2) = p, a(p^e) = 0 (e≥3)
  * Range:     i8 n <= 31, i16 n <= 511, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 81 terms through n = 877 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

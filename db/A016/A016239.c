@@ -7,7 +7,7 @@
  * Formula:   a(n) = 17*a(n-1) - 60*a(n-2) + 1, a(0) = 1, a(1) = 18
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 845 (2026-11-01)
+ * Validated: full, pass, 901 terms through n = 900 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

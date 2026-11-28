@@ -9,7 +9,7 @@
  *            precomputes all terms once and answers queries in O(1)
  * Range:     u8 n <= 2, u16 n <= 5832, u32 n <= 5832, u64 n <= 5832,
  *            u128 n <= 5832, big any n
- * Validated: full, pass, 5832 terms through n = 5832 (2026-11-03)
+ * Validated: full, pass, 5832 terms through n = 5832 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

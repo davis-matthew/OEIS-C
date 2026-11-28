@@ -11,7 +11,7 @@
  *            lexicographically
  * Range:     u8 n <= 15521, u16 n <= 15521, u32 n <= 15521, u64 n <= 15521,
  *            u128 n <= 15521, big any n
- * Validated: standard, pass, 107 terms through n = 8419 (2026-11-03)
+ * Validated: full, pass, 15521 terms through n = 15521 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

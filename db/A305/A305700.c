@@ -4,50 +4,30 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = numerator of Sum_{primes p < n} 1/(n-p)
+ * Formula:   numerator of Sum_{primes p < n} 1/(n-p) (exact)
  * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 29, u64 n <= 59, u128 n <= 119,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 3446 (2026-11-01)
- * Helpers:   build_primes_upto, gcd
+ * Validated: full, pass, 3569 terms through n = 3569 (2026-11-25)
+ * Helpers:   bigrat
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* a(1) = 0, a(2) = 0, a(3) = 1, ... (as given in OEIS)      */
-
-#include <stddef.h>
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/build_primes_upto.h"
-#include "../utils/gcd.h"
+#include "../utils/bigrat.h"
 
 seq_t a(idx_t n)
 {
-    /* Handle the cases where there are no primes below n */
-    if (n <= 2) return (seq_t)0;
-
-    size_t count;
-    uint64_t *primes = NULL;
-    /* Build all primes strictly less than n */
-    build_primes_upto((idx_t)n - 1, &primes, &count);
-
-    seq_t num = 0;   /* current numerator of the partial sum */
-    seq_t den = 1;   /* current denominator of the partial sum */
-
-    for (size_t i = 0; i < count; ++i) {
-        seq_t d = (seq_t)(n - primes[i]);   /* denominator of the new term */
-        seq_t new_num = num * d + den;
-        seq_t new_den = den * d;
-        seq_t g = gcd(new_num, new_den);
-        if (g != 0) {          /* avoid division by zero */
-            new_num /= g;
-            new_den /= g;
-        }
-        num = new_num;
-        den = new_den;
+    uint64_t N = (uint64_t)n;
+    br s = {{0}, {0}, 0}, t = {{0}, {0}, 0};
+    br_set_i64(&s, 0, 1);
+    for (uint64_t p = 2; p < N; p++) {
+        int pr = 1;
+        for (uint64_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; }
+        if (pr) { br_set_i64(&t, 1, N - p); br_add(&s, &s, &t); }
     }
-
-    free(primes);  /* deallocate prime array */
-    return num;
+    seq_t v = br_num_seq(&s);
+    br_free(&s); br_free(&t);
+    return v;
 }

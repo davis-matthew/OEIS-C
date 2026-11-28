@@ -7,7 +7,7 @@
  * Formula:   a(n) = q^64 * Product_{i=1..8} (q^(2i) - 1), where q =
  *            A000961(n+1) is the n-th prime power > 1
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 none, big any n
- * Validated: standard, pass, 10 terms through n = 10 (2026-11-01)
+ * Validated: full, pass, 10 terms through n = 10 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

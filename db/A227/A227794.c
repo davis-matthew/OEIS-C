@@ -8,7 +8,7 @@
  *            integer k ≥ 1
  * Range:     u8 none, u16 n <= 1, u32 none, u64 n <= 1500, u128 n <= 1500,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 1316 (2026-11-03)
+ * Validated: full, pass, 1500 terms through n = 1500 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

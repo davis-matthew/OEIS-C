@@ -8,8 +8,8 @@
  * Formula:   numbers whose number of runs in their base‑2 representation is
  *            congruent to 1 mod 5
  * Range:     u8 n <= 36, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9021 (2026-11-01)
+ *            u128 n <= 10000, big n <= 8301
+ * Validated: full, timeout, 8301 terms through n = 8301 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

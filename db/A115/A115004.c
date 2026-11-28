@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^2 + Σ_{i=2..n} (n+1-i)*(2*n+2-i)*φ(i)
  * Range:     u8 n <= 5, u16 n <= 24, u32 n <= 409, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

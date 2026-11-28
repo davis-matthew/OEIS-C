@@ -11,7 +11,7 @@
  *            This implements the triangular array * given by A193722
  * Range:     u8 n <= 18, u16 n <= 60, u32 n <= 181, u64 n <= 617,
  *            u128 n <= 2257, big any n
- * Validated: standard, pass, 71 terms through n = 5231 (2026-11-01)
+ * Validated: full, pass, 5253 terms through n = 5252 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

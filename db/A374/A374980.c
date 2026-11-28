@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{r=0..n} (-1)^{\,n-r} * C(n,r) * (2r)! / 2^r
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 233 (2026-11-01)
+ * Validated: full, pass, 239 terms through n = 238 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

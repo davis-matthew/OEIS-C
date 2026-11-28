@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(2n,n) * (7^n / n!^2) * prod_{k=0}^{n-1} (7k+3)(7k+4)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 6, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 304 (2026-11-03)
+ * Validated: full, pass, 321 terms through n = 320 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

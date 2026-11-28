@@ -6,9 +6,9 @@
  * Keywords:  easy, sign
  * Formula:   a(n) = 2^n*(27*n^7 - 434*n^6 + 2289*n^5 - 5705*n^4 + 7938*n^3 -
  *            6461*n^2 + 2346*n)/10080
- * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 14, i64 n <= 36, i128 n <= 89,
+ * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 14, i64 n <= 36, i128 n <= 78,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 981 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

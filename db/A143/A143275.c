@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, mult
  * Formula:   a(n) = ∏ₚ a(pᵉ) where a(p) = 2·p – 3, a(pᵉ) = (e·(p‑1) + p +
  *            2)·(p‑1)²·p^(e‑3) for e > 1
- * Range:     u8 n <= 48, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 48, u16 n <= 840, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 8525 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   a(n) = 3r+1 if n = r(r+3)/2 for some r >= 0; otherwise 0
- * Range:     u8 n <= 6, u16 n <= 788, u32 n <= 11324, u64 n <= 11324,
+ * Range:     u8 n <= 6, u16 n <= 2046, u32 n <= 11324, u64 n <= 11324,
  *            u128 n <= 11324, big any n
- * Validated: standard, pass, 107 terms through n = 9808 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11324 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

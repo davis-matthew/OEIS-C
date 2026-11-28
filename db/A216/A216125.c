@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5^n mod 1000
  * Range:     u8 n <= 3, u16 n <= 1001, u32 n <= 1001, u64 n <= 1001,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 79 terms through n = 987 (2026-11-01)
+ * Validated: full, pass, 1002 terms through n = 1001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

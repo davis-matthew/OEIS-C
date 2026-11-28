@@ -10,7 +10,7 @@
  *            = ord_3(n) (>0) and m = n / 3^e (so 3∤m)
  * Range:     i8 n <= 242, i16 n <= 59048, i32 n <= 59049, i64 n <= 59049,
  *            i128 n <= 59049, big any n
- * Validated: standard, pass, 121 terms through n = 9799 (2026-11-01)
+ * Validated: full, pass, 59049 terms through n = 59049 (2026-11-20)
  * Helpers:   mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

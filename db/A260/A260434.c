@@ -10,9 +10,9 @@
  * Formula:   a(1) = 1, a(2n) = A257803(1+a(n)), a(2n+1) = A257804(a(n));
  *            computed by walking the bits of n from the top, using positions
  *            of odd/even terms of the trunk A233271
- * Range:     u8 n <= 15, u16 n <= 4610, u32 n <= 16383, u64 n <= 16383,
+ * Range:     u8 n <= 15, u16 n <= 2047, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 95 terms through n = 9977 (2026-11-07)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

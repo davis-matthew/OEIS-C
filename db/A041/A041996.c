@@ -8,7 +8,7 @@
  *            continued‑fraction expansion of √521
  * Range:     u8 none, u16 n <= 9, u32 n <= 18, u64 n <= 41, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

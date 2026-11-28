@@ -8,7 +8,7 @@
  *            only the digits 0,3,6,8,9 (intersection of A000040 and A072960)
  * Range:     u8 n <= 3, u16 n <= 116, u32 n <= 11740, u64 n <= 11740,
  *            u128 n <= 11740, big any n
- * Validated: standard, pass, 61 terms through n = 9934 (2026-11-03)
+ * Validated: full, pass, 11740 terms through n = 11740 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

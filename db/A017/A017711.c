@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma_24(n) / gcd(sigma_24(n), n^24)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 6, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 978 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

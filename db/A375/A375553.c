@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the smallest prime q such that concat((prime(n)+q),q) is
  *            prime
- * Range:     u8 n <= 4, u16 n <= 291, u32 n <= 500, u64 n <= 500,
+ * Range:     u8 n <= 4, u16 n <= 80, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 95 terms through n = 470 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

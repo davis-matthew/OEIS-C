@@ -8,9 +8,9 @@
  *            (row), c = n - (r-1)r/2 (column within that row). T(r,c) = 2 *
  *            binomial(r-1-floor(c/2), floor((c-1)/2)) - (-1)^(r+c) The
  *            triangle is read row by row with offset 1
- * Range:     u8 n <= 111, u16 n <= 362, u32 n <= 1250, u64 n <= 1275,
+ * Range:     u8 n <= 86, u16 n <= 288, u32 n <= 1061, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1255 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

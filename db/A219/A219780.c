@@ -8,7 +8,7 @@
  *            with base values a(0)=1, a(1)=4, a(2)=26, a(3)=220
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 403 (2026-11-03)
+ * Validated: full, pass, 436 terms through n = 435 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

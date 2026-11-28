@@ -12,7 +12,7 @@
  *            T(n-1,j) + ( T(n-2,j) + (j≥2 ? T(n-2,j-2) : 0) ). The...
  * Range:     i8 n <= 55, i16 n <= 171, i32 n <= 595, i64 n <= 2275,
  *            i128 n <= 8643, big any n
- * Validated: standard, pass, 89 terms through n = 9385 (2026-11-03)
+ * Validated: full, pass, 10083 terms through n = 10082 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

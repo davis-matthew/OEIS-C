@@ -7,7 +7,7 @@
  * Formula:   a(n) = product of the Zumkeller divisors of n
  * Range:     u8 n <= 23, u16 n <= 47, u32 n <= 119, u64 n <= 419,
  *            u128 n <= 1679, big any n
- * Validated: standard, pass, 96 terms through n = 9957 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_spf, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

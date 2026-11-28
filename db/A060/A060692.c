@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor(3^n / 2^n) + (3^n mod 2^n) for n >= 1 Equivalent
  *            for n > 2: a(n) = 3^n mod (2^n – 1)
- * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 32, u64 n <= 65, u128 n <= 127,
+ * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 32, u64 n <= 65, u128 n <= 89,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 3270 (2026-11-01)
+ * Validated: full, pass, 3322 terms through n = 3322 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            f(x) = 3x+1 if x is odd If the chain never reaches 1
  *            (theoretically impossible if the Collatz conjecture is true),
  *            the function returns (seq_t)-1
- * Range:     u8 n <= 26, u16 n <= 4573, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 9853 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

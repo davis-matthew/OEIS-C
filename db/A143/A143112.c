@@ -8,7 +8,7 @@
  * Formula:   a(n) = sum_{d|n} lpd(d), where lpd(d) = (d==1 ? 1 : d / spf(d))
  * Range:     u8 n <= 179, u16 n <= 35279, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 96 terms through n = 9614 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   build_spf
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

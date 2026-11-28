@@ -11,7 +11,7 @@
  *            small constant factors, suitable for n up to about 10000
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 393 (2026-11-01)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

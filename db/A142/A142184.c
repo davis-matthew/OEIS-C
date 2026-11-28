@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime number p such that p ≡ 3 (mod 40)
  * Range:     u8 n <= 4, u16 n <= 409, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 975 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

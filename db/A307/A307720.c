@@ -9,9 +9,9 @@
  * Formula:   Lexicographically earliest sequence of positive integers such
  *            that for each k ≥ 1 exactly k consecutive pairs have product k
  *            (OEIS A307720)
- * Range:     u8 n <= 28445, u16 n <= 28446, u32 n <= 28446, u64 n <= 28446,
+ * Range:     u8 n <= 13371, u16 n <= 28446, u32 n <= 28446, u64 n <= 28446,
  *            u128 n <= 28446, big any n
- * Validated: standard, pass, 155 terms through n = 9445 (2026-11-01)
+ * Validated: full, pass, 28446 terms through n = 28446 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

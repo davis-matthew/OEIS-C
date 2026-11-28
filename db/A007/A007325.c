@@ -10,7 +10,7 @@
  *            D(0)=1, a(m) = [x^m]N - Sum_{j>=1} [x^j]D * a(m-j)
  * Range:     i8 n <= 64, i16 n <= 184, i32 n <= 585, i64 n <= 2000,
  *            i128 n <= 7235, big any n
- * Validated: standard, pass, 82 terms through n = 9757 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

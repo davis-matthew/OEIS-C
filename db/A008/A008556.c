@@ -11,7 +11,7 @@
  *            row r. Each row r has floor(r/2)+1 non‑zero entrie...
  * Range:     u8 n <= 9, u16 n <= 25, u32 n <= 81, u64 n <= 258, u128 n <= 934,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 9391 (2026-11-01)
+ * Validated: full, pass, 10100 terms through n = 10099 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

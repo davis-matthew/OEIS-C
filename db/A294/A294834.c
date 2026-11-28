@@ -8,7 +8,7 @@
  * Formula:   a(n) = numerator of \sum_{k=0}^{n} 1/((k+1)*(6*k+1))
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 5, u64 n <= 11, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 596 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

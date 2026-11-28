@@ -9,9 +9,9 @@
  *            3^e, f(p^e) = (p^(e+1) - 1) / (p - 1) for primes p > 3. The
  *            function is multiplicative; it factors n and multiplies the
  *            corresponding prime‑power values
- * Range:     i8 n <= 12, i16 n <= 393, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 954 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

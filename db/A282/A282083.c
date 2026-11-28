@@ -8,9 +8,9 @@
  *            Computation: For m = n+7 If n is odd: a(n) = C(m,n) / 2 If n is
  *            even: t = (n+6)/2 // floor(m/2) h = n/2 a(n) = (C(m,n) + (-1)^h
  *            * C(t,h)) / 2 where C(x,y) is the binomial coefficient
- * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 83, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 76, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

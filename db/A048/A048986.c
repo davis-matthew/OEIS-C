@@ -10,8 +10,8 @@
  * Formula:   iterate the binary home‑prime process until a prime is reached;
  *            return that prime (in base 10) or -1 if no prime is ever reached
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 132, u64 n <= 921,
- *            u128 n <= 1344, big any n
- * Validated: standard, pass, 71 terms through n = 2263 (2026-11-03)
+ *            u128 n <= 921, big n <= 921
+ * Validated: full, mismatch, 2294 terms through n = 2294 (2026-11-20)
  * Helpers:   factor_u64, ilog2, is_prime, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

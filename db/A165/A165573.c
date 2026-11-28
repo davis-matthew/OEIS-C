@@ -7,7 +7,7 @@
  * Formula:   a(n) = Legendre symbol (n,257)
  * Range:     i8 n <= 0, i16 n <= 257, i32 n <= 257, i64 n <= 257,
  *            i128 n <= 257, big any n
- * Validated: standard, pass, 98 terms through n = 225 (2026-11-01)
+ * Validated: full, pass, 258 terms through n = 257 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

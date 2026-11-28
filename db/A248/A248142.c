@@ -12,7 +12,7 @@
  *            every prime factor settles it. Otherwise A(m) mod (m+n...
  * Range:     u8 n <= 3, u16 n <= 1358, u32 n <= 2853, u64 n <= 2853,
  *            u128 n <= 2853, big any n
- * Validated: standard, pass, 76 terms through n = 2619 (2026-11-07)
+ * Validated: full, pass, 2853 terms through n = 2853 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = A001867(n) - 3*A000031(n) + 3 A001867(n) = (1/n) Σ_{d|n}
  *            φ(d)*3^(n/d) A000031(n) = (1/n) Σ_{d|n} φ(d)*2^(n/d) The
  *            function returns 0 for n < 1
- * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 23, u64 n <= 43, u128 n <= 83,
+ * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 23, u64 n <= 43, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 850 (2026-11-02)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

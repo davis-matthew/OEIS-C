@@ -11,7 +11,7 @@
  *            given by the flattened index n
  * Range:     i8 n <= 6, i16 n <= 15, i32 n <= 38, i64 n <= 107, i128 n <= 307,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 1115 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n - 12*⌊(n-1)/12⌋)*(13^⌊(n+11)/12⌋ - 1)/12
  * Range:     u8 n <= 25, u16 n <= 50, u32 n <= 100, u64 n <= 205,
  *            u128 n <= 412, big any n
- * Validated: standard, pass, 67 terms through n = 1178 (2026-11-01)
+ * Validated: full, pass, 1201 terms through n = 1200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            of a+b in non‑increasing order
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 20, u64 n <= 37, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 499 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 499 (2026-11-20)
  * Helpers:   digit_frequencies, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

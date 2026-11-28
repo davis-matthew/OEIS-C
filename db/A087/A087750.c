@@ -10,7 +10,7 @@
  *            x^{(2^k-1)*2^j}) )
  * Range:     u8 n <= 18, u16 n <= 56, u32 n <= 207, u64 n <= 971,
  *            u128 n <= 6034, big any n
- * Validated: standard, pass, 64 terms through n = 9648 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

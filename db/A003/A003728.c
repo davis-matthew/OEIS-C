@@ -9,7 +9,7 @@
  *            Sum_{j=1..m-1, j odd} binomial(m-1,j)*G(j)*a(m-j)
  * Range:     i8 n <= 6, i16 n <= 9, i32 n <= 13, i64 n <= 21, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 193 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

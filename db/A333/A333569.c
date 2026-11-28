@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{d|n} (-1)^(bigomega(d)-omega(d)) * φ(n/d) * Using
  *            multiplicativity: * a(p) = p * a(p^e) = (p^e*(p^2+p-2) -
  *            2*(-1)^e*p) / (p*(p+1)) for e>1
- * Range:     u8 n <= 24, u16 n <= 2889, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 24, u16 n <= 288, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9665 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n-th integer k such that sigma(k) < 2*k and
  *            sigma(sigma(k)) >= 2*k (sigma = sum of positive divisors)
- * Range:     u8 n <= 43, u16 n <= 6613, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 43, u16 n <= 6525, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 8957 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

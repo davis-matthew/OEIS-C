@@ -12,7 +12,7 @@
  *            = 5 the first term of row 2, and so on
  * Range:     i8 n <= 27, i16 n <= 126, i32 n <= 397, i64 n <= 1560,
  *            i128 n <= 5825, big any n
- * Validated: standard, pass, 85 terms through n = 9923 (2026-11-01)
+ * Validated: full, pass, 11050 terms through n = 11050 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

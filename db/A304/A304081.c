@@ -9,9 +9,9 @@
  * Formula:   number of ways to express n as p + 2^k + (1 + n mod 2)*5^m *
  *            where p is an odd prime, k,m≥0, and 2^k + (1 + n mod 2)*5^m is
  *            squarefree
- * Range:     u8 n <= 667, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 259, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9982 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

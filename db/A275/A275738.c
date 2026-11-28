@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ordered quadruples (w,x,y,z) of non‑negative *
  *            integers such that * n = w^2 + x^2 * (1 + y^2 + z^2) * with x >
  *            0, y ≤ z and y ≡ z (mod 2)
- * Range:     u8 n <= 15, u16 n <= 769, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9596 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

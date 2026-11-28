@@ -9,8 +9,8 @@
  *            by a closed formula, so we compute it by scanning successive
  *            integers
  * Range:     u8 n <= 25, u16 n <= 6554, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9774 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6651
+ * Validated: full, timeout, 6651 terms through n = 6651 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

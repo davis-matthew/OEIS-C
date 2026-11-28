@@ -11,7 +11,7 @@
  *            p prime, q | m, (p-1)*q = m and no prime factor...
  * Range:     u8 n <= 76, u16 n <= 629, u32 n <= 2821, u64 n <= 2821,
  *            u128 n <= 2821, big any n
- * Validated: standard, pass, 88 terms through n = 2801 (2026-11-08)
+ * Validated: full, pass, 2821 terms through n = 2821 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            sequence is enumerated starting at n = 1
  * Range:     u8 n <= 229, u16 n <= 9696, u32 n <= 9696, u64 n <= 9696,
  *            u128 n <= 9696, big any n
- * Validated: standard, pass, 83 terms through n = 9616 (2026-11-01)
+ * Validated: full, pass, 9696 terms through n = 9696 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

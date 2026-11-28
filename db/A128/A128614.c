@@ -8,7 +8,7 @@
  * Formula:   a(n) = n!*Sum_{k=1..n-1} binom(n+1,k)*binom(n-k-1,k-1)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 367 (2026-11-01)
+ * Validated: full, pass, 375 terms through n = 375 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

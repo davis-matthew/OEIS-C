@@ -8,9 +8,9 @@
  *            0 if p ≡ 2,3 (mod 5) and e odd - (p^(e+2)-1)/(p^2-1) if p ≡ 2,3
  *            (mod 5) and e even - Σ_{k=0..e} (k+1)(e-k+1)p^k if p ≡ 1,4 (mod
  *            5) a(1) = 1
- * Range:     u8 n <= 48, u16 n <= 8568, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 48, u16 n <= 288, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 8189 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

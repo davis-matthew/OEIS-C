@@ -9,7 +9,7 @@
  *            m*(m+1)
  * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 195, u64 n <= 195,
  *            u128 n <= 195, big any n
- * Validated: standard, pass, 55 terms through n = 193 (2026-11-10)
+ * Validated: full, pass, 195 terms through n = 195 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = largest k such that Catalan(k) <= n
- * Range:     u8 n <= 21, u16 n <= 2490, u32 n <= 4861, u64 n <= 4861,
+ * Range:     u8 n <= 21, u16 n <= 2461, u32 n <= 4861, u64 n <= 4861,
  *            u128 n <= 4861, big any n
- * Validated: standard, pass, 149 terms through n = 4613 (2026-11-01)
+ * Validated: full, pass, 4862 terms through n = 4861 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

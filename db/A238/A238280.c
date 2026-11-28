@@ -10,7 +10,7 @@
  *            lcm(1..j)
  * Range:     u8 n <= 6441, u16 n <= 6441, u32 n <= 6441, u64 n <= 6441,
  *            u128 n <= 6441, big any n
- * Validated: standard, pass, 131 terms through n = 6358 (2026-11-01)
+ * Validated: full, pass, 6441 terms through n = 6441 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

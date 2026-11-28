@@ -9,9 +9,9 @@
  *            mod d for a run of n Thue-Morse-constant terms. A failed check
  *            skips ahead past the mismatch. The first best comes from
  *            s_2(j*(2^m-1)) = m for 1 <= j <= 2^m, which gives a...
- * Range:     u8 n <= 18, u16 n <= 258, u32 n <= 4099, u64 n <= 4099,
- *            u128 n <= 4099, big any n
- * Validated: standard, pass, 67 terms through n = 4082 (2026-11-10)
+ * Range:     u8 n <= 18, u16 n <= 258, u32 n <= 3042, u64 n <= 3079,
+ *            u128 n <= 3025, big n <= 3040
+ * Validated: full, timeout, 3040 terms through n = 3040 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

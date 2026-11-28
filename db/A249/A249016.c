@@ -10,7 +10,7 @@
  *            this count exceeds all smaller values
  * Range:     u8 n <= 32, u16 n <= 3304, u32 n <= 38282, u64 n <= 38282,
  *            u128 n <= 38282, big any n
- * Validated: standard, pass, 81 terms through n = 9988 (2026-11-03)
+ * Validated: full, pass, 38282 terms through n = 38282 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

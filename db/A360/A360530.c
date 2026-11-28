@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest k such that n*k is the sum of k positive
  *            squares. The search is performed for k = 1, 2, 3, 4 (theorem
  *            guarantees a(n) ≤ 4)
- * Range:     u8 n <= 21, u16 n <= 5368, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 21, u16 n <= 5461, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9288 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

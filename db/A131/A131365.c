@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   not stated
- * Range:     u8 n <= 1, u16 n <= 1060, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 947, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9589 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -134,13 +134,11 @@ seq_t a(idx_t n)
     /* ensure we have enough terms computed */
     while (stored_terms_used < (size_t)n)
     {
+        /* grow the scanned range until it holds n non-representable numbers */
         size_t estimatedB = (size_t)(n * 2 + 100);
         if (estimatedB < 15000) estimatedB = 15000;
-        /* if previously computed Bmax is smaller, increase it */
-        if (computed_Bmax < estimatedB)
-            recompute_terms(estimatedB);
-        else
-            break;                              /* enough terms already available */
+        if (estimatedB <= computed_Bmax) estimatedB = 2 * computed_Bmax;
+        recompute_terms(estimatedB);
     }
 
     return stored_terms[n - 1];

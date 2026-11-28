@@ -10,7 +10,7 @@
  *            f(n,m)=f(n,m-1)+f(n-1,m)+3*f(n-1,m-1) for n,m>0
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 100 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

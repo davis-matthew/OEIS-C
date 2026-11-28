@@ -11,8 +11,8 @@
  *            index n
  * Range:     u8 n <= 48, u16 n <= 72, u32 n <= 127, u64 n <= 219,
  *            u128 n <= 390, big any n
- * Validated: standard, pass, 94 terms through n = 6414 (2026-11-01)
- * Helpers:   ipow_i32
+ * Validated: full, pass, 7503 terms through n = 7502 (2026-11-26)
+ * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -22,6 +22,8 @@
 #include "../utils/ipow_i32.h"
 
 /* Compute the entry A(row,k) of the square array.  */
+#include "../utils/mem.h"
+
 static seq_t A_rowcol(idx_t row, idx_t k)
 {
     /* If k==0 the summands are all 1, so the result is the number
@@ -30,23 +32,19 @@ static seq_t A_rowcol(idx_t row, idx_t k)
         return (seq_t)(row / 2 + 1);
 
     idx_t max_j = row / 2;
+    /* row `row` of Pascal's triangle by additions (exact mod 2^w) */
+    seq_t *pr = mem_new(seq_t, (size_t)row + 2);
+    pr[0] = 1;
+    for (idx_t m = 1; m <= row; ++m) { pr[m] = 1; for (idx_t i = m - 1; i >= 1; --i) pr[i] += pr[i - 1]; }
     seq_t sum = 0;
-
-    seq_t binom = 1; /* C(row,0) */
-    seq_t prev  = 0; /* C(row,-1) = 0 */
-
     for (idx_t j = 0; j <= max_j; ++j)
     {
-        seq_t diff = binom - prev;               /* C(row,j)-C(row,j-1) */
-        seq_t pw   = ipow_i32(diff, (int)k);      /* diff^k */
+        seq_t diff = pr[j] - (j ? pr[j - 1] : (seq_t)0);   /* C(row,j)-C(row,j-1) */
+        seq_t pw = 1;
+        for (idx_t e = 0; e < k; ++e) pw *= diff;
         sum += pw;
-
-        if (j == max_j)
-            break;
-
-        prev  = binom;
-        binom = (binom * (row - j)) / (j + 1);   /* C(row,j+1) */
     }
+    mem_free(pr);
     return sum;
 }
 

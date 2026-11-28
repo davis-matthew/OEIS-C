@@ -12,7 +12,7 @@
  *            zeros and three twos
  * Range:     u8 none, u16 n <= 1560, u32 n <= 1560, u64 n <= 1560,
  *            u128 n <= 1560, big any n
- * Validated: standard, pass, 56 terms through n = 1261 (2026-11-03)
+ * Validated: full, pass, 1560 terms through n = 1560 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

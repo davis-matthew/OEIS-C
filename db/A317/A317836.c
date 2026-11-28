@@ -9,7 +9,7 @@
  *            digit‑sum vectors
  * Range:     u8 n <= 58, u16 n <= 388, u32 n <= 2310, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 108 terms through n = 2123 (2026-11-03)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

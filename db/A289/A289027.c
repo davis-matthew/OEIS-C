@@ -8,9 +8,9 @@
  *            00->0010, 01->010, 10->001 starting from 00. The code builds
  *            iterates and reads only the prefix shared by two consecutive
  *            iterates, which can no longer change
- * Range:     u8 n <= 74, u16 n <= 10343, u32 n <= 10343, u64 n <= 10343,
- *            u128 n <= 10343, big any n
- * Validated: standard, pass, 74 terms through n = 8594 (2026-11-08)
+ * Range:     u8 n <= 74, u16 n <= 10110, u32 n <= 10110, u64 n <= 10110,
+ *            u128 n <= 10110, big any n
+ * Validated: full, pass, 10110 terms through n = 10110 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

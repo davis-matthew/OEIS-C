@@ -13,7 +13,7 @@
  *            -586*a(n-9) -1008*a(n-10) -32*a(n-11) +1304*a(n...
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 26, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 165 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(n) = 4*a(n-1) – 5*a(n-2) + a(n-3) + 2*a(n-4) – a(n-5) *
  *            Empirical recurrence for n > 6. * Initial values: a(1)=40,
  *            a(2)=69, a(3)=108, a(4)=173, a(5)=272, a(6)=430
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 39, u64 n <= 85, u128 n <= 86,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 39, u64 n <= 85, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 183 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

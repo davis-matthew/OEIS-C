@@ -12,7 +12,7 @@
  *            m: a = 1 else a = 1 + Σ_{s=k}^{m-1} S_s The...
  * Range:     u8 n <= 15, u16 n <= 36, u32 n <= 91, u64 n <= 210,
  *            u128 n <= 595, big any n
- * Validated: standard, pass, 62 terms through n = 9829 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11476 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

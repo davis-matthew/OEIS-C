@@ -8,9 +8,9 @@
  *            and (i,j) are the unique positive integers such that n is the *
  *            position of (i,j) in the array read by antidiagonals (sum of *
  *            indices increasing, then i increasing)
- * Range:     u8 n <= 762, u16 n <= 1830, u32 n <= 1830, u64 n <= 1830,
+ * Range:     u8 n <= 480, u16 n <= 1830, u32 n <= 1830, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 97 terms through n = 1752 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

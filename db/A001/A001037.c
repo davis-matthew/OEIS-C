@@ -10,7 +10,7 @@
  * Formula:   a(n) = (1/n)*Sum_{d | n} mu(n/d)*2^d for n >= 1, a(0) = 1
  * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 37, u64 n <= 70, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 3317 (2026-11-01)
+ * Validated: full, pass, 3334 terms through n = 3333 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

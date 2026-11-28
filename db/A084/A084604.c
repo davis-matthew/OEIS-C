@@ -11,7 +11,7 @@
  *            is the coefficient of x^t in (1 + x + 4x^2)^k
  * Range:     u8 n <= 21, u16 n <= 72, u32 n <= 213, u64 n <= 762,
  *            u128 n <= 2600, big any n
- * Validated: standard, pass, 75 terms through n = 2291 (2026-11-01)
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-20)
  * Helpers:   binomial, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

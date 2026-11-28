@@ -12,7 +12,7 @@
  *            the digits
  * Range:     u8 n <= 110, u16 n <= 636, u32 n <= 636, u64 n <= 636,
  *            u128 n <= 636, big any n
- * Validated: standard, pass, 98 terms through n = 633 (2026-11-03)
+ * Validated: full, pass, 636 terms through n = 636 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, frac, easy
  * Formula:   a(n) = denominator of the sum_{k=1..n} d(k)/d(k+1), where d(m)
  *            is the number of divisors of m
- * Range:     u8 n <= 14, u16 n <= 46, u32 n <= 2660, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 46, u32 n <= 1024, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9871 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

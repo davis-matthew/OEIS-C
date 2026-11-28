@@ -10,9 +10,9 @@
  *            5·I(2|d) – 2·I(60|d) (I(·|·) is 1 if the divisor condition
  *            holds, otherwise 0). This is the Euler transform of the
  *            60‑periodic sequence b(k)
- * Range:     u8 n <= 86, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 93, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 103 terms through n = 4875 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

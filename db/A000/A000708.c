@@ -9,7 +9,7 @@
  *            T(k,j) = T(k,j-1) + T(k-1,k-j), E(k) = T(k,k)
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 14, i64 n <= 22, i128 n <= 37,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 471 (2026-11-03)
+ * Validated: full, pass, 483 terms through n = 482 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

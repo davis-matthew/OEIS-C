@@ -8,9 +8,9 @@
  *            and phi = (1+sqrt(5))/2 A000201(k) is computed as floor((k +
  *            floor(k*sqrt(5)))/2) by using integer square root:
  *            floor(k*sqrt(5)) = floor(sqrt(5*k*k))
- * Range:     u8 n <= 6, u16 n <= 2219, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 113, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9850 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

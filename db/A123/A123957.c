@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 11, i16 n <= 20, i32 n <= 36, i64 n <= 68, i128 n <= 131,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 953 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,7 +49,7 @@ seq_t a(idx_t n)
         if (init_limit >= 2) cache[2] = (seq_t)0;
         if (init_limit >= 3) cache[3] = (seq_t)0;
         if (init_limit >= 4) cache[4] = (seq_t)1;
-        last_computed = init_limit;
+        last_computed = init_limit < 4 ? init_limit : 4;   /* the loop below computes the rest */
     }
 
     /* If the requested n has already been computed, just return it. */

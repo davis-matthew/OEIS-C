@@ -10,7 +10,7 @@
  *            decimal
  * Range:     u8 n <= 255, u16 n <= 1023, u32 n <= 1023, u64 n <= 1023,
  *            u128 n <= 1023, big any n
- * Validated: standard, pass, 88 terms through n = 903 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1023 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

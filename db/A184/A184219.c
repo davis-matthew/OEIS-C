@@ -9,9 +9,9 @@
  *            n(n+1)/2 and diff = T – (n+1). Then a(n) is the largest divisor
  *            d of diff with diff/d > n+1, i.e. the greatest d < (n–2)/2 that
  *            divides diff. For n < 5, a(n) = 0
- * Range:     u8 n <= 23, u16 n <= 1111, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 362, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9510 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

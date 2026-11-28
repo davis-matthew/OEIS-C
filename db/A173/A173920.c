@@ -10,7 +10,7 @@
  *            ((k>>(L-1-i))&1) with L = max(1, floor_log2_uint64(r)+1)
  * Range:     u8 n <= 51680, u16 n <= 51680, u32 n <= 51680, u64 n <= 51680,
  *            u128 n <= 51680, big any n
- * Validated: standard, pass, 121 terms through n = 9708 (2026-11-01)
+ * Validated: full, pass, 51681 terms through n = 51680 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

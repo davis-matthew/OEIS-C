@@ -10,7 +10,7 @@
  *            A332757(m-1)^2 + 2^{2^{m-1}-1}
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 23, u64 n <= 46, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 2187 (2026-11-01)
+ * Validated: full, pass, 2413 terms through n = 2412 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

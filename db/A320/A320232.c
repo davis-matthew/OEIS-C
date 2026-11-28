@@ -9,8 +9,8 @@
  *            2*a2^2 + 3*a3^2 + 4*a4^2 + 5*a5^2 + 6*a6^2 = n. * This is
  *            implemented by a simple dynamic‑programming scan for each k
  * Range:     u8 n <= 20, u16 n <= 299, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9441 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8926
+ * Validated: full, timeout, 8927 terms through n = 8926 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

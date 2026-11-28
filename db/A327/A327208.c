@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor((2n+2)*sqrt(3)) - floor((n+2)*sqrt(3)) -
  *            floor(n*sqrt(3))
- * Range:     u8 n <= 1, u16 n <= 35, u32 n <= 8494, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 35, u32 n <= 9458, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9862 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

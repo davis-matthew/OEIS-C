@@ -9,9 +9,9 @@
  *            bitlen_seq_t(m) * and d(i,m) = bitlen_seq_t(d(i-1,m)-1) * k is
  *            the smallest index with d(k,m)=2 * (Elias‑omega length of
  *            prime(n))
- * Range:     u8 n <= 54, u16 n <= 6858, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9655 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

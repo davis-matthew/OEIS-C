@@ -7,9 +7,9 @@
  * Keywords:  sign, easy
  * Formula:   a(n) = 2*A048250(n) - A000203(n) ( = 2*sum of squarefree
  *            divisors - sum of all divisors )
- * Range:     i8 n <= 12, i16 n <= 2673, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 90 terms through n = 9097 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

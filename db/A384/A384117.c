@@ -10,7 +10,7 @@
  *            K_m. See the OEIS entry for the definition
  * Range:     u8 n <= 59, u16 n <= 143, u32 n <= 311, u64 n <= 758,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1324 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

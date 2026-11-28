@@ -12,7 +12,7 @@
  *            in type seq_t (built‑in or arbitrary‑precision)
  * Range:     u8 n <= 596, u16 n <= 12247, u32 n <= 124751, u64 n <= 124751,
  *            u128 n <= 124751, big any n
- * Validated: standard, pass, 107 terms through n = 8361 (2026-11-01)
+ * Validated: full, pass, 124750 terms through n = 124751 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

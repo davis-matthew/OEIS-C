@@ -10,7 +10,7 @@
  *            (row-4)*(row-3)/2 + 1
  * Range:     u8 n <= 4756, u16 n <= 4756, u32 n <= 4756, u64 n <= 4756,
  *            u128 n <= 4756, big any n
- * Validated: standard, pass, 119 terms through n = 4641 (2026-11-01)
+ * Validated: full, pass, 4753 terms through n = 4756 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

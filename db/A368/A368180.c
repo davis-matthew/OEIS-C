@@ -5,40 +5,28 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = A368179(n,n) = the n-th iterate of the A006368 map
- *            applied to n, i.e. f^n(n) with f(m) = 3m/2 (m even), (3m+2)/4 (m
- *            odd)
- * Range:     u8 n <= 15, u16 n <= 66, u32 n <= 177, u64 n <= 381,
+ * Formula:   n-th iterate from n of x -> floor((3x+2)/4) (x odd), 3x/2 (x even) (exact)
+ * Range:     u8 n <= 26, u16 n <= 66, u32 n <= 177, u64 n <= 381,
  *            u128 n <= 981, big any n
- * Validated: standard, pass, 76 terms through n = 7925 (2026-11-10)
- * Helpers:   none
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static seq_t A006368_a(idx_t n) {
-    if ((n & 1) == 0) {
-        return ((seq_t)n * 3) / 2;
-    } else {
-        return ((seq_t)n * 3 + 2) / 4;
+seq_t a(idx_t n)
+{
+    bn x = {0};
+    bn_set_u64(&x, (uint64_t)n);
+    for (uint64_t i = 0; i < (uint64_t)n; i++) {
+        if (bn_is_odd(&x)) { bn_mul_u32(&x, 3); bn_add_u64(&x, 2); bn_shr(&x, 2); }
+        else { bn_shr(&x, 1); bn_mul_u32(&x, 3); }
     }
-}
-
-static seq_t A368180_step(seq_t m) {
-    if ((m & 1) == 0) {
-        return (m * 3) / 2;
-    } else {
-        return (m * 3 + 2) / 4;
-    }
-}
-
-seq_t a(idx_t n) {
-    seq_t v = (seq_t)n;
-    (void)A006368_a;
-    for (idx_t i = 0; i < n; i++) {
-        v = A368180_step(v);
-    }
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
     return v;
 }

@@ -13,7 +13,7 @@
  *            n is 1‑based; a(0) is undefined and returns 0
  * Range:     u8 n <= 35, u16 n <= 1325, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 82 terms through n = 9712 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   3v+1 = 4^i*w with i>=1 and w = 16 (mod 18) for odd i, w = 4 (mod
  *            18) for even i; a(n) = n-th v with at least 2 such i (search)
- * Range:     u8 n <= 1, u16 n <= 55, u32 n <= 15532, u64 n <= 15532,
- *            u128 n <= 15532, big any n
- * Validated: standard, pass, 71 terms through n = 9574 (2026-11-10)
+ * Range:     u8 n <= 1, u16 n <= 243, u32 n <= 15532, u64 n <= 15532,
+ *            u128 n <= 15532, big n <= 4712
+ * Validated: full, timeout, 4712 terms through n = 4712 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

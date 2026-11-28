@@ -10,7 +10,7 @@
  *            binomial(n,k)*(2^k-1) for k>0, T(n,0)=1)
  * Range:     u8 n <= 31, u16 n <= 84, u32 n <= 266, u64 n <= 970,
  *            u128 n <= 3539, big any n
- * Validated: standard, pass, 82 terms through n = 8195 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

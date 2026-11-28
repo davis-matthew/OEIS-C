@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of ordered pairs (k,m) with n = L_k + m, where L_k
  *            is a Lucas number (L_0 = 2, L_1 = 1) and m is a positive odd
  *            square‑free integer
- * Range:     u8 n <= 548, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 199, u16 n <= 64079, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 106 terms through n = 9681 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

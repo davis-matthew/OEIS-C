@@ -8,9 +8,9 @@
  * Formula:   A258411 is defined by a search: the sequence of nonnegative
  *            integers n such that in bijective base‑2 the counts of each
  *            digit double when n is squared
- * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 2117, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 2931, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 8046 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

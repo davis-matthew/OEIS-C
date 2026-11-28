@@ -12,7 +12,7 @@
  *            a(17) = 476, a(18) = 592, a(19) = 740, a(...
  * Range:     u8 n <= 14, u16 n <= 39, u32 n <= 90, u64 n <= 191,
  *            u128 n <= 394, big any n
- * Validated: standard, pass, 62 terms through n = 954 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

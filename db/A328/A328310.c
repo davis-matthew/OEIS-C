@@ -7,9 +7,9 @@
  * Formula:   a(n) = A051903(A003415(n)) - A051903(n), where A051903 = maximum
  *            exponent in prime factorization (0 for 1), A003415 = arithmetic
  *            derivative
- * Range:     i8 n <= 63, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 63, i16 n <= 6143, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 110 terms through n = 9101 (2026-11-08)
+ * Validated: full, pass, 19999 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

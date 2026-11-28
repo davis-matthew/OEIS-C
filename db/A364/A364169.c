@@ -10,7 +10,7 @@
  *            Minimize x + y; then m = (n+x)(n+y) = 2n² + n(x + y) + 1
  * Range:     u8 n <= 5, u16 n <= 39, u32 n <= 1639, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9586 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

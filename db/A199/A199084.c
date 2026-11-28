@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{k = 1..n} (-1)^(k+1) * gcd(k, n)
  * Range:     i8 n <= 47, i16 n <= 2879, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9328 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            that have such a half inside a gap
  * Range:     u8 n <= 11, u16 n <= 63, u32 n <= 175, u64 n <= 175,
  *            u128 n <= 175, big any n
- * Validated: standard, pass, 68 terms through n = 151 (2026-11-08)
+ * Validated: full, pass, 176 terms through n = 175 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

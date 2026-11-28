@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, nice
  * Formula:   count pairs (p, q) where p + q = 2n, 1 <= p <= q, both p and q
  *            are prime (1 counted as prime)
- * Range:     u8 n <= 436, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 129, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 9847 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

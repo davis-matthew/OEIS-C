@@ -7,7 +7,7 @@
  * Formula:   a(n) = nth divisor of 12! (sorted in ascending order)
  * Range:     u8 none, u16 n <= 87, u32 n <= 792, u64 n <= 792, u128 n <= 792,
  *            big any n
- * Validated: full, pass, 792 terms through n = 792 (2026-11-03)
+ * Validated: full, pass, 792 terms through n = 792 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

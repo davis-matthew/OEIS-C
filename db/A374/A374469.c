@@ -10,7 +10,7 @@
  *            exponent of p(m) in A163511(n)); a(0) = 1
  * Range:     u8 n <= 428, u16 n <= 70804, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 122 terms through n = 9473 (2026-11-10)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

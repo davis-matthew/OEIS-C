@@ -8,7 +8,7 @@
  *            2*k²+1 for primality and collecting the primes
  * Range:     u8 n <= 4, u16 n <= 28, u32 n <= 3255, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 53 terms through n = 4941 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

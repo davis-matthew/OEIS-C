@@ -8,7 +8,7 @@
  *            a(n)=a(n-8)+a(n-9)+a(n-10)+a(n-11)+a(n-12) for n>11
  * Range:     u8 n <= 46, u16 n <= 81, u32 n <= 149, u64 n <= 285,
  *            u128 n <= 556, big any n
- * Validated: standard, pass, 74 terms through n = 923 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

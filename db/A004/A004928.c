@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor(n*phi^13) = floor((521*n +
  *            floor(sqrt(5*(233*n)^2)))/2), since phi^13 = (521 +
  *            233*sqrt(5))/2
- * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 502, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 125, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 48 terms through n = 9835 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

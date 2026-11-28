@@ -8,7 +8,7 @@
  *            decimal number
  * Range:     u8 n <= 67, u16 n <= 4095, u32 n <= 4095, u64 n <= 4095,
  *            u128 n <= 4095, big any n
- * Validated: standard, pass, 91 terms through n = 3563 (2026-11-01)
+ * Validated: full, pass, 4096 terms through n = 4095 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

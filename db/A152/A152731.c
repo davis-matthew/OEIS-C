@@ -8,7 +8,7 @@
  *            sequence satisfies the restriction a(n)+a(n+1)+a(n+2)=n^6
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 49, u64 n <= 1953,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 44 terms through n = 4719 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

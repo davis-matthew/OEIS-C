@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{i=1}^{10} ((-10)^{n-i+1} – 1) / ((-10)^i – 1)
  * Range:     u8 n <= 10, u16 n <= 10, u32 n <= 10, u64 n <= 11, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 108 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 110 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

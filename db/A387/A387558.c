@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th k such that A386482(k) is even (A386482 computed by
  *            direct simulation, then filtered by parity)
- * Range:     u8 n <= 67, u16 n <= 10306, u32 n <= 10306, u64 n <= 10306,
+ * Range:     u8 n <= 123, u16 n <= 10306, u32 n <= 10306, u64 n <= 10306,
  *            u128 n <= 10306, big any n
- * Validated: standard, pass, 83 terms through n = 8366 (2026-11-10)
+ * Validated: full, pass, 10306 terms through n = 10306 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

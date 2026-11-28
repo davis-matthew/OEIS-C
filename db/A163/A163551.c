@@ -8,7 +8,7 @@
  * Formula:   a(n) = a(n-1)+...+a(n-13), a(1)=...=a(13)=1
  * Range:     u8 n <= 18, u16 n <= 26, u32 n <= 42, u64 n <= 74, u128 n <= 138,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 913 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

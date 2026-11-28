@@ -11,7 +11,7 @@
  *            a(10)=0, a(11)=1, a(12)=0, a(13)=3, a(14)=0, a(15)=5
  * Range:     u8 n <= 140, u16 n <= 140, u32 n <= 140, u64 n <= 140,
  *            u128 n <= 140, big any n
- * Validated: standard, pass, 97 terms through n = 138 (2026-11-03)
+ * Validated: full, pass, 140 terms through n = 140 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

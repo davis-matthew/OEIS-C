@@ -8,7 +8,7 @@
  * Formula:   a(n) = 5*5^n + 120*4^n + 540*3^n + 1140*2^n + 1320
  * Range:     u8 none, u16 n <= 3, u32 n <= 12, u64 n <= 26, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 929 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

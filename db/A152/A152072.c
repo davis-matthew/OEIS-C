@@ -12,7 +12,7 @@
  *            functions seq_mul and seq_pow are used for multi...
  * Range:     u8 n <= 123, u16 n <= 474, u32 n <= 1849, u64 n <= 7420,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 94 terms through n = 9749 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            ) ( n - k|y| ) over all pairs with -n < kx < n , -n < ky < n ,
  *            gcd(|x|,|y|)=1 The sum is taken only over terms with positive
  *            factors
- * Range:     u8 n <= 8, u16 n <= 36, u32 n <= 920, u64 n <= 1000,
+ * Range:     u8 n <= 8, u16 n <= 36, u32 n <= 910, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 66 terms through n = 961 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

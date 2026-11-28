@@ -12,9 +12,9 @@
  *            Σ_{j=0..4} (-1)^j * binom(4,j) * binom(n-1, k-4+j), * with
  *            binom(a,b)=0 if b<0 or b>a. This implements the definition * of
  *            OEIS sequence A230207
- * Range:     i8 n <= 71, i16 n <= 352, i32 n <= 796, i64 n <= 1475,
+ * Range:     i8 n <= 71, i16 n <= 187, i32 n <= 600, i64 n <= 1475,
  *            i128 n <= 1475, big any n
- * Validated: standard, pass, 90 terms through n = 1363 (2026-11-01)
+ * Validated: full, pass, 1475 terms through n = 1475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

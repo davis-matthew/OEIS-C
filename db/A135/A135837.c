@@ -12,7 +12,7 @@
  *            (triangle numbers)
  * Range:     u8 n <= 40, u16 n <= 127, u32 n <= 393, u64 n <= 1460,
  *            u128 n <= 5515, big any n
- * Validated: standard, pass, 71 terms through n = 9778 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

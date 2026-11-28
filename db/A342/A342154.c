@@ -8,9 +8,9 @@
  *            Computation uses the factorization of n and the classical
  *            formula for * the number of representations of an integer as a
  *            sum of two squares
- * Range:     u8 n <= 3049, u16 n <= 3050, u32 n <= 3050, u64 n <= 3050,
+ * Range:     u8 n <= 324, u16 n <= 3050, u32 n <= 3050, u64 n <= 3050,
  *            u128 n <= 3050, big any n
- * Validated: standard, pass, 122 terms through n = 3025 (2026-11-01)
+ * Validated: full, pass, 3051 terms through n = 3050 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

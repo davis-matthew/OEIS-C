@@ -9,9 +9,9 @@
  * Formula:   a(n) = index of the n‑th queen when the infinite chessboard of *
  *            A065188 is read by successive antidiagonals and queens are
  *            placed * greedily so that no two attack each other
- * Range:     u8 n <= 11, u16 n <= 171, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9679 (2026-11-01)
+ * Range:     u8 n <= 11, u16 n <= 171, u32 n <= 5162, u64 n <= 5174,
+ *            u128 n <= 5184, big n <= 5097
+ * Validated: full, timeout, 5097 terms through n = 5097 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

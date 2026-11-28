@@ -8,9 +8,9 @@
  *            for each k not divisible by gpf(k)^2, run the GF(2)
  *            exponent-parity elimination over m = k+1..k+gpf(k), and keep k
  *            iff the first dependency occurs exactly at m = k+gpf(k)
- * Range:     u8 n <= 156, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
- *            u128 n <= 5000, big any n
- * Validated: standard, pass, 79 terms through n = 4865 (2026-11-07)
+ * Range:     u8 n <= 156, u16 n <= 3431, u32 n <= 3429, u64 n <= 3420,
+ *            u128 n <= 3410, big n <= 3416
+ * Validated: full, timeout, 3416 terms through n = 3416 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 - n^7
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 21, i64 n <= 450, i128 n <= 450,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 443 (2026-11-01)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

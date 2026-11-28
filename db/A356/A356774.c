@@ -11,7 +11,7 @@
  *            original definition into positive and negative summands
  * Range:     i8 n <= 14, i16 n <= 67, i32 n <= 311, i64 n <= 1364,
  *            i128 n <= 2050, big any n
- * Validated: standard, pass, 67 terms through n = 2026 (2026-11-01)
+ * Validated: full, pass, 2050 terms through n = 2050 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

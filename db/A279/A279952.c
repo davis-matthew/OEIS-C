@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = number of distinct prime divisors p of n such that the
  *            index of p in the list of primes is itself a prime
- * Range:     u8 n <= 2038, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 1620, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 136 terms through n = 4592 (2026-11-02)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

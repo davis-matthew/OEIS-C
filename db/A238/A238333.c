@@ -8,7 +8,7 @@
  *            number of digits of p); found by a search over primes
  * Range:     u8 n <= 29, u16 n <= 2700, u32 n <= 2700, u64 n <= 2700,
  *            u128 n <= 2700, big any n
- * Validated: standard, pass, 71 terms through n = 2327 (2026-11-07)
+ * Validated: full, pass, 2700 terms through n = 2700 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

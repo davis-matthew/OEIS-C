@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^prime(n) - prime(n)^n
  * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 5, i64 n <= 8, i128 n <= 11,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 96 (2026-11-03)
+ * Validated: full, pass, 96 terms through n = 96 (2026-11-20)
  * Helpers:   ipow_idx, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 61, u16 n <= 1999, u32 n <= 1999, u64 n <= 1999,
  *            u128 n <= 1999, big any n
- * Validated: standard, pass, 78 terms through n = 1781 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 1999 (2026-11-20)
  * Helpers:   mem, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            where prime(k) is the k‑th prime
  * Range:     i8 n <= 779, i16 n <= 30000, i32 n <= 30000, i64 n <= 30000,
  *            i128 n <= 30000, big any n
- * Validated: standard, pass, 102 terms through n = 9615 (2026-11-03)
+ * Validated: full, pass, 30000 terms through n = 30000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

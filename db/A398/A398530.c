@@ -9,7 +9,7 @@
  *            distinct prime factors of m
  * Range:     u8 n <= 149, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9675 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -79,8 +79,10 @@ static void ensure_caches(idx_t up_to)
     for (idx_t i = 2; i <= up_to; ++i) {
         if (spf_cache[i] == 0) {               /* i is prime */
             spf_cache[i] = i;
-            if (prime_cnt == prime_cap)
+            if (prime_cnt == prime_cap) {
                 RESIZE_ARRAY(prime_list, prime_cap * 2, idx_t);
+                prime_cap *= 2;
+            }
             prime_list[prime_cnt++] = i;
         }
         for (size_t j = 0; j < prime_cnt; ++j) {

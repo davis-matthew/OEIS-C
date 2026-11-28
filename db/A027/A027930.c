@@ -7,9 +7,9 @@
  * Formula:   a(n) = \binom{n}{7} + \binom{n-1}{5} + \binom{n-2}{3} +
  *            \binom{n-3}{1} (implements the defining sum with a small
  *            multiplicative binomial helper)
- * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 82, u64 n <= 1003,
+ * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 63, u64 n <= 1003,
  *            u128 n <= 1003, big any n
- * Validated: standard, pass, 52 terms through n = 942 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1003 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

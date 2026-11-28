@@ -8,7 +8,7 @@
  *            A328203(2n)=2*A328203(n), A328203(odd n)=(n*tau(n)+sigma(n))/2
  * Range:     i8 n <= 56, i16 n <= 8609, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 91 terms through n = 7521 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

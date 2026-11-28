@@ -9,7 +9,7 @@
  * Formula:   a(n) = Product_{p^e||n} sigma(sigma(p^e)) - sigma(sigma(n))
  * Range:     u8 n <= 65, u16 n <= 2309, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 107 terms through n = 9682 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

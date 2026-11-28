@@ -7,8 +7,8 @@
  * Formula:   a(n) = smallest prime factor of 2^n + 3^n
  * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1023, u64 n <= 1023,
  *            u128 n <= 1023, big any n
- * Validated: standard, pass, 91 terms through n = 985 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1023 terms through n = 1023 (2026-11-22)
+ * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -21,6 +21,7 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <stdlib.h>
+#include "../utils/is_prime_u64.h"
 
 /* Helper: fast modular exponentiation (base^exp mod mod) */
 static uint64_t modpow(uint64_t base, idx_t exp, uint64_t mod)
@@ -83,27 +84,24 @@ seq_t a(idx_t n)
             return (seq_t)p;     /* smallest prime divisor found */
     }
 
-    /* If we reach here, no divisor ≤ PRIME_LIMIT was found.
-       For n ≤ 10 000 the smallest prime factor is always ≤ PRIME_LIMIT,
-       so this case should never occur under the expected constraints.  */
-    /* As a fallback we return the number itself (which may overflow
-       seq_t in fixed‑size builds).  */
-    seq_t val = 0;
-    seq_t two = 2;
-    seq_t three = 3;
-    seq_t pow2 = 1, pow3 = 1;
-    idx_t e = n;
-    while (e) {
-        if (e & 1) pow2 *= two;
-        two *= two;
-        e >>= 1;
+    /* No divisor up to PRIME_LIMIT (n = 256 has 72222721). For odd n, 5
+       divides 2^n + 3^n, so here n is even. A prime p > 3 dividing 2^n + 3^n
+       has (2/3)^n = -1 (mod p), so the order of 2/3 divides 2n but not n,
+       hence 2^(v+1) divides it, v = v_2(n), and p = 1 (mod 2^(v+1)). Search
+       those p in increasing order with a deterministic primality test; give up
+       (0) after 2^26 candidates rather than return a wrong value. */
+    {
+        unsigned v = 0;
+        uint64_t step, p, tries;
+        idx_t e = n;
+        while ((e & 1) == 0) { e >>= 1; v++; }
+        step = (uint64_t)1 << (v + 1 < 63 ? v + 1 : 62);
+        p = ((PRIME_LIMIT + step - 1) / step) * step + 1;   /* least p = 1 (mod step) above the limit */
+        for (tries = 0; tries < ((uint64_t)1 << 26) && p > step; tries++, p += step) {
+            if (!is_prime_u64(p)) continue;
+            if ((modpow(2, n, p) + modpow(3, n, p)) % p == 0)
+                return (seq_t)p;
+        }
     }
-    e = n;
-    while (e) {
-        if (e & 1) pow3 *= three;
-        three *= three;
-        e >>= 1;
-    }
-    val = pow2 + pow3;
-    return val;
+    return (seq_t)0;
 }

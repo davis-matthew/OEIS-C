@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) counts solutions to 12*n+5 = 4*x^4 + 4*y^2 + z^2 with x ≥ 0
  *            integer, y > 0 integer, z > 0 integer
- * Range:     u8 n <= 5, u16 n <= 1089, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 1365, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9966 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

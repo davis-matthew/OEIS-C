@@ -12,7 +12,7 @@
  *            the parity condition derived above
  * Range:     u8 n <= 147, u16 n <= 4816, u32 n <= 4816, u64 n <= 4816,
  *            u128 n <= 4816, big any n
- * Validated: standard, pass, 91 terms through n = 4265 (2026-11-03)
+ * Validated: full, pass, 4816 terms through n = 4816 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

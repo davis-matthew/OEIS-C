@@ -9,9 +9,9 @@
  * Formula:   a(n) = 2n - floor((sqrt(8n+1)-1)/2)·ceil((sqrt(8n+1)-1)/2)
  *            Computed by finding the largest triangular number ≤ n. a(n) = t
  *            if n = t(t+1)/2 a(n) = 2k if n = t(t+1)/2 + k (0 < k ≤ t)
- * Range:     u8 n <= 30, u16 n <= 722, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 30, u16 n <= 510, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 103 terms through n = 930 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

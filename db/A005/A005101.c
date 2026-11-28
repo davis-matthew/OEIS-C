@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, core, nice
  * Formula:   not stated
- * Range:     u8 n <= 24, u16 n <= 4807, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9840 (2026-11-01)
+ * Range:     u8 n <= 24, u16 n <= 4373, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 3505
+ * Validated: full, timeout, 3505 terms through n = 3505 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

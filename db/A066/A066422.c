@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least k ≥ 1 such that φ^k(n) + 1 is prime, where φ^k
  *            denotes the k‑fold application of Euler's totient
- * Range:     u8 n <= 958, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9534 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

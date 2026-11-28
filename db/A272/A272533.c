@@ -9,7 +9,7 @@
  *            them share a factor > 1
  * Range:     u8 n <= 96, u16 n <= 5600, u32 n <= 5600, u64 n <= 5600,
  *            u128 n <= 5600, big any n
- * Validated: standard, pass, 75 terms through n = 5326 (2026-11-07)
+ * Validated: full, pass, 5600 terms through n = 5600 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

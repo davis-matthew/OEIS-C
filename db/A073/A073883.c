@@ -9,9 +9,9 @@
  * Formula:   a(n) = the smallest positive integer not used earlier such that
  *            * the sum of the first n terms is n times a prime. (Sequence
  *            A073883)
- * Range:     u8 n <= 13, u16 n <= 440, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 13, u16 n <= 155, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 76 terms through n = 1949 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

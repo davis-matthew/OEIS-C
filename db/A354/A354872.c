@@ -8,9 +8,9 @@
  *            = Sum_{p^e||n} e*pi(p) and A258851(n) = n*Sum_{p^e||n}
  *            e*pi(p)/p; A258851 is only computed mod A056239(n), which is
  *            enough for the gcd
- * Range:     u8 n <= 3225, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 515, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 117 terms through n = 9094 (2026-11-10)
+ * Validated: full, pass, 65536 terms through n = 65537 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

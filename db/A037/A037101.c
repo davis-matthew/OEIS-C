@@ -4,45 +4,35 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(0) = 3; for n > 0, a(n) = (a(n-1) is even) ? a(n-1)/2 :
- *            7*a(n-1)+1
+ * Formula:   a(0) = 3; a(i+1) = f(a(i)), f the x -> 7x+1 if x odd, x/2 if even
  * Range:     u8 n <= 4, u16 n <= 30, u32 n <= 60, u64 n <= 203, u128 n <= 417,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 9193 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    /* static cache for memoisation */
-    static seq_t *cache = NULL;
-    static idx_t cache_size = 0;
+/* The trajectory is followed exactly in multi-limb arithmetic (terms can
+   exceed 128 bits and come back down) and each term is folded into seq_t
+   (exact in the big build, mod 2^w where it does not fit). */
+static void step(bn *x)
+{
+    if (bn_is_odd(x)) { bn_mul_u32(x, 7); bn_add_u64(x, 1); }
+    else bn_divmod_u32(x, 2);
+}
 
-    if (n >= cache_size) {
-        /* Grow cache to hold indices up to n */
-        idx_t new_size = n + 1;
-        seq_t *new_cache = mem_resize(seq_t, cache, new_size);
-        if (!new_cache) exit(1);           /* allocation failed */
-
-        if (cache_size == 0) {
-            /* initialise first term */
-            new_cache[0] = (seq_t)3;
-            cache_size = 1;
-        }
-
-        /* Compute new terms */
-        for (idx_t i = cache_size; i < new_size; ++i) {
-            seq_t prev = new_cache[i - 1];
-            new_cache[i] = (prev & 1) ? (7 * prev + (seq_t)1) : (prev >> 1);
-        }
-
-        cache = new_cache;
-        cache_size = new_size;
-    }
-
-    return cache[n];
+seq_t a(idx_t n)
+{
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    uint64_t N = (uint64_t)n;
+    if (!started || N < at) { bn_set_u64(&x, 3); at = 0; started = 1; }
+    while (at < N) { step(&x); at++; }
+    return bn_to_seq(&x);
 }

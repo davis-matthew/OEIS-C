@@ -7,8 +7,8 @@
  * Keywords:  nonn
  * Formula:   not stated
  * Range:     u8 n <= 26, u16 n <= 2199, u32 n <= 14432, u64 n <= 14432,
- *            u128 n <= 14432, big any n
- * Validated: standard, pass, 68 terms through n = 6861 (2026-11-03)
+ *            u128 n <= 14432, big n <= 14420
+ * Validated: full, timeout, 14420 terms through n = 14420 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

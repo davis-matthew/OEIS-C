@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma_k(n,3) - phi(n)^3 - d(n)^3
  * Range:     i8 n <= 5, i16 n <= 31, i32 n <= 1229, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9635 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_divisors, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

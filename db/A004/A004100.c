@@ -11,7 +11,7 @@
  *            j*b(j)), the block decomposition gives L(x) =...
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 10, u64 n <= 14, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 89 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

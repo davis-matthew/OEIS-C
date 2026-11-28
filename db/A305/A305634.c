@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = even numbers that are NOT perfect powers (m^k, k>=2)
- * Range:     u8 n <= 26, u16 n <= 968, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9744 (2026-11-01)
+ * Range:     u8 n <= 26, u16 n <= 2007, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5036
+ * Validated: full, timeout, 5036 terms through n = 5036 (2026-11-20)
  * Helpers:   ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

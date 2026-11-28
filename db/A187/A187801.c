@@ -9,9 +9,9 @@
  *            the row {1,1,2} and repeatedly applying the Pascal‑triangle
  *            convolution. The index n starts at 2, with a(2) = first entry of
  *            that triangle
- * Range:     u8 n <= 57, u16 n <= 195, u32 n <= 644, u64 n <= 1273,
+ * Range:     u8 n <= 57, u16 n <= 176, u32 n <= 574, u64 n <= 1273,
  *            u128 n <= 1273, big any n
- * Validated: standard, pass, 87 terms through n = 1234 (2026-11-01)
+ * Validated: full, pass, 1272 terms through n = 1273 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

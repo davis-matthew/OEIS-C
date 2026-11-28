@@ -10,7 +10,7 @@
  *            elimination search, with a heuristic shortcut when gpf(k) > 311
  * Range:     u8 n <= 99, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 78 terms through n = 2197 (2026-11-07)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

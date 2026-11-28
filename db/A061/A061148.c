@@ -8,7 +8,7 @@
  * Formula:   a(n) = A005179(A006881(n))
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 20, u64 n <= 39, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 563 (2026-11-01)
+ * Validated: full, pass, 563 terms through n = 563 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

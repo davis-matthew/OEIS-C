@@ -11,9 +11,9 @@
  *            of terms divides their consecutive concatenation. * The code
  *            computes terms iteratively, caching results for efficient
  *            repeated calls
- * Range:     u8 n <= 4, u16 n <= 363, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 79, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9432 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nice, nonn, easy
  * Formula:   numbers of the form p^(q-1), where p and q are primes
- * Range:     u8 n <= 11, u16 n <= 534, u32 n <= 12545, u64 n <= 12546,
+ * Range:     u8 n <= 11, u16 n <= 72, u32 n <= 12339, u64 n <= 12546,
  *            u128 n <= 12546, big any n
- * Validated: standard, pass, 77 terms through n = 9946 (2026-11-03)
+ * Validated: full, pass, 12546 terms through n = 12546 (2026-11-20)
  * Helpers:   build_primes_upto, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

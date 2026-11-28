@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n+1+floor(sqrt(2*n^2-2*n-3)) for n>=2; a(0)=0, a(1)=1
- * Range:     u8 n <= 6, u16 n <= 78, u32 n <= 250, u64 n <= 250,
+ * Range:     u8 n <= 6, u16 n <= 91, u32 n <= 250, u64 n <= 250,
  *            u128 n <= 250, big any n
- * Validated: standard, pass, 77 terms through n = 249 (2026-11-01)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

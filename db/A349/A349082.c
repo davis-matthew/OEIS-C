@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 990, u16 n <= 990, u32 n <= 990, u64 n <= 990,
  *            u128 n <= 990, big any n
- * Validated: standard, pass, 136 terms through n = 919 (2026-11-01)
+ * Validated: full, pass, 990 terms through n = 990 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,48 +5,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = denominator of the sum of reciprocals of the Collatz
- *            sequence starting at n
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 26, u64 n <= 26, u128 n <= 26,
+ * Formula:   denominator of Sum 1/x over the Collatz trajectory of n (exact)
+ * Range:     u8 n <= 6, u16 n <= 6, u32 n <= 26, u64 n <= 26, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 9323 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bigrat
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bigrat.h"
 
-seq_t a(idx_t n) {
-    uint64_t cur = (uint64_t)n;           /* current term of Collatz seq */
-    seq_t num = 0;                       /* numerator of sum so far   */
-    seq_t den = 1;                       /* denominator of sum so far */
-
-    while (1) {
-        seq_t t = (seq_t)cur;            /* current term as seq_t     */
-        seq_t g  = gcd(den, t);          /* gcd(den, t)               */
-        seq_t u  = den / g;              /* den/g                      */
-        seq_t v  = t / g;                /* t/g                        */
-
-        /* new numerator = num * (t/g) + den/g */
-        seq_t new_num = num * v + u;
-        /* new denominator = (den/g) * t = u * t */
-        seq_t new_den = u * t;
-
-        /* reduce the fraction */
-        seq_t g2 = gcd(new_num, new_den);
-        num = new_num / g2;
-        den = new_den / g2;
-
-        if (cur == 1)
-            break;
-
-        /* next Collatz term */
-        if (cur & 1)
-            cur = cur * 3 + 1;
-        else
-            cur = cur / 2;
+/* Sum of 1/x over the Collatz trajectory from n down to 1 (exact rationals) */
+static void collatz_sum(br *s, uint64_t n)
+{
+    br t = {{0}, {0}, 0};
+    br_set_i64(s, 0, 1);
+    for (uint64_t x = n;; x = (x & 1) ? 3 * x + 1 : x / 2) {
+        br_set_i64(&t, 1, x);
+        br_add(s, s, &t);
+        if (x == 1) break;
     }
-    return den;
+    br_free(&t);
+}
+
+seq_t a(idx_t n)
+{
+    br s = {{0}, {0}, 0};
+    collatz_sum(&s, (uint64_t)n);
+    seq_t v = br_den_seq(&s);
+    br_free(&s);
+    return v;
 }

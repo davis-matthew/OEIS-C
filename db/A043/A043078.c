@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = (s(n)+2)/9, where s(n) is the n-th base‑9 palindrome that
  *            starts with digit 7
- * Range:     u8 n <= 2, u16 n <= 181, u32 n <= 1600, u64 n <= 1600,
+ * Range:     u8 n <= 2, u16 n <= 101, u32 n <= 1600, u64 n <= 1600,
  *            u128 n <= 1600, big any n
- * Validated: standard, pass, 60 terms through n = 1370 (2026-11-01)
+ * Validated: full, pass, 1600 terms through n = 1600 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

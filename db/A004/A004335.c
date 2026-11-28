@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(4n, n-5) = Product_{i=1..n-5} (3n+5+i)/i
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 23, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 940 (2026-11-01)
+ * Validated: full, pass, 996 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            pair of omitted elements; * the sum of the omitted pair must be
  *            T - s², where T = (n+2)(n+3)/2 * and s is a non‑negative
  *            integer. The algorithm enumerates all * squares s² ≤...
- * Range:     u8 n <= 18, u16 n <= 469, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 18, u16 n <= 358, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 890 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

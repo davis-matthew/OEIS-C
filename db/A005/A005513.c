@@ -12,7 +12,7 @@
  *            (n-1)*(n-3)*(n-5))/96 if n == 1,5 (mod 6)
  * Range:     u8 n <= 15, u16 n <= 42, u32 n <= 364, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 55 terms through n = 4955 (2026-11-01)
+ * Validated: full, pass, 4995 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

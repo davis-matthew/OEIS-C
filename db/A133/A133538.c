@@ -7,7 +7,7 @@
  * Formula:   a(n) = p_n^7 + p_{n+1}^7, where p_k is the k-th prime
  * Range:     u8 none, u16 n <= 1, u32 n <= 7, u64 n <= 96, u128 n <= 4000,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 3926 (2026-11-01)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

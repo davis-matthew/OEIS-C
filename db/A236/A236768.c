@@ -9,8 +9,8 @@
  *            a(n-1), a(n-2) is prime, otherwise a(n) = a(n-1)-a(n-2).
  *            Sequence A236768
  * Range:     u8 n <= 12, u16 n <= 45, u32 n <= 138, u64 n <= 366,
- *            u128 n <= 418, big any n
- * Validated: standard, pass, 66 terms through n = 944 (2026-11-03)
+ *            u128 n <= 410, big any n
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

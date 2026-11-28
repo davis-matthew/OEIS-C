@@ -10,9 +10,9 @@
  *            Parameters: idx_t n – 1‑based sequence index (>=1) * Returns:
  *            seq_t – minimal number of votes * * The implementation uses a
  *            recursive divisor generator * to avoid any dynamic...
- * Range:     u8 n <= 15, u16 n <= 306, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 15, u16 n <= 186, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 76 terms through n = 4906 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

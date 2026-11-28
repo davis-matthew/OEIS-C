@@ -10,7 +10,7 @@
  *            z^7 - z^9 - z^11))
  * Range:     u8 n <= 13, u16 n <= 24, u32 n <= 47, u64 n <= 94, u128 n <= 186,
  *            big any n
- * Validated: standard, pass, 65 terms through n = 935 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (big-integer cubic, single real root)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 19, u64 n <= 37, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 951 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            iterating A098548 (a(1)=1,a(2)=2,a(3)=3, a(k)=least m>a(k-1)
  *            with gcd(m,a(k-2))>1, gcd(m,a(k-1))=1) and collecting qualifying
  *            odd k
- * Range:     u8 n <= 1, u16 n <= 81, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 61, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 991 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

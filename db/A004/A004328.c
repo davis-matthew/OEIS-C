@@ -8,7 +8,7 @@
  *            prod_{i=1..n-10} (2n+10+i)/i
  * Range:     u8 n <= 11, u16 n <= 13, u32 n <= 18, u64 n <= 29, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 919 (2026-11-01)
+ * Validated: full, pass, 991 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

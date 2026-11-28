@@ -8,7 +8,7 @@
  *            binom(n-1,k)*(k+1)*3^k*a(n-1-k)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 18, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 416 (2026-11-03)
+ * Validated: full, pass, 471 terms through n = 470 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

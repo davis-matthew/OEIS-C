@@ -7,7 +7,7 @@
  * Formula:   a(n+3) = a(n) - a(n+2); a(0) = 0, a(1) = -1, a(2) = 1
  * Range:     i8 n <= 36, i16 n <= 76, i32 n <= 156, i64 n <= 313,
  *            i128 n <= 629, big any n
- * Validated: standard, pass, 77 terms through n = 9608 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            equivalent to n | k·(k+1) and (n+1) | k·(k-1). For each prime
  *            power p^e dividing n, we must have k ≡ 0 or k ≡ –1 (mod p^e).
  *            For each prime power q^f dividing n+1, we must have k...
- * Range:     u8 n <= 15, u16 n <= 287, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 74 terms through n = 962 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

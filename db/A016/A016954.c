@@ -7,7 +7,7 @@
  * Formula:   a(n) = (6n+3)^10
  * Range:     u8 none, u16 n <= 0, u32 n <= 1, u64 n <= 13, u128 n <= 1188,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 1998 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

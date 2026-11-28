@@ -13,7 +13,7 @@
  *            concatenated left‑to‑right
  * Range:     u8 n <= 3129, u16 n <= 7836, u32 n <= 7836, u64 n <= 7836,
  *            u128 n <= 7836, big any n
- * Validated: standard, pass, 113 terms through n = 6870 (2026-11-03)
+ * Validated: full, pass, 7836 terms through n = 7836 (2026-11-20)
  * Helpers:   ilog2, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

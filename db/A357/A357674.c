@@ -9,7 +9,7 @@
  *            binomial(n+k-1,k)^2 )^3
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 1, u64 n <= 3, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 107 (2026-11-01)
+ * Validated: full, pass, 123 terms through n = 122 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

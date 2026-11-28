@@ -9,7 +9,7 @@
  *            prime; a(n) = first k with A092938(k) = prime(n)
  * Range:     u8 n <= 13, u16 n <= 61, u32 n <= 149, u64 n <= 149,
  *            u128 n <= 149, big any n
- * Validated: standard, pass, 65 terms through n = 139 (2026-11-07)
+ * Validated: full, pass, 149 terms through n = 149 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

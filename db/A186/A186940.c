@@ -9,9 +9,9 @@
  *            +10*(2*n-1)*a(n-3)+9*(1-n)*a(n-4)+(n-2)*a(n-5)=0 =>
  *            a(n)=((17*n-10)*a(n-1)+6*(n+1)*a(n-2)+9*(n-1)*a(n-4)
  *            -10*(2*n-1)*a(n-3)-(n-2)*a(n-5))/(3*(n+1)) (n>=6)
- * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 28, u128 n <= 53,
+ * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 28, u128 n <= 51,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 192 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

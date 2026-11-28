@@ -9,7 +9,7 @@
  *            the number of positive divisors of k. (Offset 2)
  * Range:     u8 n <= 16385, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 92 terms through n = 9578 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16385 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

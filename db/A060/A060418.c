@@ -7,7 +7,7 @@
  * Formula:   a(n) = largest decimal digit of the n-th prime (A000040)
  * Range:     u8 n <= 78498, u16 n <= 78498, u32 n <= 78498, u64 n <= 78498,
  *            u128 n <= 78498, big any n
- * Validated: standard, pass, 121 terms through n = 9951 (2026-11-01)
+ * Validated: full, pass, 78498 terms through n = 78498 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

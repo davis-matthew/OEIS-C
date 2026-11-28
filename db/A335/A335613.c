@@ -10,7 +10,7 @@
  * Formula:   a(n) = 49*15^(n-2) - 76*7^(n-2) + 10*3^(n-1) - 3
  * Range:     u8 none, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 818 (2026-11-01)
+ * Validated: full, pass, 848 terms through n = 850 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

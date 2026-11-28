@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n*(n-1)*(n-2)/384) * (7^(n-3) - 3*5^(n-3) + 3^(n-2) - 1)
- * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 13, u64 n <= 24, u128 n <= 44,
+ * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 13, u64 n <= 24, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 498 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

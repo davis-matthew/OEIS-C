@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{d|n; gcd(d,n/d) is prime} gcd(d,n/d)
  * Range:     u8 n <= 107, u16 n <= 539, u32 n <= 3779, u64 n <= 41579,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9916 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

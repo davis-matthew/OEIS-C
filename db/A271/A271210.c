@@ -9,7 +9,7 @@
  *            Fibonacci((p-1)/5) == 0 (mod p) and 5^((p-1)/5) == 1 (mod p)
  * Range:     u8 none, u16 n <= 11, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 896 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

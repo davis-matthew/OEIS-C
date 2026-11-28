@@ -9,7 +9,7 @@
  *            exp(x + ½x² + ⅓x³ + ⅙x⁶) and its signed counterpart
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 23, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 478 (2026-11-01)
+ * Validated: full, pass, 523 terms through n = 522 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

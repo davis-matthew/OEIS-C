@@ -12,7 +12,7 @@
  *            m*(C(m-1) + K3(m-3)) + m*C(m-2) + [4|n] * 2*(n/4)*C(n/4-1)...
  * Range:     u8 n <= 9, u16 n <= 14, u32 n <= 22, u64 n <= 39, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

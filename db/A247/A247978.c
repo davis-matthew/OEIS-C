@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{j=0..pi(n)} (-1)^j * C(pi(n),j) * (n-j)!
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 398 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,6 +41,9 @@ static void ensure_sieve(idx_t n)
         if (is_prime == NULL) {
             tmp = (bool *)calloc(new_cap, sizeof(bool));
             if (!tmp) exit(EXIT_FAILURE);
+            /* every entry starts as a candidate prime, as the realloc path does */
+            for (size_t i = 0; i < new_cap; ++i)
+                tmp[i] = true;
         } else {
             tmp = (bool *)realloc(is_prime, new_cap * sizeof(bool));
             if (!tmp) exit(EXIT_FAILURE);

@@ -11,7 +11,7 @@
  *            reversion recurrence g_m = -Sum_{k=2..m} tau(k) [...
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 12, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 97 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

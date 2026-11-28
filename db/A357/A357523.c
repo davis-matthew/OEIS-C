@@ -9,9 +9,9 @@
  * Formula:   a(n) = k such that A166535(k) = A056539(A166535(n)), a(0) = 0;
  *            computed by building the list A166535 incrementally and ranking
  *            via binary search
- * Range:     u8 n <= 177, u16 n <= 12639, u32 n <= 12639, u64 n <= 12639,
+ * Range:     u8 n <= 176, u16 n <= 12639, u32 n <= 12639, u64 n <= 12639,
  *            u128 n <= 12639, big any n
- * Validated: standard, pass, 84 terms through n = 9872 (2026-11-10)
+ * Validated: full, pass, 12640 terms through n = 12639 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

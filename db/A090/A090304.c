@@ -8,7 +8,7 @@
  *            j>=1, is prime; found by a sieve-based search
  * Range:     u8 n <= 41, u16 n <= 214, u32 n <= 214, u64 n <= 214,
  *            u128 n <= 214, big any n
- * Validated: standard, pass, 73 terms through n = 179 (2026-11-07)
+ * Validated: full, pass, 214 terms through n = 214 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

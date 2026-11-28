@@ -7,9 +7,9 @@
  * Formula:   a(n) = A002487(A048675(n)), where A048675(n) = (1/2)*Sum_{p^e ||
  *            n} e*2^PrimePi(p), and A002487 is Stern's diatomic series:
  *            a(0)=0, a(1)=1, a(2n)=a(n), a(2n+1)=a(n)+a(n+1)
- * Range:     u8 n <= 3237, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 1618, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9887 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

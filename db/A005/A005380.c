@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, nice
  * Formula:   a(n) = (1/n) * Sum_{k=1..n} (sigma_1(k) + sigma_2(k)) * a(n-k),
  *            a(0) = 1 (Euler transform of b(n) = n+1)
- * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 39, u64 n <= 105, u128 n <= 288,
+ * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 39, u64 n <= 105, u128 n <= 262,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 9620 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

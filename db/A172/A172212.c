@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (9*n^3 - 45*n^2 + 122*n - 144)/2 for n>=4
- * Range:     u8 n <= 4, u16 n <= 20, u32 n <= 823, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 20, u32 n <= 783, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 56 terms through n = 971 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

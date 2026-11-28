@@ -9,7 +9,7 @@
  *            row‑major flattening of the triangle T(r,k) = 15^(r-k)*C(r,k)
  * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 44, u64 n <= 152, u128 n <= 560,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1292 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

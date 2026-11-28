@@ -12,7 +12,7 @@
  *            int_sqrt, binomial and pow2, all of which * return the...
  * Range:     u8 n <= 22, u16 n <= 60, u32 n <= 203, u64 n <= 743,
  *            u128 n <= 2550, big any n
- * Validated: standard, pass, 80 terms through n = 2377 (2026-11-01)
+ * Validated: full, pass, 2550 terms through n = 2550 (2026-11-20)
  * Helpers:   binomial, isqrt, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

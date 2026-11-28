@@ -8,7 +8,7 @@
  *            Φ_357(x)
  * Range:     i8 n <= 192, i16 n <= 192, i32 n <= 192, i64 n <= 192,
  *            i128 n <= 192, big any n
- * Validated: full, pass, 193 terms through n = 192 (2026-11-03)
+ * Validated: full, pass, 193 terms through n = 192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

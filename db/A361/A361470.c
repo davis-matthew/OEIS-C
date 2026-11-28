@@ -7,9 +7,9 @@
  * Formula:   a(n) = gcd(n+1, A135504(n)), where A135504(1)=1, A135504(k) =
  *            A135504(k-1) + lcm(A135504(k-1), k); computed by tracking x_k
  *            mod m for all m <= n+1
- * Range:     u8 n <= 254, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8856 (2026-11-10)
+ * Range:     u8 n <= 254, u16 n <= 7655, u32 n <= 7577, u64 n <= 7616,
+ *            u128 n <= 7761, big n <= 7791
+ * Validated: full, timeout, 7791 terms through n = 7791 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            (2n+3)*(-1)^n) Simplified: if n even: a(n) = (6n^2 + 4n)/16 if n
  *            odd : a(n) = (6n^2 - 6)/16 The function implements the
  *            simplified form using only integer arithmetic on seq_t
- * Range:     u8 n <= 6, u16 n <= 163, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 6, u16 n <= 104, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 950 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

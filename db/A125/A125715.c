@@ -10,9 +10,9 @@
  *            used such that (∑_{k=1}^{n-1} a(k)) ≡ a(n) (mod n). The function
  *            builds the sequence on demand, memoising all values and keeping
  *            a table of which integers have already appeared
- * Range:     u8 n <= 19, u16 n <= 422, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 19, u16 n <= 306, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9958 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

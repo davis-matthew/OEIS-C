@@ -11,7 +11,7 @@
  *            The next jump is at the smallest m > k divisibl...
  * Range:     u8 n <= 13, u16 n <= 66, u32 n <= 120, u64 n <= 120,
  *            u128 n <= 120, big any n
- * Validated: standard, pass, 86 terms through n = 118 (2026-11-07)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   gcd, is_prime_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

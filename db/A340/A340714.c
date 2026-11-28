@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..floor((n-1)/2)} [gcd(n,k)=1] * (n-2k)
  * Range:     u8 n <= 36, u16 n <= 520, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9384 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

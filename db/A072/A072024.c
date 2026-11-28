@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 46, u16 n <= 93, u32 n <= 194, u64 n <= 471,
  *            u128 n <= 1186, big any n
- * Validated: standard, pass, 94 terms through n = 1231 (2026-11-01)
+ * Validated: full, pass, 1276 terms through n = 1275 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,12 +35,15 @@ static seq_t T_row_k(idx_t row, idx_t col)
     if (col == 0) return 0;
     if (col == 1) return 1;
 
-    unsigned __int128 t0 = 0;                /* T(row,0) */
-    unsigned __int128 t1 = 1;                /* T(row,1) */
-    unsigned __int128 r_mul = (unsigned __int128)row * (row + 1);
+    /* in seq_t: the terms only grow, so a value that fits never passes
+       through a larger one (the old 128-bit intermediates cut values past
+       2^128 under big, a(1187)) */
+    seq_t t0 = 0;                            /* T(row,0) */
+    seq_t t1 = 1;                            /* T(row,1) */
+    seq_t r_mul = (seq_t)row * (seq_t)(row + 1);
 
     for (idx_t i = 2; i <= col; ++i) {
-        unsigned __int128 t2 = t1 + r_mul * t0;
+        seq_t t2 = t1 + r_mul * t0;
         t0 = t1;
         t1 = t2;
     }

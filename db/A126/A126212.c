@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = sum of the divisors of n that are in the set {d(k) | 1 <=
  *            k <= n}, where d(k) is the number of positive divisors of k
- * Range:     u8 n <= 1369, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 257, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 107 terms through n = 9991 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

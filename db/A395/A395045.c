@@ -9,9 +9,9 @@
  *            derivative of k is not larger * than the greatest prime dividing
  *            k. We generate the sequence by testing integers k=2,3,4,... *
  *            and store the ones that satisfy the condition
- * Range:     u8 n <= 66, u16 n <= 7951, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 66, u16 n <= 7542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9711 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, largest_prime_factor, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

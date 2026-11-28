@@ -11,9 +11,9 @@
  *            n (A001221) and lpf(n) = largest prime factor of n (A006530).
  *            The sequence assigns a unique increasing integer to each
  *            distinct pair in the order of first appearance, produ...
- * Range:     u8 n <= 810, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9661 (2026-11-03)
+ * Range:     u8 n <= 810, u16 n <= 27192, u32 n <= 27140, u64 n <= 27072,
+ *            u128 n <= 27336, big n <= 27163
+ * Validated: full, timeout, 27163 terms through n = 27163 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            lexicographic (row‑major) order. * * Implem...
  * Range:     i8 n <= 29, i16 n <= 509, i32 n <= 16382, i64 n <= 16382,
  *            i128 n <= 16382, big any n
- * Validated: standard, pass, 143 terms through n = 8395 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16382 (2026-11-20)
  * Helpers:   ilog2, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

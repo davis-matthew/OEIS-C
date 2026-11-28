@@ -7,7 +7,7 @@
  * Formula:   a(1) = 0, a(n) = n - (product of nonzero digits of n) - a(n-1)
  * Range:     i8 n <= 79, i16 n <= 2959, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 86 terms through n = 4518 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

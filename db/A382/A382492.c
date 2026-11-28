@@ -4,40 +4,30 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = Min_{d|n} (2^(d-1) * 3^(n/d-1))
+ * Formula:   a(n) = Min_{d|n} 2^(d-1) * 3^(n/d-1); the minimizing d is found by comparing logarithms
+ *            (2^a 3^b = 2^c 3^d only for equal exponents), then the value is a product
  * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 36, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 59 terms through n = 2959 (2026-11-01)
- * Helpers:   pow2, pow3
+ * Validated: full, pass, 3322 terms through n = 3322 (2026-11-26)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
 #include <stdint.h>
-#include "../utils/pow2.h"
-#include "../utils/pow3.h"
+#include <math.h>
 
 seq_t a(idx_t n)
 {
-    idx_t i;
-    seq_t best = 0;       /* 0 means not set yet */
-
-    for (i = 1; i * i <= n; ++i) {
-        if (n % i == 0) {
-            idx_t d1 = i;
-            idx_t d2 = n / i;
-
-            /* candidate with divisor d1 */
-            seq_t val1 = pow2(d1 - 1) * pow3(d2 - 1);
-            if (best == 0 || val1 < best) best = val1;
-
-            /* candidate with divisor d2 (avoid duplicate if square) */
-            if (d1 != d2) {
-                seq_t val2 = pow2(d2 - 1) * pow3(d1 - 1);
-                if (best == 0 || val2 < best) best = val2;
-            }
-        }
+    uint64_t N = (uint64_t)n, bd = 1;
+    double bl = INFINITY;
+    for (uint64_t d = 1; d <= N; d++) {
+        if (N % d) continue;
+        double l = (double)(d - 1) * log(2.0) + (double)(N / d - 1) * log(3.0);
+        if (l < bl) { bl = l; bd = d; }
     }
-    return best;
+    seq_t r = 1;
+    for (uint64_t i = 1; i < bd; i++) r *= 2;
+    for (uint64_t i = 1; i < N / bd; i++) r *= 3;
+    return r;
 }

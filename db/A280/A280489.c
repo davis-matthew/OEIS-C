@@ -9,7 +9,7 @@
  *            the last exponent; a(n) = prod_j p_j^min(e_j, v_{p_j}(n))
  * Range:     u8 n <= 1099, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 135 terms through n = 7112 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   factor_u64, nth_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

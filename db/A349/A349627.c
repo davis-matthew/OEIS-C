@@ -7,9 +7,9 @@
  * Formula:   a(n) = numerator of Sum_{d|n} mu(n/d)*A003961(d)/sigma(d);
  *            multiplicative, with f(p^e) = q^e/sigma(p^e) -
  *            q^(e-1)/sigma(p^(e-1)), q = nextprime(p)
- * Range:     u8 n <= 15, u16 n <= 242, u32 n <= 16383, u64 n <= 20000,
+ * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 8191, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 113 terms through n = 9885 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

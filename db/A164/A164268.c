@@ -10,9 +10,9 @@
  *            5, 3, -2, -3, -2, 3, 2, 1, -2, -8, -2, 1, * 5, 3, -2, 0] * Let
  *            e(k) = -b[(k-1) mod 36] for k ≥ 1. Define * c(0) = 1 * c(n) =
  *            -(1/n) * Σ_{k=1}^{n} c(n‑k) * Σ_{d|k} d·e(d)...
- * Range:     i8 n <= 18, i16 n <= 120, i32 n <= 419, i64 n <= 1000,
+ * Range:     i8 n <= 18, i16 n <= 81, i32 n <= 378, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 930 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

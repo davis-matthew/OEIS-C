@@ -10,7 +10,7 @@
  *            T(n,1) = A060265(n+1)
  * Range:     u8 n <= 7875, u16 n <= 7875, u32 n <= 7875, u64 n <= 7875,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 89 terms through n = 7828 (2026-11-07)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

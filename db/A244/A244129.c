@@ -11,7 +11,7 @@
  *            decomposition triangle * defined in OEIS A244129
  * Range:     i8 n <= 16, i16 n <= 31, i32 n <= 61, i64 n <= 146,
  *            i128 n <= 393, big any n
- * Validated: standard, pass, 60 terms through n = 4760 (2026-11-01)
+ * Validated: full, pass, 5150 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

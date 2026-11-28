@@ -10,9 +10,9 @@
  *            (i.e. primes among the n odd numbers forming the n‑th row of the
  *            triangle). Implementation builds a prime sieve up to the largest
  *            required bound and uses binary search on the list of primes
- * Range:     u8 n <= 1778, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9486 (2026-11-01)
+ * Range:     u8 n <= 1778, u16 n <= 5678, u32 n <= 5659, u64 n <= 5708,
+ *            u128 n <= 5664, big n <= 5650
+ * Validated: full, timeout, 5650 terms through n = 5650 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

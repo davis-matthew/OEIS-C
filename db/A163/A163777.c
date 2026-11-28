@@ -6,9 +6,9 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) = 2*A137310(n) (even numbers N such that p=2N+1 prime, p ≡5
  *            (mod8) and 2 is a primitive root modulo p)
- * Range:     u8 n <= 15, u16 n <= 1263, u32 n <= 3378, u64 n <= 3378,
+ * Range:     u8 n <= 15, u16 n <= 1230, u32 n <= 3378, u64 n <= 3378,
  *            u128 n <= 3378, big any n
- * Validated: standard, pass, 71 terms through n = 3282 (2026-11-01)
+ * Validated: full, pass, 3378 terms through n = 3378 (2026-11-20)
  * Helpers:   factor_u64, is_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

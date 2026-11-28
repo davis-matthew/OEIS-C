@@ -9,7 +9,7 @@
  *            factoring by trial division
  * Range:     u8 n <= 128, u16 n <= 8193, u32 n <= 8193, u64 n <= 8193,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 122 terms through n = 8184 (2026-11-08)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

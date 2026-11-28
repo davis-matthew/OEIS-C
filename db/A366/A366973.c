@@ -7,9 +7,9 @@
  * Formula:   a(n) = smallest odd prime p such that n^((p+1)/2) ≡ n (mod p)
  *            (i.e. Legendre symbol (n|p) ≥ 0). Computed by a simple search
  *            over odd primes and checking the Jacobi symbol
- * Range:     u8 n <= 1486, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9119 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

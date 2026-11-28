@@ -14,7 +14,7 @@
  *            T(n-1,k) + T(n-2,k-1)
  * Range:     u8 n <= 48, u16 n <= 142, u32 n <= 478, u64 n <= 1738,
  *            u128 n <= 6607, big any n
- * Validated: standard, pass, 82 terms through n = 7863 (2026-11-03)
+ * Validated: full, pass, 7875 terms through n = 7874 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

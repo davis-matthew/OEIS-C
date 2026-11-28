@@ -9,7 +9,7 @@
  *            the digits in the primorial base representation of n
  * Range:     i8 n <= 16170, i16 n <= 16170, i32 n <= 16170, i64 n <= 16170,
  *            i128 n <= 16170, big any n
- * Validated: standard, pass, 115 terms through n = 9939 (2026-11-01)
+ * Validated: full, pass, 16171 terms through n = 16170 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

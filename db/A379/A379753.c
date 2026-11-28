@@ -11,7 +11,7 @@
  *            running maxima
  * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 73, u64 n <= 221, u128 n <= 226,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 203 (2026-11-10)
+ * Validated: full, pass, 226 terms through n = 226 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

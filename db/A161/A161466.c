@@ -7,7 +7,7 @@
  * Formula:   a(n) = n-th smallest divisor of 10! (enumerated and sorted)
  * Range:     u8 none, u16 n <= 130, u32 n <= 270, u64 n <= 270, u128 n <= 270,
  *            big any n
- * Validated: full, pass, 270 terms through n = 270 (2026-11-03)
+ * Validated: full, pass, 270 terms through n = 270 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

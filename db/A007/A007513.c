@@ -7,9 +7,9 @@
  * Keywords:  base, nonn, easy, nice, look
  * Formula:   a(n) = min { prime(k) | digit_sum(prime(k)) =
  *            digit_sum(prime(k+n-1)) }
- * Range:     u8 n <= 1, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8871 (2026-11-01)
+ * Range:     u8 n <= 1, u16 n <= 4427, u32 n <= 4494, u64 n <= 4575,
+ *            u128 n <= 4643, big n <= 4630
+ * Validated: full, timeout, 4630 terms through n = 4630 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

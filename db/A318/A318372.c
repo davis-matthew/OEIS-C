@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n+1) = Sum_{d|n} d*a(d) for n >= 1
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 430 (2026-11-03)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

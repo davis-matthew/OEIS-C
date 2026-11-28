@@ -11,7 +11,7 @@
  *            primes and recombined exactly by CRT (Garner)
  * Range:     i8 n <= 9, i16 n <= 11, i32 n <= 15, i64 n <= 21, i128 n <= 31,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 307 (2026-11-01)
+ * Validated: full, pass, 317 terms through n = 317 (2026-11-20)
  * Helpers:   bit_length_u64_to_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

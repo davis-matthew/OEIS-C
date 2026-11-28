@@ -7,9 +7,9 @@
  * Formula:   a(n) = A351456(n) - A339905(n), where A351456(n) =
  *            A003958(sigma(A003961(n))) and A339905 is completely
  *            multiplicative with a(prime(k)) = prime(k+1) - 1
- * Range:     i8 n <= 10, i16 n <= 1023, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 10, i16 n <= 180, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 83 terms through n = 8383 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

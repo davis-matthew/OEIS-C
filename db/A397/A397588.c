@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1) * Sum_{k=1}^{n-1} a(k) * a(n-k), a(1)=1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 466 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

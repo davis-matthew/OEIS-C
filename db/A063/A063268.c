@@ -13,9 +13,9 @@
  *            k/2 if k even, h(k) = 5k‑1 if k odd, starting from p. a(n) is
  *            the integer reached after starting from the rational n/1 and
  *            repeatedly applying f until the denominator become...
- * Range:     u8 n <= 34, u16 n <= 4751, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 34, u16 n <= 487, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9690 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

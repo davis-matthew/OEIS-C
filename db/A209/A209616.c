@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of x^n in (1/∏_{k≥1}(1−x^k)) * *
  *            Σ_{k≥1}(−1)^{k−1}·x^{k(3k+1)/2}/(1−x^k)
  * Range:     u8 n <= 14, u16 n <= 36, u32 n <= 112, u64 n <= 378,
- *            u128 n <= 1368, big any n
- * Validated: standard, pass, 61 terms through n = 9150 (2026-11-03)
+ *            u128 n <= 1368, big n <= 9457
+ * Validated: full, timeout, 9457 terms through n = 9457 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A000984(n) * A081085(n) * Recurrence: a(n) = (a(n‑1) * 8
  *            * (2n-1) * (3n^2-3n+1) - a(n‑2) * 128 * (n-1) * (2n-1) * (2n-3))
  *            / n^3 * a(0) = 1, a(1) = 8
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 25,
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 607 (2026-11-01)
+ * Validated: full, pass, 666 terms through n = 665 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

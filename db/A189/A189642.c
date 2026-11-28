@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = numerator of
  *            (4*n^3+30*n^2+70*n+50)/((n+1)*(n+2)*(n+3)*(n+4))
- * Range:     u8 n <= 1, u16 n <= 13, u32 n <= 262, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 13, u32 n <= 253, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 57 terms through n = 871 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

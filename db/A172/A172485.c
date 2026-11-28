@@ -9,7 +9,7 @@
  *            2*a(n-3)) for n > 3
  * Range:     i8 n <= 10, i16 n <= 18, i32 n <= 34, i64 n <= 68, i128 n <= 134,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 963 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

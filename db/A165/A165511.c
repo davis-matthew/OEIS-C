@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=10, a(n)=90*a(n-2)-a(n-1)
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 9, i64 n <= 20, i128 n <= 39,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 952 (2026-11-03)
+ * Validated: full, pass, 999 terms through n = 998 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

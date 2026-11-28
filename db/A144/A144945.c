@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, nice
  * Formula:   a(n) = (n-1)*n*(5*n-1)/3
- * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 1370, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 950, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 57 terms through n = 9153 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

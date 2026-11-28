@@ -9,7 +9,7 @@
  *            n!/(n-k+1)! - n! (triangle, read by rows)
  * Range:     i8 n <= 11, i16 n <= 29, i32 n <= 67, i64 n <= 191,
  *            i128 n <= 530, big any n
- * Validated: standard, pass, 63 terms through n = 4890 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-24)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -48,14 +48,15 @@ seq_t a(idx_t n) {
     idx_t col = n - prev_sum;          /* column index within the row (1‑based) */
 
     /* Compute the terms using the given formula */
+    /* n!/k! and n!/(n-k+1)! as products, exact mod 2^w at fixed widths
+       (the old code divided wrapped factorials: 66! == 0 mod 2^64, SIGFPE) */
     seq_t fac_n = factorial((idx_t)r);
-    seq_t fac_k = factorial((idx_t)col);
-    seq_t fac_nk1 = factorial((idx_t)(r - col + 1));
-
+    seq_t f1 = 1, f2 = 1;
+    for (idx_t t = col + 1; t <= r; ++t) f1 *= (seq_t)t;
+    for (idx_t t = r - col + 2; t <= r; ++t) f2 *= (seq_t)t;
     seq_t C = binomial(r - 1, col - 1);
-
-    seq_t term1 = C * (fac_n / fac_k);
-    seq_t term2 = C * (fac_n / fac_nk1);
+    seq_t term1 = C * f1;
+    seq_t term2 = C * f2;
 
     return term1 + term2 - fac_n;
 }

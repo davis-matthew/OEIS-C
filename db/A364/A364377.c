@@ -9,9 +9,9 @@
  *            representation of n. The representation is obtained by
  *            repeatedly subtracting the largest Jacobsthal number ≤ the
  *            current remainder, allowing unlimited copies of each number
- * Range:     u8 n <= 388, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 170, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 6739 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

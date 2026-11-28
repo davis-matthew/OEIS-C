@@ -12,7 +12,7 @@
  *            [0,2,3] * [0,3,12,10] * and returns the n-th term...
  * Range:     u8 n <= 18, u16 n <= 49, u32 n <= 130, u64 n <= 424,
  *            u128 n <= 1519, big any n
- * Validated: standard, pass, 71 terms through n = 8773 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

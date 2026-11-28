@@ -8,9 +8,9 @@
  * Formula:   a(n) = (p-1)*(p^2-2p+9)/16 if p ≡ 1 (mod 4) a(n) =
  *            (p-1)*(p^2-2p+5)/16 if p ≡ 3 (mod 4) where p = prime(n) (the nth
  *            prime, n ≥ 2)
- * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 297, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 257, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9943 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

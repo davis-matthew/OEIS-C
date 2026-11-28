@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^max(0, n - Σ_{k≥1} floor((2n+1)/3^k))
  * Range:     u8 n <= 727, u16 n <= 19683, u32 n <= 19683, u64 n <= 19683,
  *            u128 n <= 19683, big any n
- * Validated: standard, pass, 113 terms through n = 6464 (2026-11-01)
+ * Validated: full, pass, 19684 terms through n = 19683 (2026-11-20)
  * Helpers:   pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

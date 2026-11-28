@@ -7,7 +7,7 @@
  * Formula:   a(n) = 7^n - n^11
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 7, i64 n <= 22, i128 n <= 45,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 399 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

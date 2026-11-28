@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = number of iterations of “multiply 2nd powers of digits”
  *            needed to reach 0 or 1 (2‑multiplicative persistence)
- * Range:     u8 n <= 1, u16 n <= 38, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 38, u32 n <= 677, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9941 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

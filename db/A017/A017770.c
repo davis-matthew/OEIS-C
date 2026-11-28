@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(54,n)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 8, u64 n <= 54, u128 n <= 54,
  *            big any n
- * Validated: full, pass, 55 terms through n = 54 (2026-11-02)
+ * Validated: full, pass, 55 terms through n = 54 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

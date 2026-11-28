@@ -7,7 +7,7 @@
  * Formula:   a(0) = 1; for n > 0: a(n) = 28 * 27^(n-1)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 654 (2026-11-01)
+ * Validated: full, pass, 699 terms through n = 698 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = total number of smallest parts in all partitions of n
  *            into odd parts
  * Range:     u8 n <= 18, u16 n <= 56, u32 n <= 190, u64 n <= 687,
- *            u128 n <= 2500, big any n
- * Validated: standard, pass, 65 terms through n = 2292 (2026-11-03)
+ *            u128 n <= 2500, big n <= 2443
+ * Validated: full, timeout, 2443 terms through n = 2443 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

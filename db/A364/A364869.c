@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   not stated
- * Range:     u8 n <= 11, u16 n <= 179, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 7996, big any n
- * Validated: standard, pass, 83 terms through n = 9990 (2026-11-03)
+ * Range:     u8 n <= 11, u16 n <= 954, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -105,7 +105,7 @@ seq_t a(idx_t n)
     static idx_t next_k = 1;          /* next k to test for inclusion */
 
     /* Ensure the cache has space for at least one more element. */
-    if (cache_len == cache_cap) {
+    while (cache_cap < (size_t)n) {     /* room for all n terms */
         size_t new_cap = cache_cap ? cache_cap * 2 : 16;
         seq_t *tmp = mem_new(seq_t, new_cap);
         if (!tmp) return 0;          /* allocation failure; unlikely in test */

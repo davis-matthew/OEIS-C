@@ -10,7 +10,7 @@
  *            binomial( floor((i+j)/2), j ). a(1) = 1; a(2) = -1; a(3) = 2;
  * Range:     i8 n <= 48, i16 n <= 218, i32 n <= 921, i64 n <= 1275,
  *            i128 n <= 1275, big any n
- * Validated: standard, pass, 71 terms through n = 1168 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

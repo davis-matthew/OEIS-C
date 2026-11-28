@@ -8,9 +8,9 @@
  *            where L(k) = Σ_{d|k} d * b(d) and b(d) = 4 if d mod 3 ≠ 0, else
  *            0. (Euler transform of the periodic sequence 4,4,0,4,4,0,…) The
  *            recurrence gives the expansion of q^(‑1/3)*(η(q³)/η(q))⁴
- * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 44, u64 n <= 149, u128 n <= 529,
+ * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 44, u64 n <= 149, u128 n <= 464,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 941 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{d|n} A276086(d)^A001221(n/d)
  * Range:     u8 n <= 11, u16 n <= 19, u32 n <= 29, u64 n <= 59, u128 n <= 167,
  *            big any n
- * Validated: standard, pass, 73 terms through n = 8141 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

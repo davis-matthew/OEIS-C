@@ -11,9 +11,9 @@
  *            successive primes 2,3,5,7,…; when a prime does not divide the *
  *            current quotient the remainder of that division is the requested
  *            * digit
- * Range:     u8 n <= 2033, u16 n <= 2310, u32 n <= 2310, u64 n <= 2310,
+ * Range:     u8 n <= 255, u16 n <= 2310, u32 n <= 2310, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 137 terms through n = 2293 (2026-11-01)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

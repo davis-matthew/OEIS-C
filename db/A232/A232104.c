@@ -8,7 +8,7 @@
  *            index of prime(k) in the ordered list of all primes)
  * Range:     u8 none, u16 n <= 5, u32 n <= 5839, u64 n <= 5839,
  *            u128 n <= 5839, big any n
- * Validated: standard, pass, 47 terms through n = 5631 (2026-11-01)
+ * Validated: full, pass, 5839 terms through n = 5839 (2026-11-20)
  * Helpers:   build_primes_upto, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

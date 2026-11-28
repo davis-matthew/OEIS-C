@@ -10,7 +10,7 @@
  *            = max(i, j)
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 28, u64 n <= 100, u128 n <= 355,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 4832 (2026-11-03)
+ * Validated: full, pass, 6000 terms through n = 6000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

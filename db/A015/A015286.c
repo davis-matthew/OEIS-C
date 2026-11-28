@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{i=1..3} ((-13)^(n-i+1) - 1)/((-13)^i - 1)
  * Range:     i8 none, i16 none, i32 n <= 5, i64 n <= 8, i128 n <= 14,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 200 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

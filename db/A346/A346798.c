@@ -9,8 +9,8 @@
  *            or 4 modulo 7. Computed by a simple coin–change dynamic
  *            programming over all allowed part sizes up to n
  * Range:     u8 n <= 47, u16 n <= 114, u32 n <= 319, u64 n <= 1009,
- *            u128 n <= 3471, big any n
- * Validated: standard, pass, 79 terms through n = 9133 (2026-11-03)
+ *            u128 n <= 3471, big n <= 7226
+ * Validated: full, timeout, 7227 terms through n = 7226 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

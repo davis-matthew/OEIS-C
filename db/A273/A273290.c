@@ -11,7 +11,7 @@
  *            of the average of the two middle primes, replaced by the...
  * Range:     u8 n <= 73, u16 n <= 1041, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 8775 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow, is_prime, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

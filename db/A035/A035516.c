@@ -11,9 +11,9 @@
  *            For n ≥ 1, a(n) is obtained by repeatedly subtracting the
  *            largest * Fibonacci number (with Fibonacci sequence 1,2,3,5,…)
  *            from the * corresponding integer until the remainder i...
- * Range:     u8 n <= 775, u16 n <= 4005, u32 n <= 4005, u64 n <= 4005,
+ * Range:     u8 n <= 744, u16 n <= 4005, u32 n <= 4005, u64 n <= 4005,
  *            u128 n <= 4005, big any n
- * Validated: standard, pass, 106 terms through n = 3984 (2026-11-01)
+ * Validated: full, pass, 4006 terms through n = 4005 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

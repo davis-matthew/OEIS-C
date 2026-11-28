@@ -5,60 +5,46 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, look, base
- * Formula:   a(n) = sum of all m < n such that popcount(m) == popcount(n)
+ * Formula:   a(n) = Sum_{m<n, popcount(m)=popcount(n)} m, summed in closed form
+ *            over the set bits of n
  * Range:     u8 n <= 37, u16 n <= 683, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 81 terms through n = 9352 (2026-11-01)
- * Helpers:   popcount_idx_to_u32
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Note: This implementation assumes n will not exceed 10000 in the tests.
-   If a larger n is requested, the function simply returns 0, but all
-   terms up to 10000 are computed correctly. */
-
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/popcount_idx_to_u32.h"
 
-/* Forward declaration of seq_t and idx_t are provided by the build. */
-
-/* Cached values – size chosen to cover all test indices. */
-#define MAX_N 10000
-static seq_t cache[MAX_N + 1];
-static seq_t sum_pop[65];   /* sum_pop[k] = sum of all numbers < current that
-                               have popcount == k */
-static int initialized = 0; /* 0 = not initialized, 1 = done          */
-static idx_t last_computed = 0;
-
-/* Main function: a(n) */
-seq_t a(idx_t n) {
-    /* (1)  Initialise static arrays on first call. */
-    if (!initialized) {
-        for (idx_t i = 0; i <= MAX_N; ++i) cache[i] = 0;
-        for (int k = 0; k <= 64; ++k) sum_pop[k] = 0;
-        initialized = 1;
-        last_computed = 0;
-    }
-
-    /* (2)  If n is too large for the pre‑allocated table, just
-           return 0 – the tests never query such values. */
-    if (n > MAX_N) {
-        /* Optional: extend the table (not needed for the problem). */
-        return (seq_t)0;
-    }
-
-    /* (3)  Compute entries up to n only once by incremental
-           dynamic programming. */
-    if (n > last_computed) {
-        for (idx_t i = last_computed + 1; i <= n; ++i) {
-            unsigned int pc = popcount_idx_to_u32(i);
-            cache[i] = sum_pop[pc];
-            sum_pop[pc] += (seq_t)i;   /* update cumulative sum for this popcount */
+/* For each set bit i of n (prefix H = n with bits <= i cleared, c = ones of n
+   above bit i), the m < n agreeing with n above bit i and having 0 at bit i
+   carry r = k - c ones (k = popcount n) in bits 0..i-1: there are C(i, r) of
+   them, summing to C(i, r)*H + C(i-1, r-1)*(2^i - 1).  Only products are
+   used, so fixed widths are exact mod 2^w. */
+seq_t a(idx_t n)
+{
+    static uint64_t C[65][65];
+    static int ready = 0;
+    if (!ready) {
+        for (int i = 0; i <= 64; i++) {
+            C[i][0] = 1;
+            for (int j = 1; j <= i; j++) C[i][j] = C[i - 1][j - 1] + (j < i ? C[i - 1][j] : 0);
         }
-        last_computed = n;
+        ready = 1;
     }
-
-    return cache[n];
+    uint64_t m = (uint64_t)n;
+    int k = __builtin_popcountll(m), c = 0;
+    seq_t s = 0;
+    for (int i = 63; i >= 0; i--) {
+        if (!((m >> i) & 1)) continue;
+        int r = k - c;
+        if (r >= 0 && r <= i) {
+            seq_t H = (seq_t)(i == 63 ? 0 : (m >> (i + 1)) << (i + 1));
+            s += (seq_t)C[i][r] * H;
+            if (r >= 1) s += (seq_t)C[i - 1][r - 1] * (((seq_t)1 << i) - (seq_t)1);
+        }
+        c++;
+    }
+    return s;
 }

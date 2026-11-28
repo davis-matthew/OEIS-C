@@ -9,7 +9,7 @@
  *            T(i-1,j) + T(i-2,j) for 1 <= j < i
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 11, u64 n <= 24, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 489 (2026-11-07)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Sum_{k=2..n} 3*k*phi(k)/2 (with a(1)=1)
  * Range:     u8 n <= 8, u16 n <= 59, u32 n <= 2416, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9674 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

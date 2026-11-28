@@ -12,7 +12,7 @@
  *            number of partitions of m into exactly k (not necessa...
  * Range:     u8 n <= 18, u16 n <= 37, u32 n <= 85, u64 n <= 206,
  *            u128 n <= 542, big any n
- * Validated: standard, pass, 61 terms through n = 4684 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

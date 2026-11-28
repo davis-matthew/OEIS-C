@@ -8,9 +8,9 @@
  *            = 0, U = 5 for n = 0 * L = 5 + 10*(n-1), U = 5 + 10*n for n ≥ 1
  *            * This counts primes strictly between the successive numbers *
  *            that are ≡ 5 (mod 10)
- * Range:     u8 n <= 25, u16 n <= 6567, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 25, u16 n <= 6553, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9883 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

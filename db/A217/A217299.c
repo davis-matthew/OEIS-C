@@ -11,7 +11,7 @@
  *            and exactly height h
  * Range:     u8 n <= 16, u16 n <= 32, u32 n <= 64, u64 n <= 128,
  *            u128 n <= 167, big any n
- * Validated: standard, pass, 58 terms through n = 973 (2026-11-03)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

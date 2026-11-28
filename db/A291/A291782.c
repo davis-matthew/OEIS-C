@@ -8,7 +8,7 @@
  * Formula:   a(n) = n * φ(n) * φ(φ(n)) * … until 1 is reached
  * Range:     u8 n <= 10, u16 n <= 28, u32 n <= 136, u64 n <= 1096,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9904 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

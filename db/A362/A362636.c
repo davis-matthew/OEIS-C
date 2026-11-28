@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, gcd(d,n/d)=1} d^d
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 301 (2026-11-01)
+ * Validated: full, pass, 386 terms through n = 386 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

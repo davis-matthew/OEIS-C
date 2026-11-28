@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{d|n} d * gcud(d, n/d) (Equivalently, a is
  *            multiplicative with a(p^e) = sigma(p^e) if e odd sigma(p^e) +
  *            p^e - p^(e/2) if e even )
- * Range:     u8 n <= 16, u16 n <= 2216, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 8880 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            k≡0 (mod 9). Compute via the Euler transform recurrence: g[0] =
  *            1 n * g[n] = Σ_{k=1}^{n} w[k] * g[n-k], for n≥1 where w[k] =
  *            Σ_{d|k} d * c(d). Then a(n) = g[n-2] for n≥2
- * Range:     i8 n <= 8, i16 n <= 46, i32 n <= 2041, i64 n <= 2500,
+ * Range:     i8 n <= 8, i16 n <= 46, i32 n <= 1862, i64 n <= 2500,
  *            i128 n <= 2500, big any n
- * Validated: standard, pass, 74 terms through n = 2405 (2026-11-03)
+ * Validated: full, pass, 2499 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

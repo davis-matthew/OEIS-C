@@ -10,7 +10,7 @@
  *            anti‑diagonals (a(1)=a(1,1), a(2)=a(2,1), a(3)=a(1,2), …)
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 23, u64 n <= 30, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 69 (2026-11-02)
+ * Validated: full, pass, 70 terms through n = 70 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

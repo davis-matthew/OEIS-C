@@ -8,9 +8,9 @@
  * Formula:   a(0) = 1; a(n) = A137564( Σ_{k=0}^{n-1} a(k) ), where A137564
  *            preserves only the leftmost occurrence of each decimal digit in
  *            the given number
- * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 1086, u64 n <= 20000,
+ * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 995, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 60 terms through n = 9570 (2026-11-01)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

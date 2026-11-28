@@ -10,7 +10,7 @@
  *            prime. Keep k when L(k)/k is a new record low
  * Range:     u8 n <= 39, u16 n <= 244, u32 n <= 442, u64 n <= 442,
  *            u128 n <= 442, big any n
- * Validated: standard, pass, 73 terms through n = 380 (2026-11-10)
+ * Validated: full, pass, 442 terms through n = 442 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

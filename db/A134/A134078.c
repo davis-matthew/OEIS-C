@@ -9,9 +9,9 @@
  *            3, 4, 0, -6, -10, -6, 0, 4, 3, -6, -4]. * Recurrence: * b[0] =
  *            1, * for m ≥ 1: * b[m] = (1/m) * Σ_{k=1}^{m} S(k) * b[m–k], *
  *            where S(k) = Σ_{d|k} d * s[d]. * This implements A134078
- * Range:     i8 n <= 3, i16 n <= 90, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 3, i16 n <= 55, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 66 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

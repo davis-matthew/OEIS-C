@@ -7,7 +7,7 @@
  * Formula:   a(n) = A057863(n+1) * Σ_{k=0..n} k!/(2k+1)!!
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 6, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 29 (2026-11-03)
+ * Validated: full, pass, 30 terms through n = 29 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -78,6 +78,8 @@ seq_t a(idx_t n)
         }
         return 1;
     }
+
+    if (cache_cap == 0) a(0);              /* the base state, which a first call with n > 0 needs */
 
     /* Ensure cache covers requested n */
     ensure_cache(n);

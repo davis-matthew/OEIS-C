@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = odd odious numbers. Computed by iterating over odd
  *            numbers and selecting those with an odd binary popcount
- * Range:     u8 n <= 64, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 989 (2026-11-03)
+ * Range:     u8 n <= 64, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

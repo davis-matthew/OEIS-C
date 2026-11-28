@@ -13,7 +13,7 @@
  *            combination of powers of (5-8i) with expone...
  * Range:     i8 n <= 10, i16 n <= 16, i32 n <= 22, i64 n <= 38, i128 n <= 69,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 456 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

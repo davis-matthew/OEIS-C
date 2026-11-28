@@ -8,9 +8,9 @@
  * Formula:   a(n) = least k such that the sum of numbers k + (k+1) + … +
  *            (k+n-1) is divisible by the sum of the decimal digits of all
  *            those numbers
- * Range:     u8 n <= 9, u16 n <= 60, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9908 (2026-11-02)
+ * Range:     u8 n <= 9, u16 n <= 60, u32 n <= 6172, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8030
+ * Validated: full, timeout, 8030 terms through n = 8030 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

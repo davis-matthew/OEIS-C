@@ -10,9 +10,9 @@
  *            distinct keys (A000035(k), A003557(k), A173557(k)) whose first
  *            occurrence k is below the first occurrence of n's key; computed
  *            by sorting the keys of 1..n
- * Range:     u8 n <= 310, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9966 (2026-11-08)
+ * Range:     u8 n <= 310, u16 n <= 29345, u32 n <= 29987, u64 n <= 30331,
+ *            u128 n <= 30480, big n <= 30526
+ * Validated: full, timeout, 30526 terms through n = 30526 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

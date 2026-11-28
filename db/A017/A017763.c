@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(n,99) (binomial coefficient)
  * Range:     u8 n <= 100, u16 n <= 101, u32 n <= 105, u64 n <= 115,
  *            u128 n <= 145, big any n
- * Validated: standard, pass, 31 terms through n = 9533 (2026-11-01)
+ * Validated: full, pass, 9902 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

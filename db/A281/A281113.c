@@ -11,7 +11,7 @@
  *            of m. This function implements the definition directly
  * Range:     u8 n <= 191, u16 n <= 17279, u32 n <= 30030, u64 n <= 30030,
  *            u128 n <= 30030, big any n
- * Validated: standard, pass, 97 terms through n = 9591 (2026-11-03)
+ * Validated: full, pass, 30029 terms through n = 30030 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

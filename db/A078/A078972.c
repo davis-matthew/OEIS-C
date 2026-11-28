@@ -8,9 +8,9 @@
  * Formula:   a(n) = kth smallest number which is a product of two primes *
  *            (semiprime) whose prime factors have the same number of decimal
  *            digits. * The sequence is sorted in ascending order
- * Range:     u8 n <= 10, u16 n <= 436, u32 n <= 10537, u64 n <= 10537,
+ * Range:     u8 n <= 10, u16 n <= 241, u32 n <= 10537, u64 n <= 10537,
  *            u128 n <= 10537, big any n
- * Validated: standard, pass, 71 terms through n = 9120 (2026-11-03)
+ * Validated: full, pass, 10537 terms through n = 10537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

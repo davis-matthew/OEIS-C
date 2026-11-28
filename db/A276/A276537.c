@@ -10,9 +10,9 @@
  *            speed and correctness. The first four values are seeded: a(0)=1,
  *            a(1)=7, a(2)=201, a(3)=7375. Recurrence for n ≥ 0:
  *            (n^3+12n^2+48n+64)*a(n+4) -(60n^3+630n^2+2204n+2569)*a(n+3...
- * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 12, u128 n <= 21,
+ * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 12, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 514 (2026-11-03)
+ * Validated: full, pass, 559 terms through n = 558 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

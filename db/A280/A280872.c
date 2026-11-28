@@ -9,7 +9,7 @@
  *            zeros and 7 ones (i.e. 14 bits total)
  * Range:     u8 none, u16 n <= 189, u32 n <= 189, u64 n <= 189, u128 n <= 189,
  *            big any n
- * Validated: full, pass, 189 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 189 terms through n = 189 (2026-11-20)
  * Helpers:   is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

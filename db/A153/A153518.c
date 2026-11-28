@@ -12,7 +12,7 @@
  *            obtained by reading the rows of T(n,k) left to right (a...
  * Range:     u8 n <= 12, u16 n <= 49, u32 n <= 179, u64 n <= 683,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 71 terms through n = 1214 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

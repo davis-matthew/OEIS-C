@@ -11,7 +11,7 @@
  *            letter, represented by concatenating its digits
  * Range:     u8 n <= 5, u16 n <= 70, u32 n <= 142407, u64 n <= 142407,
  *            u128 n <= 142407, big any n
- * Validated: standard, pass, 62 terms through n = 9720 (2026-11-01)
+ * Validated: full, pass, 142407 terms through n = 142407 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

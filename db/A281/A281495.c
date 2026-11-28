@@ -8,7 +8,7 @@
  *            the number of divisors of k^n divides k^n)
  * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 8051 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -130,7 +130,8 @@ static void _ensure_cache(idx_t n) {
     if (_cache == NULL) {
         _cache_size = 1; /* placeholder for index 0 */
         _cache = mem_new(seq_t, _cache_size + 1);
-    } else if (n >= _cache_size) {
+    }
+    if (n >= _cache_size) {
         size_t new_size = n + 1;
         seq_t *tmp = mem_resize(seq_t, _cache, new_size);
         if (tmp == NULL) exit(1); /* allocation failed */

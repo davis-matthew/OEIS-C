@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if n = p^j * q^k with p,q primes, j,k>0, n odd,
  *            gcd(phi(p^j),phi(q^k)) = 2; otherwise 0
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 1798, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 141 terms through n = 6893 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

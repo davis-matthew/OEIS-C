@@ -9,7 +9,7 @@
  *            OEIS A089229
  * Range:     u8 n <= 186, u16 n <= 8671, u32 n <= 8671, u64 n <= 8671,
  *            u128 n <= 8671, big any n
- * Validated: standard, pass, 85 terms through n = 8241 (2026-11-03)
+ * Validated: full, pass, 8671 terms through n = 8671 (2026-11-20)
  * Helpers:   is_prime, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

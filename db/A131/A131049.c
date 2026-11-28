@@ -5,65 +5,39 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = sum_{k=0}^{r-1} binomial(r,k)*(3^{r-k} - (-1)^{r-k})/4, *
- *            where r is the smallest integer with r(r+1)/2 >= n. The function
- *            * returns the n‑th term of OEIS sequence A131049, using the *
- *            triangular construction above
- * Range:     u8 n <= 15, u16 n <= 47, u32 n <= 173, u64 n <= 601,
+ * Formula:   T(n,k) = C(n,k) (3^(n-k) - (-1)^(n-k))/4, rows n >= 1, k = 0..n-1 (exact)
+ * Range:     u8 n <= 16, u16 n <= 47, u32 n <= 173, u64 n <= 601,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 71 terms through n = 1268 (2026-11-01)
- * Helpers:   binomial, ipow_u64_idx, isqrt_u64
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/binomial.h"
-#include "../utils/ipow_u64_idx.h"
-#include "../utils/isqrt_u64.h"
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    /* OEIS offset starts at 1 */
-    if (n == 0) return 0;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
+}
 
-    /* Find smallest r such that r(r+1)/2 >= n.
-       Binary search with 128‑bit arithmetic to avoid overflow. */
-    idx_t lo = 0, hi = n, r = 0;
-    while (lo <= hi) {
-        idx_t mid = lo + (hi - lo) / 2;
-        __uint128_t cum = (__uint128_t)mid * (mid + 1) / 2;
-        if (cum >= n) {
-            r  = mid;
-            hi = mid - 1;
-        } else {
-            lo = mid + 1;
-        }
-    }
-
-    /* Sum of elements preceding row r */
-    __uint128_t prev_sum128 = (__uint128_t)(r - 1) * r / 2;
-    idx_t prev_sum = (idx_t)prev_sum128;   /* fits into idx_t */
-
-    /* Column k (0‑based) within row r */
-    idx_t k = n - prev_sum - 1;
-    /* Exponent: e = r - k */
-    idx_t e = r - k;
-
-    /* Compute binomial coefficient */
-    seq_t bin = binomial(r, k);
-
-    /* Compute 3^e as seq_t */
-    seq_t pow3e = ipow_u64_idx(3, e);
-
-    /* Compute 3^e - (-1)^e, avoiding negative values */
-    seq_t diff = (e & 1) ? (pow3e + 1) : (pow3e - 1);
-
-    /* Division by 4 (exact by construction) */
-    seq_t diff_div4 = diff / 4;
-
-    /* Final result */
-    return bin * diff_div4;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 1;
+    while (n * (n + 1) / 2 < N) n++;
+    uint64_t k = N - n * (n - 1) / 2 - 1;          /* row n >= 1 holds k = 0..n-1 */
+    bn x = {0}, p = {0};
+    bn_pow_u64(&p, 3, n - k);
+    if ((n - k) & 1) bn_add_u64(&p, 1); else bn_sub_u64(&p, 1);
+    bn_shr(&p, 2);
+    binom(&x, n, k);
+    bn_mul(&x, &x, &p);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x); bn_free(&p);
+    return v;
 }

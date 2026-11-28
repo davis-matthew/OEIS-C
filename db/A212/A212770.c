@@ -11,8 +11,8 @@
  *            Then a(n)=f(n−1) (n≥1). * The implementation below follows this
  *            recurrence and * uses a safe 128‑bit accumul...
  * Range:     i8 n <= 13, i16 n <= 37, i32 n <= 115, i64 n <= 390,
- *            i128 n <= 1399, big any n
- * Validated: standard, pass, 59 terms through n = 2482 (2026-11-03)
+ *            i128 n <= 1198, big any n
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

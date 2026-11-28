@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = A006579(4n+4)/4 = Sum_{k=0..4n+2} gcd(4n-k+3, k+1)/4
- * Range:     u8 n <= 13, u16 n <= 2517, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 943, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9471 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

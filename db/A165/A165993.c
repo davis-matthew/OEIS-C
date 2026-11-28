@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{j=1..prime(n)-1} floor(j^2 / prime(n))
  * Range:     u8 n <= 10, u16 n <= 86, u32 n <= 10752, u64 n <= 78498,
- *            u128 n <= 78498, big any n
- * Validated: standard, pass, 61 terms through n = 9803 (2026-11-01)
+ *            u128 n <= 78498, big n <= 47748
+ * Validated: full, timeout, 47748 terms through n = 47748 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

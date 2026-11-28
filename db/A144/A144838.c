@@ -7,7 +7,7 @@
  * Formula:   a(1) = 18; a(n+1) = a(n)^6 - 6·a(n)^4 + 9·a(n)^2 - 2 (n ≥ 1)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 2, u128 n <= 2,
  *            big any n
- * Validated: standard, pass, 4 terms through n = 4 (2026-11-03)
+ * Validated: full, pass, 4 terms through n = 4 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

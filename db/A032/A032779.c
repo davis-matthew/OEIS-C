@@ -9,7 +9,7 @@
  *            the terms where the division is exact are kept
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 9, u64 n <= 20, u128 n <= 24,
  *            big any n
- * Validated: full, pass, 24 terms through n = 24 (2026-11-03)
+ * Validated: full, pass, 24 terms through n = 24 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

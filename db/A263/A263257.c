@@ -11,7 +11,7 @@
  *            with the largest subtree, then least k at each distance
  * Range:     u8 n <= 32, u16 n <= 1528, u32 n <= 1835, u64 n <= 1835,
  *            u128 n <= 1835, big any n
- * Validated: standard, pass, 80 terms through n = 1756 (2026-11-07)
+ * Validated: full, pass, 1836 terms through n = 1835 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

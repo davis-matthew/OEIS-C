@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma_2(n)^2 = A001157(n)^2
  * Range:     u8 n <= 3, u16 n <= 14, u32 n <= 215, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 52 terms through n = 9704 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

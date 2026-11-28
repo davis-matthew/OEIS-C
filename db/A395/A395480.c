@@ -10,8 +10,8 @@
  *            a valid composition of n is at most floor((√(8n+1)-1)/2), so the
  *            DP state space is (n+1)×(k+1)
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 26, u64 n <= 50, u128 n <= 96,
- *            big any n
- * Validated: standard, pass, 49 terms through n = 2248 (2026-11-03)
+ *            big n <= 2246
+ * Validated: full, timeout, 2247 terms through n = 2246 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

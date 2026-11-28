@@ -9,7 +9,7 @@
  *            enumeration of this triangle (m = 4)
  * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 34, u64 n <= 76, u128 n <= 188,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 4949 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

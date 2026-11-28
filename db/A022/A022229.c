@@ -7,7 +7,7 @@
  * Formula:   a(n) = [n,11]₆ = Product_{i=1..11} (6^{n-i+1}-1)/(6^i-1)
  * Range:     u8 n <= 11, u16 n <= 11, u32 n <= 12, u64 n <= 13, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 22 terms through n = 130 (2026-11-01)
+ * Validated: full, pass, 120 terms through n = 130 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

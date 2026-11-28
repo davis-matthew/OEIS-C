@@ -8,7 +8,7 @@
  *            subsets of {1,…,k} that sum to m
  * Range:     u8 n <= 109, u16 n <= 374, u32 n <= 1380, u64 n <= 5293,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 7500 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

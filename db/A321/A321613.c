@@ -9,7 +9,7 @@
  *            multiplicative over coprime factors. See OEIS A321613
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 15, u64 n <= 23, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 454 (2026-11-03)
+ * Validated: full, pass, 481 terms through n = 481 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

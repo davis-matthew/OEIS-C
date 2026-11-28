@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the minimal k > 1 such that n + k and n * k + 1 are
  *            primes
- * Range:     u8 n <= 23, u16 n <= 4276, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 991, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 9294 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            (1-x)(1-x^5)/(1+2x+2x^2+2x^3+2x^4)
  * Range:     i8 n <= 15, i16 n <= 34, i32 n <= 74, i64 n <= 149,
  *            i128 n <= 303, big any n
- * Validated: standard, pass, 61 terms through n = 1000 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

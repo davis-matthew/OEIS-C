@@ -10,9 +10,9 @@
  *            to n‑1 and count those that divide n. The list of Fibonacci
  *            numbers grows only logarithmically in n, so the routine is O(log
  *            n) per call
- * Range:     u8 n <= 4359, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
+ * Range:     u8 n <= 255, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 121 terms through n = 8584 (2026-11-03)
+ * Validated: full, pass, 10946 terms through n = 10946 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

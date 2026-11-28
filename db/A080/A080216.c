@@ -9,9 +9,9 @@
  *            prime‑factorisation of binomial coefficients. The routine is O(n
  *            * number_of_primes) per call and works for any seq_t type. It
  *            precomputes factorial exponents for all integers up to 10000
- * Range:     u8 n <= 284, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9635 (2026-11-01)
+ * Range:     u8 n <= 284, u16 n <= 7704, u32 n <= 7936, u64 n <= 7734,
+ *            u128 n <= 7456, big n <= 6721
+ * Validated: full, timeout, 6721 terms through n = 6721 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

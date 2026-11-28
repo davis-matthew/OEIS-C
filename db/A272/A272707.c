@@ -10,7 +10,7 @@
  *            + 2 if n is odd
  * Range:     u8 n <= 5, u16 n <= 39, u32 n <= 128, u64 n <= 128,
  *            u128 n <= 128, big any n
- * Validated: standard, pass, 58 terms through n = 128 (2026-11-01)
+ * Validated: full, pass, 129 terms through n = 128 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

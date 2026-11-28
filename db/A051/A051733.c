@@ -8,7 +8,7 @@
  *            root 2 (A001122); found by a search, cached
  * Range:     u8 n <= 39, u16 n <= 4591, u32 n <= 6000, u64 n <= 6000,
  *            u128 n <= 6000, big any n
- * Validated: standard, pass, 75 terms through n = 5916 (2026-11-07)
+ * Validated: full, pass, 6000 terms through n = 6000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

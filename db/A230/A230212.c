@@ -13,9 +13,9 @@
  *            19r)/2 ≥ n, * pref(r-1) = ((r-1)^2 + 19(r-1))/2, * k = n -
  *            pref(r-1) - 1 (0 ≤ k ≤ r+8). * Then T(r,k) = Σ_{i=0..9}
  *            (-1)^(i+9)·C(9,i)·C(r‑1, k‑i). * The signs are already in...
- * Range:     i8 n <= 171, i16 n <= 464, i32 n <= 1212, i64 n <= 1725,
+ * Range:     i8 n <= 170, i16 n <= 370, i32 n <= 962, i64 n <= 1725,
  *            i128 n <= 1725, big any n
- * Validated: standard, pass, 80 terms through n = 1661 (2026-11-01)
+ * Validated: full, pass, 1725 terms through n = 1725 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

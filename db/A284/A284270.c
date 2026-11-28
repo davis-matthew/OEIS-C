@@ -10,9 +10,9 @@
  *            carryless (GF(2)[X]) product x*c and A065621(r) = r XOR ((r -
  *            lowbit(r)) << 1); read by descending antidiagonals, a(n) =
  *            A(r,c) with n = d(d-1)/2 + r, c = d+1-r
- * Range:     u8 n <= 398, u16 n <= 10440, u32 n <= 10440, u64 n <= 10440,
+ * Range:     u8 n <= 284, u16 n <= 10440, u32 n <= 10440, u64 n <= 10440,
  *            u128 n <= 10440, big any n
- * Validated: standard, pass, 136 terms through n = 9988 (2026-11-08)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

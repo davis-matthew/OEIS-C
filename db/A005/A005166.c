@@ -9,7 +9,7 @@
  *            s(n) = 1 + sum_{k<n} a(k)^3)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 4, u64 n <= 5, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 10 terms through n = 9 (2026-11-01)
+ * Validated: full, pass, 10 terms through n = 9 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

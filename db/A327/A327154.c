@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{d|n, d>1} A008578(1+A286561(sigma(n), d))
  * Range:     u8 n <= 83, u16 n <= 119, u32 n <= 3359, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9933 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

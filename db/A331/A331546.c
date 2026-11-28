@@ -7,9 +7,9 @@
  * Formula:   a(n) = |{ k^(k+1) + (k+1)^k (mod prime(n)) : k = 0 .. prime(n)-1
  *            }| where prime(n) is the n‑th prime (prime(1)=2). The sequence
  *            is defined by a set cardinality computed by exhaustive search
- * Range:     u8 n <= 33, u16 n <= 3892, u32 n <= 5000, u64 n <= 5000,
- *            u128 n <= 5000, big any n
- * Validated: standard, pass, 86 terms through n = 4897 (2026-11-03)
+ * Range:     u8 n <= 33, u16 n <= 3516, u32 n <= 5000, u64 n <= 5000,
+ *            u128 n <= 5000, big n <= 3306
+ * Validated: full, timeout, 3306 terms through n = 3306 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

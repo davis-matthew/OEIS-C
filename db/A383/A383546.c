@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = largest k such that i*n-1 is squarefree for all 1 <= i <=
  *            k, or 0 if no such k exists (i.e. n = 1 or n-1 is nonsquarefree)
- * Range:     u8 n <= 11, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 1469, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9091 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

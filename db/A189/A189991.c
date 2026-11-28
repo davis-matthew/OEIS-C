@@ -7,7 +7,7 @@
  * Formula:   a(n) = (p*q)^4 with p<q primes, sorted by the value (p*q)^4
  * Range:     u8 none, u16 none, u32 n <= 76, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 949 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

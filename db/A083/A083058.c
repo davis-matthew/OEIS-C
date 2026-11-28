@@ -8,7 +8,7 @@
  * Formula:   a(n) = n - 1 - ⌊log₂(n)⌋ (for n > 1; a(1)=1)
  * Range:     u8 n <= 264, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 89 terms through n = 7507 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

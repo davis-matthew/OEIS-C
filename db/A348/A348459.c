@@ -7,9 +7,9 @@
  * Formula:   a(n) = max(A307720(n), A307720(n+1)); A307720 is built by greedy
  *            search: each term is the smallest x such that the product prev*x
  *            has been used fewer than prev*x times
- * Range:     u8 n <= 24999, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
+ * Range:     u8 n <= 13370, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 118 terms through n = 9422 (2026-11-10)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

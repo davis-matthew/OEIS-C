@@ -11,7 +11,7 @@
  *            finds the desired term
  * Range:     u8 n <= 2768, u16 n <= 10018, u32 n <= 10018, u64 n <= 10018,
  *            u128 n <= 10018, big any n
- * Validated: standard, pass, 121 terms through n = 9734 (2026-11-01)
+ * Validated: full, pass, 10018 terms through n = 10018 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

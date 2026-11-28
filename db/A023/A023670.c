@@ -7,9 +7,9 @@
  * Formula:   a(n) = Σ_{k=1..n} A023533(k) * A023533(n‑k+1) where A023533(t) =
  *            1 if t is a tetrahedral number (t = m(m+1)(m+2)/6 for some
  *            integer m≥1), else 0
- * Range:     u8 n <= 1344, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 219, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 106 terms through n = 4934 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

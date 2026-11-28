@@ -9,7 +9,7 @@
  *            a(0)=a(1)=a(2)=a(3)=1, where R(x) is the decimal reverse of x
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 34, u64 n <= 66, u128 n <= 131,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 912 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,7 +35,7 @@ seq_t a(idx_t n)
         cache = mem_new(seq_t, (size_t)cache_alloc);
         if (cache == NULL) return 0; /* allocation failure */
     }
-    else if (n + 1 > cache_alloc)
+    if (n + 1 > cache_alloc)
     {
         /* Grow to at least n+1 elements. */
         idx_t new_alloc = cache_alloc;

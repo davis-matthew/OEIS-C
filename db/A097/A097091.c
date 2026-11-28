@@ -8,7 +8,7 @@
  * Formula:   a(n) = -p(n) + 3*p(n+3) - p(n+4) - 2*p(n+5) + p(n+6)
  * Range:     u8 n <= 24, u16 n <= 56, u32 n <= 152, u64 n <= 466,
  *            u128 n <= 1566, big any n
- * Validated: standard, pass, 68 terms through n = 8597 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

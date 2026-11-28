@@ -11,7 +11,7 @@
  *            doubles until n is reached
  * Range:     u8 n <= 22, u16 n <= 811, u32 n <= 1641, u64 n <= 1641,
  *            u128 n <= 1641, big any n
- * Validated: standard, pass, 89 terms through n = 1437 (2026-11-07)
+ * Validated: full, pass, 1642 terms through n = 1641 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

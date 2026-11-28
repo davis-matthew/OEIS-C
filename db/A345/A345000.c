@@ -7,9 +7,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, easy, look
  * Formula:   a(n) = gcd(A003415(n), A003415(A276086(n)))
- * Range:     u8 n <= 386, u16 n <= 54687, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 111, u16 n <= 8191, u32 n <= 18431, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 122 terms through n = 6876 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

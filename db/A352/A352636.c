@@ -9,9 +9,9 @@
  *            of a^2 + 3*b^2 + c^4 + 2*d^4 + a*b*c*d = n * * The routine
  *            simply enumerates all feasible combinations. * For n up to 10
  *            000 this takes far less than 2 s
- * Range:     u8 n <= 100, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9634 (2026-11-01)
+ * Range:     u8 n <= 112, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6429
+ * Validated: full, timeout, 6430 terms through n = 6429 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

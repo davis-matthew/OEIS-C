@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4*n - sigma(2*n)
  * Range:     i8 n <= 83, i16 n <= 9239, i32 n <= 32769, i64 n <= 32769,
  *            i128 n <= 32769, big any n
- * Validated: standard, pass, 93 terms through n = 9994 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

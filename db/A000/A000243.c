@@ -11,7 +11,7 @@
  *            b(i)*c(n-i), c(1) = 1, c(m) = b(m) + Sum_{i=1..m-1} b(i)*c(m-i)
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 22, u64 n <= 43, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 186 (2026-11-01)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

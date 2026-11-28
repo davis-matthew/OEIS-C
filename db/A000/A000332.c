@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n,4) = n*(n-1)*(n-2)*(n-3)/24
  * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 568, u64 n <= 1002,
  *            u128 n <= 1002, big any n
- * Validated: standard, pass, 60 terms through n = 973 (2026-11-01)
+ * Validated: full, pass, 1003 terms through n = 1002 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

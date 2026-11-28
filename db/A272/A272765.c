@@ -12,7 +12,7 @@
  *            values a(0)…a(15) are computed by the same formula
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 8, u64 n <= 46, u128 n <= 948,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 986 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

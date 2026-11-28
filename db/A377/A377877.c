@@ -7,7 +7,7 @@
  * Formula:   a(n) = (product of the first n primes) mod 3125
  * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 15625, u64 n <= 15625,
  *            u128 n <= 15625, big any n
- * Validated: standard, pass, 74 terms through n = 9441 (2026-11-03)
+ * Validated: full, pass, 15626 terms through n = 15625 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

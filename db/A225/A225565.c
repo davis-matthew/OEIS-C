@@ -11,7 +11,7 @@
  *            search; no pre‑computed table is used
  * Range:     u8 n <= 20, u16 n <= 243, u32 n <= 274, u64 n <= 274,
  *            u128 n <= 274, big any n
- * Validated: full, pass, 274 terms through n = 274 (2026-11-02)
+ * Validated: full, pass, 274 terms through n = 274 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

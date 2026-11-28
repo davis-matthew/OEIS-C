@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 9, u16 n <= 847, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9523 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   digit_counts
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -79,7 +79,9 @@ seq_t a(idx_t n) {
     unsigned char primeCnt[10] = {0};
     digit_counts((seq_t)p, primeCnt);
 
-    for (int m = 3; m <= 10; ++m) {
+    /* from 2p: p itself does not count, and 2p can already work (a(949) =
+       2*7489 = 14978; the old loop started at 3p) */
+    for (int m = 2; m <= 10; ++m) {
         seq_t cand = (seq_t)m * (seq_t)p;
         unsigned char candCnt[10] = {0};
         digit_counts(cand, candCnt);

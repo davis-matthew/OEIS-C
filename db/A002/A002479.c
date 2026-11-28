@@ -7,8 +7,8 @@
  * Formula:   Numbers k such that every prime p ≡ 5, 7 (mod 8) dividing k has
  *            even exponent
  * Range:     u8 n <= 111, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9039 (2026-11-01)
+ *            u128 n <= 10000, big n <= 4818
+ * Validated: full, timeout, 4818 terms through n = 4818 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

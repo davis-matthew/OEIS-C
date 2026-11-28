@@ -8,7 +8,7 @@
  *            Product_{k=0..n-1} (4*k - 3))
  * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 13, i64 n <= 24, i128 n <= 46,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 966 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

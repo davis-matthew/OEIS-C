@@ -4,45 +4,39 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
- * Range:     u8 n <= 6, u16 n <= 6, u32 n <= 24, u64 n <= 26, u128 n <= 26,
+ * Formula:   a(n) = lcm of the Collatz trajectory of n = Prod p^(max v_p over the terms)
+ * Range:     u8 n <= 6, u16 n <= 6, u32 n <= 26, u64 n <= 26, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 9448 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Computation: LCM of terms in Collatz (3x+1) sequence starting at n */
-/*   a(n) = lcm( n, Collatz(n-1), Collatz(n-2), … , 1 )                 */
-
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/gcd.h"
-#include <stdint.h>
-#include <stdbool.h>
+#include <stdlib.h>
 
+/* the exponents are collected per prime and the product taken in seq_t
+   (exact mod 2^w in fixed widths) */
 seq_t a(idx_t n)
 {
-    if (n == 0) return 0;           /* n should be >= 1, guard clause */
-
-    seq_t lcm = 1;                  /* current LCM of processed terms   */
-    uint64_t cur = (uint64_t)n;     /* current term in the Collatz chain */
-
-    while (1)
-    {
-        seq_t cur_seq = (seq_t)cur;          /* cast to seq_t                 */
-        seq_t g = gcd(lcm, cur_seq);        /* greatest common divisor       */
-        lcm = lcm * cur_seq / g;            /* update LCM                     */
-
-        if (cur == 1) break;                /* reached the terminating 1     */
-
-        /* next value of the Collatz sequence */
-        if (cur & 1)                          /* odd */
-            cur = cur * 3 + 1;
-        else                                 /* even */
-            cur >>= 1;
+    uint64_t pr[512], ex[512];
+    int c = 0;
+    for (uint64_t x = (uint64_t)n;; x = (x & 1) ? 3 * x + 1 : x / 2) {
+        uint64_t m = x;
+        for (uint64_t p = 2; m > 1; p++) {
+            if (p * p > m) p = m;
+            if (m % p) continue;
+            uint64_t e = 0;
+            while (m % p == 0) { m /= p; e++; }
+            int i = 0;
+            while (i < c && pr[i] != p) i++;
+            if (i == c) { pr[c] = p; ex[c] = 0; c++; }
+            if (e > ex[i]) ex[i] = e;
+        }
+        if (x == 1) break;
     }
-
-    return lcm;
+    seq_t r = 1;
+    for (int i = 0; i < c; i++) for (uint64_t k = 0; k < ex[i]; k++) r *= (seq_t)pr[i];
+    return r;
 }

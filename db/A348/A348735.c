@@ -7,9 +7,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = denominator of ∏ᵖᵉ (p+1)⁽ᵉ⁾ / (pᵉ+1) , i.e. a(n) =
  *            A003959(n) / gcd(A003959(n), A034448(n)) (n ≥ 1)
- * Range:     u8 n <= 47, u16 n <= 21125, u32 n <= 21125, u64 n <= 21125,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 21125, u64 n <= 21125,
  *            u128 n <= 21125, big any n
- * Validated: standard, pass, 116 terms through n = 9807 (2026-11-01)
+ * Validated: full, pass, 21125 terms through n = 21125 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

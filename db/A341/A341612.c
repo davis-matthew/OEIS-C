@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if sigma(n) <= 2n < A003961(n), else 0 (computed from
  *            the factorization of n)
- * Range:     u8 n <= 62, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 62, u16 n <= 4095, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8594 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

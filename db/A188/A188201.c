@@ -8,9 +8,9 @@
  *            has its digits form a Keith sequence that reaches m. (A base‑n
  *            Keith number is defined by the usual recursive definition
  *            starting from the base‑n digits.)
- * Range:     u8 n <= 128, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 105, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 86 terms through n = 980 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

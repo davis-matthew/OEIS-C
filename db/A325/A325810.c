@@ -9,9 +9,9 @@
  *            A325814(n)]: a(n) = index (by first occurrence) of the pair
  *            (usigma(n)-n, n-(sigma(n)-usigma(n))). Computed incrementally by
  *            trial-division factorization with memoized classes
- * Range:     u8 n <= 266, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 262, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 110 terms through n = 9534 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

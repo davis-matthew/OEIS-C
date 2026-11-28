@@ -7,7 +7,7 @@
  * Formula:   a(n+2) = 8*a(n+1) - 1922*(n+1)*a(n); a(0) = 1; a(1) = 8
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 5, i64 n <= 9, i128 n <= 18,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 361 (2026-11-03)
+ * Validated: full, pass, 369 terms through n = 368 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

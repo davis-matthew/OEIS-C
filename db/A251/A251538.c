@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th k >= 1 with A098548(2k+3) > A098548(2k+1) + 6;
  *            A098548 computed by its search recurrence (a(1..3)=1,2,3)
- * Range:     u8 n <= 8, u16 n <= 2861, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 8, u16 n <= 2213, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 74 terms through n = 8810 (2026-11-07)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

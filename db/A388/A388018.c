@@ -10,7 +10,7 @@
  *            d_i < p_{i+1})
  * Range:     u8 n <= 19, u16 n <= 83, u32 n <= 431, u64 n <= 3503,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 84 terms through n = 9830 (2026-11-01)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   ipow, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

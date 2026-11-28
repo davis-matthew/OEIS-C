@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = the n-th prime whose decimal digit sum equals 58
- * Range:     u8 none, u16 none, u32 n <= 2600, u64 n <= 2600, u128 n <= 2600,
- *            big any n
- * Validated: standard, pass, 40 terms through n = 2471 (2026-11-03)
+ * Range:     u8 none, u16 none, u32 n <= 1352, u64 n <= 1348, u128 n <= 1331,
+ *            big n <= 1356
+ * Validated: full, timeout, 1356 terms through n = 1356 (2026-11-20)
  * Helpers:   digit_sum_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

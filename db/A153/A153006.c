@@ -9,7 +9,7 @@
  *            ∏_{k≥1} (1 + x^(2^k-1) + 2 * x^(2^k))
  * Range:     u8 n <= 25, u16 n <= 431, u32 n <= 16387, u64 n <= 16387,
  *            u128 n <= 16387, big any n
- * Validated: standard, pass, 67 terms through n = 9654 (2026-11-03)
+ * Validated: full, pass, 16388 terms through n = 16387 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 22*a(n-1) - 1250*(n-1)*a(n-2) ; a(0)=1, a(1)=22
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 6, i64 n <= 10, i128 n <= 19,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 371 (2026-11-03)
+ * Validated: full, pass, 381 terms through n = 380 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

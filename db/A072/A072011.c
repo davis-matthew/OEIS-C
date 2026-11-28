@@ -8,9 +8,9 @@
  *            and by p*(p+2) for twin primes p, p+2 with p == 1 (mod 4)
  *            (generator listing from the A071697 comment). Computed by
  *            enumerating all products <= a doubling bound X and sorting
- * Range:     u8 n <= 10, u16 n <= 68, u32 n <= 2718, u64 n <= 5000,
+ * Range:     u8 n <= 10, u16 n <= 56, u32 n <= 2542, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 58 terms through n = 4634 (2026-11-07)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

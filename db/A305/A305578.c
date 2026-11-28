@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∑_{k=0..n} binomial(n,k) * k!! * (n-k)!!
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 27, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 696 (2026-11-03)
+ * Validated: full, pass, 731 terms through n = 730 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

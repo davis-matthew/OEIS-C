@@ -10,7 +10,7 @@
  *            lexicographically minimal. For n = 1 the value is 1
  * Range:     u8 n <= 15, u16 n <= 63, u32 n <= 2047, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9354 (2026-11-01)
+ * Validated: full, pass, 9608 terms through n = 10000 (2026-11-22)
  * Helpers:   factor_u64, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

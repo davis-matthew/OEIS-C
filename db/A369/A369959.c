@@ -13,7 +13,7 @@
  *            A003415(k)) = gcd(k, A276086(k))
  * Range:     u8 n <= 4, u16 n <= 57, u32 n <= 3195, u64 n <= 3195,
  *            u128 n <= 3195, big any n
- * Validated: standard, pass, 65 terms through n = 3167 (2026-11-10)
+ * Validated: full, pass, 3195 terms through n = 3195 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

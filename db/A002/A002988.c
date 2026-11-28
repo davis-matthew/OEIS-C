@@ -11,7 +11,7 @@
  *            Sum_{i<j, i+j=n} Q(i)*Q(j) - [n even]*binomial(Q(n/2),2...
  * Range:     u8 n <= 13, u16 n <= 20, u32 n <= 33, u64 n <= 58, u128 n <= 106,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

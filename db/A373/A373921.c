@@ -6,9 +6,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  easy, sign
  * Formula:   not stated
- * Range:     i8 n <= 127, i16 n <= 32769, i32 n <= 150000, i64 n <= 150000,
- *            i128 n <= 150000, big any n
- * Validated: standard, pass, 89 terms through n = 9655 (2026-11-03)
+ * Range:     i8 n <= 127, i16 n <= 32767, i32 n <= 43512, i64 n <= 43760,
+ *            i128 n <= 42809, big n <= 43712
+ * Validated: full, timeout, 43710 terms through n = 43712 (2026-11-20)
  * Helpers:   isqrt_u128_to_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

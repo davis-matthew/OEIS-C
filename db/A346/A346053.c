@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 6, i16 n <= 10, i32 n <= 16, i64 n <= 27, i128 n <= 45,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 557 (2026-11-03)
+ * Validated: full, pass, 593 terms through n = 592 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,13 +40,13 @@ static void extend_cache(idx_t n)
 seq_t a(idx_t n)
 {
     /* base case a(0) = 1 */
-    if (n == 0) {
+    if (n == 0 || cache_len < 1) {
         if (cache_len < 1) {
             extend_cache(0);
             cache[0] = 1;
             cache_len = 1;
         }
-        return cache[0];
+        if (n == 0) return cache[0];
     }
 
     /* ensure cache contains terms up to n */

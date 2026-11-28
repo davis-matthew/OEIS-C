@@ -10,7 +10,7 @@
  *            Fibonacci numbers 1,2,3,5,8,13,...) has an even number of 1's
  * Range:     u8 n <= 128, u16 n <= 10002, u32 n <= 10002, u64 n <= 10002,
  *            u128 n <= 10002, big any n
- * Validated: standard, pass, 80 terms through n = 8764 (2026-11-03)
+ * Validated: full, pass, 10002 terms through n = 10002 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   the sequence is defined by sorting the decimal digits of n² in
  *            ascending order and discarding any leading zeros. Thus a(n) =
  *            ascending_digit_sort(n²), with leading zeros removed
- * Range:     u8 n <= 15, u16 n <= 262, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 977 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   get_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

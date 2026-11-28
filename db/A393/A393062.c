@@ -11,7 +11,7 @@
  *            A276085(lcm_{d|n} A276086(d)))
  * Range:     u8 n <= 209, u16 n <= 30030, u32 n <= 30030, u64 n <= 30030,
  *            u128 n <= 30030, big any n
- * Validated: standard, pass, 97 terms through n = 9660 (2026-11-10)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

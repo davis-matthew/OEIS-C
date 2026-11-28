@@ -11,7 +11,7 @@
  *            GK(k)=log(1+1/(k(k+2)))/log 2, ties to smaller k
  * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 29, u64 n <= 54, u128 n <= 101,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 1927 (2026-11-10)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

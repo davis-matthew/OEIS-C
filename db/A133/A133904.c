@@ -11,7 +11,7 @@
  *            positive divisors of k
  * Range:     u8 n <= 12, u16 n <= 57, u32 n <= 93, u64 n <= 158,
  *            u128 n <= 282, big any n
- * Validated: standard, pass, 69 terms through n = 5786 (2026-11-03)
+ * Validated: full, pass, 7154 terms through n = 7154 (2026-11-20)
  * Helpers:   gcd, mem, num_divisors_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

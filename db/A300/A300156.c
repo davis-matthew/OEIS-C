@@ -11,7 +11,7 @@
  *            cannot set a record
  * Range:     u8 n <= 11, u16 n <= 48, u32 n <= 108, u64 n <= 108,
  *            u128 n <= 108, big any n
- * Validated: standard, pass, 61 terms through n = 104 (2026-11-08)
+ * Validated: full, pass, 108 terms through n = 108 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 666*10^(n+1)+100^(n+2)+1
  * Range:     u8 none, u16 n <= 0, u32 n <= 2, u64 n <= 7, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 467 (2026-11-01)
+ * Validated: full, pass, 498 terms through n = 497 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

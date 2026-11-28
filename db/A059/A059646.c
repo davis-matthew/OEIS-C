@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = the n‑th prime p for which 2 has no solution to x^62 = 2
  *            (mod p). Equivalently, 2^( (p-1)/gcd(62,p-1) ) ≠ 1 (mod p)
- * Range:     u8 n <= 11, u16 n <= 946, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 11, u16 n <= 984, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

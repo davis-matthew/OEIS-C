@@ -8,8 +8,8 @@
  * Formula:   a(1) = 1; * for n > 1, a(n) = (214013 * (a(n-1) mod 2^16) +
  *            13523655) mod 2^24
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 44 terms through n = 9813 (2026-11-01)
+ *            u128 n <= 65537, big n <= 55017
+ * Validated: full, timeout, 55017 terms through n = 55017 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            s(s-1)/2. (Flattening row‑wise starting with row 1.)
  * Range:     u8 n <= 707, u16 n <= 4377, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 120 terms through n = 9945 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

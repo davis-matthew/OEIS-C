@@ -11,7 +11,7 @@
  *            and the representation is unique
  * Range:     i8 n <= 25, i16 n <= 1, i32 n <= 10946, i64 n <= 10946,
  *            i128 n <= 10946, big any n
- * Validated: standard, pass, 93 terms through n = 8619 (2026-11-03)
+ * Validated: full, pass, 10946 terms through n = 10946 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

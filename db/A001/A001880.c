@@ -8,7 +8,7 @@
  *            equivalently a(n) = (2*n-4)!/(4!*(n-4)!*2^(n-4))
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 11, u64 n <= 18, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 97 terms through n = 100 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

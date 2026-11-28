@@ -7,7 +7,7 @@
  * Formula:   a(n) = descending_digits(2^n)
  * Range:     u8 n <= 6, u16 n <= 13, u32 n <= 29, u64 n <= 63, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 3166 (2026-11-01)
+ * Validated: full, pass, 3322 terms through n = 3321 (2026-11-20)
  * Helpers:   digit_frequencies, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            use trial division plus Pollard rho
  * Range:     u8 n <= 7, u16 n <= 25, u32 n <= 56, u64 n <= 56, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 56 (2026-11-08)
+ * Validated: full, pass, 56 terms through n = 56 (2026-11-20)
  * Helpers:   gcd_u64, is_prime_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

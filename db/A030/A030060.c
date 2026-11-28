@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)*(n+2)*(n+3)*C(n+3)/6
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 11, u64 n <= 27, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 163 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   catalan, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

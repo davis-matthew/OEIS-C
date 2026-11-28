@@ -11,7 +11,7 @@
  *            T(r-1,k-1) + T(r-2,k-1) + T(r-3,k-1), with T(0,0)=1
  * Range:     u8 n <= 72, u16 n <= 243, u32 n <= 843, u64 n <= 3047,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 100 terms through n = 9954 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

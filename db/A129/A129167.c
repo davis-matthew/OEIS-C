@@ -9,9 +9,9 @@
  *            values: a(0)=0, a(1)=1, a(2)=3 * * This implementation uses
  *            memoised recurrence computation; it works * for primitive
  *            unsigned integer seq_t types and for an arbitrary...
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 31, u128 n <= 58,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 31, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 176 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

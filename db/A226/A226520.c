@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, tabf
  * Formula:   not stated
- * Range:     i8 n <= 4011, i16 n <= 12718, i32 n <= 12718, i64 n <= 12718,
+ * Range:     i8 n <= 1849, i16 n <= 12718, i32 n <= 12718, i64 n <= 12718,
  *            i128 n <= 12718, big any n
- * Validated: standard, pass, 93 terms through n = 8741 (2026-11-01)
+ * Validated: full, pass, 12718 terms through n = 12718 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

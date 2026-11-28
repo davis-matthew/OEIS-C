@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(1) = 1, a(n) = -Sum_{d|n, d<n} A378747(n/d)*a(d), where
  *            A378747(n) = A048673(n) - A001065(n)
- * Range:     i8 n <= 23, i16 n <= 3455, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 23, i16 n <= 767, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 9100 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

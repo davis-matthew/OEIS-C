@@ -9,7 +9,7 @@
  * Formula:   a(n) = (n+1)*2^(n - popcount(n)) - 1
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 3290 (2026-11-01)
+ * Validated: full, pass, 3319 terms through n = 3319 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

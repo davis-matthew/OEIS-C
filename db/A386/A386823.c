@@ -8,9 +8,9 @@
  * Formula:   a(n) = numerator((r^2 - k^2)/(r^2 + k^2)), where r is the
  *            smallest integer with r(r+1)/2 ≥ n (so r is the row number), and
  *            k = n - r(r-1)/2 - 1 (k is the column index, 0‑based)
- * Range:     u8 n <= 137, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
+ * Range:     u8 n <= 111, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 94 terms through n = 9348 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

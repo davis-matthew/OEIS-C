@@ -10,7 +10,7 @@
  *            offset 2: a(2) is the first term listed
  * Range:     u8 none, u16 none, u32 n <= 2, u64 n <= 4, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 189 (2026-11-01)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

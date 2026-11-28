@@ -11,7 +11,7 @@
  *            a(12)=7625353, a(13)=8031553,
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 19, u64 n <= 38, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -77,7 +77,8 @@ seq_t a(idx_t n)
             p_m1 = p;
         }
         cache_len = 48;
-    } else if ((size_t)n + 1 > cache_cap) {  /* grow cache if needed */
+    }
+    if ((size_t)n + 1 > cache_cap) {  /* grow cache if needed */
         size_t new_cap = cache_cap;
         while ((size_t)n + 1 > new_cap) new_cap <<= 1;
         cache = seq_realloc(cache, cache_cap, new_cap);

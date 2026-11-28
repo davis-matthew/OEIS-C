@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = B(A(A(n))) , where A(k) = ⌊k·φ⌋ and B(k)=A(k)+k * The
  *            sequence is Wythoff BAA numbers (OEIS A134861)
- * Range:     u8 n <= 1, u16 n <= 22, u32 n <= 5446, u64 n <= 20000,
+ * Range:     u8 n <= 1, u16 n <= 22, u32 n <= 5598, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 71 terms through n = 9875 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

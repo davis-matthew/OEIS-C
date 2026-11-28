@@ -14,7 +14,7 @@
  *            bounda...
  * Range:     u8 n <= 56, u16 n <= 173, u32 n <= 598, u64 n <= 2215,
  *            u128 n <= 8520, big any n
- * Validated: standard, pass, 107 terms through n = 7223 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

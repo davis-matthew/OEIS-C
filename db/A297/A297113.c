@@ -9,7 +9,7 @@
  *            a(n) = 1 + a(A252463(n))
  * Range:     u8 n <= 1618, u16 n <= 12721, u32 n <= 12721, u64 n <= 12721,
  *            u128 n <= 12721, big any n
- * Validated: standard, pass, 113 terms through n = 9922 (2026-11-08)
+ * Validated: full, pass, 12721 terms through n = 12721 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

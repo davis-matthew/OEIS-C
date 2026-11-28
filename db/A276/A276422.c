@@ -12,7 +12,7 @@
  *            A276422
  * Range:     u8 n <= 252, u16 n <= 1484, u32 n <= 12402, u64 n <= 20300,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 121 terms through n = 9987 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

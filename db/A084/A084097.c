@@ -12,7 +12,7 @@
  *            binomial(k, 2j) * m^j. The function below compute...
  * Range:     u8 n <= 60, u16 n <= 130, u32 n <= 342, u64 n <= 933,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1314 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

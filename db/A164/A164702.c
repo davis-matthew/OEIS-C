@@ -11,7 +11,7 @@
  *            representation of n
  * Range:     u8 n <= 127, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 85 terms through n = 9622 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16384 (2026-11-20)
  * Helpers:   is_prime_seq, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

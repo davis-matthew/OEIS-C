@@ -12,7 +12,7 @@
  *            implementation precomputes all P(r,k) up to the...
  * Range:     i8 n <= 26, i16 n <= 43, i32 n <= 103, i64 n <= 251,
  *            i128 n <= 628, big any n
- * Validated: standard, pass, 71 terms through n = 9735 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

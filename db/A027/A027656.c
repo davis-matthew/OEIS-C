@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = ((n+2)*(1+(-1)^n))/4 Equivalent: a(n)=0 if n is odd;
  *            a(n)=n/2+1 if n is even
- * Range:     u8 n <= 509, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 255, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 102 terms through n = 4763 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

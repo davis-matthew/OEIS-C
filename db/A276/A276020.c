@@ -9,9 +9,9 @@
  * Formula:   n^2*a(n) = 2*(17*n^2-21*n+9)*a(n-1)-4*(112*n^2-280*n+197)*a(n-2)
  *            * +40*(68*n^2-256*n+251)*a(n-3)-1600*(2*n-5)^2*a(n-4) * a(0)=1,
  *            a(1)=10, a(2)=90, a(3)=780
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 38,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 202 terms through n = 201 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

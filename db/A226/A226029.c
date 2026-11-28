@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A182402(n+1) - A182402(n), where A182402(n) = total
  *            digits of the integers T(n-1)+1..T(n), T(k)=k(k+1)/2
- * Range:     u8 n <= 20, u16 n <= 1083, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 20, u16 n <= 261, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9516 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            k(n) = 4*ceil(n/2) + (-1)^n (i.e., k(n) = 4*((n+1)/2) ± 1)
  * Range:     i8 n <= 49999, i16 n <= 49999, i32 n <= 49999, i64 n <= 49999,
  *            i128 n <= 49999, big any n
- * Validated: standard, pass, 111 terms through n = 9539 (2026-11-01)
+ * Validated: full, pass, 49999 terms through n = 49999 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

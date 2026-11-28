@@ -10,7 +10,7 @@
  *            4 n + 3; a(2 n) = 2 a(n); a(2 n+1) = 2 a(n) + 1 (for n > 63)
  * Range:     u8 n <= 255, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 111 terms through n = 7951 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

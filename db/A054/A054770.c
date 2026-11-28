@@ -12,7 +12,7 @@
  *            A000201(n) + 2*n - 1. * Complexity: O(n) time and O(...
  * Range:     u8 n <= 71, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 75 terms through n = 4545 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

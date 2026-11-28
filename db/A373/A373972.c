@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 1 if ∃x,y≥0 : x³ + y³ = n; otherwise 0
- * Range:     u8 n <= 1095, u16 n <= 100080, u32 n <= 100080, u64 n <= 100080,
+ * Range:     u8 n <= 255, u16 n <= 65536, u32 n <= 100080, u64 n <= 100080,
  *            u128 n <= 100080, big any n
- * Validated: standard, pass, 143 terms through n = 8680 (2026-11-01)
+ * Validated: full, pass, 100081 terms through n = 100080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

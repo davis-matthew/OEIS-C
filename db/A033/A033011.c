@@ -11,7 +11,7 @@
  *            whose digit runs all have length 2
  * Range:     u8 n <= 12, u16 n <= 156, u32 n <= 1800, u64 n <= 1800,
  *            u128 n <= 1800, big any n
- * Validated: standard, pass, 56 terms through n = 1790 (2026-11-01)
+ * Validated: full, pass, 1800 terms through n = 1800 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

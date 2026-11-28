@@ -9,7 +9,7 @@
  *            builds the sequence lazily and memoises it
  * Range:     u8 n <= 33, u16 n <= 3376, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 71 terms through n = 4937 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

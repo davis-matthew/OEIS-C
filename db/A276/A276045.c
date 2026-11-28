@@ -8,7 +8,7 @@
  * Formula:   a(n) = the n-th prime p such that d(p*(2p+1)) = 8
  * Range:     u8 n <= 19, u16 n <= 1956, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9641 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

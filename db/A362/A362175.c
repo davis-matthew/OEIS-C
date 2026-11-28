@@ -8,9 +8,9 @@
  * Formula:   a(n) = least k > 1, not a power of 10, such that k^n (n > 2)
  *            starts with the decimal digits of k; return -1 if no such k
  *            exists
- * Range:     u8 n <= 3, u16 n <= 104, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 992 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 104, u32 n <= 450, u64 n <= 533,
+ *            u128 n <= 381, big n <= 381
+ * Validated: full, timeout, 379 terms through n = 381 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

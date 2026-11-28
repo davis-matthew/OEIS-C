@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with A327219(k) = 1, where A327219(k) =
  *            floor((2k+4)r) - floor((k+4)r) - floor(k*r), r = (1+sqrt(5))/2;
  *            found by scanning k upward
- * Range:     u8 none, u16 n <= 28, u32 n <= 3594, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9391 (2026-11-08)
+ * Range:     u8 none, u16 n <= 28, u32 n <= 3663, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4589
+ * Validated: full, timeout, 4589 terms through n = 4589 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

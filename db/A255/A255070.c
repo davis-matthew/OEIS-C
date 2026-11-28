@@ -8,9 +8,9 @@
  * Formula:   a(n) = (n - A005811(n)) / 2 where A005811(n) = number of runs in
  *            the binary expansion of n (runs = 1 + number of adjacent unequal
  *            bits)
- * Range:     u8 n <= 514, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 92 terms through n = 7946 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

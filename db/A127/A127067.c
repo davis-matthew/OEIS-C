@@ -12,7 +12,7 @@
  *            (k-1)(S-k+1)f(k-2), S=n+2
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 11, i64 n <= 19, i128 n <= 31,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 339 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

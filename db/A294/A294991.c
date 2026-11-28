@@ -12,9 +12,9 @@
  *            two bits of n in base 2 are 11] for n≥1; a(0) = 1 where nu_2(n)
  *            is the exponent of 2 in the factorisation of n. This
  *            implementation follows the stated formula and runs in O(1) time
- * Range:     u8 n <= 76, u16 n <= 76, u32 n <= 76, u64 n <= 76, u128 n <= 76,
- *            big any n
- * Validated: partial, pass, 77 terms through n = 76 (2026-11-01)
+ * Range:     u8 n <= 16384, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ *            u128 n <= 16384, big any n
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

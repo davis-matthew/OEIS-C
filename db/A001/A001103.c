@@ -11,7 +11,7 @@
  *            permutations (the trailing digits must be divisible...
  * Range:     u8 n <= 16, u16 n <= 51, u32 n <= 2060, u64 n <= 12677,
  *            u128 n <= 12677, big any n
- * Validated: standard, pass, 62 terms through n = 9549 (2026-11-01)
+ * Validated: full, pass, 12677 terms through n = 12677 (2026-11-20)
  * Helpers:   mulmod, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

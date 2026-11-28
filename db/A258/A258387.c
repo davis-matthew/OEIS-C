@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)^n + n^(n-1)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 20 terms through n = 20 (2026-11-01)
+ * Validated: full, pass, 20 terms through n = 20 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

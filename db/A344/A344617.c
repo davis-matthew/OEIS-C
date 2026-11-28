@@ -7,9 +7,9 @@
  * Formula:   a(n) = 0 if n is a perfect square; otherwise a(n) =
  *            (-1)^(Ω(n)-1) where Ω(n) = total number of prime factors of n
  *            with multiplicity (A001222)
- * Range:     i8 n <= 1392, i16 n <= 65536, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 127, i16 n <= 32770, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 109 terms through n = 9958 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   bigomega_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

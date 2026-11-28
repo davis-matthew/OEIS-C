@@ -6,9 +6,9 @@
  * Keywords:  easy, sign
  * Formula:   a(n) = Σ_{k=0..⌊n/2⌋} binomial(L(k/3), n-2k) where L(j/p) is the
  *            Legendre symbol of j and the prime p (=3)
- * Range:     i8 n <= 281, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 255, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 94 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            cases: a(1)=4, a(2)=8, a(3)=22, a(4)=53, a(5)=134
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 23, u64 n <= 48, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 207 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

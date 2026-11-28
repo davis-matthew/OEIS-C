@@ -9,9 +9,9 @@
  *            = n Computation: iterate over x,y, compute z = (n - xy)/(x + y)
  *            and count integer solutions. Complexity O(n log n) which is <2
  *            seconds for n up to 10 000
- * Range:     u8 n <= 85, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9120 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

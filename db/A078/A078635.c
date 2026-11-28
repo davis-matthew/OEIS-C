@@ -9,7 +9,7 @@
  *            powers.)
  * Range:     u8 n <= 48, u16 n <= 155, u32 n <= 616, u64 n <= 2976,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9948 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -85,7 +85,12 @@ static void recompute_dp(idx_t new_limit)
 seq_t a(idx_t n)
 {
     if (n > max_computed || dp == NULL) {
-        recompute_dp(n);
+        /* free the old table and go to at least twice the old bound (the
+           old code leaked it on every new n: out of memory at n = 9435) */
+        idx_t lim = n < 2 * max_computed ? 2 * max_computed : n;
+        mem_free(dp);
+        dp = NULL;
+        recompute_dp(lim);
     }
     return dp[(size_t)n];
 }

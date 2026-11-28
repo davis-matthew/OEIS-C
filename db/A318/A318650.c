@@ -9,9 +9,9 @@
  *            (1/2) * (A057521(n) - Σ_{d|n, 1<d<n} f(d) * f(n/d)) Here
  *            A057521(n) is the powerful part of n. The function memoises the
  *            values and returns a(n) for any n ≥ 1
- * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 8191, u64 n <= 65537,
+ * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 4095, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 113 terms through n = 9727 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

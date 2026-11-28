@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1/4 * Σ 2^(i+e_i) over prime powers p_i^e_i dividing n,
  *            where p_i is the i‑th prime (p_1 = 2)
- * Range:     u8 n <= 16, u16 n <= 46, u32 n <= 66, u64 n <= 66, u128 n <= 66,
- *            big any n
- * Validated: partial, pass, 66 terms through n = 66 (2026-11-01)
+ * Range:     u8 n <= 22, u16 n <= 58, u32 n <= 136, u64 n <= 312,
+ *            u128 n <= 726, big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
  * Helpers:   build_primes_upto, factor_u64, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -68,13 +68,11 @@ seq_t a(idx_t n)
         uint64_t prime = primes[j];
         uint64_t exp = exponents[j];
         size_t  idx   = prime_index(prime, cached_primes, cached_prime_count);
-        /* idx is 1‑based, exp is the exponent.  Compute 2^(idx+exp). */
-        seq_t term = pow2((idx_t)(idx + exp));
+        /* idx is 1-based, exp >= 1, so the term 2^(idx+exp)/4 = 2^(idx+exp-2)
+           is taken directly (no division of a possibly wrapped sum) */
+        seq_t term = pow2((idx_t)(idx + exp - 2));
         sum += term;
     }
-
-    /* Divide by 4.  The sum is always a multiple of 4. */
-    sum /= 4;
 
     return sum;
 }

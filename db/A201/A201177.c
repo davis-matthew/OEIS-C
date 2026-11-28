@@ -7,7 +7,7 @@
  * Formula:   primes of the form 5*n^3+8
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 78, u64 n <= 2600,
  *            u128 n <= 2600, big any n
- * Validated: standard, pass, 42 terms through n = 2588 (2026-11-01)
+ * Validated: full, pass, 2600 terms through n = 2600 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

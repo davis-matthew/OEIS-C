@@ -9,9 +9,9 @@
  *            2k(k‑1))/k ≥ 4k‑3 where k is the number of parts. This counts
  *            all partitions of n into consecutive parts that differ by 4,
  *            summing the number of parts over all such partitions
- * Range:     u8 n <= 93, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 143, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9941 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

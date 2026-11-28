@@ -11,9 +11,9 @@
  *            result is reduced modulo n. All intermediate binomial
  *            computations are performed modulo (n·(k+1)) to keep numbers
  *            wi...
- * Range:     u8 n <= 272, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9489 (2026-11-01)
+ * Range:     u8 n <= 272, u16 n <= 6694, u32 n <= 6717, u64 n <= 6672,
+ *            u128 n <= 6691, big n <= 6732
+ * Validated: full, timeout, 6732 terms through n = 6732 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

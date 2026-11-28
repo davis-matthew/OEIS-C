@@ -8,7 +8,7 @@
  *            binomial(9n-5t,4(n-t)) * 2^{5n-t}
  * Range:     u8 none, u16 n <= 1, u32 n <= 2, u64 n <= 3, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 55 (2026-11-01)
+ * Validated: full, pass, 56 terms through n = 56 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

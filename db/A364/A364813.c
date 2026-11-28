@@ -10,7 +10,7 @@
  *            otherwise the largest e with k^e | n
  * Range:     u8 n <= 7, u16 n <= 23, u32 n <= 47, u64 n <= 143, u128 n <= 719,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 9493 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

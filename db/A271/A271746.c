@@ -9,7 +9,7 @@
  *            6^(n-7) for n>7, a(7)=406
  * Range:     u8 none, u16 n <= 11, u32 n <= 18, u64 n <= 31, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 903 (2026-11-01)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

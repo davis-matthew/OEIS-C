@@ -9,7 +9,7 @@
  *            sigma(n)*A003961(n) - n*sigma(A003961(n))
  * Range:     i8 n <= 11, i16 n <= 119, i32 n <= 5183, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 8134 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

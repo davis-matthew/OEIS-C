@@ -9,7 +9,7 @@
  *            55 a(4) = 120 a(5) = 254 a(6) = 524 a(7) = 1059 a(8) = 2104
  * Range:     u8 n <= 5, u16 n <= 13, u32 n <= 32, u64 n <= 74, u128 n <= 161,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 999 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

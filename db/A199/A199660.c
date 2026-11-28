@@ -8,7 +8,7 @@
  * Formula:   a(0)=1; a(2*n) = (2^n + n - 1) * (n-1)! for n>0; a(2*n+1) = n!
  * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 21, u64 n <= 35, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 298 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

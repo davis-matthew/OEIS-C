@@ -8,9 +8,9 @@
  * Formula:   a(n) is multiplicative: For p prime, if p < 5: a(p^e) = p^e if p
  *            ≡ 1 or 11 (mod 12): a(p^e) = (p^(e+1) – 1) / (p – 1) if p ≡ 5 or
  *            7 (mod 12): a(p^e) = (p^(e+1) + (–1)^e) / (p + 1) a(1) = 1
- * Range:     u8 n <= 16, u16 n <= 2850, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 88 terms through n = 4761 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

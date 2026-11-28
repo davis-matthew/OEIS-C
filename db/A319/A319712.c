@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = Sum_{d|n} A034968(d), where A034968(d) is the sum of
  *            digits of d in factorial base
- * Range:     u8 n <= 1423, u16 n <= 40320, u32 n <= 40320, u64 n <= 40320,
+ * Range:     u8 n <= 255, u16 n <= 40320, u32 n <= 40320, u64 n <= 40320,
  *            u128 n <= 40320, big any n
- * Validated: standard, pass, 111 terms through n = 9494 (2026-11-01)
+ * Validated: full, pass, 40320 terms through n = 40320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = A258851(n)/gcd(A056239(n), A258851(n)), where A258851(n)
  *            = n*Sum_{p^e||n} e*pi(p)/p and A056239(n) = Sum_{p^e||n} e*pi(p)
- * Range:     u8 n <= 95, u16 n <= 13055, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 95, u16 n <= 11519, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 102 terms through n = 9920 (2026-11-10)
+ * Validated: full, pass, 16383 terms through n = 16384 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

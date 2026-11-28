@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 37, i16 n <= 97, i32 n <= 231, i64 n <= 623,
  *            i128 n <= 1896, big any n
- * Validated: standard, pass, 81 terms through n = 8577 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -45,7 +45,8 @@ static void ensure_partitions(idx_t N)
         partitions[0] = (seq_t)1;
         part_max = 0;
         part_initialized = 1;
-    } else if (N + 1 > part_capacity) {
+    }
+    if (N + 1 > part_capacity) {
         size_t new_cap = part_capacity * 2;
         if (new_cap < (size_t)(N + 1)) new_cap = (size_t)(N + 1);
         seq_t *tmp = mem_resize(seq_t, partitions, new_cap);

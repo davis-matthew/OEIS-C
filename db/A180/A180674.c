@@ -7,7 +7,7 @@
  * Formula:   a(n) = Fibonacci(n+9) - Fibonacci(9)
  * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 38, u64 n <= 84, u128 n <= 177,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 275 (2026-11-01)
+ * Validated: full, pass, 276 terms through n = 275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

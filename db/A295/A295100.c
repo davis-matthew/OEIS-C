@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{k=0..n} n^k * 2^(n-k)/k!
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 361 (2026-11-01)
+ * Validated: full, pass, 376 terms through n = 375 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

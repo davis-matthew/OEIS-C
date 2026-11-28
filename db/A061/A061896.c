@@ -10,7 +10,7 @@
  *            = C(r-k,k) + C(r-k-1,k-1), defined for 0 ≤ k ≤ r
  * Range:     u8 n <= 108, u16 n <= 357, u32 n <= 1274, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 109 terms through n = 1200 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

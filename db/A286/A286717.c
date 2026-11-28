@@ -10,7 +10,7 @@
  *            a(n-1) + a(n-5) - a(n-6) for n > 5 (OEIS A286717)
  * Range:     u8 n <= 425, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 85 terms through n = 4503 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

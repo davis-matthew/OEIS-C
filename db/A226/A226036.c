@@ -10,7 +10,7 @@
  *            repeats (cycle starts). a(0)=1, a(1)=0, a(354)=4, etc
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9261 (2026-11-01)
+ * Validated: full, pass, 9994 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n+2) = 1454*a(n+1) - a(n) + 66066, a(1) = 455, a(2) = 728182
  * Range:     u8 none, u16 n <= 1, u32 n <= 3, u64 n <= 6, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 311 (2026-11-03)
+ * Validated: full, pass, 316 terms through n = 316 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

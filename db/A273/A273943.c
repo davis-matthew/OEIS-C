@@ -9,9 +9,9 @@
  * Formula:   a(n) = n/2 if n is even * a(n) = number of occurrences of the
  *            decimal string of a(n-1) * in the concatenated decimal strings
  *            of a(i) for i < n
- * Range:     u8 n <= 510, u16 n <= 106472, u32 n <= 106473, u64 n <= 106473,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 106473, u64 n <= 106473,
  *            u128 n <= 106473, big any n
- * Validated: standard, pass, 126 terms through n = 8781 (2026-11-03)
+ * Validated: full, pass, 106474 terms through n = 106473 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

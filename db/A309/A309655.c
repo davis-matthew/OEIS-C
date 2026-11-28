@@ -11,9 +11,9 @@
  *            running list of primes and their cumulative sums, extending it
  *            just far enough to satisfy the bound 2 * S(n). That ensures the
  *            minimal non‑negative difference for all n
- * Range:     u8 n <= 9, u16 n <= 556, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 114, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9036 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

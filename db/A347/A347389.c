@@ -11,7 +11,7 @@
  *            is the derivative of the primorial base expansion of d
  * Range:     u8 n <= 29, u16 n <= 115, u32 n <= 777, u64 n <= 2309,
  *            u128 n <= 2309, big any n
- * Validated: standard, pass, 88 terms through n = 2106 (2026-11-01)
+ * Validated: full, pass, 2309 terms through n = 2309 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

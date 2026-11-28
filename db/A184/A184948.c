@@ -11,7 +11,7 @@
  *            (mod 2)} binom(r,k) * binom(r*(r-1)/2,(m-k)/2)
  * Range:     u8 n <= 39, u16 n <= 72, u32 n <= 177, u64 n <= 559,
  *            u128 n <= 1360, big any n
- * Validated: standard, pass, 76 terms through n = 8943 (2026-11-01)
+ * Validated: full, pass, 10447 terms through n = 10447 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

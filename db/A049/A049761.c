@@ -10,9 +10,9 @@
  *            in row r of the triangular array T(r,·) with T(r,k) = r^3 mod k.
  *            * Rows are concatenated: a(1)=T(1,1), a(2)=T(2,1), a(3)=T(2,2),
  *            a(4)=T(3,1), …
- * Range:     u8 n <= 91, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 253, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 107 terms through n = 4876 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

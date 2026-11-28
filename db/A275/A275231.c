@@ -10,7 +10,7 @@
  *            a(1)=16, a(2)=162, a(3)=2282, a(4)=32388, a(5)=460034
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 201 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -40,9 +40,9 @@ seq_t a(idx_t n)
         return (seq_t)0;
 
     /* Ensure we have storage large enough for n. */
-    if (n > cache_cap) {
+    if ((size_t)n >= cache_cap) {           /* cache[n] needs n + 1 slots */
         size_t new_cap = cache_cap ? cache_cap : 64;
-        while (new_cap < (size_t)n)
+        while (new_cap <= (size_t)n)
             new_cap <<= 1;          /* double until big enough */
 
         seq_t *new_cache = seq_alloc_new_array(new_cap);

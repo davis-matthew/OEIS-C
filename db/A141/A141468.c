@@ -7,7 +7,7 @@
  * Formula:   a(1)=0; a(n)=A018252(n-1) for n>1
  * Range:     u8 n <= 202, u16 n <= 17739, u32 n <= 17739, u64 n <= 17739,
  *            u128 n <= 17739, big any n
- * Validated: standard, pass, 82 terms through n = 9774 (2026-11-03)
+ * Validated: full, pass, 17739 terms through n = 17739 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

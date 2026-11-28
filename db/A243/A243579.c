@@ -9,7 +9,7 @@
  * Formula:   a(n) = 64*n^2 - 8*n + 15
  * Range:     u8 n <= 2, u16 n <= 32, u32 n <= 8192, u64 n <= 20737,
  *            u128 n <= 20737, big any n
- * Validated: standard, pass, 64 terms through n = 9080 (2026-11-01)
+ * Validated: full, pass, 20737 terms through n = 20737 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

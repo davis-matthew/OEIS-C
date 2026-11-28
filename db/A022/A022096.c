@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5*Fib(n+2) - 4*Fib(n+1) (for n ≥ 0)
  * Range:     u8 n <= 9, u16 n <= 20, u32 n <= 43, u64 n <= 89, u128 n <= 182,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

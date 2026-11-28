@@ -12,7 +12,7 @@
  *            0≤j<2^r, and T(r+1,j+2^r)=S(j)
  * Range:     u8 n <= 69, u16 n <= 182, u32 n <= 1126, u64 n <= 10019,
  *            u128 n <= 16382, big any n
- * Validated: standard, pass, 111 terms through n = 8071 (2026-11-03)
+ * Validated: full, pass, 16383 terms through n = 16382 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

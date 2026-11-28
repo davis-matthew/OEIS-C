@@ -10,7 +10,7 @@
  *            sequence is finite * and contains 153 terms
  * Range:     u8 n <= 25, u16 n <= 125, u32 n <= 153, u64 n <= 153,
  *            u128 n <= 153, big any n
- * Validated: full, pass, 153 terms through n = 153 (2026-11-03)
+ * Validated: full, pass, 153 terms through n = 153 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

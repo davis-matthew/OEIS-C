@@ -8,7 +8,7 @@
  *            in the GF(2)[X] factorization of the integer n
  * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 21845, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 94 terms through n = 9908 (2026-11-01)
+ * Validated: full, pass, 21845 terms through n = 21845 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

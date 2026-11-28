@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = Sum_{d|n} 2^(d-1) * A349450(n/d)
- * Range:     i8 n <= 7, i16 n <= 11, i32 n <= 17, i64 n <= 36, i128 n <= 68,
+ * Range:     i8 n <= 7, i16 n <= 11, i32 n <= 17, i64 n <= 36, i128 n <= 66,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 816 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

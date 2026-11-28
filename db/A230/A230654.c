@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 28, u16 n <= 4000, u32 n <= 4000, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 71 terms through n = 3257 (2026-11-01)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

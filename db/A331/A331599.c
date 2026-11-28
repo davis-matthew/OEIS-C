@@ -11,7 +11,7 @@
  *            values of A241909(n) and A122111(n) are never formed...
  * Range:     u8 n <= 33, u16 n <= 73, u32 n <= 157, u64 n <= 361,
  *            u128 n <= 841, big any n
- * Validated: standard, pass, 106 terms through n = 8864 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

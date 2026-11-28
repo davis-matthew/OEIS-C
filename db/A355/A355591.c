@@ -9,7 +9,7 @@
  *            odd primes)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 345 (2026-11-01)
+ * Validated: full, pass, 349 terms through n = 348 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

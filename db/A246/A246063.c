@@ -9,7 +9,7 @@
  *            factorizations of n
  * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 30, u64 n <= 66, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 3248 (2026-11-07)
+ * Validated: full, pass, 3323 terms through n = 3322 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

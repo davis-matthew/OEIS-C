@@ -9,8 +9,8 @@
  *            function uses incremental DP to keep values up to the largest
  *            requested n
  * Range:     u8 n <= 15, u16 n <= 46, u32 n <= 172, u64 n <= 686,
- *            u128 n <= 2799, big any n
- * Validated: standard, pass, 63 terms through n = 9936 (2026-11-03)
+ *            u128 n <= 2799, big n <= 7195
+ * Validated: full, timeout, 7196 terms through n = 7195 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            as products of primes * with f <= v, up t...
  * Range:     u8 none, u16 n <= 631, u32 n <= 4827, u64 n <= 4827,
  *            u128 n <= 4827, big any n
- * Validated: standard, pass, 77 terms through n = 4789 (2026-11-08)
+ * Validated: full, pass, 4827 terms through n = 4827 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

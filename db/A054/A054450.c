@@ -9,9 +9,9 @@
  *            where T(n, m) = sum_{s=0..floor((n‑m)/2)} F_{n‑m‑2s+1} *
  *            binomial(m + s – 1, s), F_k is the kth Fibonacci number (F_0 =
  *            0, F_1 = 1). Indexing is 0‑based
- * Range:     u8 n <= 90, u16 n <= 299, u32 n <= 1127, u64 n <= 1325,
+ * Range:     u8 n <= 90, u16 n <= 299, u32 n <= 1100, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1248 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

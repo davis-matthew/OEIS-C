@@ -9,7 +9,7 @@
  *            a(n-k), computed over the pentagonal k only
  * Range:     i8 n <= 6, i16 n <= 9, i32 n <= 14, i64 n <= 21, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 446 (2026-11-08)
+ * Validated: full, pass, 452 terms through n = 451 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

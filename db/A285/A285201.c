@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2 - n + 2 * Sum_{k=0..n-2} Sum_{j=0..k} k!/j!
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 22, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 396 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

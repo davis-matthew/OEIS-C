@@ -9,7 +9,7 @@
  *            a(4)=2, a(5)=4, a(6)=4, * a(7)=8, a(8)=8, a(9)=13, a(10)=12
  * Range:     u8 n <= 44, u16 n <= 724, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -38,7 +38,8 @@ seq_t a(idx_t n)
         if (!cache) return (seq_t)0; /* allocation failure fallback */
         for (size_t i = 0; i <= 10; ++i) cache[i] = init_vals[i];
         cache_len = 11;
-    } else if (cache_len <= idx) {
+    }
+    if (cache_len <= idx) {
         /* Grow cache if needed */
         if (cache_len <= 10) cache_len = 11;
         if (idx + 1 > cache_cap) {

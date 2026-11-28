@@ -11,7 +11,7 @@
  *            d is not prime
  * Range:     i8 n <= 178, i16 n <= 65531, i32 n <= 65531, i64 n <= 65531,
  *            i128 n <= 65531, big any n
- * Validated: standard, pass, 96 terms through n = 9311 (2026-11-03)
+ * Validated: full, pass, 65531 terms through n = 65531 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

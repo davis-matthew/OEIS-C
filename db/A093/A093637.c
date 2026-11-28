@@ -10,8 +10,8 @@
  *            sequence (a(k‑1))ₖ≥1. The product form is A(x) = ∏_{k≥1} 1/(1 –
  *            a(k‑1)·x^k)
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 24, u64 n <= 45, u128 n <= 87,
- *            big any n
- * Validated: standard, pass, 47 terms through n = 1979 (2026-11-03)
+ *            big n <= 1971
+ * Validated: full, timeout, 1972 terms through n = 1971 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

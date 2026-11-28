@@ -9,7 +9,7 @@
  *            c(x)^3*x/(1-4x))
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 31, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1548 (2026-11-01)
+ * Validated: full, pass, 1661 terms through n = 1660 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

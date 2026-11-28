@@ -9,7 +9,7 @@
  *            distinct primes exist with m = p*q + r (p,q are unordered)
  * Range:     u8 n <= 23, u16 n <= 2490, u32 n <= 6567, u64 n <= 6567,
  *            u128 n <= 6567, big any n
- * Validated: standard, pass, 70 terms through n = 5932 (2026-11-03)
+ * Validated: full, pass, 6568 terms through n = 6567 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

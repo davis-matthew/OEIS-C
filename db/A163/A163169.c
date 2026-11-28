@@ -8,9 +8,9 @@
  * Formula:   a(n) = minimal k ≥ 2 such that ∃m ≥ 0 with n = k*(2m + k - 1)/2
  *            (sum of k consecutive integers starting at m). a(0) = 0. If no
  *            such k exists, return 0
- * Range:     u8 n <= 749, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9377 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

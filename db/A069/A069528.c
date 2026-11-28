@@ -10,9 +10,9 @@
  *            a multiple of 11, 101, 271, 999, or 4649, a(n) = 0. * - Let g =
  *            gcd(n, 9). Then any multiple of n that has digit sum 9 * must be
  *            of the form n * k where k is a multiple...
- * Range:     u8 n <= 28, u16 n <= 121, u32 n <= 988, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 8733 (2026-11-01)
+ * Range:     u8 n <= 28, u16 n <= 121, u32 n <= 988, u64 n <= 8998,
+ *            u128 n <= 8998, big n <= 8332
+ * Validated: full, timeout, 8332 terms through n = 8332 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            increases along each diagonal)
  * Range:     u8 n <= 3, u16 n <= 21, u32 n <= 105, u64 n <= 465,
  *            u128 n <= 1953, big any n
- * Validated: standard, pass, 71 terms through n = 9959 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

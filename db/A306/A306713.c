@@ -5,49 +5,51 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 89, u16 n <= 323, u32 n <= 1174, u64 n <= 4463,
+ * Formula:   A(n,k) = Sum_{j=0..floor(n/k)} C(j, n-kj); antidiagonal t lists A(j, t-j+1), j = 0..t
+ * Range:     u8 n <= 103, u16 n <= 323, u32 n <= 1174, u64 n <= 4463,
  *            u128 n <= 9869, big any n
- * Validated: standard, pass, 107 terms through n = 8152 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* a(n) is the nth term of the diagonal reading of the square array
-   A(n,k) = Σ_{j=0..⌊n/k⌋} binomial(j, n - k*j) ,
-   where A(n,k) counts compositions of n into parts k and k+1.
-   The sequence is obtained by enumerating the array by antidiagonals,
-   ordering rows increasingly within each diagonal. */
+#include <stdint.h>
+#include "../utils/mem.h"
 
-static seq_t binom_uint(idx_t n, idx_t k)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(int64_t ni, int64_t ki)
 {
-    /* Return binomial coefficient C(n,k); if k>n return 0. */
-    if (k > n) return 0;
-    if (k > n - k) k = n - k;
-    seq_t res = 1;
-    for (idx_t i = 1; i <= k; ++i) {
-        res = res * (n - k + i);  /* multiply */
-        res = res / i;            /* divide – exact */
+    if (ni < 0 || ki < 0 || ki > ni) return 0;
+    uint64_t n = (uint64_t)ni, k = (uint64_t)ki;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-    return res;
+    return PC[n * (R + 1) + k];
 }
 
-seq_t a(idx_t n)
+static seq_t T713(int64_t n, int64_t k)          /* Sum_{j} C(j, n - k j) */
 {
-    /* Find diagonal d such that d*(d+1)/2 <= n < (d+1)*(d+2)/2. */
-    idx_t d = 0;
-    while ((d + 1) * (d + 2) / 2 <= n)
-        ++d;
+    seq_t s = 0;
+    for (int64_t j = 0; k * j <= n; j++) s += C(j, n - k * j);
+    return s;
+}
 
-    idx_t prefix = d * (d + 1) / 2;
-    idx_t r = n - prefix;           /* row index (0‑based) */
-    idx_t k = d - r + 1;            /* column index (>=1) */
-
-    seq_t sum = 0;
-    idx_t limit = r / k;            /* floor(r/k) */
-    for (idx_t j = 0; j <= limit; ++j) {
-        sum += binom_uint(j, r - k * j);
-    }
-    return sum;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, t = 0;
+    while ((t + 1) * (t + 2) / 2 <= N) t++;
+    uint64_t j = N - t * (t + 1) / 2;              /* antidiagonal t, position j = 0..t */
+    return T713((int64_t)j, (int64_t)(t - j + 1));
 }

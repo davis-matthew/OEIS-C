@@ -7,9 +7,9 @@
  * Formula:   a(n) = k^2 where k is the smallest integer with k(k+1)(2k+1)/6
  *            >= n. Equivalently, let m = floor((3n)^(1/3)). If n >
  *            m(m+1)(2m+1)/6 then k = m+1, else k = m
- * Range:     u8 n <= 1240, u16 n <= 10416, u32 n <= 10416, u64 n <= 10416,
+ * Range:     u8 n <= 242, u16 n <= 10416, u32 n <= 10416, u64 n <= 10416,
  *            u128 n <= 10416, big any n
- * Validated: standard, pass, 84 terms through n = 9329 (2026-11-01)
+ * Validated: full, pass, 10416 terms through n = 10416 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

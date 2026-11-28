@@ -8,7 +8,7 @@
  *            two primes, counted with multiplicity)
  * Range:     u8 n <= 24, u16 n <= 2132, u32 n <= 14190, u64 n <= 14190,
  *            u128 n <= 14190, big any n
- * Validated: standard, pass, 71 terms through n = 9513 (2026-11-03)
+ * Validated: full, pass, 14190 terms through n = 14190 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

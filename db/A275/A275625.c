@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, look, frac
  * Formula:   a(n) = numerator of Sum_{k=1..n} (k / 10^{digits(k)}) in lowest
  *            terms
- * Range:     u8 n <= 6, u16 n <= 23, u32 n <= 1401, u64 n <= 20000,
+ * Range:     u8 n <= 6, u16 n <= 23, u32 n <= 1001, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 78 terms through n = 9736 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd, mem, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

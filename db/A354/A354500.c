@@ -8,7 +8,7 @@
  *            (x^8+x^4+x^3+x+1)) + x^6 + x^5 + x + 1) mod (x^8+1))
  * Range:     u8 n <= 255, u16 n <= 255, u32 n <= 255, u64 n <= 255,
  *            u128 n <= 255, big any n
- * Validated: full, pass, 256 terms through n = 255 (2026-11-02)
+ * Validated: full, pass, 256 terms through n = 255 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

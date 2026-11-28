@@ -9,7 +9,7 @@
  *            base F(n) (i.e. the digits are the decimal digits of F(n).)
  * Range:     u8 n <= 9, u16 n <= 12, u32 n <= 17, u64 n <= 23, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 139 (2026-11-01)
+ * Validated: full, pass, 150 terms through n = 150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

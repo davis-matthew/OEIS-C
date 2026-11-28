@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n‑th integer k for which gcd(σ(k), k+2)=1. The
  *            function computes the sequence by incremental search, storing
  *            results in a static cache so repeated calls are fast
- * Range:     u8 n <= 111, u16 n <= 25061, u32 n <= 25064, u64 n <= 25064,
+ * Range:     u8 n <= 110, u16 n <= 9550, u32 n <= 25064, u64 n <= 25064,
  *            u128 n <= 25064, big any n
- * Validated: standard, pass, 92 terms through n = 9443 (2026-11-03)
+ * Validated: full, pass, 25064 terms through n = 25064 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

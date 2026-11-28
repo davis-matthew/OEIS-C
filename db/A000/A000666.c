@@ -11,7 +11,7 @@
  *            loops and edges). Parts >= 3 are enumerat...
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 13, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 78 (2026-11-01)
+ * Validated: full, pass, 81 terms through n = 80 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

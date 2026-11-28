@@ -10,7 +10,7 @@
  *            function ∏_{k≥1}((1−x^{12k})(1−x^{12k−10})(1−x^{12k−9})/(1−x^k))
  * Range:     u8 n <= 24, u16 n <= 62, u32 n <= 178, u64 n <= 571,
  *            u128 n <= 1975, big any n
- * Validated: standard, pass, 69 terms through n = 1918 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            interpretation
  * Range:     u8 n <= 23, u16 n <= 30, u32 n <= 40, u64 n <= 55, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 105 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 109 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

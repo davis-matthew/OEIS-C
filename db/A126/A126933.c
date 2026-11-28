@@ -11,7 +11,7 @@
  *            d. The integer * a(n) = V_n / 2^n is store...
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 28, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1293 (2026-11-03)
+ * Validated: full, pass, 1431 terms through n = 1431 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            otherwise
  * Range:     u8 n <= 70560, u16 n <= 70560, u32 n <= 70560, u64 n <= 70560,
  *            u128 n <= 70560, big any n
- * Validated: standard, pass, 136 terms through n = 9258 (2026-11-01)
+ * Validated: full, pass, 70560 terms through n = 70560 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, changed
  * Formula:   computed by searching for k ≡ 2 (mod 4) with sigma(k) ≡ 2 (mod
  *            4) and v₃(sigma(k)) = 1 (i.e. 3‖sigma(k))
- * Range:     u8 n <= 4, u16 n <= 527, u32 n <= 25000, u64 n <= 25000,
+ * Range:     u8 n <= 4, u16 n <= 493, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 73 terms through n = 9958 (2026-11-03)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

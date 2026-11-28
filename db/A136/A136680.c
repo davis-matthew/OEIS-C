@@ -10,7 +10,7 @@
  *            f(k)=f(k-1)+k^(k-2)*f(k-2)
  * Range:     u8 n <= 14, u16 n <= 27, u32 n <= 35, u64 n <= 65, u128 n <= 104,
  *            big any n
- * Validated: standard, pass, 71 terms through n = 444 (2026-11-03)
+ * Validated: full, pass, 465 terms through n = 465 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

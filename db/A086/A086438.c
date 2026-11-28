@@ -12,7 +12,7 @@
  *            a(n) for any n ≥ 1. For n > 26 the probability is 0
  * Range:     u8 none, u16 none, u32 none, u64 n <= 52, u128 n <= 52,
  *            big any n
- * Validated: full, pass, 52 terms through n = 52 (2026-11-02)
+ * Validated: full, pass, 52 terms through n = 52 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

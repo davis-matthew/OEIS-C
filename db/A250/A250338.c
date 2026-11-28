@@ -10,9 +10,9 @@
  *            Equivalent integer form: a(n) = (3*n^6 + 27*n^5 + 60*n^4 +
  *            68*n^3 + 36*n^2 + 7*n + 3)/3 (division is exact for all n ≥ 1.)
  *            Computes the term for any n ≥ 1, using only integer arithmetic
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 37, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 32, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 171 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

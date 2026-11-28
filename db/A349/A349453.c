@@ -8,7 +8,7 @@
  *            of 3^(n-1))
  * Range:     i8 n <= 5, i16 n <= 10, i32 n <= 20, i64 n <= 40, i128 n <= 81,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 957 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-20)
  * Helpers:   mem, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

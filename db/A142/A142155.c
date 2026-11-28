@@ -9,7 +9,7 @@
  *            a(n-2) + a(n-4) + a(n-5) + a(n-6) + a(n-7) - a(n-9) - a(n-10)
  * Range:     i8 n <= 10, i16 n <= 21, i32 n <= 42, i64 n <= 83, i128 n <= 166,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 991 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

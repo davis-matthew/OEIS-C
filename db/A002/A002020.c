@@ -7,7 +7,7 @@
  * Formula:   a(n+1) = a(n) - n*(n-1)*a(n-1), a(0)=a(1)=a(2)=a(3)=1
  * Range:     i8 n <= 6, i16 n <= 8, i32 n <= 14, i64 n <= 22, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 100 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

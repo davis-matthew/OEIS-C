@@ -9,9 +9,9 @@
  * Formula:   a(n) = A324190(n) - A001222(n), where A324190(n) = number of
  *            distinct values of A297167(d) over divisors d>1 of n; A297167(d)
  *            = Omega(d)-omega(d)+pi(lpf(d))-1
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 3241, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9018 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

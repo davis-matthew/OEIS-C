@@ -7,7 +7,7 @@
  * Formula:   Find the n-th number k such that 2*k^2 - 2*k + 19 is composite
  * Range:     u8 n <= 127, u16 n <= 3400, u32 n <= 3400, u64 n <= 3400,
  *            u128 n <= 3400, big any n
- * Validated: standard, pass, 76 terms through n = 3291 (2026-11-03)
+ * Validated: full, pass, 3400 terms through n = 3400 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

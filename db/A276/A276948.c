@@ -7,9 +7,9 @@
  * Formula:   a(n) = A273670(n) - A273670(n-1); A273670(0)=1, then each term
  *            is the next integer > previous with a maximal digit in factorial
  *            base (computed by search)
- * Range:     u8 n <= 260, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
+ * Range:     u8 n <= 201, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
  *            u128 n <= 5040, big any n
- * Validated: standard, pass, 136 terms through n = 5009 (2026-11-08)
+ * Validated: full, pass, 5040 terms through n = 5040 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

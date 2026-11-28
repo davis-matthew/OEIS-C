@@ -12,7 +12,7 @@
  *            trimming the leading zero and then flatten...
  * Range:     u8 n <= 4780, u16 n <= 10094, u32 n <= 10094, u64 n <= 10094,
  *            u128 n <= 10094, big any n
- * Validated: standard, pass, 101 terms through n = 9324 (2026-11-03)
+ * Validated: full, pass, 10093 terms through n = 10094 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

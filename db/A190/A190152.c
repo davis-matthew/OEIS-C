@@ -8,7 +8,7 @@
  *            floor((sqrt(8*n+1)-1)/2), k = n - r*(r+1)/2
  * Range:     u8 n <= 16, u16 n <= 39, u32 n <= 126, u64 n <= 419,
  *            u128 n <= 1565, big any n
- * Validated: standard, pass, 71 terms through n = 4897 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

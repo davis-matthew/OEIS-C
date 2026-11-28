@@ -10,9 +10,9 @@
  *            (c(n/2)+c((n+1)/2))/2 if 1 < n < 3·2^{⌊log₂(n)⌋−1} =
  *            c(n−2^{⌊log₂(n)⌋})+1 otherwise (n > 1) The function returns the
  *            numerator as an exact seq_t value
- * Range:     u8 n <= 66, u16 n <= 1896, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 66, u16 n <= 1026, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 111 terms through n = 8133 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   gcd, ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

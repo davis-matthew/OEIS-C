@@ -7,7 +7,7 @@
  * Formula:   a(n) = Composite numbers with only palindromic prime factors
  * Range:     u8 n <= 90, u16 n <= 2395, u32 n <= 3020, u64 n <= 3020,
  *            u128 n <= 3020, big any n
- * Validated: standard, pass, 80 terms through n = 2846 (2026-11-03)
+ * Validated: full, pass, 3020 terms through n = 3020 (2026-11-20)
  * Helpers:   is_palindrome_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

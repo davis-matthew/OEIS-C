@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4*7^n - 3*5^n
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 10, u64 n <= 22, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 273 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

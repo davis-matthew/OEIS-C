@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = # { 1 ≤ k ≤ n | φ(k) = φ(n) }
- * Range:     u8 n <= 395, u16 n <= 99999, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 116 terms through n = 9584 (2026-11-03)
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 100000, u64 n <= 100000,
+ *            u128 n <= 100000, big n <= 32974
+ * Validated: full, timeout, 32974 terms through n = 32974 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

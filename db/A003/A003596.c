@@ -8,7 +8,7 @@
  *            (Hamming-style), starting from a(1) = 1
  * Range:     u8 n <= 15, u16 n <= 48, u32 n <= 169, u64 n <= 634,
  *            u128 n <= 2451, big any n
- * Validated: standard, pass, 60 terms through n = 9784 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

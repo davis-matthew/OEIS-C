@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = length of longest contiguous block of 0's in the binary
  *            expansion of the n-th triangular number T(n) = n*(n+1)/2
- * Range:     u8 n <= 22, u16 n <= 2064, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 361, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9079 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

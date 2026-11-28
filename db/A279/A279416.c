@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabl, easy
  * Formula:   a(n) = T(r,c) where r = ceil((sqrt(1+8*n)-1)/2), c = n -
  *            r*(r-1)/2; T(r,c) = (c*r - (gcd(r-1,c-1)+1))/2
- * Range:     u8 n <= 296, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 151, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 94 terms through n = 7238 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

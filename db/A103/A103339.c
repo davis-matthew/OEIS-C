@@ -10,9 +10,9 @@
  *            primes. Unitry divisors are products of either 1 or p_i^{e_i}.
  *            Sum of reciprocals = ∏ (1 + 1/p_i^{e_i}) = ∏ (p_i^{e_i}+1)/∏
  *            p_i^{e_i}. H = (2^k) / [∑ 1/d] = (2^k * ∏ p_i^...
- * Range:     u8 n <= 41, u16 n <= 4549, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 41, u16 n <= 2309, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 8398 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

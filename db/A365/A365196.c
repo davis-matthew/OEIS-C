@@ -4,29 +4,45 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
- * Range:     u8 n <= 68, u16 n <= 80, u32 n <= 10000, u64 n <= 10000,
+ * Formula:   least k with 2^k + n not squarefree; each candidate is tested exactly in 128 bits
+ *            (trial division by primes below 1000, then full factorization of the cofactor);
+ *            spins if no k < 126 works
+ * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 8994 (2026-11-01)
- * Helpers:   is_squarefree, pow2
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-26)
+ * Helpers:   factor_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* a(n) is the least k ≥ 0 such that 2^k + n is not squarefree.
-   This implementation tests successive k using the is_squarefree
-   and pow2 utilities. */
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/is_squarefree.h"
-#include "../utils/pow2.h"
+#include <stdint.h>
+#include "../utils/factor_u128.h"
 
-seq_t a(idx_t n) {
-    idx_t k = 0;
-    for (;;) {
-        seq_t val = pow2(k) + (seq_t)n;
-        if (!is_squarefree(val))
-            return (seq_t)k;
-        ++k;
+static int A365196_sqfree(fu128 x)
+{
+    for (unsigned p = 2; p < 1000; p++) {
+        int ok = 1;
+        for (unsigned d = 2; d * d <= p; d++) if (p % d == 0) { ok = 0; break; }
+        if (!ok || x % p) continue;
+        x /= p;
+        if (x % p == 0) return 0;
     }
+    if (x < 1000000) return 1;                  /* no factor below 1000: prime */
+    fu128 r = 0;
+    for (int b = 63; b >= 0; b--) { fu128 c = r | ((fu128)1 << b); if (c * c <= x) r = c; }
+    if (r * r == x) return 0;
+    if (fu128_isprime(x)) return 1;
+    fu128 pr[128];
+    int ex[128];
+    int c = factor_u128(x, pr, ex);
+    for (int i = 0; i < c; i++) if (ex[i] > 1) return 0;
+    return 1;
+}
+
+seq_t a(idx_t n)
+{
+    for (int k = 0; k < 126; k++)
+        if (!A365196_sqfree(((fu128)1 << k) + (fu128)(uint64_t)n)) return (seq_t)k;
+    for (volatile int spin = 1; spin;) {}
+    return 0;
 }

@@ -11,8 +11,8 @@
  *            in 128‑bit arithmetic, then truncates it to the largest multiple
  *            of r^3
  * Range:     u8 n <= 110, u16 n <= 197, u32 n <= 646, u64 n <= 2376,
- *            u128 n <= 8840, big any n
- * Validated: standard, pass, 164 terms through n = 8679 (2026-11-01)
+ *            u128 n <= 7935, big any n
+ * Validated: full, pass, 10440 terms through n = 10439 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,19 +39,30 @@ seq_t a(idx_t n)
     idx_t k = j;
     if (k > r - k) k = r - k;          /* use symmetry for fewer iterations */
 
+    /* (under big the old unsigned __int128 intermediates cut values past 2^128) */
+#ifdef __cplusplus
+    seq_t bin128 = 1;
+#else
     __int128 bin128 = 1;
+#endif
     for (idx_t i = 1; i <= k; ++i)
     {
-        bin128 = bin128 * ( (__int128)(r - k + i) ); /* multiply by numerator part */
-        bin128 = bin128 / i;                          /* exact division by denominator */
+        bin128 = bin128 * (r - k + i);   /* multiply by numerator part */
+        bin128 = bin128 / i;             /* exact division by denominator */
     }
 
     /* Compute r³ in 128‑bit to avoid overflow. */
+#ifdef __cplusplus
+    seq_t r3_128 = (seq_t)r * (seq_t)r * (seq_t)r;
+    const seq_t q = bin128 / r3_128;
+    const seq_t res128 = q * r3_128;
+#else
     __int128 r3_128 = (__int128)r * r * r;
 
     /* Truncate bin to the largest multiple of r³. */
     const __int128 q  = bin128 / r3_128;      /* floor(bin / r³) */
     const __int128 res128 = q * r3_128;      /* diff = q * r³ */
+#endif
 
     return (seq_t)res128;
 }

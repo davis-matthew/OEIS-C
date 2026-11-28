@@ -10,7 +10,7 @@
  *            b(k)*b(n-1-k), where b(m) = sum_{k=0}^{m} a(k)*a(m-k)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 578 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

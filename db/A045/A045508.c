@@ -7,7 +7,7 @@
  * Formula:   a(n) = concatenation of k! for 1 ≤ k ≤ n in decimal
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 5, u64 n <= 8, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 38 (2026-11-01)
+ * Validated: full, pass, 40 terms through n = 40 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

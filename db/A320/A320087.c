@@ -9,7 +9,7 @@
  * Formula:   a(n) = Sum_{j=1..n} Sum_{d|j} 3^(d-1) * mu(j/d) (μ = Möbius)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 41, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 1863 (2026-11-03)
+ * Validated: full, pass, 2096 terms through n = 2096 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

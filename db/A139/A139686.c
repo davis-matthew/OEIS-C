@@ -7,9 +7,9 @@
  * Formula:   a(n) = multiplicative order of 2 modulo the n‑th odd prime. The
  *            function memoizes orders so that subsequent calls in any order
  *            are efficient
- * Range:     u8 n <= 17, u16 n <= 2471, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 1914, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9967 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, next_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

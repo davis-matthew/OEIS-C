@@ -8,9 +8,9 @@
  * Formula:   a(n) is the least k such that 6*k*n-1 and 6*k*n+1 are twin
  *            primes; return 0 if no such k exists (the conjecture predicts
  *            this never happens)
- * Range:     u8 n <= 12, u16 n <= 2130, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 316, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 99 terms through n = 9176 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

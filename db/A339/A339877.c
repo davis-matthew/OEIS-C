@@ -10,7 +10,7 @@
  *            factor p_i by p_{i-1} (2 -> 1)
  * Range:     u8 n <= 2196, u16 n <= 12166, u32 n <= 12166, u64 n <= 12166,
  *            u128 n <= 12166, big any n
- * Validated: standard, pass, 121 terms through n = 9835 (2026-11-08)
+ * Validated: full, pass, 12166 terms through n = 12166 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of unordered pairs of maximal prime‑power divisors
  *            p^x, q^y of n for which gcd(sigma(p^x), sigma(q^y)) > 1
- * Range:     u8 n <= 33, u16 n <= 1813, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9755 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

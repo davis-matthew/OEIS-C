@@ -8,9 +8,9 @@
  * Formula:   A389215: a(n) is the nth positive integer k such that sigma_u(k)
  *            + sigma_sf(k) ≥ 2*k, where sigma_u is the sum of unitary
  *            divisors and sigma_sf is the sum of squarefree divisors
- * Range:     u8 n <= 49, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 49, u16 n <= 9245, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9055 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

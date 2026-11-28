@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if there exists an integer k with 5*k^2 + 4*k = n,
  *            otherwise a(n) = 0. This follows from the expansion f(x,x^9) =
  *            Σ_{k∈ℤ} x^(5*k^2 + 4*k)
- * Range:     u8 n <= 2, u16 n <= 323, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 818, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 137 terms through n = 8681 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            read by descending antidiagonals of the table T(n,k)=⌊n^k/k^n⌋
  * Range:     u8 n <= 93, u16 n <= 174, u32 n <= 382, u64 n <= 866,
  *            u128 n <= 2088, big any n
- * Validated: standard, pass, 107 terms through n = 9563 (2026-11-02)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

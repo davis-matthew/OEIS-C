@@ -11,7 +11,7 @@
  *            values is stored as a treap of disjoint intervals
  * Range:     u8 n <= 8, u16 n <= 48, u32 n <= 326, u64 n <= 423,
  *            u128 n <= 423, big any n
- * Validated: standard, pass, 59 terms through n = 374 (2026-11-08)
+ * Validated: full, pass, 423 terms through n = 423 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

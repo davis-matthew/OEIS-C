@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor((n+1)*r) – floor((n+2)*r) + 1, where r = (3 -
  *            sqrt(2))/7. The implementation uses only integer arithmetic; no
  *            floating‑point routines are required
- * Range:     u8 n <= 3, u16 n <= 86, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 88, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8642 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

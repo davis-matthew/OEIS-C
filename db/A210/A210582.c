@@ -8,8 +8,8 @@
  * Formula:   a(n) = numbers whose first digit equals the remainder of the
  *            division by the last digit (OEIS A210582)
  * Range:     u8 n <= 30, u16 n <= 4395, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 8683 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7923
+ * Validated: full, timeout, 7923 terms through n = 7923 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, nice, mult
  * Formula:   Multiplicative with a(p^e) = s1 * s2 / (p + 1), where s1 =
  *            sum_{i=0}^e p^i and s2 = sum_{i=0}^{e+1} p^i
- * Range:     u8 n <= 11, u16 n <= 143, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 143, u32 n <= 7920, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9548 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

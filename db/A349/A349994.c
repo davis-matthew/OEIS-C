@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (p_n - s)/2 where p_n is the n-th prime and s is the
  *            largest odd squarefree semiprime less than p_n
- * Range:     u8 n <= 54, u16 n <= 7064, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 105 terms through n = 9169 (2026-11-01)
+ * Validated: full, pass, 9994 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

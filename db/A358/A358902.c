@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of integer compositions of n whose parts have
  *            weakly decreasing numbers of distinct prime factors (A001221)
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 48, u64 n <= 96, u128 n <= 193,
- *            big any n
- * Validated: standard, pass, 57 terms through n = 4714 (2026-11-03)
+ *            big n <= 4358
+ * Validated: full, timeout, 4359 terms through n = 4358 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

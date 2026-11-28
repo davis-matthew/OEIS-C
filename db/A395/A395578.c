@@ -7,9 +7,9 @@
  * Formula:   a(n) = A007947(A303606(n)) = the squarefree composite base m of
  *            the n-th term m^k (k>=2) of A303606; computed by merging powers
  *            of composite squarefree bases with a min-heap
- * Range:     u8 n <= 4, u16 n <= 900, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 120, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9784 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) is the (n‑th) term of the flattened irregular triangle *
  *            whose row i (i ≥ 1) consists of all prime powers p^k such that *
  *            p divides i, k ≥ 1, and p^k ≤ i, listed in increasing order
- * Range:     u8 n <= 623, u16 n <= 12747, u32 n <= 12747, u64 n <= 12747,
+ * Range:     u8 n <= 1476, u16 n <= 12747, u32 n <= 12747, u64 n <= 12747,
  *            u128 n <= 12747, big any n
- * Validated: standard, pass, 97 terms through n = 8842 (2026-11-01)
+ * Validated: full, pass, 12747 terms through n = 12747 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

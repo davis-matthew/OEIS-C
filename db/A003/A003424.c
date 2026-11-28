@@ -11,7 +11,7 @@
  *            there are at least n terms
  * Range:     u8 n <= 8, u16 n <= 24, u32 n <= 538, u64 n <= 4738,
  *            u128 n <= 4738, big any n
- * Validated: standard, pass, 57 terms through n = 4358 (2026-11-03)
+ * Validated: full, pass, 4738 terms through n = 4738 (2026-11-20)
  * Helpers:   is_prime_u64, isqrt_u64, mulmod, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

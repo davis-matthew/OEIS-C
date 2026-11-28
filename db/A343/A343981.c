@@ -13,7 +13,7 @@
  *            (x^2/d+d)/2). Keep the triple if A176774(y) = n. Stop on...
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 70, u64 n <= 70, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 69 (2026-11-10)
+ * Validated: full, pass, 68 terms through n = 70 (2026-11-20)
  * Helpers:   isqrt_u128, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            T(n,k)=Fib(n‑k+2)^k
  * Range:     u8 n <= 30, u16 n <= 58, u32 n <= 109, u64 n <= 198,
  *            u128 n <= 390, big any n
- * Validated: standard, pass, 77 terms through n = 3995 (2026-11-01)
+ * Validated: full, pass, 4186 terms through n = 4185 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

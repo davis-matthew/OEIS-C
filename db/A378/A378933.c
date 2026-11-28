@@ -7,7 +7,7 @@
  * Formula:   a(n) = 16*2^n - (2*n^3 + 9*n^2 + 73*n + 96)/6
  * Range:     u8 n <= 1, u16 n <= 12, u32 n <= 28, u64 n <= 60, u128 n <= 124,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 177 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

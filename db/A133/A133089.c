@@ -8,9 +8,9 @@
  * Formula:   a(n) = b(8*n+1) where b(m) is multiplicative: b(2^e) = 0 (e >
  *            0), b(p^e) = p^(e/2) if p≡1,3 (mod 8) and e even, b(p^e) =
  *            (-p)^(e/2) if p≡5,7 (mod 8) and e even
- * Range:     i8 n <= 7, i16 n <= 1853, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 7, i16 n <= 2047, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9396 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

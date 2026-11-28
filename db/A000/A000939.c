@@ -10,7 +10,7 @@
  *            a(1) = a(2) = 1
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 15, u64 n <= 22, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 444 (2026-11-01)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

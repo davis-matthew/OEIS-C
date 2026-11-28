@@ -8,7 +8,7 @@
  * Formula:   a(n) = A000040(n) * a(n-1) + a(n-2); with a(1) = 1, a(2) = 3
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 318 (2026-11-01)
+ * Validated: full, pass, 350 terms through n = 350 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

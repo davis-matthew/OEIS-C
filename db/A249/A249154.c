@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1) * bitcount(n)
  * Range:     u8 n <= 54, u16 n <= 6014, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 81 terms through n = 6224 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   popcount_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

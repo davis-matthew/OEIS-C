@@ -7,7 +7,7 @@
  * Formula:   a(n) = lcm(F_1,F_2,…,F_n) (F_k is the k‑th Fibonacci number)
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 12, u64 n <= 16, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 109 (2026-11-01)
+ * Validated: full, pass, 124 terms through n = 124 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

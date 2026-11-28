@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(1)=3; a(n)=floor((2+sqrt(2))*a(n-1)) if n is odd;
  *            a(n)=floor(sqrt(2)*a(n-1)) if n is even
- * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 28, u64 n <= 56, u128 n <= 29,
+ * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 28, u64 n <= 56, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 900 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

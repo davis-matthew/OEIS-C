@@ -7,7 +7,7 @@
  * Formula:   a(n) = (9*n^2 + n)*2^(n-2) - n^2 + 1
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 21, u64 n <= 51, u128 n <= 113,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1975 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

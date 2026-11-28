@@ -7,9 +7,9 @@
  * Formula:   a(n) = 4 * b(n) where b is multiplicative: * b(2^e) = 2^(e+2) -
  *            3 * b(3^e) = 1 * b(p^e) = (p^(e+1) - 1) / (p - 1) for all other
  *            primes p Initial values: a(0)=1, a(1)=4, a(2)=20, a(3)=4, …
- * Range:     u8 n <= 16, u16 n <= 2401, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 77 terms through n = 4867 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

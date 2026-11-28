@@ -7,7 +7,7 @@
  * Formula:   a(n) = (prime(n) - 7)^2 * (4*prime(n) - 1)
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 172, u64 n <= 6320,
  *            u128 n <= 6320, big any n
- * Validated: standard, pass, 49 terms through n = 4809 (2026-11-01)
+ * Validated: full, pass, 6320 terms through n = 6320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

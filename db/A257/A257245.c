@@ -7,9 +7,9 @@
  * Formula:   a(n) = A006530(A256393(2n-1)); A256393: b(1)=2,
  *            b(k)=b(k-1)+gpf(b(k-1)) for even k, b(k)=b(k-1)+lpf(b(k-1)) for
  *            odd k
- * Range:     u8 n <= 23, u16 n <= 370, u32 n <= 1992, u64 n <= 2048,
+ * Range:     u8 n <= 23, u16 n <= 234, u32 n <= 1881, u64 n <= 2048,
  *            u128 n <= 2048, big any n
- * Validated: standard, pass, 97 terms through n = 2038 (2026-11-07)
+ * Validated: full, pass, 2048 terms through n = 2048 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

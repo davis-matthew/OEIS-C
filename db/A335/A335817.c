@@ -9,9 +9,9 @@
  *            1 and A208884(n) = odd_part(A208884(n-1) + n); computed by
  *            scanning A208884 and recording first occurrences (0 never
  *            returned; the search runs until found)
- * Range:     u8 none, u16 none, u32 n <= 3762, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9301 (2026-11-08)
+ * Range:     u8 none, u16 none, u32 n <= 3762, u64 n <= 6917, u128 n <= 3762,
+ *            big n <= 3762
+ * Validated: full, timeout, 3762 terms through n = 3762 (2026-11-20)
  * Helpers:   odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

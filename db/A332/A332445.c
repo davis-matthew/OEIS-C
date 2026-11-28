@@ -12,7 +12,7 @@
  *            A087808(sigma(k)) = 2*A087808(k)
  * Range:     u8 none, u16 n <= 4, u32 n <= 218, u64 n <= 299, u128 n <= 299,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 281 (2026-11-08)
+ * Validated: full, pass, 299 terms through n = 299 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

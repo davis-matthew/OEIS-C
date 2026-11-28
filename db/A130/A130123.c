@@ -9,7 +9,7 @@
  * Formula:   a(n) = 2^k if n = k(k+3)/2 (k ≥ 0); otherwise a(n) = 0
  * Range:     u8 n <= 6, u16 n <= 151, u32 n <= 559, u64 n <= 2143,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 107 terms through n = 4704 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   ipow_i32, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

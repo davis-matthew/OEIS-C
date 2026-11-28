@@ -12,7 +12,7 @@
  *            m=r*(r+1)/2+k
  * Range:     u8 n <= 15, u16 n <= 44, u32 n <= 112, u64 n <= 313,
  *            u128 n <= 893, big any n
- * Validated: standard, pass, 71 terms through n = 1149 (2026-11-07)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n^4 + (17/6)*n^3 + 4*n^2 + (19/6)*n + 1 (equivalently:
  *            a(n) = (6*n^4 + 17*n^3 + 24*n^2 + 19*n + 6) / 6)
- * Range:     u8 n <= 1, u16 n <= 9, u32 n <= 174, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 1, u16 n <= 9, u32 n <= 162, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 197 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

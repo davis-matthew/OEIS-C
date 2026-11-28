@@ -7,9 +7,9 @@
  * Formula:   a(n) = (1/32)*(29*C(n+5,5) + 21*C(n+4,5) + 126*C(n+3,5) * -
  *            34*C(n+2,5) + 21*C(n+1,5) - 3*C(n,5) * + 3*(-1)^n) (OEIS
  *            A125196)
- * Range:     u8 n <= 0, u16 n <= 6, u32 n <= 107, u64 n <= 1000,
+ * Range:     u8 n <= 0, u16 n <= 6, u32 n <= 78, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 47 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,8 +11,8 @@
  *            classic O(max_n^2) DP. For each query it sums the required terms
  *            * using the precomputed array. All arithmetic...
  * Range:     u8 n <= 20, u16 n <= 48, u32 n <= 136, u64 n <= 430,
- *            u128 n <= 1482, big any n
- * Validated: standard, pass, 67 terms through n = 7066 (2026-11-03)
+ *            u128 n <= 1482, big n <= 5300
+ * Validated: full, timeout, 5301 terms through n = 5300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

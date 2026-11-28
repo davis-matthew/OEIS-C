@@ -7,7 +7,7 @@
  * Formula:   a(n) = n if n odd; a(n) = A053669(n) * a(A111701(n)) if n even
  * Range:     u8 n <= 63, u16 n <= 2047, u32 n <= 2310, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 102 terms through n = 2293 (2026-11-08)
+ * Validated: full, pass, 2310 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

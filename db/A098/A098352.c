@@ -7,9 +7,9 @@
  * Formula:   a(n) = 4·i·j. Let s = ceil((1 + sqrt(1 + 8n))/2). Then i = n -
  *            (s-2)(s-1)/2 (0‑indexed along the s‑diagonal). Set i = i + 1, j
  *            = s - i, and a(n) = 4·i·j
- * Range:     u8 n <= 7, u16 n <= 1632, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 82 terms through n = 4690 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

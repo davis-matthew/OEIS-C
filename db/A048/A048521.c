@@ -4,116 +4,68 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
- * Formula:   not stated
+ * Formula:   the primes of the form k + digitsum(k), in increasing order:
+ *            all k + digitsum(k) <= B (k <= B) are marked, then the primes
+ *            among them are listed, B doubling until there are n
  * Range:     u8 n <= 46, u16 n <= 5954, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9650 (2026-11-03)
- * Helpers:   digit_sum, is_prime_u64, mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Primes equal to an integer plus its digit sum:
-   a(n) = the n-th prime p for which ∃ k  (p = k + digit_sum(k)) */
-
-#include <stddef.h>
-#include <stdbool.h>
 #include <stdint.h>
 #include <stdlib.h>
-#include "../utils/digit_sum.h"
-#include "../utils/mem.h"
 #include "../utils/is_prime_u64.h"
 
-/* Miller–Rabin primality test for seq_t (supports 8/16/32/64/128/ arbitrary-precision) */
-/* n fits in uint64_t (n >= 0 here) */
-static bool is_prime_big_fits_u64(seq_t v)
+/* Every term p = k + digitsum(k) <= B has k <= B, so marking k + digitsum(k)
+   for all k <= B and keeping the primes gives every term up to B, in order.
+   (k + digitsum(k) is not increasing in k: 90031 = 89993 + 38 comes before
+   90023 = 90007 + 16 in k order, so terms cannot be collected as k runs.) */
+static uint64_t *A048521_t = NULL;
+static size_t A048521_len = 0;
+
+static uint64_t A048521_ds(uint64_t k)
 {
-    if (sizeof(seq_t) <= 8) return true;
-    return !((seq_t)UINT64_MAX < v);
+    uint64_t s = 0;
+    while (k) { s += k % 10; k /= 10; }
+    return s;
 }
 
-static bool is_prime_big(seq_t n) {
-    if (n < 2) return false;
-    /* exact in 64 bits when n fits: the seq_t products below overflow at
-       u64/i64 once n passes 2^32, and are slow under big */
-    if (is_prime_big_fits_u64(n)) return is_prime_u64((uint64_t)n);
-    if (n == 2 || n == 3) return true;
-    if ((n & 1) == 0) return false;
-
-    /* write n-1 as d * 2^s with d odd */
-    seq_t d = n - 1;
-    unsigned s = 0;
-    while ((d & 1) == 0) {
-        d >>= 1;
-        s++;
-    }
-
-    /* deterministic bases covering 128‑bit values */
-    static const int base_list[] = {2,3,5,7,11,13,17,19,23,29,31,37};
-    const int num_bases = sizeof(base_list)/sizeof(base_list[0]);
-
-    for (int i = 0; i < num_bases; i++) {
-        seq_t a = (seq_t)base_list[i];
-        if (a >= n) continue;
-
-        /* compute a^d mod n */
-        seq_t x = 1;
-        seq_t pow = a % n;
-        seq_t exp = d;
-        while (exp > 0) {
-            if (exp & 1) x = (x * pow) % n;
-            pow = (pow * pow) % n;
-            exp >>= 1;
-        }
-
-        if (x == 1 || x == n-1) continue;
-
-        bool cont = false;
-        for (unsigned r = 1; r < s; r++) {
-            x = (x * x) % n;
-            if (x == n-1) { cont = true; break; }
-        }
-        if (!cont) return false;
-    }
-    return true;
-}
-
-/* --- dynamic array helpers ------------------------------------------- */
-static void grow_seq(seq_t **arr, size_t *cap, size_t need)
+static void A048521_build(uint64_t B)
 {
-    if (*cap < need) {
-        size_t new_cap = (*cap == 0) ? 64 : (*cap << 1);
-        while (new_cap < need) new_cap <<= 1;
-        seq_t *tmp = mem_resize(seq_t, *arr, (new_cap * sizeof(**arr)) / sizeof(seq_t));
-        if (!tmp) exit(EXIT_FAILURE);
-        *arr = tmp;
-        *cap = new_cap;
+    unsigned char *mark = (unsigned char *)calloc(B + 1, 1);
+    size_t cap = 1024, len = 0;
+    uint64_t *t = (uint64_t *)malloc(cap * sizeof(uint64_t));
+    uint64_t k, v;
+    if (!mark || !t) exit(EXIT_FAILURE);
+    for (k = 1; k <= B; k++) {
+        v = k + A048521_ds(k);
+        if (v <= B) mark[v] = 1;
     }
+    for (v = 2; v <= B; v++)
+        if (mark[v] && is_prime_u64(v)) {
+            if (len == cap) {
+                cap *= 2;
+                t = (uint64_t *)realloc(t, cap * sizeof(uint64_t));
+                if (!t) exit(EXIT_FAILURE);
+            }
+            t[len++] = v;
+        }
+    free(mark);
+    free(A048521_t);
+    A048521_t = t;
+    A048521_len = len;
 }
 
-seq_t a(idx_t n) {
-    /* static state for memoization */
-    static seq_t *found = NULL;       /* array of found primes          */
-    static size_t found_size = 0;     /* number of primes stored        */
-    static size_t found_cap = 0;      /* capacity of array              */
-    static idx_t next_k = 1;          /* next integer to test           */
-
-    /* generate primes until we have at least n terms */
-    while (found_size < (size_t)n) {
-        seq_t k = (seq_t)next_k;
-        seq_t p = k + digit_sum(k);
-        if (is_prime_big(p)) {
-            /* check whether p already in found */
-            bool duplicate = false;
-            for (size_t i = 0; i < found_size; ++i) {
-                if (found[i] == p) { duplicate = true; break; }
-            }
-            if (!duplicate) {
-                grow_seq(&found, &found_cap, found_size + 1);
-                found[found_size++] = p;
-            }
-        }
-        ++next_k;
+seq_t a(idx_t n)
+{
+    uint64_t B = 16 * (uint64_t)n + 64;
+    if (n < 1) return (seq_t)0;
+    while (A048521_len < (size_t)n) {
+        A048521_build(B);
+        B *= 2;
     }
-    return found[n - 1];
+    return (seq_t)A048521_t[n - 1];
 }

@@ -11,9 +11,9 @@
  *            (-1)^ω(d) * Π nextprime(p) if d is squarefree, * = 0 otherwise *
  *            (nextprime(p) is the least prime > p) * * This implementation
  *            uses the fact that the Dirichlet inverse of * A0...
- * Range:     i8 n <= 23, i16 n <= 5519, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 23, i16 n <= 767, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 93 terms through n = 9083 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -85,10 +85,11 @@ static uint32_t get_next_prime(idx_t p)
 {
     /* p is guaranteed to be in the primes list (p <= 20000) */
     for (size_t i = 0; i < primeCnt; ++i)
-        if (primes[i] == p)
+        if (primes[i] == p && nextPrime[i] != 0)
             return nextPrime[i];
-    /* unreachable, but provide a safe fallback */
-    idx_t candidate = p + 1;
+    /* p is the last prime in the table (19997) or beyond it: search (the old
+       code returned 0 here, and dividing by it gave SIGFPE at n = 19997) */
+    idx_t candidate= p + 1;
     for (;;) {
         bool isprime = true;
         for (size_t i = 0; i < primeCnt && (idx_t)primes[i] * primes[i] <= candidate; ++i)

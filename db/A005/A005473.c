@@ -8,7 +8,7 @@
  *            form k^2 + 4 (deterministic Miller-Rabin test)
  * Range:     u8 n <= 6, u16 n <= 44, u32 n <= 4431, u64 n <= 4600,
  *            u128 n <= 4600, big any n
- * Validated: standard, pass, 55 terms through n = 4330 (2026-11-03)
+ * Validated: full, pass, 4600 terms through n = 4600 (2026-11-20)
  * Helpers:   is_prime_u64, mulmod, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

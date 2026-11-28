@@ -10,7 +10,7 @@
  *            partition numbers once and reuses them
  * Range:     u8 n <= 20, u16 n <= 48, u32 n <= 135, u64 n <= 429,
  *            u128 n <= 1480, big any n
- * Validated: standard, pass, 71 terms through n = 8861 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            a(n)=3*a(n-1)+2^n-6 for n>1
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 19, u64 n <= 40, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 1931 (2026-11-01)
+ * Validated: full, pass, 2095 terms through n = 2095 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

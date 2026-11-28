@@ -11,7 +11,7 @@
  *            zeros, so that a(3)=S3(3,1), a(4)=S3(4,1), …. The fun...
  * Range:     u8 n <= 13, u16 n <= 26, u32 n <= 56, u64 n <= 133,
  *            u128 n <= 341, big any n
- * Validated: standard, pass, 60 terms through n = 9312 (2026-11-03)
+ * Validated: full, pass, 14950 terms through n = 14952 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

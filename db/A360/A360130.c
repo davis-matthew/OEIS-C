@@ -9,7 +9,7 @@
  *            A003961 is fully multiplicative with a(p) = nextprime(p)
  * Range:     u8 n <= 4, u16 n <= 69, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 9866 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   ipow_u64_idx, next_prime, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

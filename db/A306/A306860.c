@@ -11,7 +11,7 @@
  *            the width of seq_t.)
  * Range:     u8 n <= 12, u16 n <= 18, u32 n <= 34, u64 n <= 67, u128 n <= 131,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 2813 (2026-11-01)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,7 +41,6 @@ static void ensure_cache(idx_t n)
         cache = seq_alloc(cache_size);
         for (size_t i = 0; i < cache_size; ++i)
             cache[i] = 1;
-        return;
     }
 
     /* Already enough cached? */

@@ -8,7 +8,7 @@
  * Formula:   a(n) = C(n+5,6)*(3*n^4+130*n^3+1565*n^2+7006*n+12992)/16
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 11, u64 n <= 187, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 916 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

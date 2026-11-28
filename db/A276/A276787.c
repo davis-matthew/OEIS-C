@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th distinct value occurring at least twice in the
  *            sorted multiset generated from 1 by m -> 2m+1, 3m+1 (A276786);
  *            computed with a min-heap, counting runs of equal values
- * Range:     u8 n <= 2, u16 n <= 53, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 371, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9525 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

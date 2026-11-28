@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = the least m>1 such that m*prime(n)-2 is prime
- * Range:     u8 n <= 9, u16 n <= 798, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 285, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 99 terms through n = 948 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

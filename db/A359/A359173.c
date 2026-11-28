@@ -12,7 +12,7 @@
  *            10*w*10^s for s >= 0. To find every term <= X it is...
  * Range:     u8 n <= 14, u16 n <= 286, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 70 terms through n = 1941 (2026-11-10)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

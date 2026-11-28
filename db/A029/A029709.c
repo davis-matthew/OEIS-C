@@ -7,7 +7,7 @@
  * Formula:   a(n) = k where the k‑th and (k+1)‑th primes differ by 4
  * Range:     u8 n <= 57, u16 n <= 6932, u32 n <= 10213, u64 n <= 10213,
  *            u128 n <= 10213, big any n
- * Validated: standard, pass, 72 terms through n = 8825 (2026-11-03)
+ * Validated: full, pass, 10213 terms through n = 10213 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

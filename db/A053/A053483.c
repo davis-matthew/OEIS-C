@@ -11,7 +11,7 @@
  *            so no intermediate value is larger than the result
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 379 (2026-11-07)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

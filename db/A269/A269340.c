@@ -10,7 +10,7 @@
  *            parity of the number of 1's in the negabinary expansion of k
  * Range:     u8 n <= 681, u16 n <= 3999, u32 n <= 3999, u64 n <= 3999,
  *            u128 n <= 3999, big any n
- * Validated: standard, pass, 102 terms through n = 3931 (2026-11-07)
+ * Validated: full, pass, 4000 terms through n = 3999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

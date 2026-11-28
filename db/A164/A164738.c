@@ -11,7 +11,7 @@
  *            is the n‑th element of this concatenation (0‑based)
  * Range:     u8 n <= 16382, u16 n <= 16382, u32 n <= 16382, u64 n <= 16382,
  *            u128 n <= 16382, big any n
- * Validated: standard, pass, 115 terms through n = 9076 (2026-11-03)
+ * Validated: full, pass, 16383 terms through n = 16382 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

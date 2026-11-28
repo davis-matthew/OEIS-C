@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (-7920 +7548*n -3176*n^2 +735*n^3 -65*n^4 -3*n^5
  *            +n^6)/720
- * Range:     u8 none, u16 n <= 7, u32 n <= 120, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 n <= 7, u32 n <= 41, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 888 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

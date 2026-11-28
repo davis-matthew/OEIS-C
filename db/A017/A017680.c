@@ -4,60 +4,44 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = denominator of sum of -8th powers of divisors of n
+ * Formula:   a(n) = denominator of sigma_8(n)/n^8 in lowest terms
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 15, u64 n <= 255,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 36 terms through n = 9785 (2026-11-01)
- * Helpers:   factor_u64, gcd, ipow_idx
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* That is a(n) = n^8 / gcd( sigma_8(n), n^8 ) where sigma_8(n) = sum_{d|n} d^8  */
-#include <stddef.h>
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/factor_u64.h"
-#include "../utils/gcd.h"
-#include "../utils/ipow_idx.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static seq_t compute_denominator(idx_t n)
-{
-    /* factor n into primes and exponents */
-    const size_t MAX_FACTORS = 64;
-    uint64_t primes[MAX_FACTORS];
-    uint64_t exps[MAX_FACTORS];
-    size_t pcnt = 0;
-    factor_u64((uint64_t)n, primes, exps, &pcnt);
-
-    /* compute sigma_8(n) = ∏_p (1 + p^8 + p^16 + ... + p^{8e}) */
-    seq_t sigma = 1;
-    for (size_t i = 0; i < pcnt; ++i)
-    {
-        seq_t p = (seq_t)primes[i];
-        seq_t p8 = ipow_idx(p, 8);                /* p^8 */
-        seq_t term = 1;                          /* current p^{8k} , starts with 1 for k=0 */
-        seq_t sum = 1;                           /* sum of powers for this prime factor */
-
-        for (uint64_t e = 1; e <= exps[i]; ++e)
-        {
-            term = term * p8;                    /* term = p^{8e} */
-            sum = sum + term;                    /* add to the sum */
-        }
-        sigma = sigma * sum;                     /* multiply into overall sigma */
-    }
-
-    /* compute n^8 */
-    seq_t n8 = ipow_idx((seq_t)n, 8);
-
-    /* denominator = n^8 / gcd( sigma, n^8 ) */
-    seq_t g = gcd(sigma, n8);
-    return n8 / g;
-}
-
+/* sigma_{-k}(n) = sigma_k(n) / n^k with k = 8; reduced exactly with
+   multi-limb arithmetic, then folded into seq_t (exact mod 2^w). */
 seq_t a(idx_t n)
 {
-    if (n < 1) return 0;        /* undefined for n=0, return 0 as safety */
-    return compute_denominator(n);
+    const uint64_t K = 8;
+    uint64_t m = (uint64_t)n;
+    bn s = {0}, nk = {0}, g = {0}, q = {0}, t = {0}, pk = {0};
+    bn_set_u64(&s, 1);
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        uint64_t e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        bn_pow_u64(&pk, p, K);                 /* 1 + p^K + ... + p^(eK) */
+        bn_set_u64(&t, 1);
+        bn sum = {0};
+        bn_set_u64(&sum, 1);
+        for (uint64_t j = 1; j <= e; j++) { bn_mul(&t, &t, &pk); bn_add(&sum, &sum, &t); }
+        bn_mul(&s, &s, &sum);
+        bn_free(&sum);
+    }
+    bn_pow_u64(&nk, (uint64_t)n, K);
+    bn_gcd(&g, &s, &nk);
+    bn_divmod(&q, NULL, &nk, &g);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&s); bn_free(&nk); bn_free(&g); bn_free(&q); bn_free(&t); bn_free(&pk);
+    return v;
 }

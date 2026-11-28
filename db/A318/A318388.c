@@ -9,7 +9,7 @@
  *            a(n-1) if n is odd
  * Range:     i8 n <= 27, i16 n <= 973, i32 n <= 10752, i64 n <= 10752,
  *            i128 n <= 10752, big any n
- * Validated: standard, pass, 82 terms through n = 9885 (2026-11-03)
+ * Validated: full, pass, 10752 terms through n = 10752 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

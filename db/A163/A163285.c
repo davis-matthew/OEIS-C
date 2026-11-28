@@ -10,7 +10,7 @@
  *            (row number) and k = n – r*(r+1)/2 (position in the row)
  * Range:     u8 n <= 6, u16 n <= 31, u32 n <= 897, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 61 terms through n = 1205 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

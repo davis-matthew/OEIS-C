@@ -8,9 +8,9 @@
  *            the column number (1‑to‑r), and p_k is the k‑th prime. The index
  *            n is the position of the entry when the triangle is read row by
  *            row
- * Range:     u8 n <= 134, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 121, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 111 terms through n = 1273 (2026-11-02)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

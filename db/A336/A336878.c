@@ -8,7 +8,7 @@
  *            a(n) = 3*a((n-1)/2) - a(n-2)
  * Range:     i8 n <= 94, i16 n <= 3070, i32 n <= 8191, i64 n <= 8191,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 86 terms through n = 8124 (2026-11-03)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

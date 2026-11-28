@@ -5,127 +5,61 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 30, u64 n <= 57, u128 n <= 95,
+ * Formula:   a(0,0) = 1, a(r,c) = (1/r) Sum_{m=1..r} Sum_{l=0..c} a(r-m,c-l) C(m,l)^m (exact)
+ * Range:     u8 n <= 11, u16 n <= 22, u32 n <= 30, u64 n <= 57, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 488 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  OEIS A209424
-    Triangle defined by the generating function
-        A(x,y) = exp( Σ_{m≥1} x^m/m * Σ_{k=0..m} binomial(m,k)^m y^k ),
-    read row‑wise, offset 0.
-    The value a(n) is the nth element of that row‑wise flattened triangle.
-
-    Recurrence for the polynomial coefficients a_{r,c}  (row r, column c):
-        a_{0,0} = 1
-        a_{r,c} = (1/r) · Σ_{m=1..r} Σ_{l=0..c} a_{r-m,c-l} · binomial(m,l)^m
-                  (treat a_{i,j}=0 if j>i or i<0).
-*/
-
-#include <stddef.h>
 #include <stdint.h>
-#include "../utils/binomial.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* --------------------------------------------------------------------- */
+/* rows are computed once, as exact multi-limb values (the division by r is
+   exact), and kept */
+static bn **T = NULL;
+static uint64_t rows = 0;
 
-/* Helper: exponentiation by squaring (uses idx_t exponent) */
-static seq_t pow_seq(seq_t base, idx_t exp)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    seq_t result = (seq_t)1;
-    while (exp > 0)
-    {
-        if (exp & 1) result = result * base;
-        base = base * base;
-        exp >>= 1;
-    }
-    return result;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-/* --------------------------------------------------------------------- */
-/* static storage (enough for rows up to 240: 48048 terms)                */
-#define MAX_R 256                     /* maximum row index */
-/* triangle[r][c] holds a_{r,c} for 0 <= c <= r < MAX_R                   */
-static seq_t triangle[MAX_R][MAX_R] = {{0}};
-/* binom_pow[r][k] = binomial(r,k)^r                                        */
-static seq_t binom_pow[MAX_R][MAX_R] = {{0}};
-static idx_t computed_rows = 0;        /* highest row that has been computed - 1 (row 0 pending) */
-static int initialized = 0;           /* flag whether row 0 has been set up */
-
-/* --------------------------------------------------------------------- */
-/* Initializes row 0.  Called on first use. */
-static void init_rows(void)
+seq_t a(idx_t idx)
 {
-    triangle[0][0] = (seq_t)1;
-    binom_pow[0][0] = (seq_t)1;
-    computed_rows = 0;
-    initialized = 1;
-}
-
-/* --------------------------------------------------------------------- */
-/* Ensures that rows 0..r_needed are computed.                           */
-static void ensure_rows(idx_t r_needed)
-{
-    if (!initialized)
-        init_rows();
-
-    if (r_needed <= (idx_t)computed_rows)
-        return;                 /* already computed */
-
-    /* Compute binomial powers for new rows */
-    for (idx_t n = (computed_rows + 1); n <= r_needed; ++n)
-    {
-        for (idx_t k = 0; k <= n; ++k)
-        {
-            seq_t bin = binomial(n, k);
-            binom_pow[n][k] = pow_seq(bin, n);
-        }
-    }
-
-    /* Compute triangle coefficients using the recurrence */
-    for (idx_t n = (computed_rows + 1); n <= r_needed; ++n)
-    {
-        seq_t temp[MAX_R];
-        for (idx_t t = 0; t <= n; ++t) temp[t] = (seq_t)0;
-
-        for (idx_t m = 1; m <= n; ++m)
-        {
-            idx_t rem = n - m;
-            for (idx_t k = 0; k <= rem; ++k)
-            {
-                seq_t a_nm = triangle[rem][k];
-                if (a_nm == (seq_t)0) continue;
-                for (idx_t l = 0; l <= m; ++l)
-                {
-                    temp[k + l] += a_nm * binom_pow[m][l];
-                }
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;
+    bn t = {0}, b = {0}, s = {0};
+    while (rows <= n) {
+        uint64_t r = rows;
+        T = (bn **)realloc(T, (r + 1) * sizeof(bn *));
+        T[r] = (bn *)calloc(r + 1, sizeof(bn));
+        if (r == 0) bn_set_u64(&T[0][0], 1);
+        else
+            for (uint64_t c = 0; c <= r; c++) {
+                bn_set_u64(&s, 0);
+                for (uint64_t m = 1; m <= r; m++)
+                    for (uint64_t l = 0; l <= c && l <= m; l++) {
+                        if (c - l > r - m) continue;           /* a(i,j) = 0 for j > i */
+                        binom(&b, m, l);
+                        bn_pow_u64(&t, 1, 0);
+                        for (uint64_t e = 0; e < m; e++) bn_mul(&t, &t, &b);
+                        bn_mul(&t, &t, &T[r - m][c - l]);
+                        bn_add(&s, &s, &t);
+                    }
+                bn_divmod_u32(&s, (uint32_t)r);
+                bn_copy(&T[r][c], &s);
             }
-        }
-
-        seq_t den = (seq_t)n;    /* n is >=1 here */
-        for (idx_t t = 0; t <= n; ++t)
-            triangle[n][t] = temp[t] / den;
+        rows++;
     }
-
-    computed_rows = r_needed;
-}
-
-/* --------------------------------------------------------------------- */
-/* Public function: returns a(n) for the flattened triangle.             */
-seq_t a(idx_t n)
-{
-    /* Determine which row contains index n */
-    idx_t r = 0;
-    while (( (r + 1) * (r + 2) / 2 ) <= n) ++r;
-
-    ensure_rows(r);
-
-    /* Column within that row */
-    idx_t start = r * (r + 1) / 2;
-    idx_t c = n - start;            /* 0 <= c <= r */
-
-    return triangle[r][c];
+    seq_t v = bn_to_seq(&T[n][k]);
+    bn_free(&t); bn_free(&b); bn_free(&s);
+    return v;
 }

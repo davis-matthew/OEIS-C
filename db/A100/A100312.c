@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1 for n = 0 a(n) = 2^(n-1) * (n^2 + 5*n + 2) for n > 0
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 23, u64 n <= 53, u128 n <= 115,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 983 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            fewer than 11 non‑zero fourth powers
  * Range:     u8 n <= 18, u16 n <= 4935, u32 n <= 14429, u64 n <= 14429,
  *            u128 n <= 14429, big any n
- * Validated: standard, pass, 69 terms through n = 9511 (2026-11-03)
+ * Validated: full, pass, 14429 terms through n = 14429 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

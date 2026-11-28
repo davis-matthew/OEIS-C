@@ -9,9 +9,9 @@
  *            of “0 1 8 27 64 125 …”). * * The function iterates through
  *            cubes, subtracts their digit counts * until the desired index
  *            falls within the current cube, then extracts * the cor...
- * Range:     u8 n <= 12, u16 n <= 923, u32 n <= 8000, u64 n <= 8000,
+ * Range:     u8 n <= 12, u16 n <= 164, u32 n <= 8000, u64 n <= 8000,
  *            u128 n <= 8000, big any n
- * Validated: standard, pass, 116 terms through n = 6018 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

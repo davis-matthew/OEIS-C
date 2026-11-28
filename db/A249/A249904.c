@@ -7,7 +7,7 @@
  * Formula:   a(n) = μ(n) + σ(n) - n
  * Range:     u8 n <= 143, u16 n <= 25199, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 82 terms through n = 9719 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

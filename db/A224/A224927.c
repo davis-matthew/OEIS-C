@@ -9,9 +9,9 @@
  *            such that floor(f * 10^digits(n)) = n. The fraction is not
  *            required to be reduced; lexicographic order is by numerator then
  *            denominator
- * Range:     u8 n <= 16, u16 n <= 1718, u32 n <= 11000, u64 n <= 11000,
+ * Range:     u8 n <= 16, u16 n <= 331, u32 n <= 11000, u64 n <= 11000,
  *            u128 n <= 11000, big any n
- * Validated: standard, pass, 89 terms through n = 8893 (2026-11-01)
+ * Validated: full, pass, 11000 terms through n = 11000 (2026-11-20)
  * Helpers:   num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

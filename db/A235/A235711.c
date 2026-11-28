@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = A003415(A002620(n))
- * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9772 (2026-11-01)
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 4780, u64 n <= 4663,
+ *            u128 n <= 4435, big n <= 4745
+ * Validated: full, timeout, 4746 terms through n = 4745 (2026-11-20)
  * Helpers:   build_spf
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

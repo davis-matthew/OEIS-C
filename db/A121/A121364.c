@@ -7,7 +7,7 @@
  * Formula:   a(n) = F(n) – F(⌊(n‑1)/2⌋ + 1) (F = Fibonacci)
  * Range:     u8 n <= 13, u16 n <= 24, u32 n <= 47, u64 n <= 93, u128 n <= 186,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 923 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -30,7 +30,8 @@ static void ensure_fib(idx_t n)
         fib_cache[0] = 0;          /* F(0) */
         fib_cache[1] = 1;          /* F(1) */
         fib_last = 1;
-    } else if (fib_last < n) {
+    }
+    if (fib_last < n) {
         size_t sz = (size_t)(n + 1);
         seq_t *tmp = mem_resize(seq_t, fib_cache, sz);
         if (tmp == NULL) { exit(1); }

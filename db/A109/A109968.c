@@ -9,9 +9,9 @@
  *            digits. This DP iterates over the 9 possible digits 1..9. For
  *            each digit we consider all its repdigits (d, dd, ddd, ...) ≤ n
  *            and add the contribution of picking exactly one of them or none
- * Range:     u8 n <= 574, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 8986 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

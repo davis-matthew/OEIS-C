@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = least k ≥ 1 such that 8·n·k + 1 is prime
- * Range:     u8 n <= 12, u16 n <= 1787, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 12, u16 n <= 480, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 101 terms through n = 4991 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

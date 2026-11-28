@@ -9,7 +9,7 @@
  *            (-1)^(k+1) P(n-k^2); a(n) = P(n) + 2*Sum_{k>=1, k^2<=n} P(n-k^2)
  * Range:     u8 n <= 7, u16 n <= 23, u32 n <= 74, u64 n <= 255, u128 n <= 925,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 950 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

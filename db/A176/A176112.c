@@ -8,9 +8,9 @@
  * Formula:   primes p such that A006577(p) (the number of Collatz * steps to
  *            reach 1) is also a prime. The function searches for * these
  *            primes on demand and memoises the results
- * Range:     u8 n <= 6, u16 n <= 35, u32 n <= 4418, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 35, u32 n <= 4270, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 8140 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

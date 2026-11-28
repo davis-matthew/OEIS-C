@@ -10,7 +10,7 @@
  * Formula:   a(n) = 16*5^n - 32*4^n + 24*3^n - 8*2^n + 1
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 12, u64 n <= 25, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

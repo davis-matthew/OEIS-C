@@ -10,7 +10,7 @@
  *            = Sum_{k>=0} q^(k(k+1)/2). This is a weight-6 form on Gamma_0(8)
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 47, u64 n <= 4043,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 45 terms through n = 9250 (2026-11-01)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

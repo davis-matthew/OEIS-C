@@ -8,9 +8,9 @@
  *            multiplicative sum of recursive divisors, with A333926(p^e) = 1
  *            + Sum_{d recursive divisor of e} p^d. Computed by a cached
  *            incremental search
- * Range:     u8 n <= 16, u16 n <= 3617, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 3493, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 7748 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

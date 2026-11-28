@@ -10,7 +10,7 @@
  *            function 1/(1‑x⁵-2x⁶).)
  * Range:     u8 n <= 37, u16 n <= 66, u32 n <= 122, u64 n <= 236,
  *            u128 n <= 464, big any n
- * Validated: standard, pass, 76 terms through n = 940 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

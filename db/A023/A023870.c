@@ -8,7 +8,7 @@
  * Formula:   a(n) = sum over i=1..floor((n+1)/2) of i*prime(n+1-i)
  * Range:     u8 n <= 9, u16 n <= 55, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

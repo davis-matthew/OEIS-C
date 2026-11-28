@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) is the n-th number k such that k^2 + k + 17 is composite
- * Range:     u8 none, u16 n <= 222, u32 n <= 3500, u64 n <= 3500,
+ * Range:     u8 none, u16 n <= 134, u32 n <= 3500, u64 n <= 3500,
  *            u128 n <= 3500, big any n
- * Validated: standard, pass, 77 terms through n = 3249 (2026-11-03)
+ * Validated: full, pass, 3500 terms through n = 3500 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

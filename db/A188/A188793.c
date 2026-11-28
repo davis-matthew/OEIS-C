@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(1)=1, a(2)=5, a(3)=7; for h≥2 a(2h) = 10·3^(h–2) – 1 a(2h+1) =
  *            10·3^(h–2) + 1 (odd n)
- * Range:     u8 n <= 9, u16 n <= 19, u32 n <= 37, u64 n <= 37, u128 n <= 37,
+ * Range:     u8 n <= 9, u16 n <= 19, u32 n <= 41, u64 n <= 81, u128 n <= 161,
  *            big any n
- * Validated: partial, pass, 37 terms through n = 37 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            recurrence yields a(n) = (A006046(n+1)-1)/2, as noted in OEIS
  * Range:     u8 n <= 54, u16 n <= 1865, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9974 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            A000009(m)+A000009(k)=n. Computed by direct enumeration of all
  *            m,k up to a fixed bound. The bound is chosen large enough that
  *            A000009(m) > 10000 for all m > 250, thus covering all n ≤ 10000
- * Range:     u8 none, u16 n <= 695, u32 n <= 30000, u64 n <= 30000,
+ * Range:     u8 none, u16 n <= 380, u32 n <= 30000, u64 n <= 30000,
  *            u128 n <= 30000, big any n
- * Validated: standard, pass, 106 terms through n = 9749 (2026-11-03)
+ * Validated: full, pass, 30001 terms through n = 30000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

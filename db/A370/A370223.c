@@ -9,7 +9,7 @@
  *            Product_{i=1..n} Fibonacci(i)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 67 (2026-11-10)
+ * Validated: full, pass, 68 terms through n = 68 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

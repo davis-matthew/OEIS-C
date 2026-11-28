@@ -9,7 +9,7 @@
  *            sqrt(13), which repeat the pattern 1,1,1,1,6
  * Range:     u8 n <= 9, u16 n <= 16, u32 n <= 31, u64 n <= 63, u128 n <= 124,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 193 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

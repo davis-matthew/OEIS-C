@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) is the n-th positive integer k such that * 2*k - σ(k) +
  *            τ(k) - 1 is a prime number (deficiency + proper divisors)
- * Range:     u8 n <= 12, u16 n <= 927, u32 n <= 49999, u64 n <= 50000,
+ * Range:     u8 n <= 12, u16 n <= 132, u32 n <= 18485, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 86 terms through n = 9466 (2026-11-03)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

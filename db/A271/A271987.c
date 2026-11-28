@@ -7,9 +7,9 @@
  * Formula:   a(0) = 6; For n ≥ 1, a(n) = b_{n+1}(a(n-1)) – 1, where b_k(m) =
  *            Σ_i digit_i(m, k) · (k+1)^i and digit_i(m, k) is the i‑th digit
  *            of m expressed in base k
- * Range:     u8 n <= 232, u16 n <= 381, u32 n <= 381, u64 n <= 381,
+ * Range:     u8 n <= 254, u16 n <= 381, u32 n <= 381, u64 n <= 381,
  *            u128 n <= 381, big any n
- * Validated: standard, pass, 81 terms through n = 369 (2026-11-01)
+ * Validated: full, pass, 382 terms through n = 381 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            every 1 ≤ k ≤ 8. The sequence contains exactly 921 elements
  * Range:     u8 none, u16 none, u32 n <= 921, u64 n <= 921, u128 n <= 921,
  *            big any n
- * Validated: full, pass, 921 terms through n = 921 (2026-11-03)
+ * Validated: full, pass, 921 terms through n = 921 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

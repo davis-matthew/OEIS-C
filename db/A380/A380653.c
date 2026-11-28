@@ -8,7 +8,7 @@
  * Formula:   a(n) = |{j <= n : sopfr(j) = sopfr(n)}|
  * Range:     u8 n <= 65536, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 116 terms through n = 9697 (2026-11-01)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

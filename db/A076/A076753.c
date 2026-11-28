@@ -8,9 +8,9 @@
  * Formula:   a(n) = round( sqrt( (d * σ₂(n) - σ₁(n)²) / (d * (d-1)) ) ) where
  *            d = number of divisors of n, σ₁(n) = sum of divisors, σ₂(n) =
  *            sum of squares of divisors
- * Range:     u8 n <= 5, u16 n <= 39, u32 n <= 5889, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 39, u32 n <= 1763, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9408 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

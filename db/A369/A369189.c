@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{d|n} d * mu(d)^2 * c(d) * where c(d) = 1 if d is a
  *            triangular number, 0 otherwise * (i.e. 8*d+1 is a perfect
  *            square)
- * Range:     u8 n <= 9, u16 n <= 1041, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 9, u16 n <= 2048, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 97 terms through n = 9137 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

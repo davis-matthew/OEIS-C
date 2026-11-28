@@ -11,7 +11,7 @@
  *            a hash of seen tuples
  * Range:     u8 n <= 332, u16 n <= 95307, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 114 terms through n = 8766 (2026-11-10)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

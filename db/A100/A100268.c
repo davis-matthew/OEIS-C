@@ -5,10 +5,10 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 1, u16 n <= 12, u32 n <= 245, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 49 terms through n = 938 (2026-11-01)
- * Helpers:   is_prime_seq
+ * Range:     u8 none, u16 n <= 8, u32 n <= 111, u64 n <= 1000, u128 n <= 1000,
+ *            big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-22)
+ * Helpers:   is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -21,6 +21,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include "../utils/is_prime_seq.h"
+#include "../utils/mem.h"
 
 /* Compute a^4 in seq_t arithmetic. */
 static inline seq_t pow4(uint64_t a)
@@ -74,10 +75,16 @@ static void sift_up(XY *heap, size_t size, size_t i)
     }
 }
 
+/* every term below the completeness bound of the last pass, cached so a
+   b-file run does not redo the search for each n */
+static seq_t *A100268_found = NULL;
+static size_t A100268_nfound = 0;
+
 seq_t a(idx_t n)
 {
     if (n == 0)      /* offset is 1; guard anyway */
         return 0;
+    if ((size_t)n <= A100268_nfound) return A100268_found[n - 1];
 
     unsigned B = 256;          /* starting bound for x and y */
     const unsigned MAX_B = 1 << 16;   /* safety limit */
@@ -100,8 +107,11 @@ seq_t a(idx_t n)
 
         idx_t count = 0;        /* found valid primes so far */
         seq_t result = 0;       /* last valid prime */
+        size_t cap = 1024;
+        seq_t *got = mem_new(seq_t, cap);   /* mem.h: constructs seq_t under big */
+        if (!got) { free(heap); return 0; }
 
-        while (count < n && heapSize > 0) {
+        while (heapSize > 0) {
             /* Extract minimum. */
             XY cur = heap[0];
             heap[0] = heap[--heapSize];
@@ -112,14 +122,24 @@ seq_t a(idx_t n)
             seq_t y4 = pow4(cur.y);
             seq_t p = x4 + y4;
 
-            /* Test the three primality conditions. */
+            /* values from 1 + (B+1)^4 on may be missing pairs with y > B
+               (the old code went on past it and was wrong from a(370)) */
+            if (!(p < (seq_t)1 + pow4((uint64_t)B + 1)))
+                break;
+/* Test the three primality conditions. */
             if (is_prime_seq(p) &&
                 is_prime_seq((seq_t)cur.x * cur.x + (seq_t)cur.y * cur.y) &&
                 is_prime_seq((seq_t)(cur.x + cur.y))) {
+                if ((size_t)count == cap) {
+                    seq_t *g2;
+                    cap *= 2;
+                    g2 = mem_resize(seq_t, got, cap);
+                    if (!g2) { mem_free(got); free(heap); return 0; }
+                    got = g2;
+                }
+                got[count] = p;
                 ++count;
                 result = p;
-                if (count == n)
-                    break;
             }
 
             /* Generate next candidate for the same x. */
@@ -131,14 +151,21 @@ seq_t a(idx_t n)
         }
 
         free(heap);
-
-        if (count >= n)          /* enough terms found */
-            return result;
+        (void)result;
+        if ((size_t)count > A100268_nfound) {
+            if (A100268_found) mem_free(A100268_found);
+            A100268_found = got;
+            A100268_nfound = (size_t)count;
+        } else {
+            mem_free(got);
+        }
+        if ((size_t)n <= A100268_nfound)          /* enough terms found */
+            return A100268_found[n - 1];
 
         /* Not enough terms: enlarge search range. */
         if (B >= MAX_B)
             return 0;            /* should never happen for required n */
 
-        B *= 2;
+        B *= 4;
     }
 }

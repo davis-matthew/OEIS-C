@@ -8,7 +8,7 @@
  *            (4^e-1)/3, m = 3k+1, e = v2(m)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 4, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 11 terms through n = 10 (2026-11-10)
+ * Validated: full, pass, 11 terms through n = 10 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

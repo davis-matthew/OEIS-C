@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^3/2) * Product_{p|n, p prime} (1 - 1/p^2), for n >= 3;
  *            a(1) = 1, a(2) = 6
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 112, u64 n <= 1000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 88, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 60 terms through n = 956 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

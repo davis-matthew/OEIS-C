@@ -5,9 +5,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = |{ m < n : m composite and n^(m-1) ≡ 1 (mod m) }|
- * Range:     u8 n <= 88, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
+ * Range:     u8 n <= 256, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 103 terms through n = 10000 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10001 (2026-11-20)
  * Helpers:   isqrt, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

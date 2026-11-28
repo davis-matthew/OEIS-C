@@ -10,9 +10,9 @@
  *            computes Ramanujan primes up to the needed limit, and counts
  *            unordered pairs that sum to 2·n. The routine is valid C11 and
  *            C++17, using only integer arithmetic
- * Range:     u8 n <= 228, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8412 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,8 +51,13 @@ static void ensure_limit(idx_t limit)
     free(is_prime);   free(pi_arr);   free(diff_arr);
     free(suff_min);   free(ram_list);
 
-    /* Allocate arrays */
-    size_t M = (size_t)limit;
+    /* Allocate arrays. p is a Ramanujan prime when pi(p) - pi(p/2) is the
+       minimum of pi(x) - pi(x/2) over all x >= p; that minimum is taken over
+       [p, M], so M must reach well past the primes that are classified (the
+       old code used M = limit and took primes just below it for Ramanujan
+       primes: a(1607) = 12, not 13). pi(x) - pi(x/2) grows like x/(2 log x),
+       so M = 4 limit + 100 covers every p <= limit. */
+    size_t M = 4 * (size_t)limit + 100;
     is_prime = (uint8_t *)malloc((M + 1) * sizeof(uint8_t));
     pi_arr   = (uint32_t *)malloc((M + 1) * sizeof(uint32_t));
     diff_arr = (uint16_t *)malloc((M + 1) * sizeof(uint16_t));
@@ -92,7 +97,7 @@ static void ensure_limit(idx_t limit)
     ram_list = (uint32_t *)malloc(ram_cap * sizeof(uint32_t));
     if (!ram_list) exit(EXIT_FAILURE);
 
-    for (size_t i = 2; i <= M; ++i) {
+    for (size_t i = 2; i <= (size_t)limit; ++i) {
         if (!is_prime[i]) continue;
         if (diff_arr[i] == suff_min[i]) {
             if (ram_cnt == ram_cap) {

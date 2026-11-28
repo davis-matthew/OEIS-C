@@ -8,7 +8,7 @@
  *            Product_{k=0..n-1} (6*k - 1))
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 7, i64 n <= 13, i128 n <= 26,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 490 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

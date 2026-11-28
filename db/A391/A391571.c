@@ -10,9 +10,9 @@
  * Formula:   a(n) is computed by searching for the smallest odd k>1 such that
  *            the carryless base‑2 division of (n*k) by k is exact; the
  *            function returns the quotient from that division
- * Range:     u8 n <= 28, u16 n <= 4009, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 28, u16 n <= 765, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 95 terms through n = 9693 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

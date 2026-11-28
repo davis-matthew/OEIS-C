@@ -8,7 +8,7 @@
  *            9
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 639 (2026-11-03)
+ * Validated: full, pass, 851 terms through n = 850 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -42,7 +42,7 @@ seq_t a(idx_t n)
         if (required > 1) pell[1] = (seq_t)1;
         p_len = required > 1 ? 2 : 1;
     }
-    else if (p_len <= need) {
+    if (p_len <= need) {
         size_t new_len = required;
         seq_t *tmp = mem_resize(seq_t, pell, new_len);
         if (tmp == NULL) return (seq_t)0;   /* allocation failure */

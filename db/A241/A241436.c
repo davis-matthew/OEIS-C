@@ -16,7 +16,7 @@
  *            Initial values are the first 24 terms of the se...
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 128,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 209 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

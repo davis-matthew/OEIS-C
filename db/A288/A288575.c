@@ -8,7 +8,7 @@
  *            runs of identical bits in the Zeckendorf representation of k
  * Range:     u8 n <= 58, u16 n <= 6674, u32 n <= 28656, u64 n <= 28656,
  *            u128 n <= 28656, big any n
- * Validated: standard, pass, 83 terms through n = 9530 (2026-11-08)
+ * Validated: full, pass, 28657 terms through n = 28656 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

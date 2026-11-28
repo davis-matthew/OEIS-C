@@ -11,7 +11,7 @@
  *            (s-1)*s/2, k = s – n_row, and a(n) = ∑_{d|n_row}σ_k(d)
  * Range:     u8 n <= 31, u16 n <= 69, u32 n <= 175, u64 n <= 441,
  *            u128 n <= 1139, big any n
- * Validated: standard, pass, 82 terms through n = 9731 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

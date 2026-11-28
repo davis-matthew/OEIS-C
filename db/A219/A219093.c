@@ -8,9 +8,9 @@
  * Formula:   a(n) = denominator of the least reduced fraction b/c > 1 where b
  *            and c are divisors of n and b*c divides n. Brute‑force O(τ(n)²)
  *            search, τ(n) = number of divisors
- * Range:     u8 n <= 6774, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 258, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9552 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            T(n-k,x) otherwise
  * Range:     u8 n <= 78, u16 n <= 253, u32 n <= 903, u64 n <= 3403,
  *            u128 n <= 7260, big any n
- * Validated: standard, pass, 107 terms through n = 7006 (2026-11-01)
+ * Validated: full, pass, 7260 terms through n = 7260 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

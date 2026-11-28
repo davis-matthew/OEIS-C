@@ -8,9 +8,9 @@
  *            be subtracted greedily from n^3). Equivalently, starting with v
  *            = n^3 and for m = n−1 down to 1 if m^3 ≤ v then v -= m^3; after
  *            the loop v is a(n)
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1698, u64 n <= 2000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1625, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 91 terms through n = 1830 (2026-11-01)
+ * Validated: full, pass, 1999 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

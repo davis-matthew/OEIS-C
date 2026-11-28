@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 795, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 82, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9135 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -81,6 +81,15 @@ static void ensure_generated(idx_t n) {
     // Sort
     mem_qsort(buf, cnt, sizeof(seq_t), cmp_seq);
     
+    // Only values <= (k_max+1)^8 are complete: a larger one may still be
+    // missing a sum with a part above k_max (the old code kept them all and
+    // was wrong from a(1720) on)
+    {
+        seq_t B = pow8((seq_t)(k_max + 1));
+        idx_t keep = 0;
+        while (keep < cnt && buf[keep] <= B) keep++;
+        cnt = keep;
+    }
     // Deduplicate
     idx_t dedup = 0;
     for (idx_t i = 0; i < cnt; i++) {
@@ -96,7 +105,8 @@ static void ensure_generated(idx_t n) {
 }
 
 seq_t a(idx_t n) {
-    ensure_generated(n);
-    if (n > memo_len) ensure_generated(n * 2);
+    idx_t want = n;
+    ensure_generated(want);
+    while (n > memo_len) { want *= 2; ensure_generated(want); }
     return memo[n - 1];
 }

@@ -9,7 +9,7 @@
  *            A007318(n,k)=C(n,k). Read the triangle row‑wise (offset 0)
  * Range:     u8 n <= 14, u16 n <= 45, u32 n <= 153, u64 n <= 498,
  *            u128 n <= 1776, big any n
- * Validated: standard, pass, 71 terms through n = 5080 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

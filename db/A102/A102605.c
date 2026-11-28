@@ -7,9 +7,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = number of ways to express 2*n+1 as p+q+r with distinct
  *            primes satisfying p < q < r
- * Range:     u8 n <= 190, u16 n <= 6520, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9719 (2026-11-03)
+ * Range:     u8 n <= 190, u16 n <= 6520, u32 n <= 7199, u64 n <= 7228,
+ *            u128 n <= 7288, big n <= 7059
+ * Validated: full, timeout, 7060 terms through n = 7059 (2026-11-20)
  * Helpers:   is_prime_u64, simple_sieve
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            A265905(n) = A265905(n-1) + A153880(A265905(n-1))
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 18, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 52 (2026-11-08)
+ * Validated: full, pass, 52 terms through n = 52 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

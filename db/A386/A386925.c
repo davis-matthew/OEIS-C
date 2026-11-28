@@ -9,9 +9,9 @@
  *            number of divisors of m. The function keeps a divisor‑count
  *            table up to the largest index seen and recomputes it when a
  *            larger n is requested. Complexity: O(n log n) per new maximum n
- * Range:     u8 n <= 8, u16 n <= 37, u32 n <= 1331, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 37, u32 n <= 1025, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9242 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

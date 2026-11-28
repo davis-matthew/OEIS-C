@@ -9,9 +9,9 @@
  *            S(r) = Σ_{k=0}^{r} A000041(k) > n. A000041(k) is the partition
  *            function p(k). The triangle is formed by writing the first p(k)
  *            positive integers in row k
- * Range:     u8 n <= 96, u16 n <= 11731, u32 n <= 11731, u64 n <= 11731,
+ * Range:     u8 n <= 194, u16 n <= 11731, u32 n <= 11731, u64 n <= 11731,
  *            u128 n <= 11731, big any n
- * Validated: standard, pass, 113 terms through n = 9586 (2026-11-03)
+ * Validated: full, pass, 11732 terms through n = 11731 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

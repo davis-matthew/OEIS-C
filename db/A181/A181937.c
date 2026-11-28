@@ -11,7 +11,7 @@
  *            by antidiagonals “upwards”. The sequence begins a(0)=1
  * Range:     u8 n <= 34, u16 n <= 76, u32 n <= 151, u64 n <= 349,
  *            u128 n <= 818, big any n
- * Validated: standard, pass, 94 terms through n = 8814 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

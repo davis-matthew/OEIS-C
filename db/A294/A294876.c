@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{d|n , d>1} prime(gcd(d , n/d)) (OEIS A294876)
  * Range:     u8 n <= 23, u16 n <= 71, u32 n <= 143, u64 n <= 719,
  *            u128 n <= 3599, big any n
- * Validated: standard, pass, 108 terms through n = 9839 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

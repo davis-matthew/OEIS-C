@@ -11,7 +11,7 @@
  *            (1/(2^(n+1) n!)) * Sum_{g in B_n} 2^c(g) * (1 + [all...
  * Range:     u8 n <= 4, u16 n <= 4, u32 n <= 5, u64 n <= 6, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 11 terms through n = 11 (2026-11-01)
+ * Validated: full, pass, 11 terms through n = 11 (2026-11-20)
  * Helpers:   gcd_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

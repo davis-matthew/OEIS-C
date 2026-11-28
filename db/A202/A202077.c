@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (230*n^4 + 552*n^3 + 424*n^2 + 96*n) / 384 for n even
  *            a(n) = (230*n^4 + 368*n^3 + 148*n^2 + 16*n + 6) / 384 for n odd
- * Range:     u8 none, u16 n <= 3, u32 n <= 67, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 65, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

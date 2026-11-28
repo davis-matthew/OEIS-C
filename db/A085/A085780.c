@@ -8,9 +8,9 @@
  *            where T(k)=k*(k+1)/2 for k≥0, sorted increasingly. The function
  *            builds a static cache of the first ≈10 000 such numbers on its
  *            first call and returns the requested term
- * Range:     u8 n <= 1, u16 n <= 16, u32 n <= 7381, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 16, u32 n <= 6604, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9028 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

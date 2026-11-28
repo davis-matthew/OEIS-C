@@ -8,7 +8,7 @@
  * Formula:   a(n) = n - 2*A003415(n) (arithmetic derivative of n)
  * Range:     i8 n <= 47, i16 n <= 4095, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 90 terms through n = 8741 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

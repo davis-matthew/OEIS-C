@@ -9,9 +9,9 @@
  *            find the minimal m such that C(m) = m + ⌊√m⌋(⌊√m⌋−1)/2 ≥ n,
  *            where C(m) is the cumulative length of the sequence up to and
  *            including the block for m. If m is a perfect squa...
- * Range:     u8 n <= 375, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 236, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 8651 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            Sum_{k=0..floor(n/2)} C(n,2k)*C(2k,k)*C(n-1+k,k)*2^(n-2k)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 8, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 152 (2026-11-07)
+ * Validated: full, pass, 160 terms through n = 160 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

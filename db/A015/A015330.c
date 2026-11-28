@@ -8,7 +8,7 @@
  *            ∏_{i=0}^{5} (1 - (-7)^{\,n-i}) / (1 - (-7)^{\,i+1})
  * Range:     u8 none, u16 none, u32 n <= 6, u64 n <= 9, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 170 (2026-11-01)
+ * Validated: full, pass, 195 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

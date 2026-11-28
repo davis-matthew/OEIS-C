@@ -8,8 +8,8 @@
  * Keywords:  nonn, easy, nice, changed
  * Formula:   Product_{k>=1} (1 + x^(2*k-1)), coefficients of x^n
  * Range:     u8 n <= 63, u16 n <= 164, u32 n <= 487, u64 n <= 1605,
- *            u128 n <= 5684, big any n
- * Validated: standard, pass, 86 terms through n = 9981 (2026-11-03)
+ *            u128 n <= 5684, big n <= 4053
+ * Validated: full, timeout, 4054 terms through n = 4053 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

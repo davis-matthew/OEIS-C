@@ -10,9 +10,9 @@
  *            * a(1) corresponds to January 1, 2000 which is a Saturday (index
  *            6). * This implementation computes the year‑month from n and
  *            counts the * number of days elapsed since...
- * Range:     u8 n <= 9, u16 n <= 2541, u32 n <= 4800, u64 n <= 4800,
+ * Range:     u8 n <= 9, u16 n <= 2154, u32 n <= 4800, u64 n <= 4800,
  *            u128 n <= 4800, big any n
- * Validated: standard, pass, 121 terms through n = 4475 (2026-11-01)
+ * Validated: full, pass, 4800 terms through n = 4800 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

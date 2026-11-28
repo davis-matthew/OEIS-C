@@ -7,8 +7,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = 2*A117204(n) + 1
  * Range:     u8 n <= 65, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9961 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5300
+ * Validated: full, timeout, 5300 terms through n = 5300 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            a(n) is p_n
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 15, u64 n <= 34, u128 n <= 69,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -38,7 +38,7 @@ static idx_t last_cached = (idx_t)-1;   /* -1 means no value cached yet */
 seq_t a(idx_t n)
 {
     /* Ensure cache[0] is initialized when n == 0. */
-    if (n == 0) {
+    if (n == 0 || last_cached == (idx_t)-1) {
         if (last_cached == (idx_t)-1) {
             if (cache_cap < 1) {
                 cache_cap = 1;
@@ -47,7 +47,7 @@ seq_t a(idx_t n)
             cache[0] = a0_val;
             last_cached = 0;
         }
-        return cache[0];
+        if (n == 0) return cache[0];
     }
 
     /* Return cached value if already computed. */

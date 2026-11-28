@@ -8,7 +8,7 @@
  *            a(1) = 2, a(2) = 5. The recurrence applies for n ≥ 3
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 22, u64 n <= 45, u128 n <= 91,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 1749 (2026-11-03)
+ * Validated: full, pass, 2355 terms through n = 2354 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

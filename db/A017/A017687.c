@@ -4,88 +4,44 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = numerator of sum_{d|n} 1/d^12
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 6, u64 n <= 40, u128 n <= 1625,
+ * Formula:   a(n) = numerator of sigma_12(n)/n^12 in lowest terms
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 6, u64 n <= 40, u128 n <= 1626,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 9441 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* Computes p^exp, exp <= 255, using seq_t multiplication.
-   On built-in integer seq_t this may overflow; such
-   values never produce a valid sequence term for 64‑bit builds. */
-static inline seq_t pow_uint(seq_t base, unsigned exp)
-{
-    seq_t res = 1;
-    while (exp) {
-        if (exp & 1) res = res * base;
-        base = base * base;
-        exp >>= 1;
-    }
-    return res;
-}
-
-/* Return the nth term of sequence A017687. */
+/* sigma_{-k}(n) = sigma_k(n) / n^k with k = 12; reduced exactly with
+   multi-limb arithmetic, then folded into seq_t (exact mod 2^w). */
 seq_t a(idx_t n)
 {
-    /* Handle n==1 separately (no prime factors). */
-    if (n == 1) return 1;
-
-    /* Factor n using simple trial division. */
-    uint64_t m     = (uint64_t)n;
-    uint64_t primes[64];
-    uint64_t exps  [64];
-    size_t   pc    = 0;
-
-    for (uint64_t p = 2; p <= m / p; ++p) {
-        if (m % p == 0) {
-            uint64_t e = 0;
-            while (m % p == 0) {
-                m /= p;
-                ++e;
-            }
-            primes[pc] = p;
-            exps[pc]  = e;
-            ++pc;
-        }
+    const uint64_t K = 12;
+    uint64_t m = (uint64_t)n;
+    bn s = {0}, nk = {0}, g = {0}, q = {0}, t = {0}, pk = {0};
+    bn_set_u64(&s, 1);
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        uint64_t e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        bn_pow_u64(&pk, p, K);                 /* 1 + p^K + ... + p^(eK) */
+        bn_set_u64(&t, 1);
+        bn sum = {0};
+        bn_set_u64(&sum, 1);
+        for (uint64_t j = 1; j <= e; j++) { bn_mul(&t, &t, &pk); bn_add(&sum, &sum, &t); }
+        bn_mul(&s, &s, &sum);
+        bn_free(&sum);
     }
-    if (m > 1) {
-        primes[pc] = m;
-        exps[pc]  = 1;
-        ++pc;
-    }
-
-    const seq_t K   = 12;          /* exponent of the divisor sum */
-    seq_t       sigma = 1;         /* sigma_12(n) */
-
-    for (size_t i = 0; i < pc; ++i) {
-        seq_t base = (seq_t)primes[i];
-        seq_t e    = (seq_t)exps[i];
-
-        /* Compute p^12 once. */
-        seq_t pk = pow_uint(base, (unsigned)K);
-
-        /* Compute sigma of p^e: 1 + p^12 + p^(2*12) + ... + p^(e*12). */
-        seq_t term  = 1;
-        seq_t cur   = 1;
-        for (seq_t j = 0; j < e; ++j) {
-            cur   = cur * pk;
-            term  = term + cur;
-        }
-
-        sigma = sigma * term;
-    }
-
-    /* Denominator n^12 */
-    seq_t denom_n = pow_uint((seq_t)n, (unsigned)K);
-
-    /* Reduce fraction sigma/denom_n. */
-    seq_t g = gcd(sigma, denom_n);
-    return sigma / g;
+    bn_pow_u64(&nk, (uint64_t)n, K);
+    bn_gcd(&g, &s, &nk);
+    bn_divmod(&q, NULL, &s, &g);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&s); bn_free(&nk); bn_free(&g); bn_free(&q); bn_free(&t); bn_free(&pk);
+    return v;
 }

@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of primes p < n such that * pi(n-p) - 1 and
  *            pi(n-p) + 1 are both prime * (where pi(.) is the prime-counting
  *            function A000720)
- * Range:     u8 n <= 2255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1658, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9656 (2026-11-02)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ((24*n^3 + 60*n^2 + 50*n + 5)*a(n‑1) + (12*n^2 + 24*n +
  *            1)*a(n‑2))/(12*n^2 – 11), with a(0)=1, a(1)=65
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 24,
+ * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 392 (2026-11-03)
+ * Validated: full, pass, 402 terms through n = 401 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  *            integer representations of n as Σ_{d|48} d·k_d² with k_d∈ℤ,
  *            counting signs separately
  * Range:     u8 n <= 20, u16 n <= 95, u32 n <= 1485, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9536 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7469
+ * Validated: full, timeout, 7470 terms through n = 7469 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

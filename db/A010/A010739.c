@@ -9,7 +9,7 @@
  *            the generating‑function relation A(x)=1+2x+x²*A(x/(1+x))/(1+x)
  * Range:     i8 n <= 8, i16 n <= 12, i32 n <= 19, i64 n <= 31, i128 n <= 51,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 616 (2026-11-03)
+ * Validated: full, pass, 651 terms through n = 650 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

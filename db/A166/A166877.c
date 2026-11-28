@@ -11,7 +11,7 @@
  *            G(t)=(t^13+2t^12+⋯+2t+1)/(10t^13−4t^12−⋯−4t+1)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 27, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 473 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

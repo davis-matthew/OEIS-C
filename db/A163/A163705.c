@@ -12,7 +12,7 @@
  *            a(7)=1064, a(8)=2359, a(9)=5144, * a(10)=11091, a(11)=23739
  * Range:     u8 n <= 5, u16 n <= 12, u32 n <= 27, u64 n <= 56, u128 n <= 116,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 976 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,7 +49,8 @@ seq_t a(idx_t n)
         cache[11] = 23739;
 
         size = 12;               /* indices 0..11 are initialized */
-    } else if ((idx_t)size <= n) { /* need more terms? */
+    }
+    if ((idx_t)size <= n) {        /* need more terms? */
         /* grow allocation to at least n+1 elements */
         seq_t *tmp = mem_resize(seq_t, cache, (n + 1));
         if (!tmp) return 0;      /* allocation failure – return 0 as fallback */

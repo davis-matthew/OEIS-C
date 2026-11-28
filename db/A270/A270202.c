@@ -10,7 +10,7 @@
  *            non-multiple/multiple of 3 (computed by sieve)
  * Range:     u8 n <= 30, u16 n <= 2046, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 96 terms through n = 8153 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            an incrementally updated difference-table diagonal
  * Range:     i8 n <= 9, i16 n <= 17, i32 n <= 34, i64 n <= 64, i128 n <= 128,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 3103 (2026-11-03)
+ * Validated: full, pass, 3321 terms through n = 3321 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

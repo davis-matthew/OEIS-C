@@ -8,7 +8,7 @@
  * Formula:   a(n) = sum_{k=1..n} digit_product(k) (OEIS A217627)
  * Range:     u8 n <= 36, u16 n <= 851, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9386 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            fixed point (A349194(x) = x); -1 if it never terminates (cycle
  *            or divergence). A349194(x) = Prod_{i=1..len(x)} (sum of first i
  *            digits of x)
- * Range:     u8 n <= 265, u16 n <= 378, u32 n <= 378, u64 n <= 378,
+ * Range:     u8 n <= 255, u16 n <= 378, u32 n <= 378, u64 n <= 378,
  *            u128 n <= 378, big any n
- * Validated: standard, pass, 106 terms through n = 370 (2026-11-10)
+ * Validated: full, pass, 378 terms through n = 378 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

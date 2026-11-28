@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+1,4) + binomial(n+1,3) - binomial(n+1,2)
  * Range:     u8 n <= 8, u16 n <= 35, u32 n <= 566, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 56 terms through n = 9535 (2026-11-01)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

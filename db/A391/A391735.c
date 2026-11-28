@@ -10,9 +10,9 @@
  *            number i * such that i divides the carryless base‑2 product of n
  *            and i) by descending * antidiagonals. The code computes a(n) for
  *            any n ≥ 1. * * Sequence definition from OEIS A391735
- * Range:     u8 n <= 204, u16 n <= 3500, u32 n <= 10440, u64 n <= 10440,
+ * Range:     u8 n <= 109, u16 n <= 834, u32 n <= 10440, u64 n <= 10440,
  *            u128 n <= 10440, big any n
- * Validated: standard, pass, 107 terms through n = 8981 (2026-11-01)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

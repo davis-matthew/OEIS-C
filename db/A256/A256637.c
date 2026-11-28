@@ -10,7 +10,7 @@
  *            eta(q^2)*eta(q^12)^3
  * Range:     i8 n <= 65, i16 n <= 199, i32 n <= 653, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

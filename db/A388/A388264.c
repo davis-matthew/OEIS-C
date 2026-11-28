@@ -12,7 +12,7 @@
  *            of the full primorial values
  * Range:     u8 n <= 19, u16 n <= 111, u32 n <= 1001, u64 n <= 9191,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 98 terms through n = 9325 (2026-11-01)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

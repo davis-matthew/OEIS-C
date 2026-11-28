@@ -7,8 +7,8 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = [x^n y^9] 1/Product_{j>=2} (1‑y*x^A002113(j))
  * Range:     u8 n <= 27, u16 n <= 304, u32 n <= 3783, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9515 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7723
+ * Validated: full, timeout, 7724 terms through n = 7723 (2026-11-20)
  * Helpers:   is_palindrome_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

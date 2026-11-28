@@ -9,9 +9,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = ceil(m*n/3), where (m,n) are obtained from n by mapping
  *            the antidiagonal order of the array R(m,n) with m,n>=1
- * Range:     u8 n <= 955, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 480, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 107 terms through n = 9643 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

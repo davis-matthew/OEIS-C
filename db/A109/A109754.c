@@ -10,7 +10,7 @@
  *            output a(d,0), a(d‑1,1), … , a(0,d)
  * Range:     u8 n <= 116, u16 n <= 348, u32 n <= 1222, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 94 terms through n = 1221 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   fibonacci
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = ((-1)^(1+n) + 2^(2+n) + ((-1)^n + 2^(1+n))*n) / 3
  * Range:     u8 n <= 5, u16 n <= 12, u32 n <= 27, u64 n <= 58, u128 n <= 120,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 205 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

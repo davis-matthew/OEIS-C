@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = smallest k ≥ 1 such that the concatenation (n + k)||k is
  *            prime
- * Range:     u8 n <= 10, u16 n <= 1242, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 605, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 9665 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, is_prime_u64, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

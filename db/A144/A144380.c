@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (1/162)*( 8*10^(n+3) - 30*(3*n +8)*7^(n+2) + 6*(9*n^2
  *            +39*n +40)*4^(n+2) - (27*n^3 +135*n^2 +198*n +80))
- * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 8, u64 n <= 17, u128 n <= 35,
+ * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 8, u64 n <= 17, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 937 (2026-11-01)
+ * Validated: full, pass, 990 terms through n = 990 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

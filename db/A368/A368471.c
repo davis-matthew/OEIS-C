@@ -9,9 +9,9 @@
  * Formula:   a(n) = Π_{p^e‖n} ((p^(e+2) – p)/(p^2 – 1) + 1) if e is odd, 1
  *            otherwise. (A350389(n) is the largest unitary divisor of n that
  *            is exponentially odd.)
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 4422, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9968 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

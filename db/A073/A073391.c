@@ -9,7 +9,7 @@
  *            binomial(n-k+4,4)*binomial(n-k,k)*2^(n-k)
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 14, u64 n <= 34, u128 n <= 75,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 436 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

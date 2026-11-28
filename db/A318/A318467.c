@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = 2*n XOR σ(n) (σ(n) = sum of all positive divisors of n)
- * Range:     u8 n <= 16, u16 n <= 1366, u32 n <= 65536, u64 n <= 65537,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 65536, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 96 terms through n = 9837 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            computed by a sieve of largest prime factors with doubling limit
  * Range:     u8 none, u16 n <= 8485, u32 n <= 12096, u64 n <= 12096,
  *            u128 n <= 12096, big any n
- * Validated: standard, pass, 81 terms through n = 8940 (2026-11-08)
+ * Validated: full, pass, 12096 terms through n = 12096 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

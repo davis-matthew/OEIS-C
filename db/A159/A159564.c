@@ -7,7 +7,7 @@
  * Formula:   a(n) = 19^n * Hermite(n, 1/19)
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 5, i64 n <= 11, i128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 334 (2026-11-01)
+ * Validated: full, pass, 398 terms through n = 397 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

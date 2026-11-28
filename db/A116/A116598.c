@@ -12,7 +12,7 @@
  *            T(r,c), where - if c == r, T(r,r) = 1 - otherwise T(r,c) =...
  * Range:     u8 n <= 299, u16 n <= 1595, u32 n <= 10010, u64 n <= 10010,
  *            u128 n <= 10010, big any n
- * Validated: standard, pass, 121 terms through n = 8976 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
  * Formula:   a(n) = (bigomega(sigma(n)) == omega(n) ? 1 : 0)
- * Range:     u8 n <= 7345, u16 n <= 102400, u32 n <= 102400, u64 n <= 102400,
+ * Range:     u8 n <= 135, u16 n <= 18719, u32 n <= 102400, u64 n <= 102400,
  *            u128 n <= 102400, big any n
- * Validated: standard, pass, 121 terms through n = 8762 (2026-11-01)
+ * Validated: full, pass, 102400 terms through n = 102400 (2026-11-20)
  * Helpers:   bigomega, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            reducibles
  * Range:     u8 n <= 243, u16 n <= 15005, u32 n <= 15005, u64 n <= 15005,
  *            u128 n <= 15005, big any n
- * Validated: standard, pass, 92 terms through n = 9950 (2026-11-07)
+ * Validated: full, pass, 15005 terms through n = 15005 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

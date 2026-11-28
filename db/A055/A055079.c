@@ -4,96 +4,81 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, nice
- * Formula:   a(n) is the smallest integer k such that d(k) - ω(k) = n, where
- *            d(k) is the number of divisors of k and ω(k) is the number of
- *            distinct prime divisors of k. The function uses a depth‑first
- *            search over prime exponent patterns, keeping exponents
- *            non‑increasing so that the smallest admissible number...
+ * Formula:   a(n) = least m with tau(m) - omega(m) = n: m = Prod prime(i)^(f_i - 1) over
+ *            factorisations n + k = f_1 ... f_k (f_1 >= ... >= f_k >= 2), any k; a(1) = 1
  * Range:     u8 n <= 10, u16 n <= 34, u32 n <= 34, u64 n <= 70, u128 n <= 190,
  *            big any n
- * Validated: standard, pass, 62 terms through n = 4363 (2026-11-01)
- * Helpers:   ipow_u64_idx
+ * Validated: full, pass, 4438 terms through n = 4438 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
 #include <stdint.h>
-#include <stddef.h>
-
-/* Helper functions supplied by the build. */
 #include <stdlib.h>
-#include <string.h>
-#include "../utils/ipow_u64_idx.h"
+#include <math.h>
+#include "../utils/bignum.h"
 
-/* Helper: safe multiplication for seq_t */
-static inline seq_t seq_mul(seq_t a, seq_t b) {
-    return a * b;
+/* m with k distinct primes has tau(m) - k nonprime divisors, so tau(m) = n + k
+   with exactly k factors; the least such m puts non-increasing exponents on
+   2, 3, 5, ...  Candidates are compared by log, exactly when within 1e-6. */
+static uint32_t P[64];
+static double LP[64];
+static uint32_t ex[64], bex[64];
+static int bdepth;
+static double blog;
+
+static void build(bn *x, const uint32_t *e, int d)
+{
+    bn_set_u64(x, 1);
+    for (int i = 0; i < d; i++)
+        for (uint32_t j = 0; j + 1 < e[i]; j++) bn_mul_u32(x, P[i]);
 }
 
-/* comparison function for qsort */
-static int cmp_seq_t(const void *p1, const void *p2)
+static void rec(uint64_t rem, uint64_t maxf, int depth, int want, double lg)
 {
-    const seq_t *x = (const seq_t *)p1;
-    const seq_t *y = (const seq_t *)p2;
-    if (*x < *y) return -1;
-    if (*y < *x) return 1;
-    return 0;
-}
-
-/* List of the first sixteen primes – enough for  n ≤ 10 000. */
-static const uint64_t primes[] = {
-    2ULL,  3ULL,  5ULL,  7ULL, 11ULL, 13ULL, 17ULL, 19ULL,
-    23ULL, 29ULL, 31ULL, 37ULL, 41ULL, 43ULL, 47ULL, 53ULL
-};
-static const size_t NUM_PRIMES = sizeof(primes) / sizeof(primes[0]);
-
-/* Recursive depth‑first search for the minimal number. */
-static void dfs(idx_t target,      /* n */
-                idx_t prime_idx,   /* index of current prime      */
-                idx_t last_exp,    /* maximum exponent allowed (non‑increasing) */
-                idx_t dprod,       /* current divisor product ∏(ei+1)   */
-                idx_t depth,       /* number of distinct primes so far   */
-                seq_t value,       /* current product of primes^ei      */
-                seq_t *best,       /* pointer to best value found so far */
-                bool *found)       /* whether a candidate was found    */
-{
-    if (prime_idx >= NUM_PRIMES)
-        return;
-
-    for (idx_t e = 1; e <= last_exp; ++e) {
-        idx_t new_dprod = dprod * (e + 1);
-        idx_t new_depth = depth + 1;
-        idx_t n_val = new_dprod - new_depth;
-        if (n_val > target)
-            break;                      /* further exponents increase n_val */
-
-        seq_t exp_pow  = ipow_u64_idx(primes[prime_idx], e);
-        seq_t new_val  = seq_mul(value, exp_pow);
-
-        if (*found && cmp_seq_t(&new_val, best) >= 0)
-            break;                      /* any larger e will give an even larger value */
-
-        if (n_val == target) {
-            if (!*found || cmp_seq_t(&new_val, best) < 0) {
-                *best  = new_val;
-                *found = true;
-            }
-        } else { /* n_val < target */
-            dfs(target, prime_idx + 1, e, new_dprod, new_depth, new_val, best, found);
+    if (rem == 1) {
+        if (depth != want) return;
+        int better;
+        if (bdepth < 0 || lg < blog - 1e-6) better = 1;
+        else if (lg > blog + 1e-6) better = 0;
+        else {
+            bn x = {0}, y = {0};
+            build(&x, ex, depth); build(&y, bex, bdepth);
+            better = bn_cmp(&x, &y) < 0;
+            bn_free(&x); bn_free(&y);
         }
+        if (better) { blog = lg; bdepth = depth; for (int i = 0; i < depth; i++) bex[i] = ex[i]; }
+        return;
+    }
+    if (depth >= want) return;
+    for (uint64_t f = rem < maxf ? rem : maxf; f >= 2; f--) {
+        if (rem % f) continue;
+        double nl = lg + (double)(f - 1) * LP[depth];
+        if (bdepth >= 0 && nl > blog + 1e-6) continue;
+        ex[depth] = (uint32_t)f;
+        rec(rem / f, f, depth + 1, want, nl);
     }
 }
 
-/* Main sequence function. */
 seq_t a(idx_t n)
 {
-    if (n == 1)                 /* the trivial case: 1 has exactly one nonprime divisor (itself) */
-        return (seq_t)1;
-
-    seq_t best = 0;
-    bool found = false;
-    /* Start DFS with an unbounded initial exponent (at most n+1). */
-    dfs(n, 0, n, 1, 0, (seq_t)1, &best, &found);
-    return best;                 /* a solution always exists for n ≥ 1 */
+    if (!P[0]) {
+        int c = 0;
+        for (uint32_t p = 2; c < 64; p++) {
+            int pr = 1;
+            for (uint32_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; }
+            if (pr) { P[c] = p; LP[c] = log((double)p); c++; }
+        }
+    }
+    uint64_t N = (uint64_t)n;
+    if (N == 1) return 1;
+    bdepth = -1;
+    for (int k = 1; k < 64 && ((uint64_t)1 << k) <= N + (uint64_t)k; k++)  /* k factors >= 2 */
+        rec(N + (uint64_t)k, N + (uint64_t)k, 0, k, 0.0);
+    bn x = {0};
+    build(&x, bex, bdepth);
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

@@ -13,7 +13,7 @@
  *            and sign: sign * alternates with n, and mag...
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 21, u64 n <= 36, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 475 (2026-11-03)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -56,7 +56,8 @@ static void ensure_c(idx_t max_n)
         c_sign[0] = 1;
         pow_of_two = (seq_t)1;            /* 2^0 */
         c_len = 1;
-    } else {
+    }
+    {
         c_val  = mem_resize(seq_t, c_val, (max_n + 1));
         c_sign = (int  *)realloc(c_sign, (max_n + 1) * sizeof(int));
         if (!c_val || !c_sign) abort();

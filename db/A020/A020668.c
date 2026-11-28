@@ -10,7 +10,7 @@
  *            larger n is requested
  * Range:     u8 n <= 72, u16 n <= 7500, u32 n <= 7500, u64 n <= 7500,
  *            u128 n <= 7500, big any n
- * Validated: standard, pass, 79 terms through n = 7071 (2026-11-03)
+ * Validated: full, pass, 7500 terms through n = 7500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

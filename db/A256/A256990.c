@@ -7,9 +7,9 @@
  * Formula:   a(1) = 0; for n > 1, if n is not in the image of f(m) = 2m -
  *            popcount(m) (A005187), a(n) = n - h where h = max{m : f(m) <= n}
  *            (its index in A055938); else n = f(h) and a(n) = a(h)
- * Range:     u8 n <= 400, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 171, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 105 terms through n = 7738 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

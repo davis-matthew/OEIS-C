@@ -10,7 +10,7 @@
  *            the classic “smooth numbers” algorithm
  * Range:     u8 n <= 6, u16 n <= 21, u32 n <= 73, u64 n <= 269,
  *            u128 n <= 1030, big any n
- * Validated: standard, pass, 52 terms through n = 9923 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

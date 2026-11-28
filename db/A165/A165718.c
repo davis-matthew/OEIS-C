@@ -7,9 +7,9 @@
  * Formula:   a(n) = (3*n^2 + 14*n) / 8 if n is even a(n) = (3*n^2 + 16*n + 5)
  *            / 8 if n is odd This implements sequence A165718 (Integers of
  *            the form k*(k+7)/6)
- * Range:     u8 n <= 15, u16 n <= 257, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 849 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

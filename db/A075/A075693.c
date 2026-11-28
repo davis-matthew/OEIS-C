@@ -6,9 +6,9 @@
  * Keywords:  easy, sign, base
  * Formula:   a(n) = A018248(n) - A018247(n) (difference of the two 10‑adic
  *            automorphic numbers)
- * Range:     i8 n <= 9999, i16 n <= 9999, i32 n <= 9999, i64 n <= 9999,
- *            i128 n <= 9999, big any n
- * Validated: standard, pass, 100 terms through n = 9525 (2026-11-01)
+ * Range:     i8 n <= 6048, i16 n <= 6048, i32 n <= 6035, i64 n <= 6049,
+ *            i128 n <= 6068, big n <= 6039
+ * Validated: full, timeout, 6040 terms through n = 6039 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

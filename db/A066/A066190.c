@@ -12,7 +12,7 @@
  *            implementation uses static storage so successive...
  * Range:     u8 n <= 25, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 962 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -33,6 +33,7 @@ static seq_t *build_terms(idx_t target_n, idx_t *terms_len, idx_t *limit_ptr)
     /* Grow until we have at least target_n terms */
     while (len < target_n) {
         limit <<= 1;                                 /* double the limit */
+        len = 0;                                     /* each pass collects from scratch */
 
         /* Allocate array of sums of even proper divisors (initialized to 0) */
         seq_t *sum_even = mem_new(seq_t, (size_t)(limit + 1));

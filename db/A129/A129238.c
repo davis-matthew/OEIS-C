@@ -9,7 +9,7 @@
  *            A000166)
  * Range:     u8 n <= 13, u16 n <= 15, u32 n <= 19, u64 n <= 26, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 173 (2026-11-01)
+ * Validated: full, pass, 190 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

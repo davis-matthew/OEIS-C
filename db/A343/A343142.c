@@ -11,7 +11,7 @@
  *            (e = +-1), which gives q*(r^2 - j) = j*t -...
  * Range:     u8 n <= 15, u16 n <= 107, u32 n <= 450, u64 n <= 450,
  *            u128 n <= 450, big any n
- * Validated: standard, pass, 70 terms through n = 446 (2026-11-10)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   is_prime_u64, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{k=0..floor(n/3)} k^(n-3*k)/(n-3*k)!
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 367 (2026-11-01)
+ * Validated: full, pass, 432 terms through n = 431 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

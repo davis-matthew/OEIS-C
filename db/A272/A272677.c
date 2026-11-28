@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of digits of A018796(n) minus digits of n;
  *            computed by search: a(n) = least k >= 0 such that [n*10^k,
  *            (n+1)*10^k - 1] contains a square (a(0) = 0)
- * Range:     u8 n <= 4, u16 n <= 1570, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 4, u16 n <= 130, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 106 terms through n = 8083 (2026-11-07)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

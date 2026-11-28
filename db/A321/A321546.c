@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} (-1)^(d-1) * d^7
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 21, i64 n <= 511,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 45 terms through n = 9025 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

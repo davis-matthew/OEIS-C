@@ -9,7 +9,7 @@
  *            floor((sqrt(1 + 4*(p(n)+2)) – 1) / 2)
  * Range:     i8 n <= 663, i16 n <= 9601, i32 n <= 9601, i64 n <= 9601,
  *            i128 n <= 9601, big any n
- * Validated: standard, pass, 89 terms through n = 9547 (2026-11-01)
+ * Validated: full, pass, 9600 terms through n = 9601 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

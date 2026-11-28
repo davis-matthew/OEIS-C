@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if the odd part of n satisfies Korselt's criterion
  *            (square‑free and (p-1)|(n-1) for every prime divisor p), 0
  *            otherwise
- * Range:     u8 n <= 551, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9491 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

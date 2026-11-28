@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..floor((n+1)/2)} Fibonacci(k)*A023533(n+1-k)
  * Range:     u8 n <= 32, u16 n <= 58, u32 n <= 102, u64 n <= 212,
  *            u128 n <= 405, big any n
- * Validated: standard, pass, 77 terms through n = 4732 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

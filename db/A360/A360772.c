@@ -8,8 +8,8 @@
  * Formula:   a(n) = nth distinct value of the set * { (Fib(2k+1))^m : k≥0,
  *            m≥1 } ∪ * { (Fib(2k))^(2m) : k≥1, m≥1, Fib(2k)≠0 }
  * Range:     u8 n <= 18, u16 n <= 46, u32 n <= 114, u64 n <= 274,
- *            u128 n <= 615, big any n
- * Validated: standard, pass, 65 terms through n = 987 (2026-11-03)
+ *            u128 n <= 570, big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

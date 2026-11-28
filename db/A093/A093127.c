@@ -8,8 +8,8 @@
  *            Narayana(m,k) = binomial(m,k)*binomial(m,k-1)/m * a(n) is
  *            obtained by reading the triangle by rows
  * Range:     u8 n <= 26, u16 n <= 75, u32 n <= 216, u64 n <= 715,
- *            u128 n <= 2574, big any n
- * Validated: standard, pass, 80 terms through n = 2451 (2026-11-01)
+ *            u128 n <= 2232, big any n
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,17 +35,25 @@ static inline seq_t cum_inc(idx_t r)
  *   N(m,k) = N(m,k-1) * (m-k+2)*(m-k+1) / (k*(k-1))
  * All intermediate arithmetic is done in unsigned __int128 to
  * avoid overflow while the final result fits in seq_t. */
-static inline seq_t narayana(idx_t m, idx_t k)
+#ifdef __cplusplus
+typedef seq_t W128;          /* big: exact */
+#else
+typedef unsigned __int128 W128;   /* fixed widths: headroom for the u64 build */
+#endif
+/* (under big the old unsigned __int128 intermediates cut values past 2^128) */
+/* in W128: a difference that fits in 64 bits can come from Narayana numbers
+   that do not (the u64 build was off by one from a(832)) */
+static inline W128 narayana(idx_t m, idx_t k)
 {
     if (k == 0 || k > m)
         return 0;
-    seq_t N = 1;
+    W128 N = 1;
     for (idx_t i = 2; i <= k; ++i) {
-        unsigned __int128 num = (unsigned __int128)N;
-        num *= (m - i + 2);
-        num *= (m - i + 1);
-        unsigned __int128 den = (unsigned __int128)i * (i - 1);
-        N = (seq_t)(num / den);           /* exact integer division */
+        W128 num = (W128)N;
+        num *= (W128)(m - i + 2);
+        num *= (W128)(m - i + 1);
+        W128 den = (W128)i * (W128)(i - 1);
+        N = num / den;                    /* exact integer division */
     }
     return N;
 }
@@ -66,7 +74,7 @@ seq_t a(idx_t n)
     idx_t k = (idx_t)k_seq;
 
     /* compute the triangle entry T(r,k) */
-    seq_t t1 = narayana(r - k + 2, k + 1);
-    seq_t t2 = narayana(r - k + 1, k);
-    return t1 - t2;
+    W128 t1 = narayana(r - k + 2, k + 1);
+    W128 t2 = narayana(r - k + 1, k);
+    return (seq_t)(t1 - t2);
 }

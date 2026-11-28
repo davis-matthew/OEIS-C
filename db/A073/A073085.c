@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = k such that 210*k+1 is prime, with a(1)=1, a(2)=2,
  *            a(3)=3, a(4)=5, …, enumerated in increasing k
- * Range:     u8 n <= 1, u16 n <= 175, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 131, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 80 terms through n = 986 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n-th prime p such that p ≡ ±3 (mod 8)
  * Range:     u8 n <= 29, u16 n <= 3278, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9550 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9961
+ * Validated: full, timeout, 9961 terms through n = 9961 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            primes p with m*p^2 <= X) or m*p with p...
  * Range:     u8 n <= 5, u16 n <= 55, u32 n <= 782, u64 n <= 782,
  *            u128 n <= 782, big any n
- * Validated: standard, pass, 67 terms through n = 618 (2026-11-10)
+ * Validated: full, pass, 782 terms through n = 782 (2026-11-20)
  * Helpers:   is_prime_u64, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            (a(0)=1, a(1)=8): 3*n*(3*n-2)*(3*n-1)*(28*n^2-77*n+52)*a(n) =
  *            16*(1456*n^5-6188*n^4+9690*n^3-6844*n^2+2105*n-210)*a(n-1) +
  *            64*(n-1)*(4*n-7)*(4*n-5)*(28*n^2-21*n+3)*a(n-2)
- * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 13, u128 n <= 25,
+ * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 13, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 594 (2026-11-03)
+ * Validated: full, pass, 666 terms through n = 665 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = ((n+5)*F(n+1)+(2*n-3)*F(n))/5, with F(0)=0, F(1)=1
  *            (Fibonacci numbers)
- * Range:     u8 n <= 8, u16 n <= 19, u32 n <= 40, u64 n <= 85, u128 n <= 174,
+ * Range:     u8 n <= 8, u16 n <= 19, u32 n <= 40, u64 n <= 85, u128 n <= 172,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 936 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

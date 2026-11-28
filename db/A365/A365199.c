@@ -11,7 +11,7 @@
  *            at the first m > K where either m | 2C (and 2C/m...
  * Range:     u8 n <= 5, u16 n <= 12, u32 n <= 24, u64 n <= 31, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 31 (2026-11-10)
+ * Validated: full, pass, 31 terms through n = 31 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

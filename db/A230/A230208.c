@@ -13,9 +13,9 @@
  *            Σ_{i=0}^{5} (-1)^{i+1} C(5,i) · C(n-1, k-i), where 1 ≤ n and 0 ≤
  *            k ≤ n+4. This implementation maps the flat index n to (row,
  *            column) and evaluates T(n,k) using a fast binomial rou...
- * Range:     i8 n <= 144, i16 n <= 346, i32 n <= 1081, i64 n <= 1525,
+ * Range:     i8 n <= 126, i16 n <= 294, i32 n <= 822, i64 n <= 1525,
  *            i128 n <= 1525, big any n
- * Validated: standard, pass, 88 terms through n = 1239 (2026-11-01)
+ * Validated: full, pass, 1525 terms through n = 1525 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(0) = 1 For n > 0 and even: a(n) = (11*n*n - 6*n + 4) / 2 For n
  *            > 0 and odd: a(n) = 3*(3*n*n + 2*n - 1) / 2
- * Range:     u8 n <= 5, u16 n <= 109, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 77, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 62 terms through n = 897 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

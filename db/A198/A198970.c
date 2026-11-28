@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4*10^n - 1 (recurrence: a(0)=3, a(n)=10*a(n-1)+9 for n>0)
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 9, u64 n <= 18, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

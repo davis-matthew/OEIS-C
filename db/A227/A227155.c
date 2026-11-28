@@ -10,7 +10,7 @@
  *            of Eratosthenes up to 10⁷. For n beyond the last prime, * a(n)=0
  * Range:     u8 none, u16 none, u32 n <= 446, u64 n <= 446, u128 n <= 446,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 445 (2026-11-03)
+ * Validated: full, pass, 446 terms through n = 446 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

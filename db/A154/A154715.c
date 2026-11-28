@@ -9,7 +9,7 @@
  *            integer such that row*(row+1)/2 <= n and col = n - row*(row+1)/2
  * Range:     u8 n <= 10, u16 n <= 23, u32 n <= 49, u64 n <= 128,
  *            u128 n <= 365, big any n
- * Validated: standard, pass, 52 terms through n = 4918 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

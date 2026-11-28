@@ -8,7 +8,7 @@
  *            palindromic prime
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 12, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 199 terms through n = 199 (2026-11-20)
  * Helpers:   is_palindrome_base, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

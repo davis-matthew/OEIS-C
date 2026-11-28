@@ -11,7 +11,7 @@
  *            e(r,p) = Σ_{t≥1} ⌊r/p^t⌋
  * Range:     u8 n <= 24, u16 n <= 69, u32 n <= 215, u64 n <= 688,
  *            u128 n <= 2311, big any n
- * Validated: standard, pass, 85 terms through n = 9906 (2026-11-01)
+ * Validated: full, pass, 10387 terms through n = 10388 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

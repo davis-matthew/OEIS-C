@@ -9,7 +9,7 @@
  *            <= least representative of the prime signature of n
  * Range:     u8 n <= 15, u16 n <= 63, u32 n <= 383, u64 n <= 6143,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 80 terms through n = 7733 (2026-11-08)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

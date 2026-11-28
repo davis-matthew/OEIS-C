@@ -6,58 +6,50 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = A(i,j) where (i,j) are the antidiagonal coordinates of n.
- *            A(i,j) = Sum_{t=0..⌊i/2⌋} j^t * binomial(i,t) *
- *            binomial(i-t,t)/(t+1) (OEIS A306684)
+ * Formula:   A(n,k) = Sum_{j=0..floor(n/2)} k^j C(n,2j) Catalan(j); antidiagonal t lists A(j, t-j)
  * Range:     u8 n <= 50, u16 n <= 100, u32 n <= 245, u64 n <= 621,
  *            u128 n <= 1755, big any n
- * Validated: standard, pass, 94 terms through n = 8857 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/binomial.h"
+#include <stdint.h>
+#include "../utils/mem.h"
 
-/* mapping from linear index n to pair (i,j) on the antidiagonals of T */
-static inline void antidiagonal_coords(idx_t n, idx_t *i, idx_t *j)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(int64_t ni, int64_t ki)
 {
-    /* find s such that (s+1)(s+2)/2 <= n < (s+2)(s+3)/2 */
-    idx_t s = 0;
-    while (((s + 1) * (s + 2)) / 2 <= n) ++s;
-    idx_t pos = n - (s * (s + 1)) / 2;  /* 0 <= pos <= s */
-    *i = pos;
-    *j = s - pos;
-}
-
-static seq_t compute_A(idx_t n, idx_t k)
-{
-    seq_t result = (seq_t)0;
-    idx_t max_t = n / 2;
-    seq_t pow_k = (seq_t)1;           /* k^t   */
-    for (idx_t t = 0; t <= max_t; ++t) {
-        seq_t bin1 = binomial(n, t);
-        seq_t bin2 = binomial(n - t, t);
-
-        seq_t term = bin1;
-        term *= bin2;                 /* bin1 * bin2 */
-        term /= (seq_t)(t + 1);        /* divide by (t+1) */
-        term *= pow_k;                /* multiply by k^t */
-
-        result += term;
-
-        /* update pow_k for next t */
-        if (t < max_t)
-            pow_k *= (seq_t)k;
+    if (ni < 0 || ki < 0 || ki > ni) return 0;
+    uint64_t n = (uint64_t)ni, k = (uint64_t)ki;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-    return result;
+    return PC[n * (R + 1) + k];
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    idx_t i, j;
-    antidiagonal_coords(n, &i, &j);
-    return compute_A(i, j);
+    uint64_t N = (uint64_t)idx, t = 0;
+    while ((t + 1) * (t + 2) / 2 <= N) t++;
+    uint64_t j = N - t * (t + 1) / 2;              /* antidiagonal t, position j = 0..t */
+    int64_t n = (int64_t)j, k = (int64_t)(t - j);
+    seq_t s = 0, p = 1;
+    for (int64_t i = 0; 2 * i <= n; i++) {
+        s += p * C(n, 2 * i) * (C(2 * i, i) - C(2 * i, i + 1));
+        p *= (seq_t)k;
+    }
+    return s;
 }

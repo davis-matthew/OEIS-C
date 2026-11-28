@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=0..n} (binomial(2*n+2 , k) mod 2) * 2^k
  * Range:     u8 n <= 10, u16 n <= 22, u32 n <= 46, u64 n <= 94, u128 n <= 190,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1486 (2026-11-01)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

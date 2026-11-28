@@ -8,9 +8,9 @@
  * Formula:   a(n) is obtained by reading the 2‑D table T(n,k) of cyclic
  *            necklaces with n black and k white beads by antidiagonals.
  *            T(n,k) = (Σ_{d | gcd(n,k)} φ(d)·binomial((n+k)/d, n/d)) / (n+k)
- * Range:     u8 n <= 24, u16 n <= 125, u32 n <= 796, u64 n <= 1275,
+ * Range:     u8 n <= 24, u16 n <= 111, u32 n <= 449, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1221 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

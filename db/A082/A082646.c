@@ -7,8 +7,8 @@
  * Keywords:  base, nonn
  * Formula:   not stated
  * Range:     u8 n <= 42, u16 n <= 2273, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 7828, big any n
- * Validated: standard, pass, 75 terms through n = 9509 (2026-11-03)
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_counts, is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -77,8 +77,16 @@ seq_t a(idx_t n)
             }
         }
 
-        if (ok)
+        if (ok) {
+            if (cache_len == cache_cap) {      /* a cold call may need many terms */
+                size_t new_cap = cache_cap << 1;
+                seq_t *tmp = mem_resize(seq_t, cache, new_cap);
+                if (!tmp) return 0;
+                cache = tmp;
+                cache_cap = new_cap;
+            }
             cache[cache_len++] = (seq_t)candidate;
+        }
     }
 
     return cache[n - 1];

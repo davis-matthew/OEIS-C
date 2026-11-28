@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} A342001(n/d) * A342002(d)
  * Range:     u8 n <= 53, u16 n <= 1889, u32 n <= 11550, u64 n <= 11550,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 97 terms through n = 9725 (2026-11-10)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
  * Formula:   not stated
- * Range:     u8 n <= 8, u16 n <= 63, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 8, u16 n <= 63, u32 n <= 4607, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 82 terms through n = 6642 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_u64_idx, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

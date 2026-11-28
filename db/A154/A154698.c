@@ -12,7 +12,7 @@
  *            the flattened sequence are a(0) = 2, a(1) = 5, a(2) = 5
  * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 37, u64 n <= 94, u128 n <= 230,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 211 (2026-11-03)
+ * Validated: full, pass, 231 terms through n = 230 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

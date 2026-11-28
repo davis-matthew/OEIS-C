@@ -8,8 +8,8 @@
  *            Equivalently, G.f. sum(k>=0, (k+1)*x^(k+1) * prod(j=1..k, 1+x^j)
  *            )
  * Range:     u8 n <= 15, u16 n <= 48, u32 n <= 172, u64 n <= 648,
- *            u128 n <= 2501, big any n
- * Validated: standard, pass, 69 terms through n = 9799 (2026-11-03)
+ *            u128 n <= 2501, big n <= 5540
+ * Validated: full, timeout, 5540 terms through n = 5540 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

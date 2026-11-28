@@ -9,7 +9,7 @@
  *            sum_i e_i * q_i^(e_i-1) * prod_{j!=i} q_j^e_j (a(1) = 0)
  * Range:     u8 n <= 16, u16 n <= 42, u32 n <= 108, u64 n <= 280,
  *            u128 n <= 676, big any n
- * Validated: standard, pass, 86 terms through n = 3773 (2026-11-08)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

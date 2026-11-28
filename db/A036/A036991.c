@@ -10,8 +10,8 @@
  *            is read from least significant bit to most significant bit, the
  *            number of 0's never exceeds the number of 1's
  * Range:     u8 n <= 79, u16 n <= 13496, u32 n <= 13496, u64 n <= 13496,
- *            u128 n <= 13496, big any n
- * Validated: standard, pass, 77 terms through n = 9832 (2026-11-01)
+ *            u128 n <= 13496, big n <= 13320
+ * Validated: full, timeout, 13320 terms through n = 13320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

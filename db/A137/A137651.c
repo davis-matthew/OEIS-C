@@ -11,7 +11,7 @@
  *            r(r+1)/2 ≥ n, set k = n – r(r–1)/2
  * Range:     u8 n <= 23, u16 n <= 58, u32 n <= 140, u64 n <= 358,
  *            u128 n <= 957, big any n
- * Validated: standard, pass, 82 terms through n = 1264 (2026-11-02)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

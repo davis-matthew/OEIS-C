@@ -7,7 +7,7 @@
  * Formula:   a(n) = (5*5^n + (-1)^n)/6
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 27, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 886 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

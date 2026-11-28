@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 977, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 50 terms through n = 9944 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -178,6 +178,18 @@ seq_t a(idx_t n)
     uint64_t last_seen = (uint64_t)-1;
 
     while (1) {
+        /* every a whose first sum a^5 + 1 is <= the heap minimum must be in
+           the heap before popping (the old code added a new a only after
+           popping something larger than its first sum, so a(113), a(114)
+           came out swapped) */
+        while (next_a != 0) {
+            unsigned __int128 a5_next = pow5(next_a);
+            if (a5_next > (unsigned __int128)UINT64_MAX - 1) break;
+            if (a5_next + 1 > h.data[0].val) break;
+            Node na = { .val = a5_next + 1, .a = next_a, .b = 1 };
+            heap_push(&h, na);
+            next_a++;
+        }
         Node cur = heap_pop(&h);
         uint64_t cur_val = (uint64_t)cur.val;  /* safe cast: we push only ≤ 2^64‑1 */
 

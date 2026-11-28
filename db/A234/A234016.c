@@ -7,9 +7,9 @@
  * Formula:   a(n) = n - (A046699(n+2) - 1), where A046699(1) = A046699(2) =
  *            1, A046699(m) = A046699(m - A046699(m-1)) + A046699(m-1 -
  *            A046699(m-2)) for m > 2
- * Range:     u8 n <= 511, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 502, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 86 terms through n = 6638 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

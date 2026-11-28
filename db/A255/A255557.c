@@ -9,7 +9,7 @@
  *            A(row,col)=A005187(1+A(row-1,col)); read by antidiagonals
  * Range:     u8 n <= 42, u16 n <= 150, u32 n <= 558, u64 n <= 2142,
  *            u128 n <= 8382, big any n
- * Validated: standard, pass, 94 terms through n = 9264 (2026-11-07)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

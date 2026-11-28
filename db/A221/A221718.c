@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(sqrt(3*2^n))
  * Range:     u8 n <= 14, u16 n <= 30, u32 n <= 62, u64 n <= 126,
- *            u128 n <= 129, big any n
- * Validated: standard, pass, 67 terms through n = 188 (2026-11-01)
+ *            u128 n <= 124, big any n
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_i32, isqrt_u128_to_seq, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

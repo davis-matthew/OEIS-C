@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(0) = 0; for n > 0, a(n) = 1 + a(n - z(n)), where z(n) is the
  *            number of terms in the Zeckendorf expansion of n
- * Range:     u8 n <= 382, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
+ * Range:     u8 n <= 232, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 86 terms through n = 9367 (2026-11-01)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

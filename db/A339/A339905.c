@@ -8,7 +8,7 @@
  *            multiplicative with a(prime_k) = prime_{k+1}-1
  * Range:     u8 n <= 80, u16 n <= 6560, u32 n <= 10205, u64 n <= 10205,
  *            u128 n <= 10205, big any n
- * Validated: standard, pass, 95 terms through n = 9815 (2026-11-01)
+ * Validated: full, pass, 10205 terms through n = 10205 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

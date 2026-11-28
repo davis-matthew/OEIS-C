@@ -11,9 +11,9 @@
  *            row ends with 1: T(n,0) = 1. * For k >= 1 the entry is defined
  *            by * * T(n,k) = 2 – n + Σ_{i=1..⌊n/k⌋} n·binomial(n – i·k + i –
  *            1, 2·i – 1) / i. * * The sequence a(n) i...
- * Range:     u8 n <= 36, u16 n <= 136, u32 n <= 528, u64 n <= 1275,
+ * Range:     u8 n <= 36, u16 n <= 136, u32 n <= 465, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 82 terms through n = 1266 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/2) * Σ_{t=0}^{n} C(5n,3(n‑t)) * C(2n+3t,2t) * 2^{2n+t}
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 6, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 112 (2026-11-01)
+ * Validated: full, pass, 115 terms through n = 115 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

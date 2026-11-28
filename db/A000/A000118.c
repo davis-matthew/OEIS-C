@@ -9,7 +9,7 @@
  *            (-1)^n), i.e. 8*sigma(odd part of n), times 3 if n is even
  * Range:     u8 n <= 17, u16 n <= 2969, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 73 terms through n = 9960 (2026-11-01)
+ * Validated: full, pass, 50001 terms through n = 50000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

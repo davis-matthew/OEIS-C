@@ -10,7 +10,7 @@
  *            popcount(n))
  * Range:     u8 n <= 17, u16 n <= 43, u32 n <= 103, u64 n <= 231,
  *            u128 n <= 531, big any n
- * Validated: standard, pass, 64 terms through n = 994 (2026-11-07)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            triangular numbers
  * Range:     u8 n <= 3, u16 n <= 63, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9163 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,27 +39,21 @@ static inline seq_t floor_sqrt(seq_t x)
     return lo - 1;
 }
 
-/* precomputed square‑triangular numbers (positive ones)  */
-static const seq_t SQ_TRIANGULAR[] = {
-    (seq_t)1ULL,
-    (seq_t)36ULL,
-    (seq_t)1225ULL,
-    (seq_t)41616ULL,
-    (seq_t)1413721ULL,
-    (seq_t)48294400ULL,
-    (seq_t)1656115841ULL,
-    (seq_t)56726425636ULL,
-    (seq_t)194208098321ULL,
-    (seq_t)6652615201161ULL,
-    (seq_t)228110278144360ULL
-};
-
+/* positive square-triangular numbers <= x: 1, 36, 1225, 41616, 1413721,
+   48024900, ... from N(k+1) = 34 N(k) - N(k-1) + 2 (the old table had wrong
+   entries from 48294400 on; 48024900 = 6930^2 = t(9800)) */
 static size_t count_square_triangular_leq(seq_t x)
 {
-    size_t i = 0;
-    size_t limit = sizeof(SQ_TRIANGULAR) / sizeof(SQ_TRIANGULAR[0]);
-    while (i < limit && SQ_TRIANGULAR[i] <= x) i++;
-    return i;
+    seq_t prev = 0, cur = 1;
+    size_t c = 0;
+    while (cur <= x) {
+        seq_t next = (seq_t)34 * cur - prev + (seq_t)2;
+        c++;
+        if (next <= cur) break;          /* wrapped at a fixed width */
+        prev = cur;
+        cur = next;
+    }
+    return c;
 }
 
 seq_t a(idx_t n)

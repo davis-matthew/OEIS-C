@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-3)^k * binomial(n,k)^3
  * Range:     i8 n <= 2, i16 n <= 5, i32 n <= 11, i64 n <= 21, i128 n <= 41,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 1012 (2026-11-03)
+ * Validated: full, pass, 1021 terms through n = 1020 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

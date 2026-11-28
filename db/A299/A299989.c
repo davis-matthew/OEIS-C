@@ -13,7 +13,7 @@
  *            definition: * T(0,0)=0, T(0,1)=1 * T(n,k) = T(n-1,k-2...
  * Range:     u8 n <= 21, u16 n <= 58, u32 n <= 162, u64 n <= 564,
  *            u128 n <= 2010, big any n
- * Validated: standard, pass, 72 terms through n = 9808 (2026-11-03)
+ * Validated: full, pass, 10302 terms through n = 10301 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

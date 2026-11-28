@@ -9,7 +9,7 @@
  *            12087*n^3 + 937*n^4 - 33*n^5 + n^6) for n>6
  * Range:     u8 n <= 6, u16 n <= 6, u32 n <= 23, u64 n <= 49, u128 n <= 106,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

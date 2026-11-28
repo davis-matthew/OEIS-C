@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 30030, i16 n <= 30030, i32 n <= 30030, i64 n <= 30030,
  *            i128 n <= 30030, big any n
- * Validated: standard, pass, 121 terms through n = 9986 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -27,12 +27,6 @@
 #include <stddef.h>
 #include <stdint.h>
 
-/* first 20 primes – sufficient for n ≤ 10^4 */
-static const uint64_t PRIMES[] = {
-    2ULL, 3ULL, 5ULL, 7ULL, 11ULL, 13ULL, 17ULL, 19ULL, 23ULL, 29ULL,
-    31ULL, 37ULL, 41ULL, 43ULL, 47ULL, 53ULL, 59ULL, 61ULL, 67ULL, 71ULL
-};
-static const size_t NUM_PRIMES = sizeof(PRIMES) / sizeof(PRIMES[0]);
 
 /* compute the arithmetic derivative of n
    and simultaneously find the maximal exponent in its factorisation. */
@@ -42,8 +36,7 @@ static void arith_derivative_and_maxexp(uint64_t n, uint64_t *deriv, unsigned *m
     unsigned max_e = 0;
     uint64_t temp = n;
 
-    for (size_t i = 0; i < NUM_PRIMES && PRIMES[i] * PRIMES[i] <= temp; ++i) {
-        uint64_t p = PRIMES[i];
+    for (uint64_t p = 2; p * p <= temp; ++p) {   /* trial division, any n */
         unsigned e = 0;
         while (temp % p == 0) {
             temp /= p;
@@ -71,10 +64,14 @@ static unsigned max_digit_primorial_base(uint64_t x)
     size_t wcnt = 0;
     weights[wcnt++] = 1ULL;          /* weight[0] */
 
-    for (size_t i = 0; i < NUM_PRIMES && wcnt < sizeof(weights)/sizeof(weights[0]); ++i) {
-        uint64_t next = weights[wcnt - 1] * PRIMES[i];
-        if (next > x) break;
-        weights[wcnt++] = next;
+    /* primorials <= x (x < 2^64 needs at most 15 of them) */
+    for (uint64_t p = 2; wcnt < sizeof(weights)/sizeof(weights[0]); ++p) {
+        int pr = 1;
+        for (uint64_t q = 2; q * q <= p; ++q) if (p % q == 0) { pr = 0; break; }
+        if (!pr) continue;
+        if (weights[wcnt - 1] > x / p) break;
+        weights[wcnt] = weights[wcnt - 1] * p;
+        wcnt++;
     }
 
     unsigned max_digit = 0;
@@ -82,7 +79,7 @@ static unsigned max_digit_primorial_base(uint64_t x)
     /* greedy extraction from most significant weight */
     for (int i = (int)wcnt - 1; i >= 0; --i) {
         uint64_t w = weights[i];
-        unsigned digit = (unsigned)(rem / w);  /* digit < PRIMES[i] by construction */
+        unsigned digit = (unsigned)(rem / w);  /* digit < prime(i+1) by construction */
         if (digit > max_digit) max_digit = digit;
         rem -= (uint64_t)digit * w;
     }

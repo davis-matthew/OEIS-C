@@ -7,7 +7,7 @@
  * Formula:   a(n) = N[n] – Σ_{k=1}^{31} D[k]·a(n-k) (with D[0] = 1)
  * Range:     u8 n <= 10, u16 n <= 29, u32 n <= 135, u64 n <= 2188,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 57 terms through n = 8503 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

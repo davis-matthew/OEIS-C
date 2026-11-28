@@ -9,7 +9,7 @@
  *            n) - (decimal digits of n)
  * Range:     i8 n <= 12345, i16 n <= 12345, i32 n <= 12345, i64 n <= 12345,
  *            i128 n <= 12345, big any n
- * Validated: standard, pass, 137 terms through n = 9436 (2026-11-01)
+ * Validated: full, pass, 12345 terms through n = 12345 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

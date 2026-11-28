@@ -9,9 +9,9 @@
  *            n, * where x, y are nonnegative integers, * and z is a nonzero
  *            integer. * The function is indexed like the OEIS entry: a(1)
  *            corresponds to n = 1
- * Range:     u8 n <= 4, u16 n <= 1148, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 1364, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9817 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

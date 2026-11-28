@@ -12,7 +12,7 @@
  *            a(p)=p_{a(index(p))}, and a(u⋅v)=a(u)⋅a(v) for all u,v>1
  * Range:     u8 n <= 195, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 98 terms through n = 9902 (2026-11-01)
+ * Validated: full, pass, 10081 terms through n = 10080 (2026-11-20)
  * Helpers:   ipow_idx, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

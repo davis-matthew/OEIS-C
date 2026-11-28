@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of ordered triples (x,y,z ≥ 1) with n = x*y*z and
  *            x + y – z = 1
- * Range:     u8 n <= 15, u16 n <= 28223, u32 n <= 28224, u64 n <= 28224,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 512, u64 n <= 28224,
  *            u128 n <= 28224, big any n
- * Validated: standard, pass, 121 terms through n = 9598 (2026-11-01)
+ * Validated: full, pass, 28224 terms through n = 28224 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

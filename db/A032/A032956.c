@@ -9,8 +9,8 @@
  *            positions (counting from 0 as the most‑significant digit) * are
  *            even. Computed by brute‑force search
  * Range:     u8 n <= 128, u16 n <= 9668, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 8404 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7707
+ * Validated: full, timeout, 7707 terms through n = 7707 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

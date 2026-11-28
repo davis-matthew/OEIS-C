@@ -7,8 +7,8 @@
  * Formula:   G.f.: 1/Product_{k>=1} (1-q^A000041(k)) Count partitions of n
  *            using only partition numbers as parts
  * Range:     u8 n <= 23, u16 n <= 80, u32 n <= 386, u64 n <= 2741,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9925 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5337
+ * Validated: full, timeout, 5338 terms through n = 5337 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

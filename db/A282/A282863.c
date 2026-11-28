@@ -10,9 +10,9 @@
  *            - z)^3 is an even * perfect square. This implementation performs
  *            a direct search over all * admissible x, y, z, computing w from
  *            the residual square. * It is efficient for n...
- * Range:     u8 n <= 505, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9495 (2026-11-01)
+ * Range:     u8 n <= 207, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6431
+ * Validated: full, timeout, 6432 terms through n = 6431 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

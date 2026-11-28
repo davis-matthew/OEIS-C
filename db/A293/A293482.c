@@ -9,7 +9,7 @@
  *            where a(p^e) is given by the formulas listed in the OEIS entry
  * Range:     u8 n <= 256, u16 n <= 7548, u32 n <= 7548, u64 n <= 7548,
  *            u128 n <= 7548, big any n
- * Validated: standard, pass, 100 terms through n = 7174 (2026-11-01)
+ * Validated: full, pass, 7548 terms through n = 7548 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

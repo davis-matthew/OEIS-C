@@ -10,7 +10,7 @@
  *            appropriate (i,j) pair using the triangular-number mapping
  * Range:     u8 n <= 5, u16 n <= 20, u32 n <= 56, u64 n <= 211, u128 n <= 748,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

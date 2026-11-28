@@ -8,9 +8,9 @@
  * Formula:   a(n) = A080791(A263273(n)); A263273 = reverse the ternary digits
  *            of n after stripping trailing zeros, then multiply back by 3^k;
  *            A080791 = number of nonleading 0-bits
- * Range:     u8 n <= 281, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 246, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 145 terms through n = 9502 (2026-11-07)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

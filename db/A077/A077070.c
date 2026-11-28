@@ -13,7 +13,7 @@
  *            all build configurations where * idx_t is an un...
  * Range:     u8 n <= 8384, u16 n <= 20300, u32 n <= 20300, u64 n <= 20300,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 107 terms through n = 8876 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   popcount_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

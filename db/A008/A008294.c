@@ -9,7 +9,7 @@
  *            a(0,k)=δ(0,k) and a(n+1,k)=k*a(n,k-1)+(k+1)*a(n,k+1)
  * Range:     u8 n <= 12, u16 n <= 21, u32 n <= 50, u64 n <= 114,
  *            u128 n <= 294, big any n
- * Validated: standard, pass, 55 terms through n = 899 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

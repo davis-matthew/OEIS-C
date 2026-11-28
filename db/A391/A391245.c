@@ -8,9 +8,9 @@
  * Formula:   T(n,k) = n*k if A048720(n, A065621(k)) = n*k, else 0, read by
  *            rows (1<=k<=n); A065621(k) = k XOR ((k - lowbit(k)) << 1),
  *            A048720 = carryless product
- * Range:     u8 n <= 135, u16 n <= 10440, u32 n <= 10440, u64 n <= 10440,
+ * Range:     u8 n <= 128, u16 n <= 10440, u32 n <= 10440, u64 n <= 10440,
  *            u128 n <= 10440, big any n
- * Validated: standard, pass, 107 terms through n = 9323 (2026-11-10)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            valuation process described for OEIS sequence A328613
  * Range:     u8 n <= 29, u16 n <= 863, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 98 terms through n = 8502 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32768 (2026-11-20)
  * Helpers:   ipow_u64_idx, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

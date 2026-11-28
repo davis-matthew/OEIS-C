@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2^( 2*n^2 - 1 - (v2(n) + popcount(n^2)) )
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 38 (2026-11-01)
+ * Validated: full, pass, 40 terms through n = 40 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

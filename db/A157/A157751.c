@@ -13,7 +13,7 @@
  *            = C(m + ceil(k/2), k) · 2^k * where k is the position with...
  * Range:     u8 n <= 41, u16 n <= 114, u32 n <= 396, u64 n <= 1465,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 94 terms through n = 4980 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

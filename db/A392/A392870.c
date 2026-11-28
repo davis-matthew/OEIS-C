@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n mod p)^{-1} in F(p), where p is the smallest prime
  *            greater than the largest prime factor of n
- * Range:     u8 n <= 292, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 250, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 111 terms through n = 9583 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, next_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

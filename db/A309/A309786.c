@@ -8,9 +8,9 @@
  * Formula:   a(n) = length of the cycle of the trajectory of 1/n under the
  *            map f(x) = min(2*x, 2-2*x). The implementation uses Floyd's
  *            cycle‑finding algorithm
- * Range:     u8 n <= 521, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 128, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9353 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

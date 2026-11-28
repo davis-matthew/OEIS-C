@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{k=1..n} phi(k)
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 16, u64 n <= 24, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 458 (2026-11-01)
+ * Validated: full, pass, 497 terms through n = 496 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

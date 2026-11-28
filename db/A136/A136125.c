@@ -6,58 +6,37 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
+ * Formula:   T(n,k) = n!/(k(k+1)) for k < n, T(n,n) = (n-1)! (exact)
  * Range:     u8 n <= 15, u16 n <= 36, u32 n <= 91, u64 n <= 210,
  *            u128 n <= 595, big any n
- * Validated: standard, pass, 61 terms through n = 7672 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  A136125 – Triangle read by rows: a(n) = T(r,c)
- *  where r is the unique integer with r(r+1)/2 ≥ n and
- *  c = n – r(r‑1)/2   (1 ≤ c ≤ r).
- *
- *  T(r,c) = (r-1)!                 if c == r
- *          = r! / (c(c+1))         if c < r
- *
- *  This implements the OEIS sequence A136125 as defined in the
- *  reference – the sequence obtained by writing the triangle
- *  T(n,k) row by row.
- */
-
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* Helper: compute factorials iteratively.
-   For built‑in integer types the result may overflow for large n,
-   but the tests use only n for which the value fits in seq_t. */
-static seq_t factorial(idx_t n)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    seq_t result = 1;
-    for (idx_t i = 2; i <= n; ++i)
-        result *= (seq_t)i;
-    return result;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* Find the row r that contains the nth entry */
-    idx_t r = 1;
-    while (r * (r + 1) / 2 < n) {
-        ++r;
-    }
-
-    /* column index within the row */
-    idx_t c = n - r * (r - 1) / 2;   /* 1 ≤ c ≤ r */
-
-    /* compute the value */
-    if (c == r) {
-        /* last element of the row */
-        return factorial(r - 1);
-    } else {
-        seq_t numerator = factorial(r);
-        seq_t denom     = (seq_t)c * (seq_t)(c + 1);
-        return numerator / denom;
-    }
+    uint64_t N = (uint64_t)idx, n = 1;
+    while (n * (n + 1) / 2 < N) n++;
+    uint64_t k = N - n * (n - 1) / 2;              /* row n >= 1, k = 1..n */
+    bn x = {0};
+    bn_set_u64(&x, 1);
+    for (uint64_t i = 2; i <= (k == n ? n - 1 : n); i++) bn_mul_u64(&x, i);
+    if (k < n) bn_divmod_u32(&x, (uint32_t)(k * (k + 1)));
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x);
+    return v;
 }

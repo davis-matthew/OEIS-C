@@ -7,7 +7,7 @@
  * Formula:   a(n) = Catalan(n+1)*n*(3*n^2+5*n+2)/((n+4)*(n+3))
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 15, u64 n <= 32, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1626 (2026-11-03)
+ * Validated: full, pass, 1631 terms through n = 1630 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

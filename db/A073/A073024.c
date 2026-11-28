@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   primes p such that p-1 has a prime factor q > p^(2/3)
- * Range:     u8 none, u16 n <= 10, u32 n <= 993, u64 n <= 27449,
+ * Range:     u8 none, u16 n <= 10, u32 n <= 1157, u64 n <= 27449,
  *            u128 n <= 27449, big any n
- * Validated: standard, pass, 70 terms through n = 9586 (2026-11-03)
+ * Validated: full, pass, 27449 terms through n = 27449 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

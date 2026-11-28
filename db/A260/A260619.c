@@ -8,7 +8,7 @@
  *            hyperfactorial H(n) = ∏_{k=1}^{n} k^k
  * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 5, u64 n <= 6, u128 n <= 9,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 37 (2026-11-01)
+ * Validated: full, pass, 38 terms through n = 37 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

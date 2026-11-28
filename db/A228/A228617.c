@@ -13,7 +13,7 @@
  *            of W(n,m)
  * Range:     u8 n <= 15, u16 n <= 28, u32 n <= 55, u64 n <= 153,
  *            u128 n <= 378, big any n
- * Validated: standard, pass, 82 terms through n = 9919 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

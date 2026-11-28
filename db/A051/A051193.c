@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n*(1+Sum_{d|n} d*phi(d))/2 (OEIS A051193)
- * Range:     u8 n <= 8, u16 n <= 52, u32 n <= 2052, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 52, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9965 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

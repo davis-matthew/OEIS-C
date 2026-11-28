@@ -5,52 +5,36 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,k) where T(n,k) = (f(k,n-k+1)+f(n-k+1,k))/2, f(m,t) =
- *            t*(1 - t^(2m))/(1-t) for t≠1, f(m,1) = 2m. The triangle is read
- *            by rows
- * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 68, u64 n <= 157,
- *            u128 n <= 397, big any n
- * Validated: standard, pass, 61 terms through n = 1136 (2026-11-01)
- * Helpers:   ipow_i32
+ * Formula:   T(n,k) = (f(k, n-k+1) + f(n-k+1, k))/2, f(m, x) = Sum_{j=1..2m} x^j; rows n >= 1 (exact)
+ * Range:     u8 n <= 11, u16 n <= 24, u32 n <= 69, u64 n <= 157,
+ *            u128 n <= 412, big any n
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/ipow_i32.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* helper: f(m,t) with m in idx_t, t in seq_t */
-static seq_t f_m_t(idx_t m, seq_t t)
+static void f(bn *s, uint64_t m, uint64_t x)
 {
-    if (t == (seq_t)1U)          /* t = 1 gives sum of 1^j = 2m */
-        return (seq_t)(2U * m);
-
-    /* compute t^(2m) */
-    seq_t pow = ipow_i32(t, (idx_t)(2U * m));
-
-    /* numerator: t * (pow - 1) */
-    seq_t num = t * (pow - (seq_t)1U);
-
-    /* denominator: t - 1 */
-    seq_t den = t - (seq_t)1U;
-
-    /* exact division */
-    return num / den;
+    bn p = {0};
+    bn_set_u64(s, 0); bn_set_u64(&p, 1);
+    for (uint64_t j = 1; j <= 2 * m; j++) { bn_mul_u64(&p, x); bn_add(s, s, &p); }
+    bn_free(&p);
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* find row r such that r*(r+1)/2 ≥ n  (row r has r entries) */
-    idx_t r = 1U;
-    while ( (r * (r + 1U)) / 2U < n )
-        ++r;
-
-    /* previous total elements before this row: (r-1)*r/2 */
-    idx_t prev = (r - 1U) * r / 2U;
-    idx_t k = n - prev;          /* 1‑based column index in row r */
-
-    /* T(r,k) = (f(k,r-k+1)+f(r-k+1,k))/2 */
-    seq_t f1 = f_m_t(k, (seq_t)(r - k + 1U));
-    seq_t f2 = f_m_t(r - k + 1U, (seq_t)k);
-    return (f1 + f2) / 2U;
+    uint64_t N = (uint64_t)idx, n = 1;
+    while (n * (n + 1) / 2 < N) n++;
+    uint64_t k = N - n * (n - 1) / 2;              /* row n >= 1, k = 1..n */
+    bn s = {0}, t = {0};
+    f(&s, k, n - k + 1); f(&t, n - k + 1, k);
+    bn_add(&s, &s, &t); bn_shr(&s, 1);
+    seq_t v = bn_to_seq(&s);
+    bn_free(&s); bn_free(&t);
+    return v;
 }

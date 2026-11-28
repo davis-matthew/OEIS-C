@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = 1/15*(128*n^5 + 320*n^4 + 80*n^3 - 200*n^2 + 92*n - 15)
- * Range:     u8 none, u16 n <= 3, u32 n <= 42, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 31, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 941 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

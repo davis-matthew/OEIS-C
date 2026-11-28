@@ -9,7 +9,7 @@
  *            primes that end in 3, as required by OEIS A092610
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 11, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 278 (2026-11-03)
+ * Validated: full, pass, 289 terms through n = 289 (2026-11-20)
  * Helpers:   mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -33,6 +33,7 @@ static void grow_for_seq_t(size_t need, size_t *cap, seq_t **arr)
     if (need <= *cap)
         return;
     size_t new_cap = (*cap) ? (*cap) * 2 : 16;
+    while (new_cap < need) new_cap <<= 1;
     seq_t *tmp = mem_resize(seq_t, *arr, new_cap);
     if (!tmp)
         abort();              /* memory exhausted */

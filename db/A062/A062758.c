@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^τ(n) (τ(n) = number of divisors of n)
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 23, u64 n <= 59, u128 n <= 179,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 929 (2026-11-02)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

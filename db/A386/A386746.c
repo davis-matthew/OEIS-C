@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^3 * sigma_2(n) where sigma_2(n) = sum_{d|n} d^2
  * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 79, u64 n <= 6551,
  *            u128 n <= 9000, big any n
- * Validated: standard, pass, 49 terms through n = 8992 (2026-11-03)
+ * Validated: full, pass, 9001 terms through n = 9000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

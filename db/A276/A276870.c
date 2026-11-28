@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor(n*r) - floor((n-1)*r), r = sqrt(2)+sqrt(3)
- * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 1648, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 172, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9127 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            divide it by its smallest prime factor
  * Range:     u8 n <= 413, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 92 terms through n = 8543 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

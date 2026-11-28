@@ -11,7 +11,7 @@
  *            a(2)=2, a(3)=0, a(4)=1, …
  * Range:     u8 n <= 11135, u16 n <= 15452, u32 n <= 15452, u64 n <= 15452,
  *            u128 n <= 15452, big any n
- * Validated: standard, pass, 94 terms through n = 9495 (2026-11-01)
+ * Validated: full, pass, 15453 terms through n = 15452 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

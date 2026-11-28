@@ -11,7 +11,7 @@
  *            200, then given a Miller-Rabin test to bases 2..37. Tha...
  * Range:     u8 n <= 40, u16 n <= 938, u32 n <= 2119, u64 n <= 2119,
  *            u128 n <= 2119, big any n
- * Validated: standard, pass, 73 terms through n = 1857 (2026-11-08)
+ * Validated: full, pass, 2119 terms through n = 2119 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

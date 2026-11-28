@@ -15,7 +15,7 @@
  *            rest of the row is determined by the relation...
  * Range:     i8 n <= 26, i16 n <= 103, i32 n <= 523, i64 n <= 1828,
  *            i128 n <= 7501, big any n
- * Validated: standard, pass, 71 terms through n = 9847 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

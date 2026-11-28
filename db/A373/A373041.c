@@ -8,9 +8,9 @@
  * Formula:   a(n) = ½ ∑_{d|n} μ(d) ⋅ S(n/d) , where S(m) = (m/2−1)² for even
  *            m, ((m−1)/2)⋅((m−3)/2) for odd m (S(m) is the number of integer
  *            pairs 1≤x<y<m with x+y>m)
- * Range:     u8 n <= 33, u16 n <= 725, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9921 (2026-11-01)
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 19 + 8*2^n + 4*3^n + 2*4^n + 5^n + 6^n
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 12, u64 n <= 24, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 476 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

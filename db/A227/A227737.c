@@ -10,7 +10,7 @@
  *            each integer m appears exactly runs(m) times in the sequence
  * Range:     u8 n <= 1024, u16 n <= 5120, u32 n <= 5120, u64 n <= 5120,
  *            u128 n <= 5120, big any n
- * Validated: standard, pass, 85 terms through n = 4903 (2026-11-01)
+ * Validated: full, pass, 5120 terms through n = 5120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

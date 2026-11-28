@@ -10,9 +10,9 @@
  * Formula:   a(n) = (m-2a) / gcd(|m-2a|, 2m), where m is the row index * and
  *            a is the column index obtained from n by the usual triangular *
  *            mapping: n lies between T(m-1)+1 and T(m), with T(k)=k(k+1)/2
- * Range:     i8 n <= 7, i16 n <= 1906, i32 n <= 5050, i64 n <= 5050,
+ * Range:     i8 n <= 7, i16 n <= 2047, i32 n <= 5050, i64 n <= 5050,
  *            i128 n <= 5050, big any n
- * Validated: standard, pass, 94 terms through n = 5008 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   gcd, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

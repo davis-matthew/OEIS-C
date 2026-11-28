@@ -11,7 +11,7 @@
  *            start, then for k = 2..N, j = k..N: T[j] = (j-k)*T...
  * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 6, i64 n <= 9, i128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 48 (2026-11-03)
+ * Validated: full, pass, 51 terms through n = 50 (2026-11-20)
  * Helpers:   gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

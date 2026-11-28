@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{d|n} μ(d) * C((n/d)-1,5)
  * Range:     u8 n <= 11, u16 n <= 26, u32 n <= 224, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 53 terms through n = 4896 (2026-11-01)
+ * Validated: full, pass, 4995 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

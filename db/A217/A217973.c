@@ -6,8 +6,8 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = nth Niven (Harshad) number that contains no digit 0
  * Range:     u8 n <= 49, u16 n <= 4149, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9998 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5332
+ * Validated: full, timeout, 5332 terms through n = 5332 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            8*sum_{k even} C(n-1,k)*a(n-k) * a(0) = 1, a(1) = 7
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 6, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 249 (2026-11-03)
+ * Validated: full, pass, 251 terms through n = 250 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

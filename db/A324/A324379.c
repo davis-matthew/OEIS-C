@@ -7,9 +7,9 @@
  * Formula:   a(n) = A007814(A005187(n)), where A005187(n) = 2n - (number of
  *            1's in binary expansion of n) and A007814 is the 2-adic
  *            valuation
- * Range:     u8 n <= 9302, u16 n <= 9302, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 128, u16 n <= 32768, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9302 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

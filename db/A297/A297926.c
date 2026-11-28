@@ -9,7 +9,7 @@
  *            sum_{k=0}^{n-1} binomial(n-1, k) * Bell(k))
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 16, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 418 (2026-11-03)
+ * Validated: full, pass, 446 terms through n = 445 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,8 @@ static void ensure_bell(idx_t n)
         bell_cache = mem_new(seq_t, bell_cap);
         if (!bell_cache) abort();
         bell_cache[0] = 1;                  /* Bell(0) = 1 */
-    } else if (n + 1 > bell_cap) {          /* enlarge array */
+    }
+    if (n + 1 > bell_cap) {                 /* enlarge array */
         size_t new_cap = bell_cap;
         while (new_cap <= (size_t)(n + 1))
             new_cap <<= 1;

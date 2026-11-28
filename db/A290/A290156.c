@@ -9,7 +9,7 @@
  * Formula:   a(n) = a(n-1)+a(n-2)+a(n-3) a(0)=99202581681909167232,
  *            a(1)=67600144946390082339, a(2)=139344212815127987596
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 n <= 71, big any n
- * Validated: standard, pass, 26 terms through n = 3309 (2026-11-01)
+ * Validated: full, pass, 3705 terms through n = 3704 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

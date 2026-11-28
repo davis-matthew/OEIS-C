@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th integer k such that * t = k·(k+1)/4 satisfies
  *            t‑1 or t+1 (or both) is prime. (Only * k with k≡0 or 3 (mod 4)
  *            are considered.)
- * Range:     u8 n <= 8, u16 n <= 607, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 90, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9018 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

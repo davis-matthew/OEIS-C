@@ -9,9 +9,9 @@
  *            position of p in the list of all primes. Only prime indices that
  *            are even contribute – each is multiplied by the exponent of the
  *            corresponding prime factor in n. This implementatio...
- * Range:     u8 n <= 84, u16 n <= 84, u32 n <= 84, u64 n <= 84, u128 n <= 84,
- *            big any n
- * Validated: partial, pass, 84 terms through n = 84 (2026-11-01)
+ * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

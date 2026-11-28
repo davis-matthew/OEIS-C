@@ -10,9 +10,9 @@
  *            are * defined by T(n,k) = n * (-1)^{k-1}/k * C(n,k), * where
  *            C(n,k) is the number of *ordered* k‑tuples of positive integers
  *            * whose squares sum to n. This follows from the gen...
- * Range:     i8 n <= 71, i16 n <= 425, i32 n <= 1035, i64 n <= 1035,
+ * Range:     i8 n <= 71, i16 n <= 365, i32 n <= 1035, i64 n <= 1035,
  *            i128 n <= 1035, big any n
- * Validated: standard, pass, 121 terms through n = 814 (2026-11-03)
+ * Validated: full, pass, 1035 terms through n = 1035 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

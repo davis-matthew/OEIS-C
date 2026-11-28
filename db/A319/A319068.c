@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = max{ k | sigma(k) divides n } (sigma = sum of divisors)
- * Range:     u8 n <= 21, u16 n <= 2230, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 21, u16 n <= 259, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 96 terms through n = 9620 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   number of compositions (ordered partitions) of n into distinct
  *            odd squares
  * Range:     u8 n <= 24, u16 n <= 919, u32 n <= 2924, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 107 terms through n = 9940 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6041
+ * Validated: full, timeout, 6042 terms through n = 6041 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

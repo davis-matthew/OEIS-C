@@ -8,7 +8,7 @@
  *            2*a(2n), a(4n+2) = a(2n+1)
  * Range:     u8 n <= 22, u16 n <= 58, u32 n <= 136, u64 n <= 312,
  *            u128 n <= 726, big any n
- * Validated: standard, pass, 91 terms through n = 2040 (2026-11-08)
+ * Validated: full, pass, 2048 terms through n = 2048 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

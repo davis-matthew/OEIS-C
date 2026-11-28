@@ -11,7 +11,7 @@
  *            eta(q)^3 = sum_{k>=0} (-1)^k (2k+1) q^(k(k+1)/2)
  * Range:     i8 n <= 2, i16 n <= 11, i32 n <= 47, i64 n <= 173, i128 n <= 659,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 9326 (2026-11-03)
+ * Validated: full, pass, 10004 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

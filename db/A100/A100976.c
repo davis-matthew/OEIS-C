@@ -10,7 +10,7 @@
  *            gcd(h,2)=1, * and k_s = h·2^{m-s}·(2^s - 1), k_{-1} = 0
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 2826 (2026-11-01)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

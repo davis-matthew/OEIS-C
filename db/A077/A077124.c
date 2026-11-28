@@ -12,7 +12,7 @@
  *            bignum), digits cached
  * Range:     u8 n <= 100009, u16 n <= 100009, u32 n <= 100009,
  *            u64 n <= 100009, u128 n <= 100009, big any n
- * Validated: standard, pass, 121 terms through n = 8830 (2026-11-07)
+ * Validated: full, pass, 100009 terms through n = 100009 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

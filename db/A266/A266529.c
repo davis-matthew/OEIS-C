@@ -8,7 +8,7 @@
  *            A160552(2^i+j) = 2*A160552(j) + A160552(j+1) for 0 <= j < 2^i
  * Range:     u8 n <= 248, u16 n <= 8182, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 106 terms through n = 7824 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

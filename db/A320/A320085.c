@@ -8,9 +8,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, easy, tabl, frac
  * Formula:   not stated
- * Range:     i8 n <= 46, i16 n <= 164, i32 n <= 644, i64 n <= 1325,
+ * Range:     i8 n <= 46, i16 n <= 142, i32 n <= 510, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1298 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,57 +4,41 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = Σ_{d|n} n^ω(d) / d * where ω(d) is the number of distinct
- *            prime factors of d
- * Range:     u8 n <= 17, u16 n <= 41, u32 n <= 1049, u64 n <= 10000,
+ * Formula:   a(n) = (1/n) Sum_{d|n} phi(n/d) tau(d^n), tau(d^n) = Prod (n e + 1) (exact)
+ * Range:     u8 n <= 29, u16 n <= 119, u32 n <= 1049, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9795 (2026-11-01)
- * Helpers:   factor_u64, ipow_u64_idx
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
 #include <stdlib.h>
-#include "../utils/factor_u64.h"
-#include "../utils/ipow_u64_idx.h"
+#include "../utils/bignum.h"
 
-/* Recursive enumeration of all divisors of n, given its prime factorisation. */
-static void enumerate_divs(size_t idx, seq_t cur, unsigned w,
-                           const uint64_t *pr, const uint64_t *ex,
-                           size_t cnt, seq_t *sum, seq_t sn)
-{
-    if (idx == cnt) {
-        seq_t contrib = ipow_u64_idx((uint64_t)sn, (idx_t)w) / cur;
-        *sum += contrib;
-        return;
-    }
-    /* Exponent 0: prime not present in this divisor. */
-    enumerate_divs(idx + 1, cur, w, pr, ex, cnt, sum, sn);
-    /* Exponents 1 .. ex[idx] */
-    seq_t next = cur;
-    for (unsigned e = 1; e <= ex[idx]; ++e) {
-        next *= (seq_t)pr[idx];
-        enumerate_divs(idx + 1, next, w + 1, pr, ex, cnt, sum, sn);
-    }
-}
+static uint64_t phi(uint64_t m) { uint64_t r = m; for (uint64_t p = 2; p * p <= m; p++) if (m % p == 0) { while (m % p == 0) m /= p; r -= r / p; } if (m > 1) r -= r / m; return r; }
 
 seq_t a(idx_t n)
 {
-    if (n == 0) return 0;  /* Undefined for n = 0, but safe guard. */
-
-    /* Prime factorisation of n. */
-    uint64_t pr[16];
-    uint64_t ex[16];
-    size_t cnt = 0;
-    factor_u64((uint64_t)n, pr, ex, &cnt);
-
-    seq_t sum = 0;
-    seq_t sn = (seq_t)n;
-
-    enumerate_divs(0, (seq_t)1, 0, pr, ex, cnt, &sum, sn);
-
-    return sum;
+    uint64_t N = (uint64_t)n;
+    bn s = {0}, t = {0};
+    bn_set_u64(&s, 0);
+    for (uint64_t d = 1; d <= N; d++) {
+        if (N % d) continue;
+        bn_set_u64(&t, phi(N / d));
+        uint64_t m = d;
+        for (uint64_t p = 2; m > 1; p++) {
+            if (p * p > m) p = m;
+            if (m % p) continue;
+            uint64_t e = 0;
+            while (m % p == 0) { m /= p; e++; }
+            bn_mul_u64(&t, N * e + 1);
+        }
+        bn_add(&s, &s, &t);
+    }
+    bn_divmod_u32(&s, (uint32_t)N);
+    seq_t v = bn_to_seq(&s);
+    bn_free(&s); bn_free(&t);
+    return v;
 }

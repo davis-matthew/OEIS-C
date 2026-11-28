@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = gcd(n*sigma(A003961(n)), sigma(n)*A003961(n))
- * Range:     u8 n <= 7, u16 n <= 71, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 7, u16 n <= 71, u32 n <= 4607, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 103 terms through n = 8156 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   factor_u64, gcd, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

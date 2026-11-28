@@ -8,7 +8,7 @@
  * Formula:   a(n) = coefficients of (1 - x - x^4 + x^5)/(1 + x + x^2 + 2 x^3)
  * Range:     i8 n <= 17, i16 n <= 36, i32 n <= 72, i64 n <= 146,
  *            i128 n <= 292, big any n
- * Validated: standard, pass, 61 terms through n = 996 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

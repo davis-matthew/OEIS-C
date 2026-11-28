@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2*n + 3) * 3^(n-1), with a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 17, u64 n <= 37, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 393 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

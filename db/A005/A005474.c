@@ -9,9 +9,9 @@
  *            fundamental unit is eps = (k+sqrt(p))/2, R = log(eps), and h is
  *            the rounded value of h*R = (1/2) Sum_{m>=1} (m/p) * [ sqrt(p)/m
  *            * erfc(m*sqrt(Pi/p)) + E1(Pi*m^2/p) ] (Cohen's rapidly...
- * Range:     u8 n <= 270, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9423 (2026-11-01)
+ * Range:     u8 n <= 270, u16 n <= 4681, u32 n <= 4683, u64 n <= 4675,
+ *            u128 n <= 4693, big n <= 4672
+ * Validated: full, timeout, 4672 terms through n = 4672 (2026-11-20)
  * Helpers:   jacobi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

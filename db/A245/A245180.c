@@ -8,9 +8,9 @@
  *            binary expansion of n, i = length of each run, R(i) =
  *            (5*4^(i-1)+(-2)^(i-1))/6 = (5*4^(i-1) ± 2^(i-1))/6 (± according
  *            to parity)
- * Range:     u8 n <= 14, u16 n <= 766, u32 n <= 16383, u64 n <= 16383,
+ * Range:     u8 n <= 14, u16 n <= 254, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 91 terms through n = 9924 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

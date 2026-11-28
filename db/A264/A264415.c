@@ -9,7 +9,7 @@
  *            even -S/2 if n odd
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 7, i64 n <= 14, i128 n <= 27,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 290 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} d^tau(n/d)
  * Range:     u8 n <= 19, u16 n <= 71, u32 n <= 359, u64 n <= 1919,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9773 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

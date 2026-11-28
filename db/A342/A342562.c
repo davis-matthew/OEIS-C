@@ -8,9 +8,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, look
  * Formula:   not stated
- * Range:     i8 n <= 1905, i16 n <= 10130, i32 n <= 10130, i64 n <= 10130,
- *            i128 n <= 10130, big any n
- * Validated: standard, pass, 109 terms through n = 9160 (2026-11-03)
+ * Range:     i8 n <= 2102, i16 n <= 10130, i32 n <= 10130, i64 n <= 10130,
+ *            i128 n <= 10130, big n <= 8713
+ * Validated: full, timeout, 8714 terms through n = 8713 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

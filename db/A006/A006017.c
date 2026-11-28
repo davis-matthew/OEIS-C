@@ -11,7 +11,7 @@
  *            H_{t-1}(H_{t-1}(x1)), G = 2^(2^(t-1)), H_0(x) = x
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 248 (2026-11-01)
+ * Validated: full, pass, 256 terms through n = 255 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

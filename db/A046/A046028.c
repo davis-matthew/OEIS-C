@@ -9,8 +9,8 @@
  *            that appears with exponent ≥ 2 (the repeated prime factor of
  *            that number)
  * Range:     u8 n <= 100, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9013 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6928
+ * Validated: full, timeout, 6928 terms through n = 6928 (2026-11-20)
  * Helpers:   build_spf, is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

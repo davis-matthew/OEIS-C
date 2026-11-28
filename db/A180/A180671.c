@@ -7,7 +7,7 @@
  * Formula:   a(n) = Fibonacci(n+6) - Fibonacci(6) (where Fibonacci(6) = 8)
  * Range:     u8 n <= 7, u16 n <= 18, u32 n <= 41, u64 n <= 87, u128 n <= 180,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 219 (2026-11-01)
+ * Validated: full, pass, 281 terms through n = 280 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

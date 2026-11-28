@@ -13,7 +13,7 @@
  *            T(r,k) with n = r(r+1)/2 + k, where r is the...
  * Range:     u8 n <= 9, u16 n <= 20, u32 n <= 35, u64 n <= 65, u128 n <= 119,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 2972 (2026-11-03)
+ * Validated: full, pass, 3081 terms through n = 3080 (2026-11-20)
  * Helpers:   binomial, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

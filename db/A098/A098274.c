@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k = 0..n} C(n,k)^2 * C(n+k,n) * C(n+2*k,n)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 6, u64 n <= 12, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 478 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

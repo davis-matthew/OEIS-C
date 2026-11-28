@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor((173*n^3+63*n^2+48*n+320-9*(n+11)*(n mod 2))/288) -
  *            floor((3*n^3+n^2+2)/5)
- * Range:     u8 none, u16 n <= 7, u32 n <= 1488, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 7, u32 n <= 291, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9796 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

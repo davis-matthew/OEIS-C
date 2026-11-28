@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 18433, u16 n <= 18433, u32 n <= 18433, u64 n <= 18433,
  *            u128 n <= 18433, big any n
- * Validated: standard, pass, 114 terms through n = 9717 (2026-11-01)
+ * Validated: full, pass, 18434 terms through n = 18433 (2026-11-20)
  * Helpers:   popcount_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

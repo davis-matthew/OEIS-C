@@ -5,9 +5,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = smallest prime q such that (q−1)*n + 1 is prime
- * Range:     u8 n <= 30, u16 n <= 4450, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 30, u16 n <= 823, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 7975 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -2,16 +2,16 @@
  * A005217  Number of unlabeled unit interval graphs with n nodes.
  * https://oeis.org/A005217
  *
- * Offset:    1    (a(1) is the first term)
+ * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   1 + Sum a(n) x^n = exp( Sum_{k>=1} psi(x^k)/k ) (Euler transform
  *            of A007123), where b(k) = A007123(k) = (c(k) + 2*Catalan(k-1))/4
  *            with c(k) = [x^k] (1+2x)/sqrt(1-4x^2) (c(2m) = C(2m,m), c(2m+1)
  *            = 2*C(2m,m)); then with s(k) = Sum_{d|k} d*b(d), a(0) = 1, a(m)
  *            = (1/m) * Sum_{k=1..m} s(k)*a(m-k)
- * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 37, u128 n <= 69,
+ * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 37, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 176 (2026-11-03)
+ * Validated: full, pass, 1671 terms through n = 1670 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

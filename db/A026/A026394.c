@@ -7,9 +7,9 @@
  * Formula:   a(n) = (9*n^3 - 60*n^2 + 148*n - 128)/16 for n even a(n) =
  *            (9*n^3 - 51*n^2 + 95*n - 53)/16 for n odd (valid for n ≥ 3;
  *            values for n < 3 are defined as 0)
- * Range:     u8 n <= 4, u16 n <= 21, u32 n <= 902, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 21, u32 n <= 783, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 954 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

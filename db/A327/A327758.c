@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, look
  * Formula:   not stated
- * Range:     i8 n <= 25, i16 n <= 134, i32 n <= 409, i64 n <= 1000,
+ * Range:     i8 n <= 25, i16 n <= 97, i32 n <= 399, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 887 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

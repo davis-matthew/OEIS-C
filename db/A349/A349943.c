@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of ways to write n as a^4 + (b^4 + c^2 + d^2)/9 *
  *            where a,b,c,d are nonnegative integers with c <= d
- * Range:     u8 n <= 7, u16 n <= 1723, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9517 (2026-11-01)
+ * Range:     u8 n <= 7, u16 n <= 1820, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6736
+ * Validated: full, timeout, 6737 terms through n = 6736 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

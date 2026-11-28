@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/n) * Sum_{k=1..n} binomial(n,k) * binomial(4*n,k-1) *
  *            2^k (n > 0)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 16, u128 n <= 30,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 16, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 650 (2026-11-01)
+ * Validated: full, pass, 751 terms through n = 750 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = abs(A283025(n+1) - A283025(n)), where A283025(n) =
  *            (Sum_{k=1..n} A005185(k)) mod n, A005185(1)=A005185(2)=1,
  *            A005185(k)=A005185(k-A005185(k-1))+A005185(k-A005185(k-2))
- * Range:     u8 n <= 27, u16 n <= 526, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 27, u16 n <= 504, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9291 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

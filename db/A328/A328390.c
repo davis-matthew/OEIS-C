@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = A328114(A003415(n))
- * Range:     u8 n <= 1039, u16 n <= 30030, u32 n <= 30030, u64 n <= 30030,
+ * Range:     u8 n <= 107, u16 n <= 8191, u32 n <= 30030, u64 n <= 30030,
  *            u128 n <= 30030, big any n
- * Validated: standard, pass, 121 terms through n = 8425 (2026-11-01)
+ * Validated: full, pass, 30030 terms through n = 30030 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,8 +36,9 @@ seq_t a(idx_t n)
     uint64_t tmp = N;
     seq_t der = 0;
 
-    for (size_t i = 0; i < small_prime_count && small_primes[i] * small_primes[i] <= tmp; ++i) {
-        uint64_t p = small_primes[i];
+    /* trial division by every candidate up to sqrt(tmp) (the old loop used
+       the primes up to 113 only, so 127^2 = 16129 was taken for a prime) */
+    for (uint64_t p = 2; p * p <= tmp; p += (p == 2 ? 1 : 2)) {
         uint64_t e = 0;
         while (tmp % p == 0) {
             tmp /= p;

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A327936(A003415(n)); A003415 = arithmetic derivative,
  *            A327936 multiplicative with a(p^e) = p if e >= p, else 1
- * Range:     u8 n <= 1414, u16 n <= 65539, u32 n <= 65539, u64 n <= 65539,
+ * Range:     u8 n <= 159, u16 n <= 13823, u32 n <= 65539, u64 n <= 65539,
  *            u128 n <= 65539, big any n
- * Validated: standard, pass, 135 terms through n = 9933 (2026-11-10)
+ * Validated: full, pass, 65538 terms through n = 65539 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

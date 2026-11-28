@@ -10,7 +10,7 @@
  *            the built‑in seq_t type
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 25, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 175 (2026-11-01)
+ * Validated: full, pass, 185 terms through n = 185 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

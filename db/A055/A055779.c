@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} binomial(n,k)*k^(n-k)*n^(k-2)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            else (-1)^omega(n) * n / gcd(n, prod_{p|n} prevprime(p))
  * Range:     u8 n <= 128, u16 n <= 12001, u32 n <= 12001, u64 n <= 12001,
  *            u128 n <= 12001, big any n
- * Validated: standard, pass, 101 terms through n = 8922 (2026-11-10)
+ * Validated: full, pass, 12001 terms through n = 12001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

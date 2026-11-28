@@ -10,7 +10,7 @@
  *            min(j,m-j) <= m-2p or |j-m/2| <= (m-2p)/2 can work)
  * Range:     u8 n <= 1, u16 n <= 274, u32 n <= 274, u64 n <= 274,
  *            u128 n <= 274, big any n
- * Validated: standard, pass, 61 terms through n = 249 (2026-11-07)
+ * Validated: full, pass, 274 terms through n = 274 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

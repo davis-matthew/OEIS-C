@@ -12,7 +12,7 @@
  *            –3537110*a(n‑6) +9593166*a(n‑7) –18693789*a(n‑8) +2...
  * Range:     u8 none, u16 n <= 2, u32 n <= 6, u64 n <= 14, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

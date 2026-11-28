@@ -9,9 +9,9 @@
  *            of the k in [1, A003418(n)) with k == -1 (mod q) for q in S and
  *            k == 0 (mod q) otherwise, found by a meet-in-the-middle search
  *            over the CRT subset sums
- * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 30, u64 n <= 58, u128 n <= 90,
+ * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 30, u64 n <= 58, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 167 (2026-11-08)
+ * Validated: full, pass, 172 terms through n = 172 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

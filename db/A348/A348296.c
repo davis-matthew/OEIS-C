@@ -13,7 +13,7 @@
  *            popcount(i) < n ≤ Σ_{i=1}^{r} popcount(i) * * and offse...
  * Range:     u8 n <= 1024, u16 n <= 10870, u32 n <= 10870, u64 n <= 10870,
  *            u128 n <= 10870, big any n
- * Validated: standard, pass, 97 terms through n = 9971 (2026-11-01)
+ * Validated: full, pass, 10870 terms through n = 10870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

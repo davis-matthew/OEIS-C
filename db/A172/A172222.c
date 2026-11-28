@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 4*(8*n^4 - 48*n^3 + 202*n^2 - 471*n + 507)/3 for n ≥ 9
  *            (for n < 9 the values are those given in the OEIS description)
- * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 115, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 109, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 50 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

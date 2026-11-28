@@ -10,7 +10,7 @@
  *            m‑digit numbers with digit sum k (first digit non‑zero)
  * Range:     u8 n <= 64, u16 n <= 205, u32 n <= 495, u64 n <= 495,
  *            u128 n <= 495, big any n
- * Validated: standard, pass, 100 terms through n = 443 (2026-11-03)
+ * Validated: full, pass, 494 terms through n = 495 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

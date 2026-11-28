@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of integer partitions of n whose parts have all
  *            different numbers of distinct prime factors
  * Range:     u8 n <= 115, u16 n <= 836, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9888 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5649
+ * Validated: full, timeout, 5650 terms through n = 5649 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

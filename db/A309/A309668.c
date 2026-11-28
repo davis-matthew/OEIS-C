@@ -7,9 +7,9 @@
  * Keywords:  nonn, look, base
  * Formula:   a(n) = the least positive integer of the form floor(2^k / n)
  *            that has not appeared earlier for any index < n
- * Range:     u8 n <= 11, u16 n <= 67, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 191, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9909 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

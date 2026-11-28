@@ -8,7 +8,7 @@
  * Formula:   a(n) = (a(n-1)*a(n-2)+a(n-1)+a(n-2))/a(n-3), a(1)=a(2)=a(3)=1
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 38, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1446 (2026-11-03)
+ * Validated: full, pass, 1803 terms through n = 1803 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

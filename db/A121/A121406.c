@@ -8,7 +8,7 @@
  * Formula:   a(1)=a(2)=0; a(3)=2; for n>=4, a(n)=(prime(n-1)-2)*a(n-1)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 11, u64 n <= 17, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 99 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

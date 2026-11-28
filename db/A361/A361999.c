@@ -11,7 +11,7 @@
  *            residue sieve on k+F(n), and Miller-Rabin
  * Range:     i8 n <= 9, i16 n <= 60, i32 n <= 500, i64 n <= 500,
  *            i128 n <= 500, big any n
- * Validated: standard, pass, 67 terms through n = 491 (2026-11-10)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ctz_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

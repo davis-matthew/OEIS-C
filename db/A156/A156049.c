@@ -10,7 +10,7 @@
  *            2*(1 + i! - k! - (i-k)!) (triangle read by rows, offset 0)
  * Range:     u8 n <= 21, u16 n <= 36, u32 n <= 91, u64 n <= 231,
  *            u128 n <= 595, big any n
- * Validated: standard, pass, 71 terms through n = 4812 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

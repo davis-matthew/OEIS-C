@@ -8,7 +8,7 @@
  *            2^m
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 32, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 774 (2026-11-01)
+ * Validated: full, pass, 807 terms through n = 806 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

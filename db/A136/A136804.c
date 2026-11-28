@@ -7,7 +7,7 @@
  * Formula:   a(n) is the n-th primitive root modulo 257 in increasing order
  * Range:     u8 none, u16 n <= 128, u32 n <= 128, u64 n <= 128, u128 n <= 128,
  *            big any n
- * Validated: full, pass, 128 terms through n = 128 (2026-11-02)
+ * Validated: full, pass, 128 terms through n = 128 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  *            A385986(1)+...+A385986(k); A385986(1)=2, A385986(m) = largest
  *            j<m with T(j) prime. Computed by direct simulation
  * Range:     u8 n <= 7, u16 n <= 48, u32 n <= 5644, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 8717 (2026-11-10)
+ *            u128 n <= 10000, big n <= 8401
+ * Validated: full, timeout, 8401 terms through n = 8401 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

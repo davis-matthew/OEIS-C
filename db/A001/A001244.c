@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{j=0..7} (-1)^j*binomial(n+1,j)*(8-j)^n, for n >= 8
  * Range:     u8 n <= 8, u16 n <= 10, u32 n <= 13, u64 n <= 22, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 949 (2026-11-01)
+ * Validated: full, pass, 993 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

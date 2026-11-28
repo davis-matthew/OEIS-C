@@ -7,9 +7,9 @@
  * Formula:   a(n) = A000120(A048675(n)); A048675(n) = Sum_{p^e || n}
  *            e*2^(PrimePi(p)-1); a(n) = popcount of that sum (computed with a
  *            bit array and carries)
- * Range:     u8 n <= 16384, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 1618, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9060 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

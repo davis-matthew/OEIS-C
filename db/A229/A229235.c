@@ -10,7 +10,7 @@
  *            and is not followed by only zero digits
  * Range:     u8 n <= 5, u16 n <= 16, u32 n <= 292, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 53 terms through n = 496 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

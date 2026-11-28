@@ -11,7 +11,7 @@
  *            a(3)=1, * a(4)=3, a(5)=1, a(6)=3, …
  * Range:     u8 n <= 45, u16 n <= 153, u32 n <= 561, u64 n <= 2145,
  *            u128 n <= 8385, big any n
- * Validated: standard, pass, 82 terms through n = 8834 (2026-11-03)
+ * Validated: full, pass, 11026 terms through n = 11026 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,7 +35,7 @@ static void ensure_jacob(idx_t need)
     if (jlen == 0) {
         jacob[0] = (seq_t)0;       /* J(0) */
         if (newlen > 1) jacob[1] = (seq_t)1; /* J(1) */
-        jlen = (newlen > 1) ? newlen : 2;
+        jlen = 2;                  /* the loop below computes the rest */
     }
     /* Compute missing values up to 'need' */
     for (size_t i = jlen; i <= (size_t)need; ++i) {

@@ -7,8 +7,8 @@
  * Keywords:  nonn, base, look, easy
  * Formula:   not stated
  * Range:     u8 n <= 26, u16 n <= 1229, u32 n <= 9592, u64 n <= 9592,
- *            u128 n <= 9592, big any n
- * Validated: standard, pass, 72 terms through n = 9294 (2026-11-03)
+ *            u128 n <= 9592, big n <= 8012
+ * Validated: full, timeout, 8012 terms through n = 8012 (2026-11-20)
  * Helpers:   is_prime_u64, reverse_digits_idx_to_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

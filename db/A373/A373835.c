@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
  *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 8712 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-22)
  * Helpers:   bigomega, build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,9 +41,17 @@ seq_t a(idx_t n)
         return (seq_t)0;
 
     /* Ensure we have a list of all primes up to n. */
+    /* grow the list geometrically and free the old one: rebuilding it for
+       every new n and leaking the old list ran out of memory in a b-file run
+       (the primes went missing and a(71046) on came out wrong) */
     if (n > prime_limit) {
-        build_primes_upto(n, &prime_list, &prime_cnt);
-        prime_limit = n;
+        idx_t lim = prime_limit ? 2 * prime_limit : 1024;
+        while (lim < n) lim *= 2;
+        free(prime_list);
+        prime_list = NULL;
+        build_primes_upto(lim, &prime_list, &prime_cnt);
+        if (!prime_list) exit(EXIT_FAILURE);
+        prime_limit = lim;
     }
 
     /* Factor n and obtain primes and exponents. */

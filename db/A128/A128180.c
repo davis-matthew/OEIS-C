@@ -7,9 +7,9 @@
  * Keywords:  tabl, sign
  * Formula:   a(n) = ((2k-1) + (-1)^(r-k)*(2r+1)) / 4 where r = smallest
  *            integer with r*(r+1)/2 >= n, k = n - r*(r-1)/2
- * Range:     i8 n <= 1274, i16 n <= 1275, i32 n <= 1275, i64 n <= 1275,
+ * Range:     i8 n <= 527, i16 n <= 1275, i32 n <= 1275, i64 n <= 1275,
  *            i128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1256 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

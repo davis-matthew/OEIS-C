@@ -7,7 +7,7 @@
  * Formula:   a(n) = A074842(Fibonacci(n))
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 16, u64 n <= 30, u128 n <= 61,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1423 (2026-11-01)
+ * Validated: full, pass, 1596 terms through n = 1595 (2026-11-20)
  * Helpers:   fibonacci, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(n) = lexicographically earliest sequence satisfying * a(i) =
  *            a(j) ⇒ f(i) = f(j), f(n)=0 for n>2 with gcd(n,φ(n))=1, * and
  *            f(n)=n for all other numbers
- * Range:     u8 n <= 377, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 257, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 119 terms through n = 8585 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd, mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            2^(n+4) + 2*n + 3*2^(n+3)*n + n^2)
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 17, u64 n <= 37, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 188 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

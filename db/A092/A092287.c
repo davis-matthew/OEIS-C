@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{p≤n} p^{ ∑_{k≥1} ⌊n/p^k⌋² }
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 63 (2026-11-01)
+ * Validated: full, pass, 68 terms through n = 67 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

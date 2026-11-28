@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor(5*prime(n)^2 / 4)
  * Range:     u8 n <= 4, u16 n <= 30, u32 n <= 1044, u64 n <= 1044,
  *            u128 n <= 1044, big any n
- * Validated: standard, pass, 59 terms through n = 1036 (2026-11-01)
+ * Validated: full, pass, 1044 terms through n = 1044 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

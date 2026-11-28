@@ -11,8 +11,8 @@
  *            a breadth‑first traversal of the tree z → z*(1+i) and z →
  *            (z-1)*(1+i)+1, starting from 0, with duplicate nodes discarded
  * Range:     i8 n <= 10000, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9646 (2026-11-03)
+ *            i128 n <= 10000, big n <= 8346
+ * Validated: full, timeout, 8346 terms through n = 8346 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

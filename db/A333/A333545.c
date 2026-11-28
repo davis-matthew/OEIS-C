@@ -9,7 +9,7 @@
  *            1..L has (k+j) | j!
  * Range:     u8 n <= 134, u16 n <= 13371, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 92 terms through n = 8795 (2026-11-08)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

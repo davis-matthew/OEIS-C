@@ -4,122 +4,63 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
- * Formula:   not stated
+ * Formula:   m = n-th 5-smooth-free number 2^i 5^j (A003592), L = max(i,j): the L decimal digits of
+ *            10^L/m (with leading zeros) read backwards, as a number (exact)
  * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 29, u64 n <= 101, u128 n <= 356,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 9139 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  OEIS A299025
- *  a(n) = the fractional part of 1 / A003592(n) read backwards.
- *  A003592(n) is the n‑th integer of the form 2^i 5^j (i,j ≥ 0).
- */
-
 #include <stdint.h>
 #include <stdlib.h>
-#include "../utils/mem.h"
+#include <math.h>
+#include "../utils/bignum.h"
 
-/*  A003592(n): generate the n‑th 2^i 5^j number using the standard
- *  two‑pointer method.  The array is cached statically and grown only
- *  as needed.  The function is safe to be called with n in any order. */
-static seq_t nth_hamming(idx_t n)
+/* A003592 in increasing order by merging exponent pairs (logs, exact when
+   within 1e-9; distinct pairs never tie) */
+static uint32_t *I = NULL, *J = NULL;
+static uint64_t cnt = 0, cap = 0, p2 = 0, p5 = 0;
+
+static int less(uint32_t i1, uint32_t j1, uint32_t i2, uint32_t j2)
 {
-    static seq_t  *arr   = NULL;
-    static size_t arr_cap = 0;
-    static size_t arr_sz  = 0;
-    static idx_t  idx2   = 0;
-    static idx_t  idx5   = 0;
-
-    if (arr == NULL) {
-        arr_cap = 16;
-        arr     = mem_new(seq_t, arr_cap);
-        arr[0]  = 1;
-        arr_sz  = 1;
-    }
-
-    while (arr_sz < n) {
-        if (arr_sz == arr_cap) {
-            size_t new_cap = arr_cap * 2;
-            seq_t *tmp     = mem_resize(seq_t, arr, new_cap);
-            if (!tmp) exit(1);          /* memory allocation failure   */
-            arr     = tmp;
-            arr_cap = new_cap;
-        }
-
-        seq_t next2 = arr[idx2] * 2;
-        seq_t next5 = arr[idx5] * 5;
-
-        seq_t next;
-        if (next2 < next5) {
-            next = next2;
-            ++idx2;
-        } else if (next5 < next2) {
-            next = next5;
-            ++idx5;
-        } else { /* equal */
-            next = next2;   /* or next5 */
-            ++idx2;
-            ++idx5;
-        }
-
-        arr[arr_sz++] = next;
-    }
-
-    return arr[n - 1];
-}
-
-/* helper: integer power of 5 */
-static seq_t pow5_u64(idx_t e) {
-    seq_t r = 1;
-    for (idx_t i = 0; i < e; ++i) r *= 5;
-    return r;
-}
-
-/* helper: integer power of 2 */
-static seq_t pow2_u64(idx_t e) {
-    seq_t r = 1;
-    for (idx_t i = 0; i < e; ++i) r *= 2;
+    double d = (double)i1 * log(2.0) + j1 * log(5.0) - ((double)i2 * log(2.0) + j2 * log(5.0));
+    if (d < -1e-9) return 1;
+    if (d > 1e-9) return 0;
+    bn x = {0}, y = {0}, t = {0};
+    bn_pow_u64(&x, 2, i1); bn_pow_u64(&t, 5, j1); bn_mul(&x, &x, &t);
+    bn_pow_u64(&y, 2, i2); bn_pow_u64(&t, 5, j2); bn_mul(&y, &y, &t);
+    int r = bn_cmp(&x, &y) < 0;
+    bn_free(&x); bn_free(&y); bn_free(&t);
     return r;
 }
 
 seq_t a(idx_t n)
 {
-    if (n < 1) return 0;  /* undefined for n < 1, but return 0 */
-
-    seq_t m = nth_hamming(n);
-    if (m == 1) return 0;          /* 1/1 = 0.0 → fractional part 0 */
-
-    /* factorise m into 2^exp2 * 5^exp5 */
-    idx_t exp2 = 0, exp5 = 0;
-    seq_t tmp  = m;
-
-    while ((tmp % 2) == 0) {
-        tmp /= 2;
-        ++exp2;
+    if (!cnt) { cap = 1024; I = (uint32_t *)malloc(cap * 4); J = (uint32_t *)malloc(cap * 4); I[0] = J[0] = 0; cnt = 1; }
+    while (cnt < (uint64_t)n) {
+        if (cnt == cap) { cap *= 2; I = (uint32_t *)realloc(I, cap * 4); J = (uint32_t *)realloc(J, cap * 4); }
+        uint32_t ai = I[p2] + 1, aj = J[p2], bi = I[p5], bj = J[p5] + 1;
+        if (less(ai, aj, bi, bj)) { I[cnt] = ai; J[cnt] = aj; p2++; }
+        else if (less(bi, bj, ai, aj)) { I[cnt] = bi; J[cnt] = bj; p5++; }
+        else { I[cnt] = ai; J[cnt] = aj; p2++; p5++; }
+        cnt++;
     }
-    while ((tmp % 5) == 0) {
-        tmp /= 5;
-        ++exp5;
+    uint32_t i = I[n - 1], j = J[n - 1], L = i > j ? i : j;
+    if (L == 0) return 0;                                 /* 1/1: empty fraction */
+    bn q = {0}, r = {0};
+    bn_pow_u64(&q, 2, L - i); bn_pow_u64(&r, 5, L - j); bn_mul(&q, &q, &r);   /* 10^L / m */
+    unsigned char *d;
+    int len = bn_decimal(&q, &d);                         /* least significant first */
+    bn_set_u64(&r, 0);
+    for (uint32_t t = 0; t < L; t++) {                    /* reversed L-digit string: digit t first */
+        bn_mul_u32(&r, 10);
+        bn_add_u64(&r, (int)t < len ? d[t] : 0);
     }
-
-    /* maximum exponent gives the number of decimal digits */
-    idx_t k = exp2 > exp5 ? exp2 : exp5;
-
-    /* numerator of 1/m expressed over 10^k : 5^(k-exp5) * 2^(k-exp2) */
-    seq_t numerator = pow5_u64(k - exp5) * pow2_u64(k - exp2);
-
-    /* reverse the k decimal digits of numerator (pad with zeros if needed) */
-    seq_t rev = 0;
-    seq_t digit;
-    seq_t num = numerator;
-    for (idx_t i = 0; i < k; ++i) {
-        digit = num % 10;
-        rev   = rev * 10 + digit;
-        num   /= 10;
-    }
-
-    return rev;
+    free(d);
+    seq_t v = bn_to_seq(&r);
+    bn_free(&q); bn_free(&r);
+    return v;
 }

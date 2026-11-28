@@ -8,7 +8,7 @@
  *            the result in base 10
  * Range:     u8 n <= 31, u16 n <= 767, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 72 terms through n = 9258 (2026-11-01)
+ * Validated: full, pass, 50001 terms through n = 50000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

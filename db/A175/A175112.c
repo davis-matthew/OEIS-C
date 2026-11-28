@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = ((2*n+1)^5-(2*n-1)^5)/2+(-1)^n, n>0; a(0)=1
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 84, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 71, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 43 terms through n = 978 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

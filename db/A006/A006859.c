@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)*(n+2)^2*(n+3)^2*(n+4)*(2*n+3)*(2*n+5)*(2*n+7)/15120
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 24, u64 n <= 317,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 44 terms through n = 9820 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

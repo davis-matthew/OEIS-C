@@ -8,7 +8,7 @@
  *            lengths, A227350 = product of 0-run lengths (1 if none)
  * Range:     u8 n <= 10922, u16 n <= 10922, u32 n <= 10922, u64 n <= 10922,
  *            u128 n <= 10922, big any n
- * Validated: standard, pass, 135 terms through n = 9705 (2026-11-08)
+ * Validated: full, pass, 10923 terms through n = 10922 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

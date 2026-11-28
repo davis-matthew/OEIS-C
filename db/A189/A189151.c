@@ -7,7 +7,7 @@
  * Formula:   a(n) = ((t*t + 5*t)/2) + n + 1, where t = floor(sqrt(2*n)+1/2)
  * Range:     u8 n <= 105, u16 n <= 10153, u32 n <= 10153, u64 n <= 10153,
  *            u128 n <= 10153, big any n
- * Validated: standard, pass, 75 terms through n = 9825 (2026-11-01)
+ * Validated: full, pass, 10153 terms through n = 10153 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

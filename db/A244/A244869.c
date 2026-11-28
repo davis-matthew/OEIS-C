@@ -8,9 +8,9 @@
  * Formula:   a(n) = (15*(63 + (-1)^n) + 2592*n + 2880*n^2 + 1660*n^3 +
  *            510*n^4 + 68*n^5) / 960 (Direct evaluation of the polynomial
  *            given in the OEIS entry.)
- * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 140, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 84, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 964 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

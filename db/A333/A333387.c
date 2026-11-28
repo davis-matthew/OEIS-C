@@ -8,8 +8,8 @@
  * Formula:   a(n) = Σ_{1≤k≤n, gcd(n,k)=1} ⌊n ÷ order(k,n)⌋ where order(k,n)
  *            is the multiplicative order of k modulo n
  * Range:     u8 n <= 39, u16 n <= 1196, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9447 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6754
+ * Validated: full, timeout, 6754 terms through n = 6754 (2026-11-20)
  * Helpers:   factor_u64, gcd, powmod, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            frequency
  * Range:     u8 n <= 5, u16 n <= 77, u32 n <= 77, u64 n <= 77, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 76 (2026-11-03)
+ * Validated: full, pass, 77 terms through n = 77 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

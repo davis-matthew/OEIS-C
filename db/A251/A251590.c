@@ -11,7 +11,7 @@
  *            + 1051760172*n^2 + 479277840*n + 100000000)
  * Range:     u8 none, u16 n <= 0, u32 n <= 1, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 279 (2026-11-01)
+ * Validated: full, pass, 290 terms through n = 289 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

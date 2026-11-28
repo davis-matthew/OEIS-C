@@ -11,7 +11,7 @@
  *            == q^2. Stirling's series in long double gives lo...
  * Range:     u8 n <= 13, u16 n <= 146, u32 n <= 1311, u64 n <= 1311,
  *            u128 n <= 1311, big any n
- * Validated: standard, pass, 65 terms through n = 1056 (2026-11-01)
+ * Validated: full, pass, 1311 terms through n = 1311 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

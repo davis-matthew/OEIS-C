@@ -10,7 +10,7 @@
  * Formula:   a(n) = 27*7^n - 81*6^n + 108*5^n - 81*4^n + 36*3^n - 9*2^n + 1
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 10, u64 n <= 21, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

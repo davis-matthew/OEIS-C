@@ -12,7 +12,7 @@
  *            x^9) / (1 - x)^10. The binomial coefficients bino...
  * Range:     u8 none, u16 n <= 2, u32 n <= 12, u64 n <= 135, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 126 (2026-11-01)
+ * Validated: full, pass, 135 terms through n = 135 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

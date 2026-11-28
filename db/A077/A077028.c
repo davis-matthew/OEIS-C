@@ -8,9 +8,9 @@
  * Formula:   a(n) = T(r,k) with r = row index where n falls, k = n -
  *            r(r+1)/2, and T(r,k) = k*(r-k) + 1 (this implements the rascal
  *            triangle read by rows)
- * Range:     u8 n <= 541, u16 n <= 11475, u32 n <= 11475, u64 n <= 11475,
+ * Range:     u8 n <= 135, u16 n <= 11475, u32 n <= 11475, u64 n <= 11475,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 107 terms through n = 8730 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

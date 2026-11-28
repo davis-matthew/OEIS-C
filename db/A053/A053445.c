@@ -8,7 +8,7 @@
  *            partitions of k
  * Range:     u8 n <= 29, u16 n <= 67, u32 n <= 176, u64 n <= 517,
  *            u128 n <= 1676, big any n
- * Validated: standard, pass, 71 terms through n = 9850 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 9998 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

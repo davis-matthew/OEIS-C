@@ -11,9 +11,9 @@
  *            sequence * is generated locally by scanning integers k ≥ 1 and
  *            keeping the ones * that satisfy the condition, storing them in
  *            sorted order. The result * is memoised, so call...
- * Range:     u8 n <= 42, u16 n <= 1768, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 42, u16 n <= 1753, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9662 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   largest_prime_factor, mem, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

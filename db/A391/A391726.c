@@ -11,9 +11,9 @@
  *            carrylessly divisible by i (that is, A048720(i,m') = i*n'). For
  *            the k-th such i, A(n,k) = m' * 2^s, which uses A(2n,k) =
  *            2*A(n,k). Terms are read by descending antidiagonals
- * Range:     u8 n <= 278, u16 n <= 5923, u32 n <= 10440, u64 n <= 10440,
+ * Range:     u8 n <= 97, u16 n <= 1206, u32 n <= 10440, u64 n <= 10440,
  *            u128 n <= 10440, big any n
- * Validated: standard, pass, 107 terms through n = 9619 (2026-11-10)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

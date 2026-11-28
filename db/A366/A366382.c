@@ -12,9 +12,9 @@
  *            -Sum_{d|n, d>1} A003602(d)*b(n/d)); computed by a sieve, with
  *            values compared via two independent residues (mod 2^64 and mod
  *            2^61-1)
- * Range:     u8 n <= 654, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 107 terms through n = 9844 (2026-11-10)
+ * Range:     u8 n <= 654, u16 n <= 47495, u32 n <= 47745, u64 n <= 47841,
+ *            u128 n <= 47345, big n <= 47316
+ * Validated: full, timeout, 47316 terms through n = 47316 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

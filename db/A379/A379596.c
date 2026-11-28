@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) is the least positive integer k for which * k^2 + (k + n)^2
  *            is a square
- * Range:     u8 n <= 2, u16 n <= 36, u32 n <= 9923, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9924 (2026-11-01)
+ * Range:     u8 n <= 2, u16 n <= 36, u32 n <= 9271, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6268
+ * Validated: full, timeout, 6268 terms through n = 6268 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

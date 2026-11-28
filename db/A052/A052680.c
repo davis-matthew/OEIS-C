@@ -11,7 +11,7 @@
  *            that supports +, -, *, / and for * a 64‑bit unsigned idx_t
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 322 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

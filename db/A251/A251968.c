@@ -11,7 +11,7 @@
  *            and column
  * Range:     u8 none, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 12 terms through n = 12 (2026-11-01)
+ * Validated: full, pass, 12 terms through n = 12 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

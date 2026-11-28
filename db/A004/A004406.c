@@ -7,9 +7,9 @@
  * Formula:   with theta_3(x) = Sum_{k=-oo..oo} x^(k^2) and h = theta_3^(-5),
  *            h*theta_3' = -5*theta_3'*h gives a(0) = 1, a(n) = -(2/n) *
  *            Sum_{j>=1, j^2<=n} (n + 4*j^2) * a(n-j^2)
- * Range:     i8 n <= 2, i16 n <= 6, i32 n <= 20, i64 n <= 63, i128 n <= 212,
+ * Range:     i8 n <= 2, i16 n <= 6, i32 n <= 20, i64 n <= 63, i128 n <= 211,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 9499 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            terms sum to n. * Implementation: iterate over all divisors k of
  *            2n (k ≥ 4). * For each k, check the divisibility condition and
  *            the * constraints on the common difference d...
- * Range:     u8 n <= 839, u16 n <= 12580, u32 n <= 12580, u64 n <= 12580,
+ * Range:     u8 n <= 127, u16 n <= 12580, u32 n <= 12580, u64 n <= 12580,
  *            u128 n <= 12580, big any n
- * Validated: standard, pass, 103 terms through n = 9995 (2026-11-01)
+ * Validated: full, pass, 12580 terms through n = 12580 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

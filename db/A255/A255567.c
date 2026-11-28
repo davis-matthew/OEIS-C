@@ -8,7 +8,7 @@
  * Formula:   a(1) = 1, a(2) = 2, a(2n+1) = 1 + a(2n), a(2n) = A255411(a(n))
  * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 1023, u64 n <= 1023,
  *            u128 n <= 1023, big any n
- * Validated: standard, pass, 79 terms through n = 966 (2026-11-07)
+ * Validated: full, pass, 1023 terms through n = 1023 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A005940(n) / gcd(n, A005940(n)), where A005940(n) =
  *            f(n-1,1,1), f(0,i,x)=x, f(2k,i,x)=f(k,i+1,x),
  *            f(2k+1,i,x)=f(k,i,x*prime(i))
- * Range:     u8 n <= 56, u16 n <= 488, u32 n <= 15856, u64 n <= 16384,
+ * Range:     u8 n <= 56, u16 n <= 484, u32 n <= 15856, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 100 terms through n = 9940 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

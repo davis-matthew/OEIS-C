@@ -9,7 +9,7 @@
  *            with memoisation
  * Range:     u8 n <= 26, u16 n <= 542, u32 n <= 1511, u64 n <= 1511,
  *            u128 n <= 1511, big any n
- * Validated: standard, pass, 76 terms through n = 1390 (2026-11-03)
+ * Validated: full, pass, 1511 terms through n = 1511 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

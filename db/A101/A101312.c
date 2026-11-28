@@ -7,7 +7,7 @@
  * Formula:   a(n) = #{m∈{1..12} | the 13th of month m in year n is a Friday}
  * Range:     u8 n <= 3000, u16 n <= 3000, u32 n <= 3000, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 121 terms through n = 2936 (2026-11-01)
+ * Validated: full, pass, 1100 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

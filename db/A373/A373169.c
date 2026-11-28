@@ -10,7 +10,7 @@
  *            and T(n,k)=noz(T(n,k-1)+(k-1)*(n-2)+1) (n>=2)
  * Range:     u8 n <= 131, u16 n <= 9678, u32 n <= 11326, u64 n <= 11326,
  *            u128 n <= 11326, big any n
- * Validated: standard, pass, 94 terms through n = 9848 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11326 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

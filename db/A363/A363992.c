@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of representations 2n = p + c with p odd prime, c
  *            odd nonprime, gcd(p,n)=1, gcd(c,n)=1
- * Range:     u8 n <= 75, u16 n <= 75, u32 n <= 75, u64 n <= 75, u128 n <= 75,
- *            big any n
- * Validated: partial, pass, 76 terms through n = 75 (2026-11-01)
+ * Range:     u8 n <= 513, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

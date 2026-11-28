@@ -7,7 +7,7 @@
  * Formula:   a(n) = lcm{2,4,…,2n} = 2 * lcm(1,2,…,n)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 22, u64 n <= 42, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 493 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

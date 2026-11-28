@@ -7,7 +7,7 @@
  * Formula:   a(n) = 11^n + 8^n - 1
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 9, u64 n <= 18, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 919 (2026-11-01)
+ * Validated: full, pass, 951 terms through n = 950 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = C(n,10) * Sum_{j=1..10} Stirling2(10,j) * j^(n-10)
  * Range:     u8 none, u16 none, u32 n <= 12, u64 n <= 21, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 868 (2026-11-01)
+ * Validated: full, pass, 977 terms through n = 986 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

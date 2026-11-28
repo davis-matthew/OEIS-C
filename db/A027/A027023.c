@@ -13,7 +13,7 @@
  *            T(n-1,k-3)+T(n-1,k-2)+T(n-1,k-1) for 3 ≤ k ≤ 2n‑1
  * Range:     u8 n <= 74, u16 n <= 189, u32 n <= 615, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 97 terms through n = 900 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

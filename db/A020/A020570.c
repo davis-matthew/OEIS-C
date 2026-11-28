@@ -7,7 +7,7 @@
  * Formula:   a(n) = 18*6^n - 49*7^n + 32*8^n * 1/((1-6*x)*(1-7*x)*(1-8*x))
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 9, u64 n <= 19, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

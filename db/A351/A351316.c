@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d^2|n} (d^2)^10
  * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 15, u64 n <= 99, u128 n <= 7224,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 9485 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -37,11 +37,11 @@ seq_t a(idx_t n)
         if (t == 0)
             continue;                /* contribution is 1 */
 
-        /* Compute p^20 using 128‑bit intermediate to avoid overflow */
-        __uint128_t pow20_128 = 1;
+        /* p^20 in seq_t (in 128 bits it was cut off under big: 89^20 >
+           2^128, a(7921)) */
+        seq_t pow20 = 1;
         for (int k = 0; k < 20; ++k)
-            pow20_128 *= (unsigned long long)p;
-        seq_t pow20 = (seq_t)pow20_128;   /* truncated if too large */
+            pow20 *= (seq_t)p;
 
         seq_t sum  = 1;
         seq_t term = 1;

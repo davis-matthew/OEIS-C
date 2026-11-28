@@ -9,7 +9,7 @@
  *            with Brent cycle detection
  * Range:     u8 n <= 15, u16 n <= 248, u32 n <= 717, u64 n <= 717,
  *            u128 n <= 717, big any n
- * Validated: standard, pass, 67 terms through n = 717 (2026-11-07)
+ * Validated: full, pass, 717 terms through n = 717 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

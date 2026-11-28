@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-k^4)^(n-k)
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 8, i64 n <= 11, i128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 180 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 196 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

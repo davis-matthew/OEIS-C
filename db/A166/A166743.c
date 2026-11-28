@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2^p - p^2 - 1)/6 where p = prime(n)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 11, u64 n <= 18, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 401 (2026-11-01)
+ * Validated: full, pass, 466 terms through n = 468 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

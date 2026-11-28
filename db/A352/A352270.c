@@ -7,7 +7,7 @@
  * Formula:   a(0)=1; a(n)=∑_{k=1..n} ((k-1)!+1)*binomial(n,k)*a(n-k)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 351 (2026-11-03)
+ * Validated: full, pass, 391 terms through n = 390 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

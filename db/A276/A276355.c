@@ -6,8 +6,8 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = sum of primes p with 100*n ≤ p ≤ 100*n + 99
  * Range:     u8 none, u16 n <= 41, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9791 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8563
+ * Validated: full, timeout, 8564 terms through n = 8563 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

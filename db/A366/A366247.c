@@ -5,36 +5,28 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = Σ_{p^e‖n} b(e) with b(e) = 1 if e == 2 or e % 3 == 0,
- *            otherwise 0. This implements the additive rule a(p^e) =
- *            A139352(e)
+ * Formula:   additive with a(p^e) = A139352(e) = number of base-4 digits of e that are 2 or 3
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8896 (2026-11-01)
- * Helpers:   factor_u64
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/factor_u64.h"
+
+static uint64_t s139352(uint64_t e) { uint64_t c = 0; for (; e; e /= 4) c += (e % 4) / 2; return c; }
 
 seq_t a(idx_t n)
 {
-    uint64_t primes[32];
-    uint64_t exps[32];
-    size_t   cnt = 0;
-
-    /* factorise n */
-    factor_u64((uint64_t)n, primes, exps, &cnt);
-
-    seq_t sum = 0;
-    for (size_t i = 0; i < cnt; ++i) {
-        uint64_t e = exps[i];
-        if (e == 2 || e % 3 == 0)
-            sum += (seq_t)1;
-    }
-    return sum;
+    uint64_t m = (uint64_t)n, r = 0;
+    for (uint64_t p = 2; p * p <= m; p++)
+        if (m % p == 0) {
+            uint64_t e = 0;
+            while (m % p == 0) { m /= p; e++; }
+            r += s139352(e);
+        }
+    if (m > 1) r += s139352(1);
+    return (seq_t)r;
 }

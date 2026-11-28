@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + 2*n + 2^v2(1+n) (v2 = exponent of 2)
  * Range:     u8 n <= 126, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 90 terms through n = 7748 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

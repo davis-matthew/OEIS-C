@@ -13,7 +13,7 @@
  *            a(8)=565044857, a(9)=1478308633 Offset: 1 (a(1) is the fi...
  * Range:     u8 none, u16 none, u32 n <= 10, u64 n <= 31, u128 n <= 71,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 194 (2026-11-03)
+ * Validated: full, pass, 194 terms through n = 194 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

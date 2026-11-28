@@ -12,7 +12,7 @@
  *            triangle). a(n) = T(r,j) with r = floor(sqrt(n)), j = n - r^2
  * Range:     i8 n <= 25, i16 n <= 49, i32 n <= 121, i64 n <= 256,
  *            i128 n <= 625, big any n
- * Validated: standard, pass, 83 terms through n = 2520 (2026-11-03)
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

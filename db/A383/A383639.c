@@ -8,7 +8,7 @@
  * Formula:   a(n) = the nth left‑truncatable happy number with no zero digits
  * Range:     u8 n <= 3, u16 n <= 20, u32 n <= 88, u64 n <= 170, u128 n <= 170,
  *            big any n
- * Validated: full, pass, 170 terms through n = 170 (2026-11-02)
+ * Validated: full, pass, 170 terms through n = 170 (2026-11-20)
  * Helpers:   get_digits, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

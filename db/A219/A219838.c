@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) counts the pairs (x,y) with 0 < x ≤ y, x + y = n, such that
  *            (x*y)^2 + x*y + 1 is prime
- * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 1881, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 31, u32 n <= 511, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9031 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

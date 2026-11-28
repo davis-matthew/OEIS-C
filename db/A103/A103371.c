@@ -8,7 +8,7 @@
  *            with r(r+1)/2 ≤ n < (r+1)(r+2)/2) and k = n - r(r+1)/2
  * Range:     u8 n <= 22, u16 n <= 58, u32 n <= 179, u64 n <= 644,
  *            u128 n <= 2309, big any n
- * Validated: standard, pass, 76 terms through n = 6330 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

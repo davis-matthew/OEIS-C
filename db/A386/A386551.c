@@ -9,9 +9,9 @@
  *            can reach 1 by repeatedly dividing a non‑zero, non‑leading‑zero
  *            even digit substring by 2. The sequence is filled lazily, so
  *            calls may be in any order
- * Range:     u8 n <= 13, u16 n <= 3250, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 2605, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9577 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

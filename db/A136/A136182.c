@@ -10,7 +10,7 @@
  *            positive divisors of n arranged increasingly
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 47, u64 n <= 119,
  *            u128 n <= 359, big any n
- * Validated: standard, pass, 60 terms through n = 9812 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

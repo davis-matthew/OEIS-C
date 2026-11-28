@@ -7,7 +7,7 @@
  * Formula:   a(n) = factorial(digit_sum(n))
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 48, u64 n <= 398, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

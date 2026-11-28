@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma(n)^(n-1) (sigma = sum of divisors)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 14, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 292 (2026-11-01)
+ * Validated: full, pass, 335 terms through n = 335 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

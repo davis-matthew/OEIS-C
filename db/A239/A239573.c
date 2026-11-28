@@ -9,9 +9,9 @@
  * Formula:   a(n) = (n^6 + 3*n^5 - 39*n^4 + 10*n^3 + 456*n^2 - 1008*n +
  *            576)/288 + IF(n mod 2 = 1)*(3*n^2 - 5*n - 5)/32 + IF(n mod 3 =
  *            1)*2/9 (with offset 2, i.e. a(2) is the first value)
- * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 102, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 39, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 997 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

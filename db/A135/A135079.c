@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} C(n,k)*3^(k*(n-k))
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 68 (2026-11-03)
+ * Validated: full, pass, 76 terms through n = 75 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

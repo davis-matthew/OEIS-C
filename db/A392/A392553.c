@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..⌊n/5⌋} (k+1)*binomial(n-3*k+3, n-5*k)
  * Range:     u8 n <= 7, u16 n <= 19, u32 n <= 43, u64 n <= 93, u128 n <= 196,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 954 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

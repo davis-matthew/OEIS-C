@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(2k-1) = floor(k*phi)+3k-2, a(2k) = floor(k*phi)+3k-1, where k
  *            = ceil(n/2)
- * Range:     u8 n <= 6, u16 n <= 61, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 114, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9371 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = Σ_{d|n} (d+1)(d+2)(d+3)/6 = (σ₃(n) + 6σ₂(n) + 11σ₁(n) +
  *            6σ₀(n))/6 (σ_k = sum of k‑th powers of divisors)
- * Range:     u8 n <= 3, u16 n <= 35, u32 n <= 1796, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 35, u32 n <= 1535, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9061 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

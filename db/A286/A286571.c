@@ -10,9 +10,9 @@
  *            3*A017666(n)) where A046523(n) is the prime signature mapped to
  *            the first primes (exponents sorted in non‑increasing order) and
  *            A017666(n) = n / gcd(n, sigma(n))
- * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 143, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9591 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

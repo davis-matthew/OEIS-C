@@ -7,9 +7,9 @@
  * Formula:   a(n) = A002487(n) XOR A002487(A163511(n)); A002487(0)=0,
  *            A002487(1)=1, A002487(2k)=A002487(k),
  *            A002487(2k+1)=A002487(k)+A002487(k+1)
- * Range:     u8 n <= 34, u16 n <= 1123, u32 n <= 65536, u64 n <= 65536,
+ * Range:     u8 n <= 34, u16 n <= 258, u32 n <= 8206, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 114 terms through n = 9843 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65536 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

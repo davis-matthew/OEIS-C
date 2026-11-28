@@ -7,7 +7,7 @@
  * Formula:   a(0)=0, a(1)=1, a(n) = (n-1)*a(n-1) - a(n-2) for n>=2
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 14, u64 n <= 22, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 352 (2026-11-03)
+ * Validated: full, pass, 452 terms through n = 451 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

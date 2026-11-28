@@ -9,9 +9,9 @@
  *            sigma_bi(n) is the sum of bi‑unitary divisors. For a prime power
  *            p^e: e odd -> sigma_bi(p^e) = sigma(p^e) e even -> sigma_bi(p^e)
  *            = sigma(p^e) – p^(e/2)
- * Range:     u8 n <= 67, u16 n <= 6353, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 67, u16 n <= 1027, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9452 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

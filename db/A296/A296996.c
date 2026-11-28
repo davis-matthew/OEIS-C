@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^6 - 3*n^4 + 5*n^3 - 4*n^2 + 4*n)/48 for n even * a(n)
  *            = (n^6 - 3*n^4 + 13*n^3 - 22*n^2 + 11*n)/48 for n odd
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 75, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 40, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 847 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

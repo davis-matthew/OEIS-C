@@ -7,7 +7,7 @@
  * Formula:   a(n) = ((n%2==0) ? (n/2)*(n/2+1)*(n+1)/6 : ((n-1)/2)!^2)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 18, u64 n <= 26, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 428 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

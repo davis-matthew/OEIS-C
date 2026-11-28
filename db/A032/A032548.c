@@ -8,9 +8,9 @@
  * Formula:   a(n) = floor(A007093(n)/n) where A007093(n) is the decimal
  *            number obtained by interpreting the base-7 representation of n
  *            as decimal digits
- * Range:     u8 n <= 866, u16 n <= 34999, u32 n <= 35000, u64 n <= 35000,
+ * Range:     u8 n <= 138, u16 n <= 16392, u32 n <= 35000, u64 n <= 35000,
  *            u128 n <= 35000, big any n
- * Validated: standard, pass, 115 terms through n = 9639 (2026-11-01)
+ * Validated: full, pass, 35000 terms through n = 35000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(1) = 0; for n > 1, a(n) = A008966(A342001(n)), where
  *            A342001(n) = Sum_{p^v || n} v*rad(n)/p
- * Range:     u8 n <= 1964, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 258, u16 n <= 53129, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 7411 (2026-11-10)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

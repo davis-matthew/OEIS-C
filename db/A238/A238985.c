@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 54, u16 n <= 245, u32 n <= 1162, u64 n <= 4382,
  *            u128 n <= 9785, big any n
- * Validated: standard, pass, 77 terms through n = 8511 (2026-11-03)
+ * Validated: full, pass, 12615 terms through n = 12615 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -83,6 +83,21 @@ seq_t a(idx_t n)
         if (next5 < next) next = next5;
         if (next7 < next) next = next7;
 
+        /* Drop the smooth numbers below every pointer: only [min pointer,
+           len) is read again (about 2% of all of them for 140-digit values;
+           the old code kept all, out of memory at n = 12576) */
+        {
+            idx_t lo = i2;
+            if (i3 < lo) lo = i3;
+            if (i5 < lo) lo = i5;
+            if (i7 < lo) lo = i7;
+            if (lo >= 4096 && (size_t)lo * 2 >= smooth_len) {
+                size_t j;
+                for (j = (size_t)lo; j < smooth_len; j++) smooth[j - (size_t)lo] = smooth[j];
+                smooth_len -= (size_t)lo;
+                i2 -= lo; i3 -= lo; i5 -= lo; i7 -= lo;
+            }
+        }
         /* Append to the smooth list, growing capacity if required */
         if (smooth_len == smooth_cap) {
             smooth_cap *= 2;

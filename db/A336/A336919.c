@@ -8,9 +8,9 @@
  * Formula:   a(n) = n-th k with A000005(k) not dividing A003973(k); found by
  *            search. A003973(k) = Product_{p^e || k} (q^(e+1)-1)/(q-1), q =
  *            nextprime(p), tested mod A000005(k)
- * Range:     u8 n <= 42, u16 n <= 7354, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 84 terms through n = 9612 (2026-11-08)
+ * Range:     u8 n <= 42, u16 n <= 7354, u32 n <= 11549, u64 n <= 11505,
+ *            u128 n <= 11534, big n <= 11698
+ * Validated: full, timeout, 11698 terms through n = 11698 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

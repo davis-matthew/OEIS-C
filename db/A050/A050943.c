@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the nth distinct sum of two or more consecutive nonzero
  *            triangular numbers
- * Range:     u8 n <= 39, u16 n <= 2977, u32 n <= 7350, u64 n <= 7350,
+ * Range:     u8 n <= 39, u16 n <= 2728, u32 n <= 7350, u64 n <= 7350,
  *            u128 n <= 7350, big any n
- * Validated: standard, pass, 70 terms through n = 7141 (2026-11-03)
+ * Validated: full, pass, 7351 terms through n = 7350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            (exact division) (And b(1) = 1.) This implementation factors n
  *            by trial division, computes the multiplicative factors using
  *            integer exponentiation, and multiplies them...
- * Range:     i8 n <= 12, i16 n <= 906, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 925 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

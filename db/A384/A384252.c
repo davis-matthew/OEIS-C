@@ -11,7 +11,7 @@
  *            e even)
  * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9662 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -45,7 +45,10 @@ seq_t a(idx_t n)
             /* a(2^e) = 2^e */
             result *= ipow_u64_idx(2ull, e);
         } else {
-            uint64_t f = (e % 2 == 0 ? e : 1ull);          /* f = e if e even, else 1 */
+            /* k must avoid p^f for the least nonzero infinitary exponent f of
+               e, its lowest set bit (the old code used f = e for even e:
+               a(3^6) = 729 - 81 = 648) */
+            uint64_t f = e & (0 - e);
             seq_t pe  = ipow_u64_idx(p, e);                    /* p^e */
             seq_t pe_f = ipow_u64_idx(p, e - f);               /* p^{e-f} */
             result *= (pe - pe_f);                        /* p^e - p^{e-f} */

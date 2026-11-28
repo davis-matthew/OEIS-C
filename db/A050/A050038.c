@@ -11,7 +11,7 @@
  *            2^(p+1))
  * Range:     u8 n <= 31, u16 n <= 194, u32 n <= 1703, u64 n <= 8193,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 64 terms through n = 7998 (2026-11-03)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

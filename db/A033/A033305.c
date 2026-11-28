@@ -12,7 +12,7 @@
  *            permutations satisfying 1 ≤ |p_k−k| ≤ 2
  * Range:     u8 n <= 10, u16 n <= 19, u32 n <= 37, u64 n <= 72, u128 n <= 142,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 887 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

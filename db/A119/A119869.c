@@ -8,8 +8,8 @@
  * Formula:   a(n) = # of integer triples (x,y,z) with x + y + z even and x² +
  *            y² + z² ≤ 2n
  * Range:     u8 n <= 12, u16 n <= 494, u32 n <= 9999, u64 n <= 9999,
- *            u128 n <= 9999, big any n
- * Validated: standard, pass, 67 terms through n = 9853 (2026-11-01)
+ *            u128 n <= 9999, big n <= 7066
+ * Validated: full, timeout, 7067 terms through n = 7066 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

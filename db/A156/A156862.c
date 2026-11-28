@@ -5,37 +5,46 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, tabl
- * Formula:   a(n) = T(r,k) where r = ⌊(√(8n+1)−1)/2⌋, k = n−r(r+1)/2, and
- *            T(n,k) = 2^k − C(n,k+1) + 2^(n−k) − C(n,n−k+1)
+ * Formula:   T(n,k) = 2^k - C(n,k+1) + 2^(n-k) - C(n,n-k+1)
  * Range:     i8 n <= 35, i16 n <= 135, i32 n <= 527, i64 n <= 2079,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 82 terms through n = 5132 (2026-11-01)
- * Helpers:   binomial, pow2
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/binomial.h"
-#include "../utils/pow2.h"
+#include "../utils/mem.h"
 
-seq_t a(idx_t n)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(uint64_t n, uint64_t k)
 {
-    /* locate the row r : r*(r+1)/2 ≤ n < (r+1)*(r+2)/2 */
-    idx_t r = 0;
-    while ((r + 1) * (r + 2) / 2 <= n)
-        r++;
+    if (k > n) return 0;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
+    }
+    return PC[n * (R + 1) + k];
+}
 
-    idx_t offset = r * (r + 1) / 2;
-    idx_t k = n - offset;
-
-    seq_t val = 0;
-    val += pow2(k);
-    val -= binomial(r, k + 1);
-    val += pow2(r - k);
-    val -= binomial(r, r - k + 1);
-
-    return val;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    seq_t p = 1, q = 1;
+    for (uint64_t i = 0; i < k; i++) p *= (seq_t)2;
+    for (uint64_t i = 0; i < n - k; i++) q *= (seq_t)2;
+    return p - C(n, k + 1) + q - C(n, n - k + 1);
 }

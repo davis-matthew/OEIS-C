@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of distinct primes of the form k*(n - k) + n for 1
  *            ≤ k < n (OEIS A355784)
- * Range:     u8 n <= 31, u16 n <= 1464, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 31, u16 n <= 510, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 107 terms through n = 9641 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

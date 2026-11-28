@@ -7,9 +7,9 @@
  * Formula:   a(n) = gcd(A153151(n), A344875(n)), where A153151(n) = 2n-1 if n
  *            is a power of 2 (n>=2), else n-1 (a(1)=1); A344875 is
  *            multiplicative with f(2^e) = 2^(e+1)-1, f(p^e) = p^e-1 for odd p
- * Range:     u8 n <= 255, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 171, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 113 terms through n = 9635 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

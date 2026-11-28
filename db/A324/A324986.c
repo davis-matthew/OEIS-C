@@ -11,9 +11,9 @@
  *            implements this formula using the multiplicative property:
  *            a(p^e) = Σ_{k=0..e} (p^(k+1)-1)*(k+1)/(p-1) and a(n) = ∏ a(p^e)
  *            for the prime factorisation n = ∏ p^e
- * Range:     u8 n <= 16, u16 n <= 478, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 8944 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

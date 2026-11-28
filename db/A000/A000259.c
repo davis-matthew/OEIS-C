@@ -9,7 +9,7 @@
  *            2*C(3n-1,n-k-1); F(-1) = 1, F(0) = 0
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 1053 (2026-11-03)
+ * Validated: full, pass, 1211 terms through n = 1211 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

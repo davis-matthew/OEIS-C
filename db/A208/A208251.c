@@ -7,7 +7,7 @@
  * Formula:   a(n) = #{m <= n : m is refactorable (m % d(m) == 0)}
  * Range:     u8 n <= 3279, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9960 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -25,15 +25,21 @@ seq_t a(idx_t n)
 {
     /* n must be at least 1 for valid terms; n==0 returns 0 for safety. */
     if (n == 0) return (seq_t)0;
-
-    /* Static cache variables: divisor counts and prefix sums of refactorable
+    idx_t req = n;
+/* Static cache variables: divisor counts and prefix sums of refactorable
        numbers. They are grown as needed. */
     static uint32_t *div_counts = NULL;   /* divisor counts, indices 1..N */
     static seq_t   *pref_counts = NULL;   /* prefix sums, indices 0..N */
     static idx_t    Nmax = 0;              /* maximum n cached so far */
 
     if (n > Nmax) {
-        /* Allocate new arrays of size n+1 (indices 0..n). */
+        /* recompute to at least twice the old bound, freeing the old arrays
+           (the old code leaked both on every new n: out of memory at 9067) */
+        idx_t want = n;
+        if (want < 2 * Nmax) want = 2 * Nmax;
+        n = want;
+        free(div_counts);
+        mem_free(pref_counts);
         div_counts = (uint32_t *)calloc((size_t)(n + 1), sizeof(uint32_t));
         pref_counts = mem_new(seq_t, (size_t)(n + 1));
         if (!div_counts || !pref_counts) {
@@ -59,7 +65,7 @@ seq_t a(idx_t n)
         }
 
         Nmax = n;
+        n = req;
     }
-
     return pref_counts[n];
 }

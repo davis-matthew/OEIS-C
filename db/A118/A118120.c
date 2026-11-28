@@ -9,7 +9,7 @@
  *            a(n)=6*a(n-3)-a(n-6)+34 for n>5 (OEIS sequence A118120)
  * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 33, u64 n <= 71, u128 n <= 147,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 904 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

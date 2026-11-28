@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of ways to write decimal representation of n * as
  *            concatenation of two non‑zero perfect squares. * Implementation:
  *            brute-force search over all split positions
- * Range:     u8 n <= 5293, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 163, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9674 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

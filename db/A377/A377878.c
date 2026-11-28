@@ -10,7 +10,7 @@
  *            computed by a linear sieve over increasing limits
  * Range:     u8 n <= 1, u16 n <= 21, u32 n <= 15711, u64 n <= 15711,
  *            u128 n <= 15711, big any n
- * Validated: standard, pass, 62 terms through n = 9939 (2026-11-10)
+ * Validated: full, pass, 15711 terms through n = 15711 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

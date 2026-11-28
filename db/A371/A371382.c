@@ -8,9 +8,9 @@
  * Formula:   a(n) = n^2 + q*(q+1), where q = floor(n*phi) and phi = (1 +
  *            sqrt(5))/2. We compute q as (n + floor(n*sqrt(5)))/2 using
  *            integer arithmetic
- * Range:     u8 n <= 3, u16 n <= 48, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 57, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9137 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  *            partitions of k into squares. Equivalently, a(n) is the partial
  *            sums of A001156
  * Range:     u8 n <= 28, u16 n <= 122, u32 n <= 629, u64 n <= 3760,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 75 terms through n = 9678 (2026-11-03)
+ *            u128 n <= 20000, big n <= 13264
+ * Validated: full, timeout, 13265 terms through n = 13264 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

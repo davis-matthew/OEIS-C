@@ -5,108 +5,45 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl, base
- * Formula:   a(n) = T(i,j) where T(i,j) is carryless i^j base 10. (i,j) are
- *            obtained from index n by antidiagonal enumeration: let d be the
- *            largest integer with d*(d+1)/2 ≤ n; let s = d*(d+1)/2; let
- *            offset = n – s; then i = offset, j = d – offset
+ * Formula:   T(i,j) = carryless (digitwise mod 10) i^j in base 10, read by
+ *            antidiagonals d = i + j, i = 0..d
  * Range:     u8 n <= 100, u16 n <= 129, u32 n <= 219, u64 n <= 474,
  *            u128 n <= 1234, big any n
- * Validated: standard, pass, 121 terms through n = 9546 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
-#include <stdlib.h>
 #include <stdint.h>
+#include <stdlib.h>
 
-/* convert a seq_t to base‑10 digits (least significant first).
-   The buffer must have at least 200 bytes. */
-static void seq_to_digits(seq_t v, uint8_t *buf, size_t *len)
-{
-    size_t pos = 0;
-    if (v == (seq_t)0) {
-        buf[0] = 0;
-        *len = 1;
-        return;
-    }
-    while (v != (seq_t)0) {
-        buf[pos++] = (uint8_t)(v % (seq_t)10);
-        v /= (seq_t)10;
-    }
-    *len = pos;
-}
-
-/* carryless multiplication of two seq_t numbers. */
-static seq_t carryless_mul(seq_t a, seq_t b)
-{
-    if (a == (seq_t)0 || b == (seq_t)0) return (seq_t)0;
-
-    uint8_t da[128], db[128], res[256];
-    size_t la, lb, lr;
-
-    seq_to_digits(a, da, &la);
-    seq_to_digits(b, db, &lb);
-
-    lr = la + lb;
-    for (size_t i = 0; i < lr; ++i) res[i] = 0;
-
-    for (size_t i = 0; i < la; ++i) {
-        for (size_t j = 0; j < lb; ++j) {
-            unsigned temp = (unsigned)res[i + j] + (unsigned)da[i] * (unsigned)db[j];
-            res[i + j] = (uint8_t)(temp % 10);      // carryless addition modulo 10
-        }
-    }
-
-    /* trim leading zeros */
-    while (lr > 1 && res[lr - 1] == 0) --lr;
-
-    /* rebuild numeric value */
-    seq_t result = (seq_t)0;
-    seq_t mul     = (seq_t)1;
-    for (size_t i = 0; i < lr; ++i) {
-        result += (seq_t)res[i] * mul;
-        mul *= (seq_t)10;
-    }
-    return result;
-}
-
-/* integer power with carryless multiplication. */
-static seq_t carryless_pow(seq_t base, idx_t exp)
-{
-    seq_t res = (seq_t)1;
-    for (idx_t e = 0; e < exp; ++e)
-        res = carryless_mul(res, base);
-    return res;
-}
-
-/* binary search for diagonal index d: largest d with d*(d+1)/2 ≤ n */
-static idx_t diagonal_of(idx_t n)
-{
-    idx_t low = 0, high = n, ans = 0;
-    while (low <= high) {
-        idx_t mid = (low + high) >> 1;
-        idx_t tri = mid * (mid + 1) / 2;
-        if (tri <= n) {
-            ans = mid;
-            low = mid + 1;
-        } else {
-            high = mid - 1;
-        }
-    }
-    return ans;
-}
-
+/* the power is formed on digit arrays (no size limit) and only the final
+   digits are folded into seq_t (exact in the big build, mod 2^w otherwise) */
 seq_t a(idx_t n)
 {
-    idx_t d      = diagonal_of(n);                    /* diagonal index          */
-    idx_t start  = d * (d + 1) / 2;                    /* first index of this diag */
-    idx_t offset = n - start;                         /* position in diagonal     */
-    idx_t i      = offset;                            /* base in exponentiation   */
-    idx_t j      = d - offset;                        /* exponent                */
-
-    if (j == 0) return (seq_t)1;                      /* n^0 = 1                */
-    if (i == 0) return (seq_t)0;                      /* 0^k = 0 for k>0       */
-    return carryless_pow((seq_t)i, j);
+    uint64_t N = (uint64_t)n, d = 0;
+    while ((d + 1) * (d + 2) / 2 <= N) d++;
+    uint64_t i = N - d * (d + 1) / 2, j = d - i;
+    if (j == 0) return (seq_t)1;
+    if (i == 0) return (seq_t)0;
+    unsigned char bd[24];
+    int lb = 0;
+    for (uint64_t t = i; t; t /= 10) bd[lb++] = (unsigned char)(t % 10);
+    size_t cap = (size_t)lb * j + 2, lr = 1, ln;
+    unsigned char *r = (unsigned char *)calloc(cap, 1), *nx = (unsigned char *)calloc(cap, 1);
+    r[0] = 1;
+    for (uint64_t e = 0; e < j; e++) {
+        ln = lr + (size_t)lb - 1;
+        for (size_t k = 0; k < ln; k++) nx[k] = 0;
+        for (size_t x = 0; x < lr; x++)
+            for (int y = 0; y < lb; y++) nx[x + y] = (unsigned char)((nx[x + y] + r[x] * bd[y]) % 10);
+        unsigned char *t = r; r = nx; nx = t;
+        lr = ln;
+    }
+    while (lr > 1 && r[lr - 1] == 0) lr--;
+    seq_t v = 0;
+    for (size_t k = lr; k-- > 0;) v = v * (seq_t)10 + (seq_t)r[k];
+    free(r); free(nx);
+    return v;
 }

@@ -5,52 +5,30 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = OP( sum_{i=0}^n OP( binomial(n,i) ) )
- * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 30, u64 n <= 36, u128 n <= 36,
+ * Formula:   a(n) = odd part of Sum_{i=0..n} odd part of C(n,i) (exact)
+ * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 35, u64 n <= 67, u128 n <= 131,
  *            big any n
- * Validated: partial, pass, 37 terms through n = 36 (2026-11-01)
- * Helpers:   odd_part
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include "../utils/odd_part.h"
-
-static inline idx_t trailing_zeros(idx_t x)
-{
-    return x == 0 ? 64 : __builtin_ctzll(x);
-}
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    if (n == 0) {
-        return 1;          /* OP(1) = 1 */
+    uint64_t N = (uint64_t)n;
+    bn c = {0}, s = {0}, t = {0};
+    bn_set_u64(&c, 1); bn_set_u64(&s, 0);
+    for (uint64_t i = 0; i <= N; i++) {
+        bn_copy(&t, &c); bn_shr(&t, bn_ctz(&t)); bn_add(&s, &s, &t);
+        bn_mul_u64(&c, N - i); bn_divmod_u32(&c, (uint32_t)(i + 1));
     }
-
-    /* current odd part of binomial(n,i) (initially for i=0) */
-    seq_t curr_odd = 1;
-    /* sum of odd parts for all i up to current index */
-    seq_t sum = 1;             /* include the i = 0 term */
-
-    for (idx_t i = 0; i < n; ++i) {
-        idx_t num = n - i;          /* n - i          */
-        idx_t den = i + 1;          /* i + 1          */
-
-        /* remove powers of 2 from num and den            */
-        idx_t e_num = trailing_zeros(num);
-        idx_t e_den = trailing_zeros(den);
-        idx_t odd_num = num >> e_num;  /* odd part of num  */
-        idx_t odd_den = den >> e_den;  /* odd part of den  */
-
-        /* update odd part for next i (i+1) */
-        curr_odd = curr_odd * (seq_t)odd_num;
-        curr_odd = curr_odd / (seq_t)odd_den;
-
-        /* add to the total sum of odd parts */
-        sum += curr_odd;
-    }
-
-    /* return the odd part of the accumulated sum */
-    return odd_part(sum);
+    bn_shr(&s, bn_ctz(&s));
+    seq_t v = bn_to_seq(&s);
+    bn_free(&c); bn_free(&s); bn_free(&t);
+    return v;
 }

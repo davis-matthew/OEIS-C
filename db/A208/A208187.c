@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|6} phi(6/d) * (n*d)! / (d!^n * n * 6), a(0) = 1
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 5, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 40 (2026-11-01)
+ * Validated: full, pass, 41 terms through n = 40 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(0) = 3392780147; a(n) = 6960 * sigma_27(n) for n >= 1
  * Range:     u8 none, u16 none, u32 n <= 1, u64 n <= 3, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 881 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

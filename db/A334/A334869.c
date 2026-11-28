@@ -10,9 +10,9 @@
  *            occurrence of f(n) (restricted growth labelling by first
  *            appearance), with f(1)=0, f(n)=A334870(n); computed by direct
  *            enumeration with hashing of a canonical form of f
- * Range:     u8 n <= 270, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 117 terms through n = 9460 (2026-11-08)
+ * Range:     u8 n <= 270, u16 n <= 42550, u32 n <= 42383, u64 n <= 42633,
+ *            u128 n <= 42966, big n <= 42262
+ * Validated: full, timeout, 42262 terms through n = 42262 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

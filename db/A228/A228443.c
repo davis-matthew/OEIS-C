@@ -7,9 +7,9 @@
  * Formula:   a(n) = b(2n+1) where b is multiplicative: b(2^e)=0^e, b(p^e) =
  *            (p^(e+1)-1)/(p-1) when p≡1 (mod 4), b(p^e) =
  *            (p^(e+1)+(-1)^e)/(p+1) when p≡3 (mod 4)
- * Range:     u8 n <= 8, u16 n <= 1545, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 8, u16 n <= 130, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 79 terms through n = 4922 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

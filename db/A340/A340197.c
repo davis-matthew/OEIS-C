@@ -9,7 +9,7 @@
  *            a(d), where A318833(n) = n + A023900(n)
  * Range:     u8 n <= 59, u16 n <= 1079, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 98 terms through n = 9762 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

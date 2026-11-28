@@ -8,9 +8,9 @@
  * Formula:   a(n) = gcd(psi(m), sigma(m)) with m = A005940(n+1), the Doudna
  *            number; sigma and psi are computed multiplicatively from the
  *            exponents read off the binary digits of n
- * Range:     u8 n <= 51, u16 n <= 1353, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 51, u16 n <= 467, u32 n <= 15343, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 102 terms through n = 9356 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            significant digit has index 33265)
  * Range:     u8 n <= 66529, u16 n <= 66529, u32 n <= 66529, u64 n <= 66529,
  *            u128 n <= 66529, big any n
- * Validated: full, pass, 33265 terms through n = 66529 (2026-11-02)
+ * Validated: full, pass, 33265 terms through n = 66529 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = nth prime p such that swapping the digits 0 ↔ 7 yields a
  *            different prime
- * Range:     u8 n <= 5, u16 n <= 526, u32 n <= 1956, u64 n <= 1956,
+ * Range:     u8 n <= 5, u16 n <= 519, u32 n <= 1956, u64 n <= 1956,
  *            u128 n <= 1956, big any n
- * Validated: standard, pass, 61 terms through n = 1941 (2026-11-03)
+ * Validated: full, pass, 1956 terms through n = 1956 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

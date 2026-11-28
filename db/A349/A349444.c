@@ -10,9 +10,9 @@
  *            a(n) = -φ(n)/2 if n ≡ 2 (mod 4), n > 2 a(2) = -1 where φ is
  *            Euler's totient. The function below computes φ(n) by factoring n
  *            with trial‑division and applies the above case...
- * Range:     i8 n <= 256, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 129, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 101 terms through n = 9235 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

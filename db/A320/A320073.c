@@ -9,7 +9,7 @@
  * Formula:   a(n) = Sum_{d|n} 8^(d-1) * mu(n/d)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 11, u64 n <= 22, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 1073 (2026-11-01)
+ * Validated: full, pass, 1108 terms through n = 1108 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

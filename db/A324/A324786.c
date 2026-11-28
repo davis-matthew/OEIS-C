@@ -10,7 +10,7 @@
  *            r(k+2). Then a(n) = A324784(n+1) - A324784(n)
  * Range:     u8 n <= 24, u16 n <= 229, u32 n <= 229, u64 n <= 229,
  *            u128 n <= 229, big any n
- * Validated: standard, pass, 81 terms through n = 212 (2026-11-08)
+ * Validated: full, pass, 229 terms through n = 229 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

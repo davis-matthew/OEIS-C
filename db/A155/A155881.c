@@ -8,7 +8,7 @@
  * Formula:   a(n) = A061217(Fibonacci(n)) (zeros in 1..Fib(n))
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 47, u64 n <= 92, u128 n <= 183,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 4366 (2026-11-01)
+ * Validated: full, pass, 4770 terms through n = 4770 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

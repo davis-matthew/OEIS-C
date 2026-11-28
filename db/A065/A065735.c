@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = floor( sqrt( ∏_{i=1}^{n} p_i ) )^2 (Largest perfect
  *            square ≤ product of first n primes)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 20,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 95 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   ipow_i32, mem, sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

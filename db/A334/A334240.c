@@ -7,7 +7,7 @@
  * Formula:   a(n) = exp(-n) * Σ_{k≥0} (k + 1)^n * n^k / k!
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 368 (2026-11-03)
+ * Validated: full, pass, 369 terms through n = 368 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

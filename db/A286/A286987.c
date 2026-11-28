@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n)=1 if n-1 = floor(m*(10+sqrt(2))/7) for some m>=0 (a(n) = 1
  *            at positions A286989), else 0
- * Range:     u8 n <= 23, u16 n <= 2212, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 182, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9647 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

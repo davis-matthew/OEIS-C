@@ -8,7 +8,7 @@
  *            ordered n‑tuples of non‑negative integers whose cubes sum to n
  * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 28, u64 n <= 53, u128 n <= 103,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 474 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

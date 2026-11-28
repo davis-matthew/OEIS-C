@@ -12,7 +12,7 @@
  *            codes)
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 12, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 398 (2026-11-01)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

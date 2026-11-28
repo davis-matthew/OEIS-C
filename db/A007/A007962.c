@@ -8,9 +8,9 @@
  * Formula:   search: mark all sums of two of the first n odd primes, then the
  *            answer is the largest odd k such that every odd m with 9 <= m <=
  *            k equals p + s for some prime p and pair sum s
- * Range:     u8 n <= 23, u16 n <= 2451, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9866 (2026-11-01)
+ * Range:     u8 n <= 23, u16 n <= 2451, u32 n <= 6009, u64 n <= 6200,
+ *            u128 n <= 6358, big n <= 6451
+ * Validated: full, timeout, 6451 terms through n = 6451 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

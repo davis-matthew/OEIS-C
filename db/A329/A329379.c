@@ -9,7 +9,7 @@
  * Formula:   a(n) = n/A093411(n)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 40319, u64 n <= 40319,
  *            u128 n <= 40319, big any n
- * Validated: standard, pass, 121 terms through n = 9191 (2026-11-01)
+ * Validated: full, pass, 40319 terms through n = 40319 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

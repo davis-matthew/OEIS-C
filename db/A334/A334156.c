@@ -11,7 +11,7 @@
  *            flattened triangle of decorated permutations
  * Range:     u8 n <= 12, u16 n <= 29, u32 n <= 78, u64 n <= 210,
  *            u128 n <= 562, big any n
- * Validated: standard, pass, 61 terms through n = 1194 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

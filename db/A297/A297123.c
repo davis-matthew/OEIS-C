@@ -7,7 +7,7 @@
  * Formula:   a(n) = 462*n^6 + 330*n^4 - 165*n^3 + 55*n^2 - 11*n + 1
  * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 14, u64 n <= 584,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 39 terms through n = 9693 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

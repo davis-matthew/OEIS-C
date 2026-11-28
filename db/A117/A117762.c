@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(1) = 6; for n>1, a(n) = prime(n) * (prime(n)^2 – 1) / 2 where
  *            prime(n) is the n‑th prime
- * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 308, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 257, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 51 terms through n = 979 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

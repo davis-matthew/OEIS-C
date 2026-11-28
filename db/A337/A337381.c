@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k (increasing) such that A003973(k) >= 2*sigma(k);
  *            found by search, with A003973 and sigma both multiplicative over
  *            the factorization of k
- * Range:     u8 n <= 14, u16 n <= 898, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 14, u16 n <= 702, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 89 terms through n = 7231 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

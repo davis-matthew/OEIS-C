@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ( N(n/2) – N((n-1)/2) ) / 4 where N(r) is the number of
  *            Gaussian integers z with |z| ≤ r
- * Range:     u8 n <= 5, u16 n <= 22, u32 n <= 1876, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9794 (2026-11-01)
+ * Range:     u8 n <= 5, u16 n <= 22, u32 n <= 383, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8228
+ * Validated: full, timeout, 8228 terms through n = 8228 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

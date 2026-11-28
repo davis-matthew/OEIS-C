@@ -9,7 +9,7 @@
  *            most (prime_k-1)/2 for each position k
  * Range:     u8 n <= 36, u16 n <= 2406, u32 n <= 9072, u64 n <= 9072,
  *            u128 n <= 9072, big any n
- * Validated: standard, pass, 87 terms through n = 7595 (2026-11-03)
+ * Validated: full, pass, 9072 terms through n = 9072 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

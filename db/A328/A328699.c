@@ -9,9 +9,9 @@
  *            (x^2 + 1) mod n starting from x = 0. The length of the
  *            pre‑period (first index i such that f(i) = f(j) for some j > i)
  *            is computed by Floyd’s cycle‑finding algorithm
- * Range:     u8 n <= 1378, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 107 terms through n = 9910 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

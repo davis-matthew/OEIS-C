@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn
  * Formula:   a(n) = min{q : q is prime and concat(prime(n), q) is prime}
- * Range:     u8 n <= 10, u16 n <= 1240, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 10, u16 n <= 119, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 105 terms through n = 9964 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

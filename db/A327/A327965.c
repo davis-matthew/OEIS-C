@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(0) = a(1) = 0; for n > 1, a(n) = A327938(A003415(n)), where
  *            A327938 is multiplicative with a(p^e) = p^(e mod p)
- * Range:     u8 n <= 233, u16 n <= 19999, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 95, u16 n <= 12287, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 109 terms through n = 9620 (2026-11-08)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

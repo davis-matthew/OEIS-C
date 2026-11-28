@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = * 31*2^(2*n - 3)/9 - 5*(n+2)*3^n/12 + (n^2 + 2*n +
  *            2)*2^(n-2) * - n^3/6 - n/4 - 1/18 * (as given in the OEIS entry)
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 32, u128 n <= 63,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 32, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 250 (2026-11-01)
+ * Validated: full, pass, 246 terms through n = 250 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of q^(n-1) in ∏_{d≥1} (1 - q^d)^{c_d}, with
  *            c_d = -1 + 2·[d % 3 == 0] + 3·[d % 9 == 0] (period‑9 pattern)
- * Range:     u8 n <= 20, u16 n <= 706, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 20, u16 n <= 292, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 86 terms through n = 4968 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            uses only integer arithmetic; the division is exact.)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

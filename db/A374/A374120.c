@@ -13,7 +13,7 @@
  *            exponents of primes 2 and 3. The implementation generat...
  * Range:     u8 n <= 24, u16 n <= 8891, u32 n <= 12000, u64 n <= 12000,
  *            u128 n <= 12000, big any n
- * Validated: standard, pass, 82 terms through n = 9967 (2026-11-03)
+ * Validated: full, pass, 12000 terms through n = 12000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

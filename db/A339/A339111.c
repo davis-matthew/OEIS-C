@@ -12,7 +12,7 @@
  *            A seed that never reappears is "sterile" (A3...
  * Range:     u8 n <= 70, u16 n <= 2267, u32 n <= 2267, u64 n <= 2267,
  *            u128 n <= 2267, big any n
- * Validated: standard, pass, 87 terms through n = 2168 (2026-11-08)
+ * Validated: full, pass, 2267 terms through n = 2267 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

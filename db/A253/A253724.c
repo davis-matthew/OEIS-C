@@ -10,7 +10,7 @@
  * Formula:   a(n) = n^3 * (4*n^4 - 1)
  * Range:     u8 none, u16 n <= 4, u32 n <= 19, u64 n <= 463, u128 n <= 50000,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 9967 (2026-11-01)
+ * Validated: full, pass, 49999 terms through n = 50000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

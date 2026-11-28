@@ -7,7 +7,7 @@
  * Formula:   a(n) = (isPrime(2n-1) ? 1 : 2n-1) * (isPrime(2n+1) ? 1 : 2n+1)
  * Range:     u8 n <= 12, u16 n <= 129, u32 n <= 32772, u64 n <= 49999,
  *            u128 n <= 49999, big any n
- * Validated: standard, pass, 78 terms through n = 9826 (2026-11-01)
+ * Validated: full, pass, 49999 terms through n = 49999 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

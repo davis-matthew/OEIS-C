@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{lpf(j)=11, 11<j≤11·prime(n)} (-1)^(A000120(j)+1)
  * Range:     u8 n <= 1741, u16 n <= 4905, u32 n <= 4905, u64 n <= 4905,
  *            u128 n <= 4905, big any n
- * Validated: standard, pass, 88 terms through n = 4465 (2026-11-01)
+ * Validated: full, pass, 4901 terms through n = 4905 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

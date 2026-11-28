@@ -11,7 +11,7 @@
  *            exists
  * Range:     u8 n <= 12, u16 n <= 22, u32 n <= 32, u64 n <= 73, u128 n <= 131,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 3374 (2026-11-01)
+ * Validated: full, pass, 3453 terms through n = 3453 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of distinct primes of the form 2^b + 2n ± 2^k ± 1
  *            or 2^(b+2) − 2^b − 2n ± 2^k ± 1, where b is the length of the
  *            binary representation of 2n, 1 ≤ k ≤ b
- * Range:     u8 n <= 31, u16 n <= 8515, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 31, u16 n <= 8192, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9415 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length, is_prime_u64, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

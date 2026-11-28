@@ -8,7 +8,7 @@
  * Formula:   a(n) = lcm(1,2,…,n) – 2^n (where n* = lcm(1,…,n))
  * Range:     i8 n <= 6, i16 n <= 12, i32 n <= 22, i64 n <= 42, i128 n <= 88,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

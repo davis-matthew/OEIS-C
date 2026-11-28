@@ -9,9 +9,9 @@
  *            (-n+1)a(n)+2(4n-7)a(n-1)+(-15n+41)a(n-2)+2(-2n+3)a(n-3)=0 Base
  *            values: a(0)=1, a(1)=2, a(2)=7. This function returns exact a(n)
  *            for all n≥0 and memoises values
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 31, u128 n <= 60,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 31, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 575 (2026-11-02)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

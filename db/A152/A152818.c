@@ -11,7 +11,7 @@
  *            that (s+1)(s+2)/2 > n >= s(s+1)/2; * let offset = n - s(s+1)...
  * Range:     u8 n <= 16, u16 n <= 31, u32 n <= 71, u64 n <= 180,
  *            u128 n <= 480, big any n
- * Validated: standard, pass, 61 terms through n = 1189 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

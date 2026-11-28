@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
  * Formula:   a(n) = sigma(A267099(n))
- * Range:     u8 n <= 10, u16 n <= 556, u32 n <= 19683, u64 n <= 19683,
+ * Range:     u8 n <= 10, u16 n <= 210, u32 n <= 19683, u64 n <= 19683,
  *            u128 n <= 19683, big any n
- * Validated: standard, pass, 92 terms through n = 9383 (2026-11-01)
+ * Validated: full, pass, 19683 terms through n = 19683 (2026-11-20)
  * Helpers:   build_primes, build_spf, ipow_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            k/(3m+k) * C(3m+k, m) =: g_k(m), so a(n) = (4*[n
  *            odd]*g_1((n+1)/2) + 4*[n even]*g_4((n-2)/2) + g_4(n-1) + [n
  *            odd]*g_2((n-1)/2) + 2*[n == 1 mod 4]*g_1((n-1)/4)) / 8
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 15, u64 n <= 27, u128 n <= 50,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 15, u64 n <= 27, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

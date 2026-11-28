@@ -10,9 +10,9 @@
  *            = 0,1,-2,1,0,-3 (period 6) * and the recurrence * n * a(n) =
  *            Σ_{k=1}^{n} c(k) * a(n-k), a(0) = 1 * This reproduces the
  *            coefficients of * phi(-x³) * f(-x⁶)³ / f(-x²)
- * Range:     i8 n <= 23, i16 n <= 811, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 23, i16 n <= 734, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 92 terms through n = 996 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

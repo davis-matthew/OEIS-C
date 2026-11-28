@@ -11,7 +11,7 @@
  *            a(n) = ( Sum_{m|n} phi(m)^2 m^(n/m) (n/m)! + n^2 2...
  * Range:     u8 n <= 8, u16 n <= 10, u32 n <= 15, u64 n <= 23, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 488 (2026-11-01)
+ * Validated: full, pass, 498 terms through n = 500 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

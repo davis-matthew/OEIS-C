@@ -11,7 +11,7 @@
  *            of primes and composites
  * Range:     u8 n <= 107, u16 n <= 6489, u32 n <= 6489, u64 n <= 6489,
  *            u128 n <= 6489, big any n
- * Validated: standard, pass, 99 terms through n = 6292 (2026-11-03)
+ * Validated: full, pass, 6489 terms through n = 6489 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

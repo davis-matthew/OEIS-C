@@ -11,7 +11,7 @@
  *            (j-k+2)*T[j], then reduced by removing common primes of (2n-1)!
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 10, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 268 (2026-11-01)
+ * Validated: full, pass, 276 terms through n = 276 (2026-11-20)
  * Helpers:   bit_length_u64_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

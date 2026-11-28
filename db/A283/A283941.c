@@ -10,7 +10,7 @@
  *            by antidiagonals: in antidiagonal d the p-th term is T(p, d+1-p)
  * Range:     u8 n <= 120, u16 n <= 1830, u32 n <= 1830, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 82 terms through n = 1786 (2026-11-08)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

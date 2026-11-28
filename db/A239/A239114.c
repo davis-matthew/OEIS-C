@@ -8,7 +8,7 @@
  * Formula:   a(n) = exponent of 2 in (A014076(n)+1)
  * Range:     u8 n <= 74, u16 n <= 7740, u32 n <= 7740, u64 n <= 7740,
  *            u128 n <= 7740, big any n
- * Validated: standard, pass, 116 terms through n = 7036 (2026-11-03)
+ * Validated: full, pass, 7740 terms through n = 7740 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

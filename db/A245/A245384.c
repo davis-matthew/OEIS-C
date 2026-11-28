@@ -10,7 +10,7 @@
  *            access order)
  * Range:     u8 n <= 5, u16 n <= 6, u32 n <= 7, u64 n <= 8, u128 n <= 10,
  *            big any n
- * Validated: partial, pass, 11 terms through n = 11 (2026-11-01)
+ * Validated: full, pass, 11 terms through n = 11 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            f((n-1)/2,i,x*prime(i)) if n odd
  * Range:     u8 n <= 58, u16 n <= 508, u32 n <= 16272, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 101 terms through n = 9971 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

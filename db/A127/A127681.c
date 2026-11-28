@@ -7,7 +7,7 @@
  * Formula:   a(0) = 1, a(n+1) = Σ_{k=0}^n a(n-k) * a(⌈k/2⌉)
  * Range:     u8 n <= 8, u16 n <= 15, u32 n <= 29, u64 n <= 58, u128 n <= 115,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 2485 (2026-11-03)
+ * Validated: full, pass, 2959 terms through n = 2958 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

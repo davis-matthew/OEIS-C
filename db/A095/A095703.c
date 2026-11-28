@@ -9,7 +9,7 @@
  *            max{y∈ℕ : y·log10(y) ≤ n}
  * Range:     u8 n <= 616, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 8972 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,11 +28,20 @@ seq_t a(idx_t n)
 
     long double target = (long double)n;
 
-    /* Binary search for first y with y·log10(y) > n. */
+    /* Binary search for first y with y·log10(y) > n. For y = 10^j the
+       product j*10^j is an integer and n can equal it (x = 1000 at n = 3000),
+       so that case is compared exactly; for any other y, y·log10(y) is
+       irrational and the long double comparison decides. */
     while (lo < hi) {
         uint64_t mid = lo + (hi - lo) / 2;
-        long double val = (long double)mid * log10l((long double)mid);
-        if (val <= target)
+        uint64_t p = 1, j = 0;
+        int le;
+        while (p < mid && p <= UINT64_MAX / 10) { p *= 10; j++; }
+        if (p == mid)
+            le = (unsigned __int128)j * mid <= (unsigned __int128)n;
+        else
+            le = (long double)mid * log10l((long double)mid) <= target;
+        if (le)
             lo = mid + 1;
         else
             hi = mid;

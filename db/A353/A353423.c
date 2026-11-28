@@ -9,7 +9,7 @@
  *            a(A064989(n)) for odd n; a(1) = 1. Computed by a sieve over 1..n
  * Range:     i8 n <= 95, i16 n <= 191, i32 n <= 383, i64 n <= 767,
  *            i128 n <= 1535, big any n
- * Validated: standard, pass, 100 terms through n = 9793 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

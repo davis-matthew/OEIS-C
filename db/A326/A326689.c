@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, frac
  * Formula:   a(n) = numerator of ( Σ_{prime p|n} 1/p – 1/n )
- * Range:     i8 n <= 13, i16 n <= 254, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 13, i16 n <= 181, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 92 terms through n = 9335 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

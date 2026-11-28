@@ -11,7 +11,7 @@
  *            cache that grows as needed
  * Range:     u8 n <= 10007, u16 n <= 10007, u32 n <= 10007, u64 n <= 10007,
  *            u128 n <= 10007, big any n
- * Validated: standard, pass, 122 terms through n = 9539 (2026-11-01)
+ * Validated: full, pass, 10008 terms through n = 10007 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

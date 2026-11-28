@@ -9,9 +9,9 @@
  *            parts differing by 5. For each m >= 1 with minimal sum Smin =
  *            m*(5m-3)/2 <= n, a partition exists iff (n - Smin) is divisible
  *            by m. The total number of parts is the sum of those valid m
- * Range:     u8 n <= 425, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 235, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9442 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = n + (71*10^floor(log_10(9*n-8))-8)/9
- * Range:     u8 n <= 1, u16 n <= 236, u32 n <= 1111, u64 n <= 1111,
+ * Range:     u8 n <= 1, u16 n <= 111, u32 n <= 1111, u64 n <= 1111,
  *            u128 n <= 1111, big any n
- * Validated: standard, pass, 70 terms through n = 936 (2026-11-01)
+ * Validated: full, pass, 1111 terms through n = 1111 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

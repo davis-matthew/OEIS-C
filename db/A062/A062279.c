@@ -9,8 +9,8 @@
  * Formula:   a(n) = the smallest positive integer k ≥ 1 such that k*n, when
  *            leading zeros are optionally added, is a palindrome
  * Range:     u8 n <= 12, u16 n <= 80, u32 n <= 161, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 76 terms through n = 992 (2026-11-01)
+ *            u128 n <= 1000, big n <= 242
+ * Validated: full, timeout, 243 terms through n = 242 (2026-11-20)
  * Helpers:   is_palindrome
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

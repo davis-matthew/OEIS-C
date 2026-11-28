@@ -9,9 +9,9 @@
  *            smallest integer with ∑_{k=1}^r k! ≥ n. The value a(n) is the
  *            0‑based rank of n within the block of size r! that starts at
  *            index 1 + ∑_{k=1}^{r-1} k!
- * Range:     u8 n <= 220, u16 n <= 5913, u32 n <= 5913, u64 n <= 5913,
+ * Range:     u8 n <= 361, u16 n <= 5913, u32 n <= 5913, u64 n <= 5913,
  *            u128 n <= 5913, big any n
- * Validated: standard, pass, 89 terms through n = 5143 (2026-11-01)
+ * Validated: full, pass, 5913 terms through n = 5913 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

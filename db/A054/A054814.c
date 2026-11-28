@@ -11,7 +11,7 @@
  *            p(m+3)‑p(m+2) > p(m+4)‑p(m+3)
  * Range:     u8 none, u16 n <= 19, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 56 terms through n = 2377 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            the set of possible last rows of the big matrix
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 24 (2026-11-03)
+ * Validated: full, pass, 24 terms through n = 24 (2026-11-20)
  * Helpers:   ctz_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

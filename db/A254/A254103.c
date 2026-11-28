@@ -8,7 +8,7 @@
  * Formula:   a(0) = 0, a(2n) = 3*a(n) - 1, a(2n+1) = floor(3*(1 + a(n))/2)
  * Range:     u8 n <= 63, u16 n <= 2047, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 104 terms through n = 7761 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

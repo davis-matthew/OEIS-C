@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3*a(n-1) + a(n-2) with a(0)=7, a(1)=26
  * Range:     u8 n <= 2, u16 n <= 7, u32 n <= 16, u64 n <= 35, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 1905 (2026-11-03)
+ * Validated: full, pass, 1922 terms through n = 1921 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

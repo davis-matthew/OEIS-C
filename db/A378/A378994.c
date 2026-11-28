@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = gcd(2*n, sigma(2*n))
- * Range:     u8 n <= 53, u16 n <= 32768, u32 n <= 32769, u64 n <= 32769,
+ * Range:     u8 n <= 53, u16 n <= 8819, u32 n <= 32769, u64 n <= 32769,
  *            u128 n <= 32769, big any n
- * Validated: standard, pass, 116 terms through n = 9938 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

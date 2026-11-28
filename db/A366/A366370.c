@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 22155, u16 n <= 22155, u32 n <= 22155, u64 n <= 22155,
  *            u128 n <= 22155, big any n
- * Validated: standard, pass, 121 terms through n = 8282 (2026-11-01)
+ * Validated: full, pass, 22155 terms through n = 22155 (2026-11-20)
  * Helpers:   ctz_idx_to_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

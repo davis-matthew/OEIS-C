@@ -7,9 +7,9 @@
  * Formula:   a(n) = numerator((1/n^2)-(1/m^2)) where m is chosen so that the
  *            term a(n) lies at position n in the triangle r(m,k)=1/k^2-1/m^2
  *            (m>=2, k=1..m-1)
- * Range:     u8 n <= 120, u16 n <= 1226, u32 n <= 1226, u64 n <= 1226,
+ * Range:     u8 n <= 106, u16 n <= 1226, u32 n <= 1226, u64 n <= 1226,
  *            u128 n <= 1226, big any n
- * Validated: standard, pass, 82 terms through n = 1214 (2026-11-01)
+ * Validated: full, pass, 1225 terms through n = 1226 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            the recurrence is a(n) = sum_{x,y,z,w} a(n-1,x,y,z)...
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 14, u64 n <= 30, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 196 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = r_3(2*n+1)/2 where r_3(m) is the number of ordered
  *            integer triples (a,b,c) with a^2 + b^2 + c^2 = m. This is equal
  *            to A005887(m)/2 as described in OEIS A045826
- * Range:     u8 n <= 421, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 133, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 954 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

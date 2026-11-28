@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = squarefree part of D(n), where D(n) is the nth positive
  *            integer that is 0 or 1 mod 4 and not a perfect square
- * Range:     u8 n <= 24, u16 n <= 7242, u32 n <= 20001, u64 n <= 20001,
- *            u128 n <= 20001, big any n
- * Validated: standard, pass, 84 terms through n = 9649 (2026-11-01)
+ * Range:     u8 n <= 24, u16 n <= 8064, u32 n <= 20001, u64 n <= 20001,
+ *            u128 n <= 20001, big n <= 14778
+ * Validated: full, timeout, 14778 terms through n = 14778 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

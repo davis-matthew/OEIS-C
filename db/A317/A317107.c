@@ -9,7 +9,7 @@
  *            unvisited numbers)
  * Range:     u8 n <= 128, u16 n <= 61813, u32 n <= 67078, u64 n <= 67078,
  *            u128 n <= 67078, big any n
- * Validated: standard, pass, 81 terms through n = 9570 (2026-11-08)
+ * Validated: full, pass, 67078 terms through n = 67078 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

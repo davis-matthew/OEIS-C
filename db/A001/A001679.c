@@ -11,7 +11,7 @@
  *            c(k)*E(n-k), c(k) = Sum_{d|k} d*L(d) (arbitrary precision...
  * Range:     u8 n <= 12, u16 n <= 21, u32 n <= 36, u64 n <= 65, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 991 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem, triangular_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

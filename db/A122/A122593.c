@@ -9,7 +9,7 @@
  *            a(n-3))^2, with a(1) = a(2) = a(3) = 1
  * Range:     i8 n <= 8, i16 n <= 9, i32 n <= 10, i64 n <= 11, i128 n <= 12,
  *            big any n
- * Validated: standard, pass, 17 terms through n = 17 (2026-11-03)
+ * Validated: full, pass, 17 terms through n = 17 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

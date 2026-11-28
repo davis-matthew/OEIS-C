@@ -12,7 +12,7 @@
  *            + [k≡0(9)] – 2·[k≡0(18)] . * Then a(n) = h_{n+1}...
  * Range:     i8 n <= 163, i16 n <= 469, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 109 terms through n = 995 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

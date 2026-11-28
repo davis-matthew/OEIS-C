@@ -12,7 +12,7 @@
  *            denominator(B_{2m}): |a(n)| = 2^(popcount(...
  * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 12, i64 n <= 16, i128 n <= 28,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 255 (2026-11-03)
+ * Validated: full, pass, 315 terms through n = 313 (2026-11-20)
  * Helpers:   bit_length_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

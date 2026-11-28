@@ -11,7 +11,7 @@
  *            function x*(2+3x+4x²+5x³+6x⁴+9x⁵+2x⁶)/(1‑5x⁶)
  * Range:     u8 n <= 18, u16 n <= 39, u32 n <= 80, u64 n <= 163,
  *            u128 n <= 329, big any n
- * Validated: standard, pass, 63 terms through n = 955 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

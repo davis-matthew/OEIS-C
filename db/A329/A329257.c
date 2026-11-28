@@ -8,7 +8,7 @@
  * Formula:   a(n) = #{ k : a(n-2k) = a(n-k) and 0 < n-2k < n-k < n }
  * Range:     u8 n <= 25000, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 103 terms through n = 9601 (2026-11-03)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

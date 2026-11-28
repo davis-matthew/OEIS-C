@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, easy, nonn, nice
  * Formula:   a(n) = gcd(n, rev(n))
- * Range:     u8 n <= 104, u16 n <= 50000, u32 n <= 50000, u64 n <= 50000,
+ * Range:     u8 n <= 104, u16 n <= 10007, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 127 terms through n = 9806 (2026-11-01)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   gcd, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            exponent pattern, 2^e1*3^e2*... with * e1...
  * Range:     u8 n <= 48, u16 n <= 210, u32 n <= 226, u64 n <= 226,
  *            u128 n <= 226, big any n
- * Validated: standard, pass, 76 terms through n = 226 (2026-11-10)
+ * Validated: full, pass, 226 terms through n = 226 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

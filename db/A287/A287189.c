@@ -12,7 +12,7 @@
  *            (equivalently, m = 1 << (floor_log2_uint64(n+2)-1))
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 124 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-20)
  * Helpers:   ilog2, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

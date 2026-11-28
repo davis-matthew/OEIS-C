@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{j=0..floor((n+3)/3)} binomial(n-2*j+3, j+4)
  * Range:     u8 n <= 6, u16 n <= 19, u32 n <= 48, u64 n <= 106, u128 n <= 222,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

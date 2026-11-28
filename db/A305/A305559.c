@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n-3)^2 for n >= 3, with a(0)=0, a(1)=a(2)=-1
  * Range:     i8 n <= 14, i16 n <= 184, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

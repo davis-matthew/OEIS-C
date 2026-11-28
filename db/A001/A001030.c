@@ -10,7 +10,7 @@
  *            floor(n*(1+sqrt(2)) + 1/sqrt(2)) = n + floor((2n+1)/sqrt(2))
  * Range:     u8 n <= 8119, u16 n <= 8119, u32 n <= 8119, u64 n <= 8119,
  *            u128 n <= 8119, big any n
- * Validated: standard, pass, 121 terms through n = 7490 (2026-11-01)
+ * Validated: full, pass, 8119 terms through n = 8119 (2026-11-20)
  * Helpers:   isqrt_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

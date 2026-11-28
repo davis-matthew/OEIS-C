@@ -11,7 +11,7 @@
  *            idx(p^e) is covered by k. It doubles B by 16 until it h...
  * Range:     u8 n <= 187, u16 n <= 187, u32 n <= 187, u64 n <= 187,
  *            u128 n <= 187, big any n
- * Validated: standard, pass, 95 terms through n = 182 (2026-11-10)
+ * Validated: full, pass, 187 terms through n = 187 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

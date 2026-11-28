@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{p|n, p prime} (p-1) (distinct primes only)
  * Range:     u8 n <= 256, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 90 terms through n = 9616 (2026-11-01)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

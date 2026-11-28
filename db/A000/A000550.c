@@ -11,7 +11,7 @@
  *            r(n-k) + [n even] r(n/2)(r(n/2)+1)/2
  * Range:     u8 n <= 12, u16 n <= 19, u32 n <= 37, u64 n <= 80, u128 n <= 182,
  *            big any n
- * Validated: standard, pass, 66 terms through n = 2467 (2026-11-01)
+ * Validated: full, pass, 2493 terms through n = 2500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

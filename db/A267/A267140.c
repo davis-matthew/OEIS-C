@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 0, u16 n <= 10, u32 n <= 4112, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9952 (2026-11-01)
+ * Range:     u8 n <= 0, u16 n <= 10, u32 n <= 2342, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 9681
+ * Validated: full, timeout, 9682 terms through n = 9681 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

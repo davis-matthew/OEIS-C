@@ -11,7 +11,7 @@
  *            (z/2)^(n+2k) / (k! (n+k)!). It is evaluated in bina...
  * Range:     u8 n <= 12, u16 n <= 15, u32 n <= 21, u64 n <= 30, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 481 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

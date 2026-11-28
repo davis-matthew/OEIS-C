@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} (2^d - (-1)^d) * phi(3*n/d)
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 62, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 3260 (2026-11-01)
+ * Validated: full, pass, 3320 terms through n = 3320 (2026-11-20)
  * Helpers:   factor_u64, pow2, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

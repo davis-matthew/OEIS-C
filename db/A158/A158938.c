@@ -9,7 +9,7 @@
  *            offset[5] = 23, offset[6] = 25, offset[7] = 27
  * Range:     i8 n <= 16, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

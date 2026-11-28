@@ -8,7 +8,7 @@
  * Formula:   a(n) = (1/2) * (1+A263273(A003961(n)))
  * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 98 terms through n = 7922 (2026-11-07)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = (A064989(A007310(n)) + 1) / 2, with A007310(n) = 3n - 1 -
  *            (n mod 2) and A064989 multiplicative, a(p^e) = prevprime(p)^e
  *            for odd primes p
- * Range:     u8 n <= 173, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 87, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9220 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

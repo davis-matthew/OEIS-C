@@ -6,107 +6,60 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = smallest positive integer k such that the sum of the
- *            proper divisors of k equals the n‑th prime, or 0 if no such k
- *            exists
+ * Formula:   a(n) = least k with sigma(k) - k = prime(n); 0 for the untouchable
+ *            primes 2 and 5
  * Range:     u8 n <= 16, u16 n <= 375, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9898 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/mem.h"
 
-/* static state -------------------------------------------------------- */
+/* s(k) = sigma(k) - k.  For p = prime(n): if p - 1 = q + r with primes q < r
+   then s(q*r) = p, so the answer is <= K0 = q*r with the least such q (the
+   least product for a fixed sum); otherwise k <= (p-1)^2 since composite k has
+   s(k) > sqrt(k) and prime k has s(k) = 1.  2 and 5 are untouchable (no k).
+   A sieve of s(k) up to L >= K records the least k for every value <= L. */
+static uint32_t *first = NULL;
+static uint64_t L = 0;
 
-static bool          initialized      = false;   /* one‑time init flag */
-
-static const idx_t   PRIME_LIMIT      = 200000;   /* primes up to about 2×10⁵  */
-static const idx_t   K_LIMIT          = 4000000;  /* range for k up to ~4×10⁶ */
-
-static unsigned char *prime_flag    = NULL;      /* 0/1 flag for primes   */
-static uint64_t      *primes_arr    = NULL;      /* list of primes        */
-static idx_t          primes_cnt    = 0;          /* number of primes      */
-
-static seq_t         *first_k_of_prime = NULL;  /* prime → minimal k     */
-static idx_t         *proper_sums     = NULL;  /* sum of proper divisors*/
-
-/* helper: perform one‑time initialization ---------------------------- */
-static void init_once(void)
+static void build(uint64_t NL)
 {
-    if (initialized)
-        return;
-
-    /* 1. Allocate and sieve primes up to PRIME_LIMIT */
-    prime_flag = (unsigned char*)calloc(PRIME_LIMIT + 1, sizeof(unsigned char));
-    if (!prime_flag)
-        return;   /* out of memory – subsequent calls will return 0 */
-
-    for (idx_t i = 2; i <= PRIME_LIMIT; ++i) prime_flag[i] = 1;
-    for (idx_t i = 2; (idx_t)i * i <= PRIME_LIMIT; ++i)
-        if (prime_flag[i])
-            for (idx_t j = i * i; j <= PRIME_LIMIT; j += i)
-                prime_flag[j] = 0;
-
-    /* count primes */
-    for (idx_t i = 2; i <= PRIME_LIMIT; ++i)
-        if (prime_flag[i]) ++primes_cnt;
-
-    /* allocate and fill array of primes */
-    primes_arr = (uint64_t*)malloc(primes_cnt * sizeof(uint64_t));
-    if (!primes_arr)
-        return;
-    idx_t idx = 0;
-    for (idx_t i = 2; i <= PRIME_LIMIT; ++i)
-        if (prime_flag[i])
-            primes_arr[idx++] = (uint64_t)i;
-
-    /* 2. Allocate mapping array (prime → minimal k) */
-    first_k_of_prime = mem_new(seq_t, PRIME_LIMIT + 1);
-    if (!first_k_of_prime)
-        return;
-
-    /* 3. Allocate array for sums of proper divisors */
-    proper_sums = (idx_t*)calloc(K_LIMIT + 1, sizeof(idx_t));
-    if (!proper_sums)
-        return;
-
-    /* 4. Compute sums via sieve‑like method */
-    for (idx_t i = 1; i <= K_LIMIT / 2; ++i)
-        for (idx_t j = i * 2; j <= K_LIMIT; j += i)
-            proper_sums[j] += i;
-
-    /* 5. Map each prime to the smallest k found */
-    for (idx_t k = 1; k <= K_LIMIT; ++k) {
-        idx_t s = proper_sums[k];
-        if (s <= PRIME_LIMIT && prime_flag[s]) {
-            if (first_k_of_prime[(idx_t)s] == 0)
-                first_k_of_prime[(idx_t)s] = (seq_t)k;
-        }
-    }
-
-    initialized = true;
+    uint64_t *s = (uint64_t *)calloc(NL + 1, sizeof(uint64_t));
+    for (uint64_t d = 1; d <= NL / 2; d++)
+        for (uint64_t j = 2 * d; j <= NL; j += d) s[j] += d;
+    free(first);
+    first = (uint32_t *)calloc(NL + 1, sizeof(uint32_t));
+    for (uint64_t k = 2; k <= NL; k++)
+        if (s[k] <= NL && first[s[k]] == 0) first[s[k]] = (uint32_t)k;
+    free(s);
+    L = NL;
 }
 
-/* -------------------------------------------------------------------- */
-/*  The requested OEIS sequence function                               */
-/* -------------------------------------------------------------------- */
+static int isprime(uint64_t x)
+{
+    if (x < 2) return 0;
+    for (uint64_t d = 2; d * d <= x; d++) if (x % d == 0) return 0;
+    return 1;
+}
+
 seq_t a(idx_t n)
 {
-    init_once();   /* ensure the tables are ready */
-
-    if (n == 0 || n > primes_cnt)
-        return (seq_t)0;           /* out of range */
-
-    uint64_t p = primes_arr[n - 1];     /* n‑th prime (1‑based) */
-
-    if (p > PRIME_LIMIT)               /* prime beyond precomputation */
-        return (seq_t)0;
-
-    return first_k_of_prime[(idx_t)p];  /* 0 if no k found */
+    static uint64_t *pr = NULL, np = 0, cap = 0, last = 1;
+    while (np < (uint64_t)n) {                 /* primes in order, kept */
+        do last++; while (!isprime(last));
+        if (np == cap) { cap = cap ? 2 * cap : 1024; pr = (uint64_t *)realloc(pr, cap * sizeof(uint64_t)); }
+        pr[np++] = last;
+    }
+    uint64_t p = pr[n - 1], K = 0;
+    if (p == 2 || p == 5) return 0;
+    for (uint64_t q = 2; 2 * q < p - 1; q++)
+        if (isprime(q) && isprime(p - 1 - q)) { K = q * (p - 1 - q); break; }
+    if (!K) K = (p - 1) * (p - 1);
+    if (K > L) build(K < 2 * L ? 2 * L : K);
+    return (seq_t)first[p];
 }

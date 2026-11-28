@@ -10,9 +10,9 @@
  *            and * k = n - r*(r-1)/2 (1‑based column index). * Definition of
  *            φ(m): Euler's totient function (number of integers ≤ m coprime
  *            to m)
- * Range:     u8 n <= 44, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 44, u16 n <= 1024, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 107 terms through n = 1236 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

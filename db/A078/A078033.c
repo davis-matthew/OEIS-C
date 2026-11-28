@@ -8,7 +8,7 @@
  *            > 2) This is the expansion of (1‑x)/(1+x²+2x³)
  * Range:     i8 n <= 14, i16 n <= 32, i32 n <= 63, i64 n <= 128,
  *            i128 n <= 255, big any n
- * Validated: standard, pass, 63 terms through n = 919 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

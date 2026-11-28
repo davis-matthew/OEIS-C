@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n - pi(n))
  * Range:     u8 n <= 13, u16 n <= 24, u32 n <= 45, u64 n <= 86, u128 n <= 165,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 3482 (2026-11-01)
+ * Validated: full, pass, 3853 terms through n = 3853 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

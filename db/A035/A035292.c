@@ -7,9 +7,9 @@
  * Formula:   a(n) = product over prime powers of n of * a(p^e) where * a(2^e)
  *            = 3, * a(p^e) = (e+1)*p^e + (2*(1+(e*p-e-1)*p^e))/((p-1)^2) for
  *            odd p. * The function is multiplicative and works for all n ≥ 1
- * Range:     u8 n <= 12, u16 n <= 1889, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 12, u16 n <= 190, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9592 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

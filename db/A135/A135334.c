@@ -10,9 +10,9 @@
  *            + 2*(1-5n)*a(n-1) + 3*(3n-1)*a(n-2) + 2*(1-2n)*a(n-3) = 0
  *            Initial values: a(0)=1, a(1)=1, a(2)=2, a(3)=4. Implementation
  *            uses the recurrence with 128‑bit intermediate arit...
- * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 20, u64 n <= 36, u128 n <= 68,
+ * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 20, u64 n <= 36, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 968 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

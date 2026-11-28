@@ -10,9 +10,9 @@
  *            (k,m) up to k <= m <= 63; this is sufficient for all 64‑bit n,
  *            and for the smaller seq_t types the range is naturally curtailed
  *            by overflow
- * Range:     u8 n <= 403, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 250, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9790 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

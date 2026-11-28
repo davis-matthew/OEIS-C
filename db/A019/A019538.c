@@ -10,7 +10,7 @@
  *            T(n-1,k)) for n ≥ 1, 1 ≤ k ≤ n
  * Range:     u8 n <= 17, u16 n <= 32, u32 n <= 73, u64 n <= 184,
  *            u128 n <= 514, big any n
- * Validated: standard, pass, 71 terms through n = 4685 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            read by rows: a(n) = T(r,c) where n = r(r+1)/2 + c, 0 ≤ c ≤ r
  * Range:     i8 n <= 95, i16 n <= 333, i32 n <= 1243, i64 n <= 4600,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 107 terms through n = 4317 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

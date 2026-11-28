@@ -7,7 +7,7 @@
  * Formula:   a(n) = n*a(n-1) + n^n, a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 372 (2026-11-03)
+ * Validated: full, pass, 386 terms through n = 385 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

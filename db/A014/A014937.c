@@ -8,7 +8,7 @@
  *            (equivalent to the closed form a(n) = (20^n*(19*n-1)+1)/361)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 708 (2026-11-03)
+ * Validated: full, pass, 750 terms through n = 750 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

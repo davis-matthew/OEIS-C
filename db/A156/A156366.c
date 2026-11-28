@@ -9,7 +9,7 @@
  *            3^c * Σ_{j=0}^{c} binomial(r+1,j) * (-1)^j * (c-j+1)^r
  * Range:     u8 n <= 12, u16 n <= 25, u32 n <= 61, u64 n <= 162,
  *            u128 n <= 450, big any n
- * Validated: standard, pass, 61 terms through n = 1263 (2026-11-01)
+ * Validated: full, pass, 1276 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial, ipow, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of q^n in Σ_{m≥0} q^{(m+1)(m+2)} ∏_{k=1}^m
  *            (1+q^{2k}) / ∏_{k=0}^m (1+q^{2k+1})
  * Range:     i8 n <= 32, i16 n <= 91, i32 n <= 288, i64 n <= 991,
- *            i128 n <= 3617, big any n
- * Validated: standard, pass, 71 terms through n = 9608 (2026-11-03)
+ *            i128 n <= 3617, big n <= 9559
+ * Validated: full, timeout, 9560 terms through n = 9559 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

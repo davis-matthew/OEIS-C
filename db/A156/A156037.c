@@ -8,7 +8,7 @@
  *            from the n‑th prime until a composite or 1 is found.)
  * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10453, u64 n <= 10453,
  *            u128 n <= 10453, big any n
- * Validated: standard, pass, 77 terms through n = 9289 (2026-11-03)
+ * Validated: full, pass, 10453 terms through n = 10453 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

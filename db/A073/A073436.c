@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 39, u16 n <= 6471, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9878 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -103,8 +103,11 @@ seq_t a(idx_t n)
 
         uint64_t rem = current_k % current_pi;
 
-        /* Store answer if this is the first k giving this remainder */
-        if (rem <= (uint64_t)n && answers[(size_t)rem] == 0) {
+        /* Store the first k for every remainder seen, not only those <= n:
+           the scan never comes back, so a remainder skipped now is lost for
+           a later, larger n (a(69) = 349 was passed while finding a(68)) */
+        ensure_ans_cap(&ans_cap, &answers, (size_t)rem);
+        if (answers[(size_t)rem] == 0) {
             answers[(size_t)rem] = (seq_t)current_k;
             if (rem == (uint64_t)n) return answers[(size_t)n];
         } else if (rem == (uint64_t)n) {

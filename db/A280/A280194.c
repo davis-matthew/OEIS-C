@@ -8,7 +8,7 @@
  * Formula:   a(n) = number of compositions of n into squarefree parts
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 34, u64 n <= 68, u128 n <= 136,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 1967 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,14 +49,14 @@ seq_t a(idx_t n)
     static size_t sf_list_cap = 0;
 
     /* Base case: a(0) = 1 */
-    if (n == 0) {
+    if (n == 0 || dp_cap == 0) {
         if (dp_cap == 0) {
             dp = mem_new(seq_t, 1);
             if (!dp) return (seq_t)0; /* allocation failure */
             dp[0] = (seq_t)1;
             dp_cap = 1;
         }
-        return dp[0];
+        if (n == 0) return dp[0];
     }
 
     /* Expand data structures if necessary */

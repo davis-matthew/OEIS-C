@@ -9,7 +9,7 @@
  *            A064657)
  * Range:     u8 n <= 206, u16 n <= 866, u32 n <= 866, u64 n <= 866,
  *            u128 n <= 866, big any n
- * Validated: full, pass, 867 terms through n = 866 (2026-11-02)
+ * Validated: full, pass, 867 terms through n = 866 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

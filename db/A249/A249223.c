@@ -10,7 +10,7 @@
  *            and j divides n-j(j+1)/2
  * Range:     u8 n <= 1600, u16 n <= 1600, u32 n <= 1600, u64 n <= 1600,
  *            u128 n <= 1600, big any n
- * Validated: standard, pass, 110 terms through n = 1541 (2026-11-07)
+ * Validated: full, pass, 1600 terms through n = 1600 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,91 +4,70 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, look
- * Formula:   a(n) = A011772(A276086(n)); computed by factoring A276086(n)
- *            from the primorial-base digits of n, then taking the smallest m
- *            >= 1 with m ≡ 0 or -1 (mod each prime-power part of
- *            2*A276086(n)), found by CRT over all subsets
- * Range:     u8 n <= 14, u16 n <= 57, u32 n <= 624, u64 n <= 2310,
+ * Formula:   a(n) = A011772(N), N = A276086(n): the least m >= 1 with 2N | m(m+1), i.e. the least CRT
+ *            solution of m == 0 or -1 modulo each prime-power part of 2N (exact)
+ * Range:     u8 n <= 20, u16 n <= 88, u32 n <= 625, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 89 terms through n = 2016 (2026-11-10)
- * Helpers:   none
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
+static uint64_t nth_prime_small(uint64_t i)      /* prime(i), i >= 1 */
+{
+    uint64_t c = 0, p = 1;
+    while (c < i) { p++; int pr = 1; for (uint64_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; } c += pr; }
+    return p;
+}
+
+static uint64_t mod64(const bn *x, uint64_t q)
+{
+    unsigned __int128 r = 0;
+    for (int i = x->n - 1; i >= 0; i--) r = ((r << 32) | x->d[i]) % q;
+    return (uint64_t)r;
+}
+
+static uint64_t inv64(uint64_t a, uint64_t m)       /* a^-1 mod m, gcd(a, m) = 1 */
+{
+    __int128 t = 0, nt = 1, r = m, nr = a % m;
+    while (nr) { __int128 q = r / nr, x; x = t - q * nt; t = nt; nt = x; x = r - q * nr; r = nr; nr = x; }
+    return (uint64_t)(t < 0 ? t + m : t);
+}
 
 seq_t a(idx_t n)
 {
-    seq_t q[40];
-    int k = 0;
-    seq_t M = 2;               /* M = 2*N */
-    bool first = true;         /* prime 2 handled with extra factor */
-    uint32_t primes[64];
-    int np = 0;
-    uint32_t cand = 2;
-    idx_t rem = n;
-    int idx = 0;
-
-    q[k++] = 0; /* placeholder for 2-part */
-    seq_t two_part = 2;
-
-    while (true) {
-        /* get idx-th prime */
-        while (np <= idx) {
-            bool ok = true;
-            for (int i = 0; i < np; ++i) {
-                if ((uint64_t)primes[i] * primes[i] > cand) break;
-                if (cand % primes[i] == 0) { ok = false; break; }
-            }
-            if (ok) primes[np++] = cand;
-            cand++;
-        }
-        uint32_t p = primes[idx];
-        if (rem == 0) break;
-        uint32_t d = (uint32_t)(rem % p);
-        rem /= p;
-        if (d > 0) {
-            if (first) {
-                for (uint32_t j = 0; j < d; ++j) two_part *= 2;
-            } else {
-                seq_t pw = 1;
-                for (uint32_t j = 0; j < d; ++j) pw *= (seq_t)p;
-                q[k++] = pw;
-                M *= pw;
-            }
-        }
-        first = false;
-        idx++;
+    uint64_t t = (uint64_t)n, Q[64];
+    int c = 0;
+    uint64_t two = 2;                                /* the 2-part of 2N */
+    for (uint64_t i = 1; t; i++) {
+        uint64_t p = nth_prime_small(i), d = t % p;
+        t /= p;
+        if (!d) continue;
+        unsigned __int128 q = 1;
+        for (uint64_t e = 0; e < d; e++) { q *= p; if (q >> 63) { volatile int spin = 1; while (spin) {} } }
+        if (p == 2) two = (uint64_t)(q * 2); else Q[c++] = (uint64_t)q;
     }
-    q[0] = two_part;
-    M *= (two_part / 2);
-
-    seq_t best = M;
-    unsigned long long full = (1ULL << k) - 1;
-    for (unsigned long long mask = 0; mask < full; ++mask) {
-        seq_t A = 1, B = 1;
-        for (int i = 0; i < k; ++i) {
-            if ((mask >> i) & 1) A *= q[i];
-            else B *= q[i];
+    Q[c++] = two;
+    bn best = {0}, x = {0}, M = {0}, tmp = {0};
+    int have = 0;
+    for (uint64_t mask = 0; mask < ((uint64_t)1 << c); mask++) {
+        bn_set_u64(&x, 0); bn_set_u64(&M, 1);
+        for (int i = 0; i < c; i++) {                 /* x == r_i (mod Q_i), r_i in {0, Q_i - 1} */
+            uint64_t q = Q[i], r = ((mask >> i) & 1) ? q - 1 : 0;
+            uint64_t xm = mod64(&x, q), mm = mod64(&M, q);
+            uint64_t k = (uint64_t)((unsigned __int128)((r + q - xm) % q) * inv64(mm, q) % q);
+            bn_copy(&tmp, &M); bn_mul_u64(&tmp, k); bn_add(&x, &x, &tmp);
+            bn_mul_u64(&M, q);
         }
-        /* B > 1 here */
-        seq_t r0 = B, r1 = A % B;
-        seq_t u0 = 0, u1 = 1;
-        int step = 1;
-        while (r1 != 1) {
-            seq_t qq = r0 / r1;
-            seq_t r2 = r0 - qq * r1;
-            seq_t u2 = u0 + qq * u1;
-            r0 = r1; r1 = r2;
-            u0 = u1; u1 = u2;
-            step++;
-        }
-        seq_t inv = (step & 1) ? u1 : (B - u1);
-        seq_t t = (B - inv) % B;
-        seq_t m = A * t;
-        if (m != 0 && m < best) best = m;
+        if (bn_is_zero(&x)) bn_copy(&x, &M);          /* m >= 1 */
+        if (!have || bn_cmp(&x, &best) < 0) { bn_copy(&best, &x); have = 1; }
     }
-    return best;
+    seq_t v = bn_to_seq(&best);
+    bn_free(&best); bn_free(&x); bn_free(&M); bn_free(&tmp);
+    return v;
 }

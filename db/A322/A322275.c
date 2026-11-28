@@ -13,7 +13,7 @@
  *            precomputes b(n) and evaluates a(n) once per residue * an...
  * Range:     u8 n <= 49, u16 n <= 12569, u32 n <= 23040, u64 n <= 23040,
  *            u128 n <= 23040, big any n
- * Validated: full, pass, 23040 terms through n = 23040 (2026-11-03)
+ * Validated: full, pass, 23040 terms through n = 23040 (2026-11-20)
  * Helpers:   gcd_u64, mem, powmod_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

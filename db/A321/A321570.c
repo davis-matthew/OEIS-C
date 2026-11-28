@@ -10,7 +10,7 @@
  *            a(n) and * memoises results in a static table
  * Range:     u8 n <= 3, u16 n <= 133, u32 n <= 350, u64 n <= 350,
  *            u128 n <= 350, big any n
- * Validated: standard, pass, 65 terms through n = 329 (2026-11-03)
+ * Validated: full, pass, 350 terms through n = 350 (2026-11-20)
  * Helpers:   digit_product, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

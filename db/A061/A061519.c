@@ -9,7 +9,7 @@
  *            where the exponent 2^{n/2} is the number of repeated digits
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 9, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 14 terms through n = 13 (2026-11-01)
+ * Validated: full, pass, 14 terms through n = 13 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

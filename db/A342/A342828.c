@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{d|n} (-1)^(n/d+1) * d^(n-d) (OEIS A342828)
  * Range:     i8 n <= 7, i16 n <= 13, i32 n <= 19, i64 n <= 29, i128 n <= 47,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 579 (2026-11-01)
+ * Validated: full, pass, 599 terms through n = 599 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

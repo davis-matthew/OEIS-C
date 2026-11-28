@@ -9,7 +9,7 @@
  *            (number of 0 bits in b(k), none for 0)
  * Range:     u8 n <= 68, u16 n <= 8727, u32 n <= 8727, u64 n <= 8727,
  *            u128 n <= 8727, big any n
- * Validated: standard, pass, 140 terms through n = 8282 (2026-11-07)
+ * Validated: full, pass, 8728 terms through n = 8727 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

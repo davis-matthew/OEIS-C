@@ -5,9 +5,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (prime(n)-1)*(prime(n)+1)/6
- * Range:     u8 n <= 6, u16 n <= 102, u32 n <= 840, u64 n <= 840,
+ * Range:     u8 n <= 6, u16 n <= 54, u32 n <= 840, u64 n <= 840,
  *            u128 n <= 840, big any n
- * Validated: standard, pass, 61 terms through n = 816 (2026-11-01)
+ * Validated: full, pass, 838 terms through n = 840 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

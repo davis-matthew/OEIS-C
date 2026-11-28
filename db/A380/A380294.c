@@ -8,7 +8,7 @@
  *            2^A070939(A070939(n)), q = floor(n/m), r = n mod m
  * Range:     u8 n <= 39, u16 n <= 103, u32 n <= 447, u64 n <= 959,
  *            u128 n <= 1983, big any n
- * Validated: standard, pass, 72 terms through n = 9360 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

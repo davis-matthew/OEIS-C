@@ -11,7 +11,7 @@
  *            factor p is found with per-prime hierarchical bitse...
  * Range:     u8 n <= 22, u16 n <= 370, u32 n <= 4310, u64 n <= 4310,
  *            u128 n <= 4310, big any n
- * Validated: standard, pass, 74 terms through n = 4250 (2026-11-10)
+ * Validated: full, pass, 4310 terms through n = 4310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

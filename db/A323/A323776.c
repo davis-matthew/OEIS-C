@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k = 1..n} binomial(k + 2^(n - k) - 1, k - 1)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 18, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 120 (2026-11-01)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

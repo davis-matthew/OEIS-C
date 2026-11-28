@@ -10,7 +10,7 @@
  *            is the number of divisors of k
  * Range:     u8 n <= 6560, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8330 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -89,6 +89,14 @@ static inline size_t prime_index(uint64_t p)
 static void ensure_primes_up_to(idx_t limit)
 {
     if (limit <= g_limit) return;
+
+    /* the primes up to sqrt(limit) must be known before the new range can
+     * be sieved with them; a first call with a large limit finds them first */
+    {
+        idx_t r = 1;
+        while ((r + 1) * (r + 1) <= limit) ++r;
+        if (r > g_limit && r < limit) ensure_primes_up_to(r);
+    }
 
     /* Expand composites array */
     size_t new_comp_cap = (size_t)limit + 1;

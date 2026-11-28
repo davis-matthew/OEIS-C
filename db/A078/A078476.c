@@ -10,9 +10,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(1) = 1 For n > 1: if n even: a(n) = (n^2 + 12*n - 20)/4 if n
  *            odd : a(n) = (n^2 + 12*n - 21)/4
- * Range:     u8 n <= 11, u16 n <= 505, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 250, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9479 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            product of prime(j+1) over all pairs i > j with 2^i - 2^j <= n-1
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 48, u64 n <= 128, u128 n <= 960,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 8788 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

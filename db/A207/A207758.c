@@ -11,7 +11,7 @@
  *            dp_2[i][j]=1, dp_l+1[j][k]=∑_{i} dp_l[i][j]·T_i,j,k
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 20, u64 n <= 44, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 185 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

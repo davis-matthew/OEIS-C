@@ -10,7 +10,7 @@
  *            irreducible
  * Range:     u8 n <= 21845, u16 n <= 21845, u32 n <= 21845, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 121 terms through n = 9975 (2026-11-01)
+ * Validated: full, pass, 21845 terms through n = 21845 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -21,7 +21,7 @@
 
 /* ----------------- polynomial helpers over GF(2) ----------------- */
 
-static int poly_deg(uint32_t p)
+static int poly_deg(uint64_t p)
 {
     int d = -1;
     while (p) {
@@ -31,7 +31,7 @@ static int poly_deg(uint32_t p)
     return d;
 }
 
-static uint32_t poly_mod(uint32_t a, uint32_t b)
+static uint64_t poly_mod(uint64_t a, uint64_t b)
 {
     int db = poly_deg(b);
     if (db < 0) return a; /* mod by 0 undefined, but never used */
@@ -42,21 +42,21 @@ static uint32_t poly_mod(uint32_t a, uint32_t b)
     return a;
 }
 
-static uint32_t poly_mul_mod(uint32_t a, uint32_t b, uint32_t mod)
+static uint64_t poly_mul_mod(uint64_t a, uint64_t b, uint64_t mod)
 {
-    uint32_t prod = 0;
+    uint64_t prod = 0;
     while (a) {
-        if (a & 1U) prod ^= b;
-        a >>= 1U;
-        b <<= 1U;
+        if (a & 1ULL) prod ^= b;
+        a >>= 1ULL;
+        b <<= 1ULL;
     }
     return poly_mod(prod, mod);
 }
 
-static uint32_t poly_gcd(uint32_t a, uint32_t b)
+static uint64_t poly_gcd(uint64_t a, uint64_t b)
 {
     while (b) {
-        uint32_t r = poly_mod(a, b);
+        uint64_t r = poly_mod(a, b);
         a = b;
         b = r;
     }
@@ -64,26 +64,26 @@ static uint32_t poly_gcd(uint32_t a, uint32_t b)
 }
 
 /* Test whether integer d (>=2) has an irreducible binary polynomial. */
-static bool is_irreducible(uint32_t d)
+static bool is_irreducible(uint64_t d)
 {
     if (d <= 1) return false;
     int deg = poly_deg(d);
 
     /* derivative in GF(2): keep only odd exponents */
-    uint32_t der = 0;
+    uint64_t der = 0;
     for (int i = 1; i <= deg; ++i) {
-        if ((d >> i) & 1U) {
-            if (i & 1) der ^= 1U << (i - 1);
+        if ((d >> i) & 1ULL) {
+            if (i & 1) der ^= 1ULL << (i - 1);
         }
     }
     if (der == 0) return false;                 /* all exponents even -> reducible */
     if (poly_gcd(d, der) > 1) return false;      /* repeated root -> reducible */
 
     /* Irreducibility test */
-    uint32_t xpow = 2; /* x */
+    uint64_t xpow = 2; /* x */
     for (int i = 1; i <= deg / 2; ++i) {
         xpow = poly_mul_mod(xpow, xpow, d);       /* x^(2^i) mod d */
-        uint32_t h_minus_x = xpow ^ 2;            /* h - x */
+        uint64_t h_minus_x = xpow ^ 2;            /* h - x */
         if (poly_gcd(h_minus_x, d) > 1) return false;
     }
     return true;
@@ -100,8 +100,13 @@ static void init_irred(void)
     irred_init = true;
     irred[0] = irred[1] = false;
     for (int d = 2; d <= MAXN; ++d) {
-        irred[d] = is_irreducible((uint32_t)d);
+        irred[d] = is_irreducible((uint64_t)d);
     }
+}
+
+static bool A294881_irr(int d)
+{
+    return d <= MAXN ? irred[d] : is_irreducible((uint64_t)d);
 }
 
 /* ----------------- the requested sequence function ----------------- */
@@ -118,8 +123,10 @@ seq_t a(idx_t n)
         if (nval % i == 0) {
             int d1 = i;
             int d2 = nval / i;
-            if (d1 < nval && irred[d1]) ++count;
-            if (d2 < nval && d2 != d1 && irred[d2]) ++count;
+            /* the table stops at MAXN; larger divisors are tested directly
+               (the old code read past the table, from n = 20006) */
+            if (d1 < nval && A294881_irr(d1)) ++count;
+            if (d2 < nval && d2 != d1 && A294881_irr(d2)) ++count;
         }
     }
     return count;

@@ -11,7 +11,7 @@
  *            (1-q^k)^3 = Sum (-1)^k (2k+1) q^(k(k+1)/2). Signed q...
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 17, u128 n <= 335,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 9945 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

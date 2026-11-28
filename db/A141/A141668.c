@@ -7,7 +7,7 @@
  * Formula:   a(n) = A000005(n) * (A000041(n) - 1) = tau(n) * (p(n)-1)
  * Range:     u8 n <= 11, u16 n <= 35, u32 n <= 107, u64 n <= 377,
  *            u128 n <= 1367, big any n
- * Validated: standard, pass, 47 terms through n = 4976 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

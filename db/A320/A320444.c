@@ -8,7 +8,7 @@
  *            a(0)=a(1)=a(2)=1
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 384 (2026-11-01)
+ * Validated: full, pass, 388 terms through n = 387 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

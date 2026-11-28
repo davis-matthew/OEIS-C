@@ -10,7 +10,7 @@
  *            floor(log2(n-2))
  * Range:     u8 n <= 19, u16 n <= 72, u32 n <= 515, u64 n <= 4335,
  *            u128 n <= 8193, big any n
- * Validated: standard, pass, 64 terms through n = 7269 (2026-11-03)
+ * Validated: full, pass, 8193 terms through n = 8193 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

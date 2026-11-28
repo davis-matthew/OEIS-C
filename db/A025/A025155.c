@@ -11,7 +11,7 @@
  *            over each possible part j from 10 up to the requested n...
  * Range:     u8 n <= 66, u16 n <= 137, u32 n <= 341, u64 n <= 981,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 92 terms through n = 918 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

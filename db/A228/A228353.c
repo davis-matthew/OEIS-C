@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3*A258261(n)-4 where A258261(n) is the nth prime
  * Range:     u8 n <= 15, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 67 terms through n = 283 (2026-11-03)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   is_prime, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

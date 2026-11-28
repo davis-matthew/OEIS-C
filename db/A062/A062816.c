@@ -7,7 +7,7 @@
  * Formula:   a(n) = phi(n)*tau(n) - 2*n
  * Range:     i8 n <= 71, i16 n <= 2000, i32 n <= 2000, i64 n <= 2000,
  *            i128 n <= 2000, big any n
- * Validated: standard, pass, 102 terms through n = 1904 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   num_divisors, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

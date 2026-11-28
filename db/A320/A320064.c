@@ -10,7 +10,7 @@
  *            Sum_{k=0..n-2} n^k/k!; a(1) = 0
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 330 (2026-11-08)
+ * Validated: full, pass, 350 terms through n = 350 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

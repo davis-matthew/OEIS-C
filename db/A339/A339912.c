@@ -10,7 +10,7 @@
  *            bigomega(k-1)/2
  * Range:     u8 n <= 54, u16 n <= 12312, u32 n <= 12313, u64 n <= 12313,
  *            u128 n <= 12313, big any n
- * Validated: standard, pass, 84 terms through n = 9779 (2026-11-03)
+ * Validated: full, pass, 12313 terms through n = 12313 (2026-11-20)
  * Helpers:   bigomega, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

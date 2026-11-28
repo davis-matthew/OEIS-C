@@ -10,7 +10,7 @@
  *            first occurrences
  * Range:     u8 n <= 1, u16 n <= 36, u32 n <= 1097, u64 n <= 1097,
  *            u128 n <= 1097, big any n
- * Validated: standard, pass, 76 terms through n = 1081 (2026-11-07)
+ * Validated: full, pass, 1097 terms through n = 1097 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            matrices over GF(3) modulo the dihedral group D4)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 6, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 25 (2026-11-01)
+ * Validated: full, pass, 26 terms through n = 25 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

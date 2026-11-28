@@ -5,55 +5,36 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = (1/2)*(2 + ((A000010(n)+A257993(n))^2) - A000010(n) -
- *            3*A257993(n))
+ * Formula:   a(n) = T(A000010(n), A257993(n)) = (2 + (u+v)^2 - u - 3v)/2 with u =
+ *            phi(n), v = index of the least prime not dividing n
  * Range:     u8 n <= 28, u16 n <= 366, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9661 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-static seq_t _a257(idx_t n)
-{
-    if ((n & (idx_t)1) != 0)
-        return (seq_t)1;                /* odd n */
-    if ((n % (idx_t)6) != 0)
-        return (seq_t)2;                /* even, not divisible by 3 */
-    if ((n % (idx_t)30) == 0)
-        return (seq_t)4;                /* divisible by 30 */
-    return (seq_t)3;                    /* even, divisible by 6 but not 30 */
-}
-/* Uses A000010(n)=phi(n) and a special definition of A257993(n) described below. */
+#include <stdint.h>
 
-static seq_t _phi(idx_t n)
-{
-    if (n <= 1)
-        return (seq_t)n;
-    seq_t result = (seq_t)n;
-    idx_t temp = n;
-    for (idx_t p = 2; p * p <= temp; ++p)
-    {
-        if (temp % p == 0)
-        {
-            result -= result / p;
-            while (temp % p == 0)
-                temp /= p;
-        }
-    }
-    if (temp > 1)
-        result -= result / temp;
-    return result;
-}
-
+/* (The old code was wrong at multiples of 210, where the least prime not
+   dividing n is prime(5) = 11 or later: a(210) = T(48, 5) = 1374.) */
 seq_t a(idx_t n)
 {
-    if (n == 0)
-        return 0;                      /* undefined for n < 1 */
-    seq_t phi  = _phi(n);
-    seq_t a257 = _a257(n);
-    seq_t sum  = phi + a257;
-    seq_t val  = (((seq_t)2 + sum * sum - phi - (seq_t)3 * a257) / 2);
-    return val;
+    uint64_t m = (uint64_t)n, x = m, phi = m, p, v = 0;
+    if (m < 1) return (seq_t)0;
+    for (p = 2; p * p <= x; p++)
+        if (x % p == 0) { while (x % p == 0) x /= p; phi -= phi / p; }
+    if (x > 1) phi -= phi / x;
+    for (p = 2; ; p++) {                       /* least prime not dividing n */
+        uint64_t q;
+        for (q = 2; q * q <= p && p % q; q++) ;
+        if (q * q <= p) continue;
+        v++;
+        if (m % p) break;
+    }
+    {
+        seq_t u = (seq_t)phi, w = (seq_t)v, s = u + w;
+        return ((seq_t)2 + s * s - u - (seq_t)3 * w) / (seq_t)2;
+    }
 }

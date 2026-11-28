@@ -14,7 +14,7 @@
  *            brute‑force search
  * Range:     u8 n <= 4, u16 n <= 400, u32 n <= 18484, u64 n <= 18484,
  *            u128 n <= 18484, big any n
- * Validated: standard, pass, 68 terms through n = 9867 (2026-11-03)
+ * Validated: full, pass, 18485 terms through n = 18484 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

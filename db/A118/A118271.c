@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, mult
  * Formula:   not stated
- * Range:     i8 n <= 12, i16 n <= 382, i32 n <= 1500, i64 n <= 1500,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 1500, i64 n <= 1500,
  *            i128 n <= 1500, big any n
- * Validated: standard, pass, 87 terms through n = 1192 (2026-11-01)
+ * Validated: full, pass, 1501 terms through n = 1500 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            cell. * Base cases: * a(0)=1, a(1)=110, * a(2)=111,
  *            a(3)=1111010, a(4)=11111, * For even n>4: a(n)=1011111 (decimal
  *            value of the binary string * "1011111"). * For odd n≥5: a(n)...
- * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
+ * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

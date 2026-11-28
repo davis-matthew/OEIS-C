@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl, easy
  * Formula:   not stated
- * Range:     u8 n <= 3, u16 n <= 485, u32 n <= 1830, u64 n <= 1830,
+ * Range:     u8 n <= 3, u16 n <= 105, u32 n <= 1830, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 72 terms through n = 1719 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

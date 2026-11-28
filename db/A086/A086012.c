@@ -6,9 +6,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = number of times the digit ‘4’ occurs in the decimal
  *            representation of n²
- * Range:     u8 n <= 17, u16 n <= 410, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 17, u16 n <= 256, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 121 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

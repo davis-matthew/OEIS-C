@@ -9,7 +9,7 @@
  *            2*i)*(2*j+1) - 2*i - 2*j
  * Range:     u8 n <= 11, u16 n <= 38, u32 n <= 126, u64 n <= 509,
  *            u128 n <= 2043, big any n
- * Validated: standard, pass, 66 terms through n = 9717 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(0) = 1 ; a(n) = ∑_{k=0..⌊(n-1)/4⌋} binomial(n-3k-1,k) * a(k)
  * Range:     u8 n <= 20, u16 n <= 35, u32 n <= 64, u64 n <= 124,
  *            u128 n <= 240, big any n
- * Validated: standard, pass, 63 terms through n = 901 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

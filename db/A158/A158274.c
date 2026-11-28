@@ -9,9 +9,9 @@
  *            divisors of n. * Using the product formula: * σ₂(n)/σ₁(n) = ∏ₚ
  *            (p^(e+1)+1)/(p+1) for n = ∏ₚ p^e * The returned value is the
  *            numerator after cancelling common factors
- * Range:     u8 n <= 14, u16 n <= 325, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 221, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9470 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

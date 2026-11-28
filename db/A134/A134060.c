@@ -8,9 +8,9 @@
  * Formula:   a(n) = 3*binomial(r,k) - [r==0] - [k==0], where r is the row
  *            number such that r*(r+1)/2 ≤ n < (r+1)*(r+2)/2 and k = n -
  *            r*(r+1)/2. The triangle entry is T(r,k) = 3*C(r,k)-[k=0]-[r=0]
- * Range:     u8 n <= 48, u16 n <= 160, u32 n <= 608, u64 n <= 1325,
+ * Range:     u8 n <= 48, u16 n <= 160, u32 n <= 510, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 71 terms through n = 1231 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

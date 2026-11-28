@@ -9,9 +9,9 @@
  *            smallest integer with sum_{i=1}^k i*i >= n. This gives the
  *            zero‑based column index in the irregular tables of successive
  *            square matrices
- * Range:     u8 n <= 717, u16 n <= 9455, u32 n <= 9455, u64 n <= 9455,
+ * Range:     u8 n <= 204, u16 n <= 9455, u32 n <= 9455, u64 n <= 9455,
  *            u128 n <= 9455, big any n
- * Validated: standard, pass, 107 terms through n = 9346 (2026-11-01)
+ * Validated: full, pass, 9455 terms through n = 9455 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

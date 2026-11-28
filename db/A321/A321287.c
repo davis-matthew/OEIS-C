@@ -8,7 +8,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1 + x^k)^{τ_k(k)}
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 33, u64 n <= 72, u128 n <= 160,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 998 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

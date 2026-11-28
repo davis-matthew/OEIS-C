@@ -4,74 +4,36 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(1) = 82; a(i+1) = f(a(i)), f the A006369 map: 2x/3 if 3 | x, (4x-1)/3 if x == 1, (4x+1)/3 if x == 2 (mod 3)
  * Range:     u8 n <= 4, u16 n <= 77, u32 n <= 192, u64 n <= 455,
  *            u128 n <= 1209, big any n
- * Validated: standard, pass, 64 terms through n = 9368 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * Trajectory of 82 under the map n -> A006369(n)
- *
- * Let f(x) = floor((x+1)/3).
- * Then A006369(x) = 
- *   x + f(x)   if x % 3 != 0 
- *   x - f(x)   if x % 3 == 0
- *
- * The sequence a(n) is defined by a(1) = 82 and a(n+1) = A006369(a(n)).
- */
-
-#include <stdlib.h>
 #include <stdint.h>
-#include "../utils/mem.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t next_value(seq_t x)
+/* The trajectory is followed exactly in multi-limb arithmetic (terms can
+   exceed 128 bits and come back down) and each term is folded into seq_t
+   (exact in the big build, mod 2^w where it does not fit). */
+static void step(bn *x)
 {
-    seq_t k = (x + 1) / 3;          /* floor((x+1)/3) */
-    return (x % 3 == 0) ? (x - k) : (x + k);
+    uint32_t r = bn_mod_u32(x, 3);
+    if (r == 0) { bn_mul_u32(x, 2); bn_divmod_u32(x, 3); }
+    else { bn_mul_u32(x, 4); if (r == 1) bn_sub_u64(x, 1); else bn_add_u64(x, 1); bn_divmod_u32(x, 3); }
 }
 
 seq_t a(idx_t n)
 {
-    /* static cache of already computed terms, 1‑based */
-    static seq_t *cache = NULL;
-    static size_t cache_cap = 0;   /* capacity of cache array */
-    static size_t cache_len = 0;   /* number of terms stored (>=1) */
-
-    if (n == 0) return 0;          /* not used but safe */
-
-    /* initialisation: allocate a small cache and store a(1)=82 */
-    if (cache == NULL)
-    {
-        cache_cap = 256;           /* initial capacity */
-        cache     = mem_new(seq_t, cache_cap);
-        if (cache == NULL) return 0;  /* malloc failed */
-        cache[1]  = (seq_t)82;     /* a(1) */
-        cache_len = 1;
-    }
-
-    /* grow cache if necessary */
-    if ((size_t)n > cache_cap)
-    {
-        size_t new_cap = cache_cap;
-        while ((size_t)n > new_cap)
-            new_cap *= 2;          /* double until enough */
-        seq_t *new_cache = mem_resize(seq_t, cache, new_cap);
-        if (new_cache == NULL) return 0; /* realloc failed */
-        cache     = new_cache;
-        cache_cap = new_cap;
-    }
-
-    /* compute terms until n is reached */
-    while (cache_len < (size_t)n)
-    {
-        seq_t prev = cache[cache_len];
-        cache[cache_len + 1] = next_value(prev);
-        ++cache_len;
-    }
-
-    return cache[n];
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    uint64_t N = (uint64_t)n;
+    if (!started || N < at) { bn_set_u64(&x, 82); at = 1; started = 1; }
+    while (at < N) { step(&x); at++; }
+    return bn_to_seq(&x);
 }

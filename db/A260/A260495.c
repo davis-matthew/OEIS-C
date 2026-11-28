@@ -11,7 +11,7 @@
  *            base values for n=1..19 are hard‑coded)
  * Range:     u8 n <= 2, u16 n <= 11, u32 n <= 29, u64 n <= 64, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 208 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

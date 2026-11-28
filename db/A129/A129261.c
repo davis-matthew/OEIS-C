@@ -8,7 +8,7 @@
  * Formula:   a(n) = [x^n] ∏_{k=0..n} (1 + 2x + 3x^2 + … + (k+1)x^k)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 24, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 296 (2026-11-03)
+ * Validated: full, pass, 311 terms through n = 310 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            [3,-4,2,-2,3,-4,3,-2,2,-4,3,0] shifted by one index: a(n) =
  *            coeff of q^(n+1) in ∏_{k≥1}(1 - q^k)^(-c_k), with c_k = c[(k-1)
  *            mod 12] where c = {3,-4,2,-2,3,-4,3,-2,2,-4,3,0}
- * Range:     i8 n <= 18, i16 n <= 101, i32 n <= 395, i64 n <= 1000,
+ * Range:     i8 n <= 18, i16 n <= 84, i32 n <= 378, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 934 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

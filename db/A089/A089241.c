@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2*prime(n) + 2 (prime(n) = n-th prime, 1‑based)
  * Range:     u8 n <= 30, u16 n <= 3512, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 69 terms through n = 4897 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

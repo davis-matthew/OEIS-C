@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 4, u16 n <= 115, u32 n <= 115, u64 n <= 115,
  *            u128 n <= 115, big any n
- * Validated: full, pass, 115 terms through n = 115 (2026-11-02)
+ * Validated: full, pass, 115 terms through n = 115 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

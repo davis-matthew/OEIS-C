@@ -11,8 +11,8 @@
  *            partitions of n into parts 8k+6 only, and the value counts
  *            partitions that contain at least one part of each type
  * Range:     u8 n <= 89, u16 n <= 205, u32 n <= 569, u64 n <= 1773,
- *            u128 n <= 6047, big any n
- * Validated: standard, pass, 103 terms through n = 9773 (2026-11-03)
+ *            u128 n <= 6047, big n <= 7608
+ * Validated: full, timeout, 7608 terms through n = 7608 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

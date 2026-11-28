@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest k such that the nth prime p divides 10^k + 1;
  *            a(n) = 0 if no such k exists. (Computed by determining the
  *            multiplicative order of 10 modulo p.)
- * Range:     u8 n <= 57, u16 n <= 6920, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 57, u16 n <= 6543, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9939 (2026-11-01)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

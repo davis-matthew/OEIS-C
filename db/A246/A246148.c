@@ -9,9 +9,9 @@
  *            row/column permutations and symbol complement). Computation uses
  *            Burnside's lemma on the action of G = S_3 × C_2 on the 8 binary
  *            vectors
- * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 109, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 76, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 54 terms through n = 885 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

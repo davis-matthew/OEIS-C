@@ -9,7 +9,7 @@
  *            a(8)=11, and for n>8: a(n)=3*a(n-3)+3*a(n-6)+a(n-9)
  * Range:     u8 n <= 14, u16 n <= 26, u32 n <= 51, u64 n <= 83, u128 n <= 83,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 83 (2026-11-03)
+ * Validated: full, pass, 84 terms through n = 83 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

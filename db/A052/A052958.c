@@ -8,7 +8,7 @@
  *            a(2)=6, a(3)=20. This implements the OEIS sequence A052958
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 39, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 923 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

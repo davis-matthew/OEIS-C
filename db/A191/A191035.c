@@ -8,7 +8,7 @@
  *            residue modulo 53. The sequence is sorted in increasing order
  * Range:     u8 n <= 23, u16 n <= 3229, u32 n <= 7480, u64 n <= 7480,
  *            u128 n <= 7480, big any n
- * Validated: standard, pass, 70 terms through n = 7180 (2026-11-01)
+ * Validated: full, pass, 7480 terms through n = 7480 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

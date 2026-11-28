@@ -8,9 +8,9 @@
  * Formula:   a(n) = A002487(A065361(n)+1) where A065361(n) interprets the
  *            ternary digits of n as a hyperbinary representation and A002487
  *            is the Stern diatomic sequence
- * Range:     u8 n <= 3746, u16 n <= 9841, u32 n <= 9841, u64 n <= 9841,
+ * Range:     u8 n <= 3280, u16 n <= 9841, u32 n <= 9841, u64 n <= 9841,
  *            u128 n <= 9841, big any n
- * Validated: standard, pass, 103 terms through n = 9056 (2026-11-03)
+ * Validated: full, pass, 9842 terms through n = 9841 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

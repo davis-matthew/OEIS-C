@@ -7,9 +7,9 @@
  * Keywords:  easy, frac, nonn
  * Formula:   a(n) = denominator of * b(n) = Σ_{k=1..n} (-1)^(k+1)/k *
  *            Σ_{i=0..k-1} (-1)^i/(2*i+1)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 32,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 18, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 754 (2026-11-01)
+ * Validated: full, pass, 772 terms through n = 772 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

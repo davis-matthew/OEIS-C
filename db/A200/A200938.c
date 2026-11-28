@@ -10,7 +10,7 @@
  *            a(n) = a(n-1) + 6*a(n-2) - 6*a(n-3) - a(n-4) + a(n-5) for n≥5
  * Range:     i8 none, i16 n <= 3, i32 n <= 15, i64 n <= 41, i128 n <= 91,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 968 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

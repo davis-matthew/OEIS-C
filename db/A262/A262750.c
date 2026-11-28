@@ -10,9 +10,9 @@
  * Formula:   a(n) = least positive integer z such that * n - phi(z^2) = x^2 +
  *            y^2 for some integers x, y with x*y*z even, * phi(k^2) < n for
  *            all 0 < k < z; else 0
- * Range:     u8 n <= 31, u16 n <= 8164, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 31, u16 n <= 8191, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9732 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            0 if that prime is 3). The inverse is computed by modular
  *            exponentiation a(n) = 3^(p-2) mod p for p = prime(n), p ≠ 3. For
  *            p = 3 the function returns 0
- * Range:     u8 n <= 54, u16 n <= 6691, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9335 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

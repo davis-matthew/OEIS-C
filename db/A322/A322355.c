@@ -8,9 +8,9 @@
  * Formula:   a(n) = restricted growth sequence transform of the unordered
  *            pair {A003557(n), A173557(n)}; computed by sorting the keys of
  *            1..n and counting first occurrences
- * Range:     u8 n <= 490, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 114 terms through n = 8432 (2026-11-08)
+ * Range:     u8 n <= 490, u16 n <= 31008, u32 n <= 30593, u64 n <= 30330,
+ *            u128 n <= 30660, big n <= 30782
+ * Validated: full, timeout, 30782 terms through n = 30782 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

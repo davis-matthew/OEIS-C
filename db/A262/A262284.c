@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   Prime numbers whose binary representation starts with 101
- * Range:     u8 n <= 14, u16 n <= 1650, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 75 terms through n = 9718 (2026-11-01)
+ * Range:     u8 n <= 14, u16 n <= 1650, u32 n <= 12255, u64 n <= 12248,
+ *            u128 n <= 12231, big n <= 12107
+ * Validated: full, timeout, 12107 terms through n = 12107 (2026-11-20)
  * Helpers:   ilog2, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

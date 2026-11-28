@@ -11,7 +11,7 @@
  *            non-squarefree-semiprime m
  * Range:     u8 n <= 71, u16 n <= 5931, u32 n <= 8251, u64 n <= 8251,
  *            u128 n <= 8251, big any n
- * Validated: standard, pass, 75 terms through n = 8026 (2026-11-10)
+ * Validated: full, pass, 8251 terms through n = 8251 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

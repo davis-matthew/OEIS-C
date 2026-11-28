@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{i≥0} (1 - bit_i(n+2)) * 4^i
  * Range:     u8 n <= 29, u16 n <= 509, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 83 terms through n = 9203 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

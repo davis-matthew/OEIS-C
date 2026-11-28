@@ -9,7 +9,7 @@
  *            the flattening by rows of the triangle T(i,j) = (j+1)^(i-j)
  * Range:     u8 n <= 30, u16 n <= 68, u32 n <= 174, u64 n <= 440,
  *            u128 n <= 1138, big any n
- * Validated: standard, pass, 82 terms through n = 1097 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

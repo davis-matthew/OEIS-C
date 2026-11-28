@@ -9,7 +9,7 @@
  *            3) 2^s*7^t − 1 (s ≥ 0, t ≥ 1)
  * Range:     u8 n <= 13, u16 n <= 50, u32 n <= 189, u64 n <= 449,
  *            u128 n <= 449, big any n
- * Validated: standard, pass, 66 terms through n = 447 (2026-11-03)
+ * Validated: full, pass, 449 terms through n = 449 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

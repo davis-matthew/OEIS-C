@@ -7,7 +7,7 @@
  * Formula:   a(0)=1; for n≥1, a(n)=∑_{k=1..n} binom(n-1,k-1) * k^3 * a(n-k)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 10, u64 n <= 17, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 476 (2026-11-03)
+ * Validated: full, pass, 480 terms through n = 479 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

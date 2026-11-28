@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(floor(n/3) + ((n mod 3) mod 2))
  * Range:     u8 n <= 21, u16 n <= 45, u32 n <= 93, u64 n <= 189,
  *            u128 n <= 381, big any n
- * Validated: standard, pass, 65 terms through n = 469 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

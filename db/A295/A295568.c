@@ -10,9 +10,9 @@
  *            the row L such that * S(L-1) < n ≤ S(L), S(k) = Σ_{i=1..k}
  *            Catalan(i), * computing the index j of the node in that row
  *            (0‑based), * then descending the tree from the root k...
- * Range:     u8 n <= 86, u16 n <= 23712, u32 n <= 23713, u64 n <= 23713,
+ * Range:     u8 n <= 86, u16 n <= 11797, u32 n <= 23713, u64 n <= 23713,
  *            u128 n <= 23713, big any n
- * Validated: standard, pass, 122 terms through n = 9696 (2026-11-03)
+ * Validated: full, pass, 23713 terms through n = 23713 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

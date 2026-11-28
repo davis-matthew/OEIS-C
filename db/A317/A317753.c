@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, hear, look
  * Formula:   a(n) = number of steps to reach 1 in the 7x±1 problem (total
  *            stopping time), or -1 if the trajectory never reaches 1
- * Range:     u8 n <= 10, u16 n <= 34, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 34, u32 n <= 700, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9111 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

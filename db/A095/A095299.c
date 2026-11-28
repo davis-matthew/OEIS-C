@@ -9,7 +9,7 @@
  *            g=gcd(m,pi(m))
  * Range:     u8 n <= 21, u16 n <= 231, u32 n <= 1145, u64 n <= 1145,
  *            u128 n <= 1145, big any n
- * Validated: standard, pass, 68 terms through n = 1112 (2026-11-07)
+ * Validated: full, pass, 1145 terms through n = 1145 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

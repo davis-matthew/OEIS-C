@@ -8,8 +8,8 @@
  * Formula:   a(n) = the smallest k such that the decimal concatenation of n
  *            and k is a perfect square
  * Range:     u8 n <= 4, u16 n <= 22, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9447 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6845
+ * Validated: full, timeout, 6845 terms through n = 6845 (2026-11-20)
  * Helpers:   ipow_i32, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

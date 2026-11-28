@@ -10,7 +10,7 @@
  *            triangle
  * Range:     u8 n <= 58, u16 n <= 178, u32 n <= 611, u64 n <= 2308,
  *            u128 n <= 8709, big any n
- * Validated: standard, pass, 82 terms through n = 9453 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-22)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -47,8 +47,10 @@ static seq_t binom_custom(idx_t n, idx_t k)
         numerator /= g;
         denom     /= g;
 
-        /* denom should be 1 now; use 128‑bit to avoid overflow. */
-        result = (seq_t)(((unsigned __int128)result * numerator) / denom);
+        /* denom is 1 now; the partial products are binomials C(n-k+i, i),
+           none larger than the result, so seq_t suffices (the old 128-bit
+           product cut values past 2^128 under big, a(8978)) */
+        result = result * numerator / denom;
     }
 
     return result;

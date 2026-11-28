@@ -14,7 +14,7 @@
  *            (zero‑based). - Find the smallest d ≥ 3 such t...
  * Range:     u8 n <= 45, u16 n <= 153, u32 n <= 561, u64 n <= 2145,
  *            u128 n <= 7627, big any n
- * Validated: standard, pass, 94 terms through n = 7241 (2026-11-01)
+ * Validated: full, pass, 7626 terms through n = 7627 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

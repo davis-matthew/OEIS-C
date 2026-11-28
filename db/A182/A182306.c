@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) + floor(a(n-1)/5), a(0) = 5
  * Range:     u8 n <= 23, u16 n <= 54, u32 n <= 115, u64 n <= 236,
  *            u128 n <= 480, big any n
- * Validated: standard, pass, 69 terms through n = 9795 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

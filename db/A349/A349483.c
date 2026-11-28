@@ -8,9 +8,9 @@
  * Formula:   a(n) is the length of the cycle reached when iterating the
  *            mapping x → n*A035116(x) on 1, where A035116(x) = τ(x)², τ(x) =
  *            number of divisors of x
- * Range:     u8 n <= 2, u16 n <= 11, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 11, u32 n <= 2430, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9156 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

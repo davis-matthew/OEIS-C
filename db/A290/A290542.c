@@ -6,9 +6,9 @@
  * Offset:    4    (a(4) is the first term)
  * Keywords:  nonn
  * Formula:   least k in [2, ⌊√n⌋] with kⁿ ≡ k (mod n), or 0 if none
- * Range:     u8 n <= 1170, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 255, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 103 terms through n = 9099 (2026-11-01)
+ * Validated: full, pass, 19997 terms through n = 20000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

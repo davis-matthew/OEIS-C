@@ -9,9 +9,9 @@
  *            of A000265(sigma(n)) and A000265(n) in the A253563 tree (root 1,
  *            child 2; value x has children x*L(x) and x*N(L(x))/L(x), L =
  *            largest prime factor, N = next prime)
- * Range:     u8 n <= 822, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8918 (2026-11-10)
+ * Range:     u8 n <= 125, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 27790
+ * Validated: full, timeout, 27790 terms through n = 27790 (2026-11-20)
  * Helpers:   gcd, sigma
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

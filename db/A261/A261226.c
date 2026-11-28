@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1799, u16 n <= 12167, u32 n <= 12167, u64 n <= 12167,
  *            u128 n <= 12167, big any n
- * Validated: standard, pass, 116 terms through n = 9403 (2026-11-01)
+ * Validated: full, pass, 12168 terms through n = 12167 (2026-11-20)
  * Helpers:   icbrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

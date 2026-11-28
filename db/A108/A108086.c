@@ -9,7 +9,7 @@
  * Formula:   T(0,0)=1; T(n,k)=(-1)^(n+k)*T(n-1,k)+T(n-1,k-1) for 0≤k≤n
  * Range:     i8 n <= 58, i16 n <= 178, i32 n <= 610, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1225 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 16, u64 n <= 256,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 41 terms through n = 9290 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,15 +35,17 @@ static inline unsigned __int128 pow_u128(unsigned __int128 base, unsigned exp)
     return result;
 }
 
-/* Compute the multiplicative factor for a prime power p^e */
+/* (p^(8e+2) + 1)/(p^2 + 1) = (x^m + 1)/(x + 1) with x = p^2, m = 4e+1 odd,
+   = x^(m-1) - x^(m-2) + ... - x + 1: an alternating sum in seq_t, exact under
+   big and right modulo 2^w at a fixed width (the old 128-bit numerator
+   p^(8e+2) overflowed: a(7151)) */
 static inline seq_t prime_power_factor(idx_t p, unsigned e)
 {
-    unsigned exp = 8u * e + 2u;                 /* exponent of p in numerator   */
-    unsigned __int128 num = pow_u128((unsigned __int128)p, exp);
-    num += 1;                                   /* numerator: p^exp + 1         */
-    unsigned __int128 den = (unsigned __int128)p * p + 1; /* denominator: p^2 + 1     */
-    unsigned __int128 fact = num / den;          /* exact division                */
-    return (seq_t)fact;                         /* fits in seq_t for allowed n   */
+    unsigned m = 4u * e + 1u, i;
+    seq_t x = (seq_t)p * (seq_t)p, s = 0;
+    for (i = 0; i < m; ++i)              /* Horner: s = s*(-x) + 1, sign tracked */
+        s = (i % 2 == 0) ? s * x + 1 : s * x - 1;
+    return s;
 }
 
 /* Factorise n and accumulate the product of factors. */

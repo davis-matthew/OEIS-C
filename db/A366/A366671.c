@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = smallest prime divisor of 8^n + 1
- * Range:     u8 n <= 31, u16 n <= 127, u32 n <= 127, u64 n <= 16383,
- *            u128 n <= 16383, big any n
- * Validated: standard, pass, 95 terms through n = 9694 (2026-11-01)
+ * Range:     u8 n <= 31, u16 n <= 127, u32 n <= 127, u64 n <= 127,
+ *            u128 n <= 127, big n <= 127
+ * Validated: full, timeout, 128 terms through n = 127 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

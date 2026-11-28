@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{d|n, d<n} A019565(d)^[2 == d mod 3]
  * Range:     u8 n <= 27, u16 n <= 69, u32 n <= 219, u64 n <= 759,
  *            u128 n <= 3079, big any n
- * Validated: standard, pass, 103 terms through n = 7882 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

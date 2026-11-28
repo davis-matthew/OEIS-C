@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{p < n, p prime} n mod p
  * Range:     u8 n <= 78, u16 n <= 1582, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 8783 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if n >= 2, A003961(n) > 2n and A003961(n/p) <= 2n/p for
  *            every prime p | n (n is a primitive term of A246282), else 0;
  *            A003961 = replace each prime by the next prime
- * Range:     u8 n <= 53, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 53, u16 n <= 2159, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9447 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

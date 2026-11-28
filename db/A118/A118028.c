@@ -9,7 +9,7 @@
  *            a(0)…a(n-1))
  * Range:     u8 n <= 21, u16 n <= 361, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 957 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,12 +51,12 @@ static void append_term(seq_t value) {
 
 /* Main sequence function */
 seq_t a(idx_t n) {
-    if (n == 0) {
+    if (n == 0 || seq_len == 0) {
         if (seq_len == 0) {
             /* Initialize a(0) */
             append_term((seq_t)1);
         }
-        return seq_cache[0];
+        if (n == 0) return seq_cache[0];
     }
 
     /* Compute terms up to index n */

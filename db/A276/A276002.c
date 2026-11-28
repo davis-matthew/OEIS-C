@@ -10,7 +10,7 @@
  *            d_i (search with memoized scan)
  * Range:     u8 n <= 99, u16 n <= 4430, u32 n <= 14609, u64 n <= 14609,
  *            u128 n <= 14609, big any n
- * Validated: standard, pass, 98 terms through n = 9639 (2026-11-08)
+ * Validated: full, pass, 14609 terms through n = 14609 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

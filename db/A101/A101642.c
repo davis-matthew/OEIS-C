@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 3*A000201(n+1) + 2*n - 3, where A000201(k) = floor((k +
  *            floor(sqrt(5*k*k)))/2)
- * Range:     u8 n <= 6, u16 n <= 706, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 6, u16 n <= 113, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 71 terms through n = 8740 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

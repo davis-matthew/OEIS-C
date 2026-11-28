@@ -11,7 +11,7 @@
  *            the Chebyshev polynomial of the first kind, *...
  * Range:     i8 n <= 29, i16 n <= 57, i32 n <= 123, i64 n <= 305,
  *            i128 n <= 828, big any n
- * Validated: standard, pass, 92 terms through n = 9470 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

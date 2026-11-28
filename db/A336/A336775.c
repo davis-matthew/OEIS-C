@@ -11,7 +11,7 @@
  *            representable as a IEEE‑754 binary32 floating point number
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 n <= 16384,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 8929 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16384 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, mult
  * Formula:   a(n) = n^4 if n odd * 15*n^4/16 if n even * (equivalently a(n) =
  *            n^4 * (31 - (-1)^n)/32)
- * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 255, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 131, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9840 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

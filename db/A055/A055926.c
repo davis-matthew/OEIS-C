@@ -8,9 +8,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   not stated
- * Range:     u8 n <= 8, u16 n <= 2724, u32 n <= 17712, u64 n <= 17712,
- *            u128 n <= 17712, big any n
- * Validated: standard, pass, 68 terms through n = 9528 (2026-11-01)
+ * Range:     u8 n <= 8, u16 n <= 1595, u32 n <= 17712, u64 n <= 17712,
+ *            u128 n <= 17712, big n <= 4058
+ * Validated: full, timeout, 4058 terms through n = 4058 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

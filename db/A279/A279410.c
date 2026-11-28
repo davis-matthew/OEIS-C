@@ -7,9 +7,9 @@
  * Formula:   a(n) = the n-th positive integer whose square has an even number
  *            of digits and whose two middle digits are equal. Computed by a
  *            simple incremental search
- * Range:     u8 none, u16 n <= 7, u32 n <= 4352, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 7, u32 n <= 4103, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8843 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

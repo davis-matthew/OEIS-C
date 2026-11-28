@@ -8,7 +8,7 @@
  *            b(3m+1)=1-3*b(m), b(3m+2)=3*b(m)-1
  * Range:     u8 n <= 255, u16 n <= 6560, u32 n <= 6560, u64 n <= 6560,
  *            u128 n <= 6560, big any n
- * Validated: standard, pass, 84 terms through n = 6110 (2026-11-08)
+ * Validated: full, pass, 6561 terms through n = 6560 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

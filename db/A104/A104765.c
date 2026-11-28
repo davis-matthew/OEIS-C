@@ -8,7 +8,7 @@
  * Formula:   a(n) = Lucas( n - t(t+1)/2 ) where t = floor((sqrt(8n-7)-1)/2)
  * Range:     u8 n <= 77, u16 n <= 299, u32 n <= 1127, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 99 terms through n = 1267 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   lucas
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  * Formula:   T(0,n) = T(n,n) = 1; for 0<k<n, T(n,k) = C(n-1,k-1) OR C(n-1,k).
  *            a(n) is the row‑wise reading of the triangle
  * Range:     u8 n <= 81, u16 n <= 217, u32 n <= 682, u64 n <= 2445,
- *            u128 n <= 8973, big any n
- * Validated: standard, pass, 107 terms through n = 9620 (2026-11-01)
+ *            u128 n <= 8188, big any n
+ * Validated: full, pass, 10440 terms through n = 10439 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

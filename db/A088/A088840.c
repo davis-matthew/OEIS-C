@@ -7,9 +7,9 @@
  * Formula:   a(n) = denominator of sigma(4*n)/sigma(n). Write n = 2^e * m
  *            with m odd. Then a(n) = { 2^(e+1) - 1, if e is even (2^(e+1) -
  *            1) / 3, if e is odd } (for e = v2(n), the exponent of 2 in n)
- * Range:     u8 n <= 255, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 127, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 118 terms through n = 9392 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   ctz
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            prime after p; denominators are powers of 2)
  * Range:     u8 n <= 15, u16 n <= 63, u32 n <= 2047, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 87 terms through n = 6377 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

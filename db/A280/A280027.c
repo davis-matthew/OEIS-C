@@ -13,7 +13,7 @@
  *            origin
  * Range:     u8 n <= 10, u16 n <= 19, u32 n <= 37, u64 n <= 71, u128 n <= 139,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 3321 (2026-11-03)
+ * Validated: full, pass, 3385 terms through n = 3384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

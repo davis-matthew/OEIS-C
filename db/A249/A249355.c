@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n! + 2) mod (n + 2)
  * Range:     u8 n <= 2048, u16 n <= 2048, u32 n <= 2048, u64 n <= 2048,
  *            u128 n <= 2048, big any n
- * Validated: standard, pass, 106 terms through n = 2022 (2026-11-01)
+ * Validated: full, pass, 2049 terms through n = 2048 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

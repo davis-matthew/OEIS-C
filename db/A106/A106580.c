@@ -9,7 +9,7 @@
  *            n-th element of the triangle read by rows
  * Range:     u8 n <= 61, u16 n <= 150, u32 n <= 491, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 107 terms through n = 1273 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

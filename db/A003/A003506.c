@@ -8,7 +8,7 @@
  * Formula:   T(n,k) = n*binomial(n-1,k-1), 1 <= k <= n, read by rows
  * Range:     u8 n <= 31, u16 n <= 126, u32 n <= 479, u64 n <= 1981,
  *            u128 n <= 7260, big any n
- * Validated: standard, pass, 82 terms through n = 6755 (2026-11-01)
+ * Validated: full, pass, 7260 terms through n = 7260 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

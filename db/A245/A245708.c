@@ -9,9 +9,9 @@
  *            A048673(k) = (A003961(k)+1)/2; A245606(1)=1,
  *            A245606(2m)=1+A003961(A245606(m)),
  *            A245606(2m+1)=A003961(1+A245606(m))
- * Range:     u8 n <= 29, u16 n <= 343, u32 n <= 7677, u64 n <= 10001,
+ * Range:     u8 n <= 29, u16 n <= 318, u32 n <= 7677, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 91 terms through n = 9893 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   build_primes_upto, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

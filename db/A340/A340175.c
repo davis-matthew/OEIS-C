@@ -12,7 +12,7 @@
  *            26*3^(n-1) - 4
  * Range:     u8 none, u16 n <= 3, u32 n <= 5, u64 n <= 11, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 423 (2026-11-01)
+ * Validated: full, pass, 498 terms through n = 500 (2026-11-20)
  * Helpers:   ipow_u64_idx, ipow_u64_idx_to_i128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

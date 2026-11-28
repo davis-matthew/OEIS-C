@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{k=1}^{⌊(√(8n+1)-1)/2⌋} n!/(n-k)! * p_distinct(n,k)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 27, u64 n <= 63, u128 n <= 160,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

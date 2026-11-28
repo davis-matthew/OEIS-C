@@ -12,7 +12,7 @@
  *            length 2*m (m = row*col) that never go below 0 and have...
  * Range:     u8 n <= 23, u16 n <= 38, u32 n <= 58, u64 n <= 95, u128 n <= 160,
  *            big any n
- * Validated: standard, pass, 71 terms through n = 3274 (2026-11-03)
+ * Validated: full, pass, 3321 terms through n = 3320 (2026-11-25)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -55,8 +55,8 @@ static seq_t catalan(idx_t m)
 static seq_t bounded_dyck(idx_t m, idx_t maxh)
 {
     /* Count Dyck paths of semilength m with max height <= maxh. */
-    if (maxh >= m)
-        return catalan(m);
+    if (maxh > m)                       /* heights above m are unreachable */
+        maxh = m;
     if (m == 0)
         return (seq_t)1;   /* empty path reachable for any maxh >= 0 */
     if (maxh == 0)

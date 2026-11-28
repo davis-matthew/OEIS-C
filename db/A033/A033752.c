@@ -9,8 +9,8 @@
  *            5·k₄² + 8·k₅² +10·k₆² +20·k₇² +40·k₈² with each non‑zero k_i
  *            contributing a factor 2
  * Range:     u8 n <= 27, u16 n <= 179, u32 n <= 7094, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 8653 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8446
+ * Validated: full, timeout, 8447 terms through n = 8446 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

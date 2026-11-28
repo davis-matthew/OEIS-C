@@ -8,7 +8,7 @@
  *            special term binomial(n,n/2) added when n is even
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 24, u64 n <= 49, u128 n <= 97,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -58,7 +58,7 @@ seq_t a(idx_t n)
         memo[2] = (seq_t)4;
         memo_size = 3;
     }
-    else if (n + 1 > memo_size) {
+    if (n + 1 > memo_size) {
         /* Grow the array to accommodate the new index.  */
         idx_t old_size = memo_size;
         idx_t new_size = n + 1;

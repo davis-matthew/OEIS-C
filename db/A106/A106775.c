@@ -8,7 +8,7 @@
  *            equals 43
  * Range:     u8 none, u16 none, u32 n <= 5400, u64 n <= 5400, u128 n <= 5400,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 5197 (2026-11-03)
+ * Validated: full, pass, 5400 terms through n = 5400 (2026-11-20)
  * Helpers:   digit_sum_u64, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

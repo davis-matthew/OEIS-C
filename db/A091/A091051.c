@@ -7,9 +7,9 @@
  * Formula:   a(n) = sum of all divisors d of n such that d is a perfect power
  *            i^j, i ≥ 1, j ≥ 2. The sum uses each divisor exactly once (e.g.
  *            64 contributes 64 once, even though 64 = 2^6 = 4^3 = 8^2)
- * Range:     u8 n <= 32, u16 n <= 16384, u32 n <= 16385, u64 n <= 16385,
+ * Range:     u8 n <= 32, u16 n <= 242, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 106 terms through n = 8940 (2026-11-03)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   bit_length, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

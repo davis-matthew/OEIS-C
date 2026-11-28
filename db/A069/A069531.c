@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest k>0 such that 10^k + 1 is divisible by n, * or 0
  *            if no such k exists
- * Range:     u8 n <= 540, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
+ * Range:     u8 n <= 256, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 117 terms through n = 8617 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

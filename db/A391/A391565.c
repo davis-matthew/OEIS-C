@@ -10,7 +10,7 @@
  *            B_n, B_{2n+1} = B_n + B_{n+1}
  * Range:     u8 n <= 255, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 109 terms through n = 9546 (2026-11-03)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

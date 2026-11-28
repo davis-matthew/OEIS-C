@@ -11,7 +11,7 @@
  *            = eta(q^3)eta(q^33)/(eta(q)eta(q^11)) (A128663)
  * Range:     i8 n <= 3, i16 n <= 12, i32 n <= 44, i64 n <= 163, i128 n <= 612,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 995 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

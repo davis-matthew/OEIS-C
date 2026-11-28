@@ -8,9 +8,9 @@
  *            nth k that makes both numbers prime. a(n) = 40*k - 21 where k is
  *            the nth positive integer such that isPrime(40k-23) &&
  *            isPrime(40k-21)
- * Range:     u8 n <= 2, u16 n <= 64, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9842 (2026-11-03)
+ * Range:     u8 n <= 2, u16 n <= 64, u32 n <= 4751, u64 n <= 4697,
+ *            u128 n <= 4671, big n <= 4086
+ * Validated: full, timeout, 4086 terms through n = 4086 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

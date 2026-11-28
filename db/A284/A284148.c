@@ -10,7 +10,7 @@
  *            a(n) ≡ a(n−p) (mod p)
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 23, u64 n <= 47, u128 n <= 90,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1846 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

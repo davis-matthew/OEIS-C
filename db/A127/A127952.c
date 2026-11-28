@@ -11,7 +11,7 @@
  *            is 1, and for r > 0 and c = 0 all entries are 0
  * Range:     u8 n <= 39, u16 n <= 142, u32 n <= 510, u64 n <= 2044,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 82 terms through n = 5020 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   binomial, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

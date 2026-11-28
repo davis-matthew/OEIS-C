@@ -9,7 +9,7 @@
  *            A000265(p-1)
  * Range:     u8 n <= 256, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 106 terms through n = 8040 (2026-11-10)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = (i+j+2) * C(i+2,3) * C(j+2,3) / 4, where (i,j) are the
  *            indices of the n‑th entry of A107985 when its entries are listed
  *            in antidiagonal order
- * Range:     u8 n <= 7, u16 n <= 124, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 7, u16 n <= 71, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 82 terms through n = 1263 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -14,7 +14,7 @@
  *            digits of x and y with the least‑significant digit...
  * Range:     u8 n <= 89, u16 n <= 3320, u32 n <= 3320, u64 n <= 3320,
  *            u128 n <= 3320, big any n
- * Validated: standard, pass, 87 terms through n = 3111 (2026-11-01)
+ * Validated: full, pass, 3321 terms through n = 3320 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

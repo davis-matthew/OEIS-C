@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   a(n) = 2*floor((n+1)*phi)+n-1, phi = (1+sqrt(5))/2
- * Range:     u8 none, u16 none, u32 n <= 3549, u64 n <= 10000,
+ * Range:     u8 none, u16 none, u32 n <= 3189, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9183 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

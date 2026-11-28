@@ -9,7 +9,7 @@
  *            a(n) is the row-major flattening of the triangle, 0<=k<=n
  * Range:     u8 n <= 356, u16 n <= 1840, u32 n <= 12742, u64 n <= 20300,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 107 terms through n = 9649 (2026-11-08)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

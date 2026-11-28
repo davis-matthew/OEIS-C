@@ -10,9 +10,9 @@
  *            a(k+1) is the smallest prime m*q-1 with q of class >= k. Each
  *            level keeps the smallest class->=k primes and builds the next
  *            level from them, using a heap merge over the...
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 19, u128 n <= 19,
- *            big any n
- * Validated: partial, pass, 19 terms through n = 19 (2026-11-01)
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 23, u128 n <= 23,
+ *            big n <= 23
+ * Validated: full, mismatch, 393 terms through n = 396 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

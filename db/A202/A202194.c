@@ -8,7 +8,7 @@
  * Formula:   a(n) = 4*(n+2)^2 * binom(2*n+1, n)
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 12, u64 n <= 21, u128 n <= 21,
  *            big any n
- * Validated: partial, pass, 21 terms through n = 21 (2026-11-03)
+ * Validated: full, pass, 21 terms through n = 21 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            above 2^64 are stored as decimal halves, hi*10^10 + lo
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 34, u64 n <= 80, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 85 (2026-11-01)
+ * Validated: full, pass, 85 terms through n = 85 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -55,12 +55,14 @@ static const uint16_t a101_gap[] = {
     1476, 1488, 1510, 1526, 1530, 1550
 };
 
-/* upper ends beyond 2^64 for n = 81 .. 85, as hi*10^10 + lo (0 = unknown) */
+/* upper ends beyond 2^64 for n = 81 .. 85, as hi*10^10 + lo:
+   18470057946260699783, 18571673432051831671, 20733746510561444539,
+   68068810283234184631, 101412319996363310923 */
 static const uint64_t a101_big_hi[] = {
-    1847005794ULL, 1857167343ULL, 1858718743ULL, 0ULL, 10141231999ULL
+    1847005794ULL, 1857167343ULL, 2073374651ULL, 6806881028ULL, 10141231999ULL
 };
 static const uint64_t a101_big_lo[] = {
-    6260699783ULL, 2051831671ULL, 4450230159ULL, 0ULL, 6363310923ULL
+    6260699783ULL, 2051831671ULL, 561444539ULL, 3234184631ULL, 6363310923ULL
 };
 
 static void a101_init(void)

@@ -8,8 +8,8 @@
  *            z^10 (mod n). The function enumerates the residues of x^10
  *            modulo n, counts occurrences, then sums f(a)·f(b)·f((a+b) mod n)
  * Range:     u8 n <= 15, u16 n <= 99, u32 n <= 6143, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9936 (2026-11-01)
+ *            u128 n <= 8848, big n <= 5377
+ * Validated: full, timeout, 5377 terms through n = 5377 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

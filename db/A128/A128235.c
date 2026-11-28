@@ -13,7 +13,7 @@
  *            row, then * compute T(r,k) by summing over all...
  * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 136, u64 n <= 529,
  *            u128 n <= 2146, big any n
- * Validated: standard, pass, 70 terms through n = 9864 (2026-11-01)
+ * Validated: full, pass, 11326 terms through n = 11325 (2026-11-20)
  * Helpers:   binomial, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

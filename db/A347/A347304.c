@@ -7,7 +7,7 @@
  * Formula:   a(n) = n!/(floor(n/2)! * floor(n/3)! * floor(n/6)!)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 22, u64 n <= 45, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 1857 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   build_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

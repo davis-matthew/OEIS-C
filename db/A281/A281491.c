@@ -8,9 +8,9 @@
  * Formula:   a(n) = coefficient of x^n in f(x,x^3) * f(x^2,x^7) via the
  *            representation n = T(t) + B(b) where T(t) = t(t-1)/2 (triangular
  *            numbers, t ≥ 1) B(b) = b(9b+5)/2 (b ∈ ℤ)
- * Range:     u8 n <= 0, u16 n <= 189, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 0, u16 n <= 227, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 103 terms through n = 990 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

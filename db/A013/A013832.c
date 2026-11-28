@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4^(5*n + 3)
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 2, u64 n <= 5, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 89 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

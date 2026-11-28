@@ -13,7 +13,7 @@
  *            mapping from the linear index n to the coordinates...
  * Range:     u8 n <= 41, u16 n <= 73, u32 n <= 132, u64 n <= 319,
  *            u128 n <= 735, big any n
- * Validated: standard, pass, 94 terms through n = 1311 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..prime(n)-1} 1/k! mod prime(n)
  * Range:     u8 n <= 54, u16 n <= 2585, u32 n <= 2585, u64 n <= 2585,
  *            u128 n <= 2585, big any n
- * Validated: standard, pass, 86 terms through n = 2338 (2026-11-03)
+ * Validated: full, pass, 2585 terms through n = 2585 (2026-11-20)
  * Helpers:   mem, mulmod, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

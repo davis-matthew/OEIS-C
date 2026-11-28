@@ -7,7 +7,7 @@
  * Formula:   a(n) = (concatenation of numbers from n to 1) - n^n
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 10, i64 n <= 14, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 95 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   ipow, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            Σ_{k=0..6} c_k * binom(n-k+6,6), * with c = [1, 38, 263...
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 37, u64 n <= 1516,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 43 terms through n = 9426 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

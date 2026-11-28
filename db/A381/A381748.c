@@ -9,9 +9,9 @@
  *            built by Pascal's rule with ends prime(n+1); each entry is
  *            tested by trial division (primes < 2^16) followed by
  *            Miller-Rabin on multi-limb integers
- * Range:     u8 n <= 4999, u16 n <= 4999, u32 n <= 4999, u64 n <= 4999,
- *            u128 n <= 4999, big any n
- * Validated: standard, pass, 95 terms through n = 4805 (2026-11-10)
+ * Range:     u8 n <= 4063, u16 n <= 4058, u32 n <= 4058, u64 n <= 4081,
+ *            u128 n <= 4094, big n <= 4058
+ * Validated: full, timeout, 4059 terms through n = 4058 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

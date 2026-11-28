@@ -10,9 +10,9 @@
  *            0 is σ(k) for k ≥ 1, and each subsequent row r (r ≥ 1) contains
  *            |row r‑1[i] – row r‑1[i+1]|. The sequence starts: 1, 2, 3, 1, 1,
  *            4, …
- * Range:     u8 n <= 5884, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
+ * Range:     u8 n <= 5862, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 107 terms through n = 9482 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

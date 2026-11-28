@@ -11,7 +11,7 @@
  *            r_{k-1} 2's, r_{k-2} 3's, …}
  * Range:     u8 n <= 3124, u16 n <= 3124, u32 n <= 3124, u64 n <= 3124,
  *            u128 n <= 3124, big any n
- * Validated: standard, pass, 91 terms through n = 3099 (2026-11-03)
+ * Validated: full, pass, 3125 terms through n = 3124 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

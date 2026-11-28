@@ -10,9 +10,9 @@
  * Formula:   a(n) = (-1)^(Ω(n)-1) * A056239(n) * (Ω(n)-1)! / ∏ c_i! , with
  *            Ω(n) = Σ e_i and A056239(n) = Σ e_i * π(p_i), π(p_i) = #primes ≤
  *            p_i
- * Range:     i8 n <= 47, i16 n <= 9999, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 47, i16 n <= 383, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9377 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

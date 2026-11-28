@@ -4,84 +4,64 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
- * Formula:   a(n) = product over prime powers p^k of (1 + Σ_{d recursive
- *            divisor of k} p^d)
+ * Formula:   multiplicative with a(p^k) = 1 + sum_{d in R(k)} p^d, R(k) the
+ *            recursive divisors of k: R(1) = {1}, and for k = prod q^f, R(k) =
+ *            {prod q^g : each g = 0 or g in R(f)}
  * Range:     u8 n <= 119, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9599 (2026-11-01)
- * Helpers:   factor_u64, ipow_idx
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/factor_u64.h"
-#include "../utils/ipow_idx.h"
 
-#define MAX_EXP 70           /* enough for exponents up to 64‑bit numbers (≤ 2^63) */
-
-/* marks[k][d] == true  ⇔  d is a recursive divisor of k   (1 ≤ d ≤ k) */
-static bool marks[MAX_EXP + 1][MAX_EXP + 1];
-static bool computed[MAX_EXP + 1];
-
-/* recursive computation of the marks table up to k */
-static void compute_R(idx_t k)
+/* The old table counted d as a recursive divisor of k whenever it was one of a smaller exponent dividing k, so R(8) got 4 (a(256) = 279, not 263). */
+static seq_t ipow_s(seq_t b, uint64_t e)
 {
-    if (k > MAX_EXP) return;          /* safety: all needed k will be ≤ MAX_EXP */
-    if (computed[k]) return;
-
-    for (idx_t i = 1; i < k; ++i) compute_R(i);
-
-    /* initialise current row */
-    for (idx_t d = 1; d <= k; ++d) marks[k][d] = false;
-
-    /* inherit divisors from all smaller exponents */
-    for (idx_t i = 1; i < k; ++i) {
-        for (idx_t d = 1; d <= i; ++d) {
-            if (marks[i][d] && (k % d == 0))
-                marks[k][d] = true;
-        }
-    }
-
-    /* k itself is always a recursive divisor of k */
-    marks[k][k] = true;
-    computed[k] = true;
+    seq_t r = 1;
+    while (e) { if (e & 1) r *= b; b *= b; e >>= 1; }
+    return r;
 }
 
-/* evaluate 1 + Σ_{d recursive divisor of e} p^d   for a prime power p^e */
-static seq_t prime_power_term(uint64_t p, idx_t e)
+/* is d a recursive divisor of k: d | k and every exponent of d is 0 or a
+   recursive divisor of the matching exponent of k */
+static int A333926_isrec(uint64_t d, uint64_t k)
 {
-    compute_R(e);
-    seq_t sum = 1;           /* the leading 1 in the formula */
-    seq_t pd;
-
-    for (idx_t d = 1; d <= e; ++d) {
-        if (marks[e][d]) {
-            pd = ipow_idx((seq_t)p, d);   /* given in ../utils/seq_pow.h */
-            sum += pd;
-        }
+    uint64_t q;
+    if (k % d) return 0;
+    for (q = 2; d > 1; q++) {
+        uint64_t f = 0, g = 0;
+        while (k % q == 0) { k /= q; f++; }
+        while (d % q == 0) { d /= q; g++; }
+        if (g && !A333926_isrec(g, f)) return 0;
     }
-    return sum;
+    return 1;
+}
+
+static seq_t A333926_pp(seq_t p, uint64_t k)
+{
+    seq_t s = 1;
+    uint64_t d;
+    for (d = 1; d <= k; d++)
+        if (A333926_isrec(d, k)) s += ipow_s(p, d);
+    return s;
 }
 
 seq_t a(idx_t n)
 {
-    if (n <= 1) return 1;   /* a(1) = 1 */
-
-    /* factorisation of n */
-    uint64_t primes[64];
-    uint64_t exponents[64];
-    size_t   num;
-
-    factor_u64((uint64_t)n, primes, exponents, &num);
-
-    seq_t result = 1;
-    for (size_t i = 0; i < num; ++i) {
-        seq_t term = prime_power_term(primes[i], (idx_t)exponents[i]);
-        result *= term;
+    uint64_t m = (uint64_t)n, P;
+    seq_t r = 1;
+    if (n < 1) return (seq_t)0;
+    for (P = 2; m > 1; P = (P == 2 ? 3 : P + 2)) {
+        uint64_t e = 0;
+        if (P > m / P) P = m;                 /* what is left is prime */
+        while (m % P == 0) { m /= P; e++; }
+        if (e) {
+            seq_t p = (seq_t)P;
+            r *= A333926_pp(p, e);
+        }
     }
-    return result;
+    return r;
 }

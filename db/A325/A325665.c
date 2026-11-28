@@ -10,7 +10,7 @@
  *            ⌊k*(-√2)⌋, Δf_k = f_{k+1}-f_k)
  * Range:     i8 n <= 12, i16 n <= 17, i32 n <= 37, i64 n <= 73, i128 n <= 133,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

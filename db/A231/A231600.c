@@ -9,9 +9,9 @@
  * Formula:   a(n) = 1 iff the exponent of 2 dividing (n+1) is odd and (n+1)
  *            is not a power of 2; otherwise a(n) = 0. Here v_2(m) denotes the
  *            largest k such that 2^k | m
- * Range:     u8 n <= 6124, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 254, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9591 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

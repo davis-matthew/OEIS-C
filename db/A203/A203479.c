@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{1 ≤ i < j ≤ n} (2^i + 2^j – 2) (offset 1)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 21 terms through n = 21 (2026-11-03)
+ * Validated: full, pass, 21 terms through n = 21 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

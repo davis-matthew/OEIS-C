@@ -9,9 +9,9 @@
  *            proper divisor of n is Zumkeller. The function below computes
  *            this value for every n >= 1 using an explicit subset‑sum test on
  *            the divisors of n
- * Range:     u8 n <= 1633, u16 n <= 108045, u32 n <= 108045, u64 n <= 108045,
+ * Range:     u8 n <= 135, u16 n <= 32895, u32 n <= 108045, u64 n <= 108045,
  *            u128 n <= 108045, big any n
- * Validated: standard, pass, 121 terms through n = 9278 (2026-11-01)
+ * Validated: full, pass, 108045 terms through n = 108045 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

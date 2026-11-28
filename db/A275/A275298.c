@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ordered solutions for n = w^3 + x^2 + y^2 + z^2
  *            with x - w a perfect square, y <= z > w. Computed by brute‑force
  *            search
- * Range:     u8 n <= 31, u16 n <= 690, u32 n <= 7000, u64 n <= 7000,
+ * Range:     u8 n <= 31, u16 n <= 511, u32 n <= 7000, u64 n <= 7000,
  *            u128 n <= 7000, big any n
- * Validated: standard, pass, 96 terms through n = 6248 (2026-11-01)
+ * Validated: full, pass, 7000 terms through n = 7000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

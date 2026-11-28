@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) is the n‑th integer whose square has an odd number of 1's
  *            in its binary representation (i.e., the n‑th odious square root)
- * Range:     u8 n <= 10, u16 n <= 386, u32 n <= 2600, u64 n <= 2600,
- *            u128 n <= 2600, big any n
- * Validated: standard, pass, 83 terms through n = 2522 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 154, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 9012
+ * Validated: full, timeout, 9012 terms through n = 9012 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            A001651(n) = floor((3n-1)/2)
  * Range:     u8 n <= 19, u16 n <= 299, u32 n <= 13122, u64 n <= 13122,
  *            u128 n <= 13122, big any n
- * Validated: standard, pass, 86 terms through n = 9985 (2026-11-08)
+ * Validated: full, pass, 13122 terms through n = 13122 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            nondecreasing order
  * Range:     u8 none, u16 none, u32 n <= 11, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 190 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

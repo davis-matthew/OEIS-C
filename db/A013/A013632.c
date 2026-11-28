@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = Prime(PrimePi(n)+1) - n (i.e., the smallest positive k
  *            such that n+k is prime)
- * Range:     u8 n <= 657, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 250, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 121 terms through n = 4742 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

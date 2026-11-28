@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n into parts ≡5 (mod 7)
  * Range:     u8 n <= 148, u16 n <= 352, u32 n <= 965, u64 n <= 3020,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 8679 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5954
+ * Validated: full, timeout, 5955 terms through n = 5954 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

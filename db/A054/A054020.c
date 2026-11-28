@@ -8,9 +8,9 @@
  * Formula:   a(n) is the n‑th positive integer m such that Chowla(m) = σ(m) –
  *            m – 1 is not divisible by the number of proper divisors of m
  *            (which equals τ(m) – 1)
- * Range:     u8 n <= 20, u16 n <= 1143, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 20, u16 n <= 1034, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9846 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

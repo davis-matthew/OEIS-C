@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = nth smallest product of two Lucas numbers L(i), i>=1
  *            (unordered pairs, product is L(i)*L(j), i<=j)
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 320, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 242, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 914 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

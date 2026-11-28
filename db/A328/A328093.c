@@ -8,7 +8,7 @@
  * Formula:   a(n) = coefficient of qⁿ in (θ₃(z)·θ₃(23z) + θ₂(z)·θ₂(23z))⁵
  * Range:     u8 n <= 5, u16 n <= 24, u32 n <= 401, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 856 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

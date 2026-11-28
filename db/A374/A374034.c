@@ -11,9 +11,9 @@
  *            Sum_{p^e || n} e*(p#/p) and A328768(n) = Sum_{p^e || n}
  *            e*(p#/p)*(n/p); computed with an internal multiprecision integer
  *            so that huge intermediates never overflow
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 9958 (2026-11-10)
+ * Range:     u8 n <= 59481, u16 n <= 59416, u32 n <= 59757, u64 n <= 59956,
+ *            u128 n <= 59131, big n <= 59196
+ * Validated: full, timeout, 59196 terms through n = 59196 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

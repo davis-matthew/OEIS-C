@@ -5,165 +5,90 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = smallest m such that the m‑th Lucas number has exactly n
- *            divisors that are also Lucas numbers. The computation uses the
- *            identity: for m>0 if m = 2^e * o (o odd), D(m) = d(o) (m odd) =
- *            d(o)+1 (m even) and additionally D(m) += 1 iff m%3==0 where d(x)
- *            is the number of divisors of x. The algor...
- * Range:     u8 n <= 6, u16 n <= 21, u32 n <= 38, u64 n <= 123, u128 n <= 317,
- *            big any n
- * Validated: standard, pass, 60 terms through n = 379 (2026-11-01)
- * Helpers:   none
+ * Formula:   a(2) = 0; else the least of o (3 | o, tau(o) = n-1), o (3 not | o, tau(o) = n), 2o (3 | o, tau(o) = n-2),
+ *            2o (3 not | o, tau(o) = n-1), o odd and least for its case (same case split as before; exact)
+ * Range:     u8 n <= 10, u16 n <= 26, u32 n <= 58, u64 n <= 123,
+ *            u128 n <= 317, big any n
+ * Validated: full, pass, 382 terms through n = 382 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>   /* size_t */
+#include <stdint.h>
+#include <stdlib.h>
+#include <math.h>
+#include "../utils/bignum.h"
 
-/* ---------------------------------------------------------------------- */
-/*  Prime lists:   3 is the only prime that is a multiple of 3. */
-static const uint64_t primes_with3[] =
-{ 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47,
-  53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109,
-  113, 127 };
-static const size_t primes_with3_len = sizeof(primes_with3) / sizeof(primes_with3[0]);
+/* least odd o with tau(o) = t, using the primes 3, 5, 7, ... (with3, 3 | o)
+   or 5, 7, 11, ... (3 not dividing o); non-increasing exponents; logs with an
+   exact comparison when within 1e-6.  Returns 0 if none. */
+static uint32_t P[2][64];
+static double LP[2][64];
+static uint32_t ex[64], bex[64];
+static int bdepth, W;
+static double blog;
 
-static const uint64_t primes_without3[] =
-{ 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47,
-  53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109,
-  113, 127, 131 };
-static const size_t primes_without3_len =
-        sizeof(primes_without3) / sizeof(primes_without3[0]);
-
-/* ---------------------------------------------------------------------- */
-/* DFS that forces inclusion of prime 3 (must take exponent >=1). */
-static seq_t best_global;
-
-/* forward declaration */
-static void dfs_with3(size_t idx, size_t max_exp, seq_t cur,
-                      idx_t cur_div, idx_t target,
-                      const uint64_t *primes, size_t primes_len);
-
-/* DFS for the case where 3 is excluded from the factorization */
-static void dfs_without3(size_t idx, size_t max_exp, seq_t cur,
-                         idx_t cur_div, idx_t target,
-                         const uint64_t *primes, size_t primes_len)
+static void build(bn *x, const uint32_t *e, int d)
 {
-    if (cur_div == target) {
-        if (best_global == (seq_t)0 || cur < best_global)
-            best_global = cur;
+    bn_set_u64(x, 1);
+    for (int i = 0; i < d; i++) for (uint32_t j = 0; j + 1 < e[i]; j++) bn_mul_u32(x, P[W][i]);
+}
+
+static void rec(uint64_t rem, uint64_t maxf, int depth, double lg)
+{
+    if (rem == 1) {
+        int better;
+        if (bdepth < 0 || lg < blog - 1e-6) better = 1;
+        else if (lg > blog + 1e-6) better = 0;
+        else { bn x = {0}, y = {0}; build(&x, ex, depth); build(&y, bex, bdepth); better = bn_cmp(&x, &y) < 0; bn_free(&x); bn_free(&y); }
+        if (better) { blog = lg; bdepth = depth; for (int i = 0; i < depth; i++) bex[i] = ex[i]; }
         return;
     }
-    if (idx >= primes_len) return;
-
-    seq_t prime = (seq_t)primes[idx];
-    seq_t cur2 = cur;
-    for (size_t exp = 1; exp <= max_exp; ++exp) {
-        cur2 = cur2 * prime;
-        idx_t new_div = cur_div * (exp + 1);
-        if (new_div > target) break;
-        if (best_global != (seq_t)0 && cur2 >= best_global) break;
-        dfs_without3(idx + 1, exp, cur2, new_div, target,
-                     primes, primes_len);
+    if (depth >= 64) return;
+    for (uint64_t f = rem < maxf ? rem : maxf; f >= 2; f--) {
+        if (rem % f) continue;
+        double nl = lg + (double)(f - 1) * LP[W][depth];
+        if (bdepth >= 0 && nl > blog + 1e-6) continue;
+        ex[depth] = (uint32_t)f;
+        rec(rem / f, f, depth + 1, nl);
     }
 }
 
-static void dfs_with3(size_t idx, size_t max_exp, seq_t cur,
-                      idx_t cur_div, idx_t target,
-                      const uint64_t *primes, size_t primes_len)
+static int least_odd(bn *out, uint64_t t, int with3)
 {
-    if (cur_div == target) {
-        if (best_global == (seq_t)0 || cur < best_global)
-            best_global = cur;
-        return;
-    }
-    if (idx >= primes_len) return;
-
-    seq_t prime = (seq_t)primes[idx];
-    seq_t cur2 = cur;
-    /* prime 3 must have exponent >=1 */
-    for (size_t exp = 1; exp <= max_exp; ++exp) {
-        cur2 = cur2 * prime;
-        idx_t new_div = cur_div * (exp + 1);
-        if (new_div > target) break;
-        if (best_global != (seq_t)0 && cur2 >= best_global) break;
-        dfs_with3(idx + 1, exp, cur2, new_div, target,
-                  primes, primes_len);
-    }
+    if (t == 0) return 0;
+    if (t == 1) { if (with3) return 0; bn_set_u64(out, 1); return 1; }
+    W = with3 ? 0 : 1;
+    bdepth = -1;
+    rec(t, t, 0, 0.0);
+    build(out, bex, bdepth);
+    return 1;
 }
 
-/* wrapper: find minimal odd integer with divisor count `target` and
-   optionally requiring inclusion of prime 3 */
-static seq_t find_min_odd_div(idx_t target, int require_three)
-{
-    if (target == 0) return (seq_t)0;
-    if (require_three) {
-        if (target == 1) return (seq_t)0; /* cannot have divisor count 1 and contain 3 */
-        best_global = (seq_t)0;
-        dfs_with3(0, (size_t)target, (seq_t)1, (idx_t)1, target,
-                  primes_with3, primes_with3_len);
-        return best_global;
-    } else {
-        /* 1 always satisfies without an extra 3 factor */
-        if (target == 1) return (seq_t)1;
-        best_global = (seq_t)0;
-        dfs_without3(0, (size_t)target, (seq_t)1, (idx_t)1, target,
-                     primes_without3, primes_without3_len);
-        return best_global;
-    }
-}
-
-/* ---------------------------------------------------------------------- */
 seq_t a(idx_t n)
 {
-    if (n == 2) return (seq_t)0;        /* m = 0 is the smallest solution */
-
-    seq_t result = (seq_t)0;
-    int found = 0;
-
-    /* 1. Odd m, o%3==0 :  d(o) = n-1   (n>=2) */
-    if (n >= 2) {
-        seq_t o = find_min_odd_div(n - 1, 1);
-        if (o) {
-            result = o;
-            found = 1;
-        }
-    }
-
-    /* 2. Odd m, o%3!=0 :  d(o) = n   (n>=1) */
-    {
-        seq_t o = find_min_odd_div(n, 0);
-        if (o) {
-            if (!found || o < result) {
-                result = o;
-                found = 1;
+    if (!P[0][0])
+        for (int w = 0; w < 2; w++) {
+            int c = 0;
+            for (uint32_t p = w ? 5 : 3; c < 64; p += 2) {
+                int pr = 1;
+                for (uint32_t q = 2; q * q <= p; q++) if (p % q == 0) { pr = 0; break; }
+                if (pr) { P[w][c] = p; LP[w][c] = log((double)p); c++; }
             }
         }
+    uint64_t N = (uint64_t)n;
+    if (N == 2) return 0;                          /* L(0) = 2: divisors 1 = L(1), 2 = L(0) */
+    bn best = {0}, o = {0};
+    int have = 0;
+    struct { int64_t t; int w; int dbl; } cs[4] = {{(int64_t)N - 1, 1, 0}, {(int64_t)N, 0, 0}, {(int64_t)N - 2, 1, 1}, {(int64_t)N - 1, 0, 1}};
+    for (int i = 0; i < 4; i++) {
+        if (cs[i].t < 1) continue;
+        if (!least_odd(&o, (uint64_t)cs[i].t, cs[i].w)) continue;
+        if (cs[i].dbl) bn_shl(&o, 1);
+        if (!have || bn_cmp(&o, &best) < 0) { bn_copy(&best, &o); have = 1; }
     }
-
-    /* 3. Even m, o%3==0 : d(o) = n-2  (n>=3) */
-    if (n >= 3) {
-        seq_t o = find_min_odd_div(n - 2, 1);
-        if (o) {
-            seq_t m = o * (seq_t)2;
-            if (!found || m < result) {
-                result = m;
-                found = 1;
-            }
-        }
-    }
-
-    /* 4. Even m, o%3!=0 : d(o) = n-1  (n>=2) */
-    if (n >= 2) {
-        seq_t o = find_min_odd_div(n - 1, 0);
-        if (o) {
-            seq_t m = o * (seq_t)2;
-            if (!found || m < result) {
-                result = m;
-                found = 1;
-            }
-        }
-    }
-
-    return result;    /* results always exist for n>=1 */
+    seq_t v = bn_to_seq(&best);
+    bn_free(&best); bn_free(&o);
+    return v;
 }

@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(n)=∑{k≥0 | 3^k≤n} a(n-3^k) for n>0
  * Range:     u8 n <= 15, u16 n <= 29, u32 n <= 57, u64 n <= 112,
  *            u128 n <= 223, big any n
- * Validated: standard, pass, 58 terms through n = 4699 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

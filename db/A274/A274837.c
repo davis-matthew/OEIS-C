@@ -12,7 +12,7 @@
  *            partitions. * * For each processed element j (1‑based) we...
  * Range:     u8 n <= 13, u16 n <= 19, u32 n <= 28, u64 n <= 43, u128 n <= 69,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 764 (2026-11-03)
+ * Validated: full, pass, 769 terms through n = 768 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

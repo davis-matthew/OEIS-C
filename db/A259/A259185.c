@@ -8,7 +8,7 @@
  *            is prime, where σ(n) = sum of all divisors of n
  * Range:     u8 n <= 6, u16 n <= 45, u32 n <= 1737, u64 n <= 1737,
  *            u128 n <= 1737, big any n
- * Validated: standard, pass, 77 terms through n = 1461 (2026-11-03)
+ * Validated: full, pass, 1737 terms through n = 1737 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   search: a(n) is the n-th composite m with gcd(m,10)=1 and
  *            10^(m-1) == 1 (mod m)
- * Range:     u8 n <= 4, u16 n <= 75, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 962 (2026-11-01)
+ * Range:     u8 n <= 4, u16 n <= 75, u32 n <= 5531, u64 n <= 5577,
+ *            u128 n <= 5569, big n <= 5398
+ * Validated: full, timeout, 5398 terms through n = 5398 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

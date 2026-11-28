@@ -10,7 +10,7 @@
  *            (k-1). For n = 0,1, a(n) = 1
  * Range:     u8 n <= 17, u16 n <= 38, u32 n <= 89, u64 n <= 227,
  *            u128 n <= 598, big any n
- * Validated: standard, pass, 62 terms through n = 9261 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

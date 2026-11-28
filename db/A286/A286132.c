@@ -8,8 +8,8 @@
  * Formula:   a(n) = coefficient of x^n in * x^5 * Π_{k>0} (1 - x^{3k})(1 -
  *            x^{10k})(1 - x^{14k})(1 - x^{105k})
  * Range:     i8 n <= 10000, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9720 (2026-11-03)
+ *            i128 n <= 10000, big n <= 6451
+ * Validated: full, timeout, 6452 terms through n = 6451 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

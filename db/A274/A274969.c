@@ -9,7 +9,7 @@
  * Formula:   a(n) = binomial(3n, n) - 2*binomial(3n, n-1) + binomial(3n, n-2)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 25, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 285 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

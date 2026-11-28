@@ -9,7 +9,7 @@
  *            binomial(2r+1, r-k) * Fibonacci(2k+1) row by row
  * Range:     u8 n <= 14, u16 n <= 38, u32 n <= 125, u64 n <= 445,
  *            u128 n <= 1673, big any n
- * Validated: standard, pass, 62 terms through n = 8379 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, fibonacci
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

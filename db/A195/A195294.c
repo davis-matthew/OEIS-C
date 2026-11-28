@@ -10,7 +10,7 @@
  *            digits). If such a prime does not exist, return 0
  * Range:     u8 n <= 1, u16 n <= 20, u32 n <= 775, u64 n <= 11000,
  *            u128 n <= 11000, big any n
- * Validated: standard, pass, 61 terms through n = 9964 (2026-11-01)
+ * Validated: full, pass, 11000 terms through n = 11000 (2026-11-20)
  * Helpers:   ipow_idx, is_prime_seq, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

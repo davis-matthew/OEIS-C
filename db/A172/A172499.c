@@ -10,7 +10,7 @@
  *            where L = Σ_{k=1..n} digit_count(k) and U = concat(1,2,…,n)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 366 (2026-11-01)
+ * Validated: full, pass, 368 terms through n = 368 (2026-11-20)
  * Helpers:   gcd, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

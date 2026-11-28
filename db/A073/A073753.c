@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A073752(A073752(n)) where A073752(m) = gcd(m/lpf(m),
  *            m/gpf(m)), lpf=least prime factor, gpf=greatest prime factor
- * Range:     u8 n <= 1023, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9684 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

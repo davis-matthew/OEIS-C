@@ -12,9 +12,9 @@
  *            + 204x⁷ - 240x⁸ + 223x⁹ - 206x¹⁰ + 161x¹¹ - 76x¹² + 22x¹³ -
  *            5x¹⁴) / (1 - x)⁹ (OEIS A219287) Equivalently a(n) = Σ_{j=0..14}
  *            P_j * C(n+7-j, 8) where P_j are the coefficients of...
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 43, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 42, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 210 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

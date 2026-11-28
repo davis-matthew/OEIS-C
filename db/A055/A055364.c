@@ -12,7 +12,7 @@
  *            rhs(5)=rhs(6)=rhs(8)=1 and rhs(n)=0 otherwise....
  * Range:     u8 n <= 12, u16 n <= 44, u32 n <= 129, u64 n <= 129,
  *            u128 n <= 129, big any n
- * Validated: standard, pass, 59 terms through n = 125 (2026-11-03)
+ * Validated: full, pass, 125 terms through n = 129 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

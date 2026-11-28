@@ -12,7 +12,7 @@
  *            flattened 2‑D array. The table is expanded when needed and a...
  * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 19, u64 n <= 43, u128 n <= 103,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1282 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
  * Helpers:   binomial, ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -101,7 +101,10 @@ static seq_t S_3_value(idx_t n, idx_t k)
             positive += term;
     }
 
-    seq_t result = (positive >= negative) ? (positive - negative) : 0;
+    /* the alternating sum is a nonnegative integer; the difference is exact
+       in the big build and exact mod 2^w in fixed widths (no comparison of
+       wrapped values) */
+    seq_t result = positive - negative;
     S_table[pos] = result;
     return result;
 }

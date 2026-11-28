@@ -12,7 +12,7 @@
  *            evaluating * each term exactly using only integ...
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 360 (2026-11-03)
+ * Validated: full, pass, 449 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

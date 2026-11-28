@@ -11,7 +11,7 @@
  *            alternation runs v,y,v,y,
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 212, u64 n <= 1229,
  *            u128 n <= 1229, big any n
- * Validated: standard, pass, 53 terms through n = 1213 (2026-11-08)
+ * Validated: full, pass, 1229 terms through n = 1229 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

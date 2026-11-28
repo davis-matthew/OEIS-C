@@ -10,7 +10,7 @@
  *            of its binary expansion and the remaining bits are concatenated
  * Range:     u8 n <= 22, u16 n <= 41, u32 n <= 88, u64 n <= 167,
  *            u128 n <= 340, big any n
- * Validated: standard, pass, 74 terms through n = 8835 (2026-11-08)
+ * Validated: full, pass, 9397 terms through n = 9396 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

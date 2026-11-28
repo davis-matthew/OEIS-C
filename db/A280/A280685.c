@@ -7,7 +7,7 @@
  * Formula:   a(n) = σ( Π_{d|n} d ) = σ( n^{τ(n)/2} )
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 59, u64 n <= 179,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 63 terms through n = 9484 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

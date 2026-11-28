@@ -9,7 +9,7 @@
  *            (2k+1) q^(k(k+1)/2)
  * Range:     i8 n <= 5, i16 n <= 31, i32 n <= 850, i64 n <= 850,
  *            i128 n <= 850, big any n
- * Validated: standard, pass, 57 terms through n = 841 (2026-11-01)
+ * Validated: full, pass, 851 terms through n = 850 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

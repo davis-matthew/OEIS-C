@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1)^(n-1) + Σ_{d|n, d>1} a(n/d)^d
  * Range:     u8 n <= 23, u16 n <= 35, u32 n <= 71, u64 n <= 143,
  *            u128 n <= 287, big any n
- * Validated: standard, pass, 76 terms through n = 6586 (2026-11-03)
+ * Validated: full, pass, 6911 terms through n = 6911 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

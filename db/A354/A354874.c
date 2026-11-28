@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(0) = a(1) = 0; for n > 1, a(n) = 1 if the arithmetic
  *            derivative n' (A003415) is squarefree, else 0
- * Range:     u8 n <= 1434, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 161, u16 n <= 21869, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 138 terms through n = 9915 (2026-11-10)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

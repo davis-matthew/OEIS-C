@@ -10,9 +10,9 @@
  *            set {0,1,2,3,5,8}. The n‑th term (a(1)=0) can be obtained by
  *            writing n-1 in base 6, then replacing the base‑6 digits
  *            0,1,2,3,4,5 by 0,1,2,3,5,8 respectively and interpreting...
- * Range:     u8 n <= 60, u16 n <= 60, u32 n <= 60, u64 n <= 60, u128 n <= 60,
- *            big any n
- * Validated: partial, pass, 60 terms through n = 60 (2026-11-01)
+ * Range:     u8 n <= 101, u16 n <= 6480, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

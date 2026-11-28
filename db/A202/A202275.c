@@ -11,9 +11,9 @@
  *            there is no integer x with σ(x) = k The function precomputes
  *            σ(k) for all k ≤ current n and tracks which values σ(k) take, to
  *            answer queries in O(n) time per call (using me...
- * Range:     i8 n <= 59, i16 n <= 9999, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 59, i16 n <= 9239, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9109 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

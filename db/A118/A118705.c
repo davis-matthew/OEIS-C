@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, sign
  * Formula:   a(n) = (-1)^(n-1)*n^(n-2)*(n+1)*(n-1)*((n+1)^n-(n-1)^n)/(6*2^n)
- * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 7, i64 n <= 10, i128 n <= 16,
+ * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 7, i64 n <= 10, i128 n <= 15,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 220 (2026-11-01)
+ * Validated: full, pass, 226 terms through n = 226 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            = (1/n) * Sum_{k=1..n} c(k)*a(n-k), c(k) = Sum_{d|k} d*b(d)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 43, u64 n <= 100, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 98 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            alternating 4 and 3 separated by single 6. Thus a(n) =...
  * Range:     u8 n <= 139, u16 n <= 35631, u32 n <= 40000, u64 n <= 40000,
  *            u128 n <= 40000, big any n
- * Validated: standard, pass, 89 terms through n = 9201 (2026-11-01)
+ * Validated: full, pass, 40001 terms through n = 40000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  *            partitions of n. The generating function is ∑_{n≥0} a(n)x^n =
  *            (∑_{i≥2} F_i x^{F_i}/(1−x^{F_i}))·∏_{j≥1} 1/(1−x^j)
  * Range:     u8 n <= 9, u16 n <= 28, u32 n <= 96, u64 n <= 345,
- *            u128 n <= 1301, big any n
- * Validated: standard, pass, 58 terms through n = 4985 (2026-11-01)
+ *            u128 n <= 1301, big n <= 3511
+ * Validated: full, timeout, 3512 terms through n = 3511 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

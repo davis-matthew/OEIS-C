@@ -12,7 +12,7 @@
  *            q*(2m)+r so no intermediate overflows the exact result
  * Range:     u8 n <= 9, u16 n <= 14, u32 n <= 23, u64 n <= 40, u128 n <= 73,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 197 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   central_binomial, mem, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

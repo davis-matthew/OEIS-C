@@ -9,9 +9,9 @@
  *            ((i+j)^2 - 2*(i+j) + 4 - (i+3*j-2)*(-1)^(i+j)) / 2 The sequence
  *            a(n) is obtained by reading the table by antidiagonals: first
  *            T(1,1), then T(1,2), T(2,1), T(1,3), T(2,2), T(3,1),
- * Range:     u8 n <= 149, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 120, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 83 terms through n = 8727 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

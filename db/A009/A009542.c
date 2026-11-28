@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n/n! in sin(x)*exp(sinh(x))
  * Range:     i8 n <= 7, i16 n <= 11, i32 n <= 17, i64 n <= 28, i128 n <= 46,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 190 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

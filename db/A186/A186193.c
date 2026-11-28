@@ -7,7 +7,7 @@
  * Formula:   a(n) = n-th even integer k ≥ 14 such that k+1 is composite
  * Range:     u8 n <= 73, u16 n <= 697, u32 n <= 697, u64 n <= 697,
  *            u128 n <= 697, big any n
- * Validated: standard, pass, 73 terms through n = 684 (2026-11-03)
+ * Validated: full, pass, 697 terms through n = 697 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

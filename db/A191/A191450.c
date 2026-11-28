@@ -11,7 +11,7 @@
  *            The one‑dimensional sequence a(n) is obtained by rea...
  * Range:     u8 n <= 21, u16 n <= 66, u32 n <= 231, u64 n <= 862,
  *            u128 n <= 3322, big any n
- * Validated: standard, pass, 72 terms through n = 9321 (2026-11-03)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

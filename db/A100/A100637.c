@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of primes <= 3*n + 3 (prime counting function)
  * Range:     u8 n <= 538, u16 n <= 33332, u32 n <= 33332, u64 n <= 33332,
  *            u128 n <= 33332, big any n
- * Validated: standard, pass, 66 terms through n = 9075 (2026-11-03)
+ * Validated: full, pass, 33333 terms through n = 33332 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            (1-(-x)^j) = Sum_{k} (-1)^(k+k(3k-1)/2) x^(k(3k-1)/2)
  * Range:     i8 n <= 13, i16 n <= 32, i32 n <= 9384, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9986 (2026-11-03)
+ * Validated: full, pass, 9991 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

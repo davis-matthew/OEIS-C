@@ -11,7 +11,7 @@
  *            + 12*n - 36 (offset 3: a(3) is the first term)
  * Range:     u8 n <= 12, u16 n <= 30, u32 n <= 60, u64 n <= 121,
  *            u128 n <= 242, big any n
- * Validated: standard, pass, 57 terms through n = 6245 (2026-11-01)
+ * Validated: full, pass, 6285 terms through n = 6287 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

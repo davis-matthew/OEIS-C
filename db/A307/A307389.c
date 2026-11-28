@@ -9,7 +9,7 @@
  *            and c(k)=2^{k-1}-1 for k≥2
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 22, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 493 (2026-11-03)
+ * Validated: full, pass, 518 terms through n = 517 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

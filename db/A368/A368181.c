@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 21, u16 n <= 353, u32 n <= 14594, u64 n <= 14594,
  *            u128 n <= 14594, big any n
- * Validated: full, pass, 14594 terms through n = 14594 (2026-11-02)
+ * Validated: full, pass, 14594 terms through n = 14594 (2026-11-20)
  * Helpers:   digit_frequencies
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

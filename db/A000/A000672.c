@@ -12,7 +12,7 @@
  *            3*B(x)*B(x^2) + 2*B(x^3))/6 = ( Sum_{i=0..m} B(i)*B(m+1-i)...
  * Range:     u8 n <= 12, u16 n <= 20, u32 n <= 33, u64 n <= 59, u128 n <= 110,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 187 (2026-11-03)
+ * Validated: full, pass, 192 terms through n = 191 (2026-11-20)
  * Helpers:   mem, triangular_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of ordered triples (w,x,y) with all terms in
  *            {-n,…,0,…,n} and w^2 + x*y = 1
- * Range:     u8 n <= 14, u16 n <= 424, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9017 (2026-11-01)
+ * Range:     u8 n <= 14, u16 n <= 256, u32 n <= 7853, u64 n <= 7773,
+ *            u128 n <= 7735, big n <= 7489
+ * Validated: full, timeout, 7490 terms through n = 7489 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥0} (1 - x^(5*k+1)) (OEIS
  *            A284314)
  * Range:     i8 n <= 143, i16 n <= 396, i32 n <= 1226, i64 n <= 4121,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 8661 (2026-11-03)
+ *            i128 n <= 10000, big n <= 9194
+ * Validated: full, timeout, 9195 terms through n = 9194 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = the n-th integer m such that 168*m + 31 is prime
- * Range:     u8 n <= 2, u16 n <= 140, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 139, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 995 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,8 +11,8 @@
  *            usigma(x)-x or x -> gcd(x,usigma(x)) }| (OEIS A327160)
  * Range:     u8 n <= 19865, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 8807 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
+ * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -22,6 +22,7 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <inttypes.h>
+#include "../utils/is_prime_u64.h"
 
 static uint32_t *primes = NULL;
 static size_t primes_cnt = 0;
@@ -52,6 +53,59 @@ static void init_primes(void)
     free(is_comp);
 }
 
+
+static uint64_t A327160_mul(uint64_t a, uint64_t b, uint64_t m)
+{
+    return (uint64_t)((unsigned __int128)a * b % m);
+}
+
+static uint64_t A327160_gcd(uint64_t a, uint64_t b)
+{
+    while (b) { uint64_t t = a % b; a = b; b = t; }
+    return a;
+}
+
+/* Brent-Pollard rho: a nontrivial factor of the odd composite m */
+static uint64_t A327160_rho(uint64_t m)
+{
+    uint64_t c;
+    for (c = 1;; c++) {
+        uint64_t y = 2, x, g = 1, q = 1, ys = 2, r = 1, k, i;
+        do {
+            x = y;
+            for (i = 0; i < r; i++) y = (A327160_mul(y, y, m) + c) % m;
+            for (k = 0; k < r && g == 1; k += 128) {
+                ys = y;
+                for (i = 0; i < 128 && i < r - k; i++) {
+                    y = (A327160_mul(y, y, m) + c) % m;
+                    q = A327160_mul(q, x > y ? x - y : y - x, m);
+                }
+                g = A327160_gcd(q, m);
+            }
+            r *= 2;
+        } while (g == 1);
+        if (g == m) {
+            do {
+                ys = (A327160_mul(ys, ys, m) + c) % m;
+                g = A327160_gcd(x > ys ? x - ys : ys - x, m);
+            } while (g == 1);
+        }
+        if (g != m) return g;
+    }
+}
+
+/* prime factors of m (with repetition) when all exceed LIMIT: at most 3 */
+static int A327160_split(uint64_t m, uint64_t *f)
+{
+    uint64_t d;
+    int k;
+    if (m == 1) return 0;
+    if (is_prime_u64(m)) { f[0] = m; return 1; }
+    d = A327160_rho(m);
+    k = A327160_split(d, f);
+    return k + A327160_split(m / d, f + k);
+}
+
 /* Sum of unitary divisors of a 64‑bit integer n.
    For each prime power p^e, the unitary divisors are {1, p^e};
    they contribute 1 + p^e to the product. */
@@ -72,8 +126,21 @@ static uint64_t unitary_sigma_uint64(uint64_t n)
             result *= (1 + pow);
         }
     }
-    if (m > 1) {            /* remaining prime factor > sqrt(n) */
-        result *= (1 + m);
+    if (m > 1) {
+        /* every prime factor of m is > LIMIT; m need not be prime (values
+           reach 8.9e15 = more than LIMIT^2 from n = 19866, where the old code
+           took a composite m for a prime) */
+        uint64_t f[4];
+        int nf = A327160_split(m, f), i, j;
+        for (i = 0; i < nf; i++) {
+            uint64_t pw;
+            int seen = 0;
+            for (j = 0; j < i; j++) if (f[j] == f[i]) seen = 1;
+            if (seen) continue;
+            pw = 1;
+            for (j = 0; j < nf; j++) if (f[j] == f[i]) pw *= f[i];
+            result *= (1 + pw);
+        }
     }
     return result;
 }

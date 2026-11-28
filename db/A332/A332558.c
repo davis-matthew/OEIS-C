@@ -7,9 +7,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = the smallest k such that n · (n+1) · … · (n+k) is
  *            divisible by n+k+1 (OEIS A332558, offset 1)
- * Range:     u8 n <= 797, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 245, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9152 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

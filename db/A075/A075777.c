@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   minimal surface area of an integer‑sided rectangular solid with
  *            volume n a(n) = min{ 2(ab + ac + bc) | a,b,c ∈ ℕ, abc = n }
- * Range:     u8 n <= 65, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 63, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9878 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            A001222(a(n)) = A227183(n)
  * Range:     u8 n <= 8, u16 n <= 32, u32 n <= 82, u64 n <= 583,
  *            u128 n <= 5263, big any n
- * Validated: standard, pass, 68 terms through n = 9286 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

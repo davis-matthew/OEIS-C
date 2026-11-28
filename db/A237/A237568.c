@@ -12,9 +12,9 @@
  *            means: rearrange the positive digits of a number in
  *            nondecreasing order while keeping zeros in their original
  *            positions
- * Range:     u8 n <= 22, u16 n <= 75, u32 n <= 439, u64 n <= 952,
+ * Range:     u8 n <= 22, u16 n <= 75, u32 n <= 432, u64 n <= 952,
  *            u128 n <= 952, big any n
- * Validated: standard, pass, 90 terms through n = 929 (2026-11-03)
+ * Validated: full, pass, 953 terms through n = 952 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

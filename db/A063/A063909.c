@@ -7,7 +7,7 @@
  * Formula:   a(n) = p such that p is prime and 2*p-5 is prime (OEIS A063909)
  * Range:     u8 n <= 18, u16 n <= 1098, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 70 terms through n = 9563 (2026-11-03)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

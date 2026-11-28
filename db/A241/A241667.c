@@ -9,7 +9,7 @@
  *            (1-2/p); a(1) = 0
  * Range:     u8 n <= 138, u16 n <= 25170, u32 n <= 40000, u64 n <= 40000,
  *            u128 n <= 40000, big any n
- * Validated: standard, pass, 91 terms through n = 8640 (2026-11-07)
+ * Validated: full, pass, 40000 terms through n = 40000 (2026-11-20)
  * Helpers:   factorize
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = greatest prime factor of n that also divides sigma(n);
  *            a(n) = 1 if no such prime exists. sigma(n) = sum of divisors of
  *            n (A000203)
- * Range:     u8 n <= 22, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 525, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9777 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

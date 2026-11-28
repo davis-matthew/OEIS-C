@@ -11,7 +11,7 @@
  *            table of partitions and grows it as needed
  * Range:     i8 n <= 2, i16 n <= 13, i32 n <= 62, i64 n <= 273,
  *            i128 n <= 1145, big any n
- * Validated: standard, pass, 50 terms through n = 2470 (2026-11-03)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 42*a(n-1)+42*a(n-2)+42*a(n-3)-903*a(n-4)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 11, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 568 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

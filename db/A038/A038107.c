@@ -8,7 +8,7 @@
  *            n^2 is never prime so the inequality is strict)
  * Range:     u8 n <= 40, u16 n <= 906, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 835 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -48,6 +48,13 @@ static inline bool isComposite(idx_t n)
 /* Extend the sieve to encompass all numbers up to 'limit'. */
 static void extendSieve(idx_t limit)
 {
+    /* the primes up to sqrt(limit) must be known before the new range can
+     * be sieved with them; a first call with a large limit finds them first */
+    {
+        idx_t r = isqrt(limit);
+        if (r > currentMax && r < limit) extendSieve(r);
+    }
+
     /* Grow the bitset if necessary */
     size_t newMaskSize = (limit >> 3) + 1;
     if (isPrimeMask == NULL) {

@@ -10,7 +10,7 @@
  *            = 2*n – 3 – 2^ceil(log₂(n‑1)) for n ≥ 3
  * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 3195 (2026-11-03)
+ * Validated: full, pass, 3320 terms through n = 3320 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

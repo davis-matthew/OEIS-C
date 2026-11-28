@@ -9,7 +9,7 @@
  *            (9*k+7) * 4^k
  * Range:     u8 n <= 6, u16 n <= 16, u32 n <= 42, u64 n <= 102, u128 n <= 226,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

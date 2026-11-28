@@ -10,9 +10,9 @@
  *            digits, and each bit is the opposite of its symmetric
  *            counterpart). The computation simply tests successive multiples
  *            of n until an antipalindrome is found
- * Range:     u8 n <= 8, u16 n <= 44, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9882 (2026-11-01)
+ * Range:     u8 n <= 8, u16 n <= 44, u32 n <= 764, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 3068
+ * Validated: full, timeout, 3068 terms through n = 3068 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

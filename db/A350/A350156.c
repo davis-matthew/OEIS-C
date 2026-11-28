@@ -9,9 +9,9 @@
  *            division, compute each prime‑power * contribution using the
  *            above formula and multiply them together. * Works for any n >= 1
  *            and for all supported seq_t sizes
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 842, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 256, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9853 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

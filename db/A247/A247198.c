@@ -10,9 +10,9 @@
  *            a(13^e)=1, for other primes p : a(p) = -∑_{x=0}^{p-1} (
  *            (4x^3+x^2+2x+1)/p ), and a(p^e)=a(p)·a(p^{e-1}) – p·a(p^{e-2})
  *            (e≥2)
- * Range:     i8 n <= 2562, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9388 (2026-11-02)
+ * Range:     i8 n <= 2562, i16 n <= 9623, i32 n <= 9636, i64 n <= 9633,
+ *            i128 n <= 9661, big n <= 9682
+ * Validated: full, timeout, 9682 terms through n = 9682 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

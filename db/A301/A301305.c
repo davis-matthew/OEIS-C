@@ -13,7 +13,7 @@
  *            answers a(n) by indexing the appropriate entry
  * Range:     i8 n <= 11, i16 n <= 23, i32 n <= 58, i64 n <= 157,
  *            i128 n <= 417, big any n
- * Validated: standard, pass, 82 terms through n = 1274 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

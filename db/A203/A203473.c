@@ -7,7 +7,7 @@
  * Formula:   a(n) = RisingFactorial(6 + n, n) = (2*n+5)! / (n+5)!
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 212 (2026-11-03)
+ * Validated: full, pass, 250 terms through n = 250 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,8 +10,8 @@
  *            where sizes 1–5 may be chosen in two * colours each, while all
  *            larger sizes have a single colour
  * Range:     u8 n <= 8, u16 n <= 24, u32 n <= 78, u64 n <= 286,
- *            u128 n <= 1122, big any n
- * Validated: standard, pass, 56 terms through n = 9160 (2026-11-01)
+ *            u128 n <= 1122, big n <= 5259
+ * Validated: full, timeout, 5260 terms through n = 5259 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

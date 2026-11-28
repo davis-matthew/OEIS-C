@@ -10,9 +10,9 @@
  *            2*n. * 2. Factorize m using factor_u64. * 3. Generate all
  *            divisors of m. * 4. Sort the divisors. * 5. Count how many
  *            consecutive differences divide m. * 6. Return that count
- * Range:     u8 n <= 405, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 128, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 115 terms through n = 8476 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            computations are exact
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 12, i64 n <= 20, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 437 (2026-11-01)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

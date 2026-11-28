@@ -9,9 +9,9 @@
  *            prime(k)^e_k, e_k = # of 1's in binary n followed by k-1 zeros;
  *            a(n) = Sum_k e_k * rad/prime(k), rad = product of the primes
  *            with e_k > 0
- * Range:     u8 n <= 83, u16 n <= 2643, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 83, u16 n <= 1363, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 102 terms through n = 9829 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

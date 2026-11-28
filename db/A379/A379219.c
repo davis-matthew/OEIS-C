@@ -9,7 +9,7 @@
  *            otherwise: * f(p) = -p * f(p^e) = 0 (e ≥ 2)
  * Range:     i8 n <= 130, i16 n <= 32769, i32 n <= 32769, i64 n <= 32769,
  *            i128 n <= 32769, big any n
- * Validated: standard, pass, 96 terms through n = 9443 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   is_prime, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

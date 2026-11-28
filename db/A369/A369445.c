@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
  * Formula:   a(n) = A000203(n) / A324644(n)
- * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 1762, u64 n <= 16384,
+ * Range:     u8 n <= 107, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 109 terms through n = 8974 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-22)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,10 +39,9 @@ static seq_t sigma_simple(idx_t n)
     };
     static const size_t small_len = sizeof(small_primes) / sizeof(small_primes[0]);
 
-    for (size_t i = 0; i < small_len; ++i) {
-        uint64_t p = small_primes[i];
-        if (p * (uint64_t)p > (uint64_t)temp)
-            break;
+    /* trial division by every candidate up to sqrt (the old loop used a table of small primes only, so e.g. 101^2 = 10201 was taken for a prime) */
+    (void)small_len;
+    for (uint64_t p = 2; p * p <= (uint64_t)temp; p += (p == 2 ? 1 : 2)) {
         if (temp % p == 0) {
             seq_t pow   = 1;      /* p^cnt */
             uint64_t cnt = 0;
@@ -112,10 +111,29 @@ static seq_t _primorial_exp(idx_t n)
 }
 
 /* Public sequence function. */
+/* gcd(sigma, A276086(n)) = prod p^min(v_p(sigma), d_p) over the primorial
+   base digits d_p of n (A276086(n) = prod p^d_p), so A276086 itself, which
+   passes 2^64 from n = 2310 on, is never formed */
 seq_t a(idx_t n)
 {
     seq_t sigma = sigma_simple(n);
-    seq_t apow  = _primorial_exp(n);
-    seq_t g     = gcd(sigma, apow);
+    seq_t g = 1;
+    uint64_t m = (uint64_t)n, p = 2;
+    while (m > 0) {
+        uint64_t d = m % p, q;
+        m /= p;
+        {
+            seq_t s = sigma;
+            uint64_t k;
+            for (k = 0; k < d && s % (seq_t)p == 0; k++) { s /= (seq_t)p; g *= (seq_t)p; }
+        }
+        for (q = p + 1;; q++) {          /* next prime */
+            uint64_t r;
+            for (r = 2; r * r <= q && q % r; r++) ;
+            if (r * r > q) break;
+        }
+        p = q;
+    }
+    (void)_primorial_exp;
     return sigma / g;
 }

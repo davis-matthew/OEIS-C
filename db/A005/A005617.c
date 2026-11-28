@@ -12,7 +12,7 @@
  *            convolutions): b(n+1) = [n=0] + 3b(n) + 2P2(n) + Sum_{k=1..n...
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

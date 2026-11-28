@@ -8,7 +8,7 @@
  * Formula:   a(n) = n * A001156(n) (partitions of n into squares)
  * Range:     u8 n <= 20, u16 n <= 89, u32 n <= 493, u64 n <= 3172,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 8291 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

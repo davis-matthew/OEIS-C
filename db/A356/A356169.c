@@ -9,9 +9,9 @@
  * Formula:   a(n) = n - gcd(n, A003961(A356164(n))); where A356164(n) is the
  *            smallest k>0 such that n | k*A003961(k). A003961 is
  *            multiplicative with a(p)=nextprime(p)
- * Range:     u8 n <= 279, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 108 terms through n = 9708 (2026-11-01)
+ * Range:     u8 n <= 103, u16 n <= 3327, u32 n <= 52143, u64 n <= 53068,
+ *            u128 n <= 53043, big n <= 37948
+ * Validated: full, timeout, 37948 terms through n = 37948 (2026-11-20)
  * Helpers:   factor_u64, gcd, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

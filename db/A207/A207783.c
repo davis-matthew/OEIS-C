@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 14, u64 n <= 31, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 202 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -109,6 +109,7 @@ seq_t a(idx_t n)
     /* enlarge memoisation table if necessary */
     if ((size_t)n >= totals_cap) {
         size_t new_cap = totals_cap * 2 + 10;
+        while (new_cap <= (size_t)n) new_cap = new_cap * 2 + 10;
         seq_t *tmp = mem_resize(seq_t, totals, new_cap);
         if (!tmp) exit(EXIT_FAILURE);
         totals     = tmp;

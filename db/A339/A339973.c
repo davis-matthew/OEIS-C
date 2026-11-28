@@ -12,7 +12,7 @@
  *            in increasing order. It prunes any set in which one ch...
  * Range:     u8 n <= 19, u16 n <= 37, u32 n <= 93, u64 n <= 94, u128 n <= 94,
  *            big any n
- * Validated: standard, pass, 70 terms through n = 93 (2026-11-10)
+ * Validated: full, pass, 94 terms through n = 94 (2026-11-20)
  * Helpers:   mulmod_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            counts, and for each assignment counts the strings b...
  * Range:     u8 n <= 11, u16 n <= 22, u32 n <= 40, u64 n <= 76, u128 n <= 146,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 546 (2026-11-01)
+ * Validated: full, pass, 625 terms through n = 625 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

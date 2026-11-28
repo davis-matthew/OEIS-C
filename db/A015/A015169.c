@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∑_{k=0}^n [n k]_{q} with q = –6 (Gaussian q‑binomial sum)
  * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 6, i64 n <= 9, i128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 67 (2026-11-03)
+ * Validated: full, pass, 71 terms through n = 70 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

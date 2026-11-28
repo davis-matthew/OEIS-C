@@ -8,9 +8,9 @@
  * Formula:   a(n) = denominator of the mean unitary abundancy index of the
  *            unitary divisors of n = denominator of ∏_{p^a || n} (2 p^a +
  *            1)/(2 p^a) after reducing the fraction
- * Range:     u8 n <= 29, u16 n <= 4181, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 29, u16 n <= 2309, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 8692 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

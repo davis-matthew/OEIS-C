@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{k=0..n} 8^k * binomial(k-2/3,k) *
  *            binomial(2*n-2/3,n-k)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 35,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 270 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

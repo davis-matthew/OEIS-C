@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} n^sigma(d) (OEIS A345895)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 157 (2026-11-01)
+ * Validated: full, pass, 167 terms through n = 167 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

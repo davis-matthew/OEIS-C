@@ -7,9 +7,9 @@
  * Formula:   a(n) = least k>0 such that k^5 + n is prime, or 0 if no such k
  *            exists. The only values for which no such k exists are n = 0 or
  *            n being a perfect fifth power
- * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 418, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9559 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx, is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

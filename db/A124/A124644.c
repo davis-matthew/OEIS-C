@@ -10,7 +10,7 @@
  *            index n by * r = floor((sqrt(8*n+1)-1)/2) * c = n - r*(r+1)/2
  * Range:     u8 n <= 27, u16 n <= 66, u32 n <= 172, u64 n <= 563,
  *            u128 n <= 1898, big any n
- * Validated: standard, pass, 76 terms through n = 7734 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial, catalan, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

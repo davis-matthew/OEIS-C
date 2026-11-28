@@ -13,7 +13,7 @@
  *            satisfying d(d+1)/2 < n ≤ (d+1)(d+2)/2, and r = n - d(d+1)/2
  * Range:     i8 n <= 31, i16 n <= 72, i32 n <= 181, i64 n <= 426,
  *            i128 n <= 1160, big any n
- * Validated: standard, pass, 82 terms through n = 4308 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

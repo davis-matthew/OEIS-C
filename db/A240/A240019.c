@@ -12,7 +12,7 @@
  *            (1–x^{2(k+1)})^{-1} (adds a second copy of par...
  * Range:     u8 n <= 33, u16 n <= 65, u32 n <= 162, u64 n <= 482,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 945 (2026-11-03)
+ * Validated: full, pass, 991 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

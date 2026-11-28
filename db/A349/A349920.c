@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   Dirichlet g.f.: ∏_{k≥2} (1 - μ(k)² k^{-s})
- * Range:     i8 n <= 20000, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
- *            i128 n <= 20000, big any n
- * Validated: standard, pass, 117 terms through n = 9793 (2026-11-03)
+ * Range:     i8 n <= 9268, i16 n <= 9308, i32 n <= 9274, i64 n <= 9219,
+ *            i128 n <= 9200, big n <= 9195
+ * Validated: full, timeout, 9195 terms through n = 9195 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

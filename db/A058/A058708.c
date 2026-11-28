@@ -8,8 +8,8 @@
  *            x^11*H(x^54)*H(x), B = G(x^27)*H(x^2) - x^5*H(x^27)*G(x^2), G =
  *            g.f. of A003114, H = g.f. of A003106
  * Range:     u8 n <= 30, u16 n <= 85, u32 n <= 262, u64 n <= 882,
- *            u128 n <= 3158, big any n
- * Validated: standard, pass, 73 terms through n = 8276 (2026-11-07)
+ *            u128 n <= 3158, big n <= 4972
+ * Validated: full, timeout, 4974 terms through n = 4972 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

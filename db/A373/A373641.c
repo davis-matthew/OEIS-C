@@ -4,11 +4,12 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
- * Formula:   not stated
+ * Formula:   a(n) = Sum_k C(n,k) * (number of length-k words over digits 2..9 with
+ *            product n); C(n,k) from Legendre's formula (exact mod 2^w)
  * Range:     u8 n <= 11, u16 n <= 31, u32 n <= 95, u64 n <= 767,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 72 terms through n = 9920 (2026-11-02)
- * Helpers:   gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-26)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -22,7 +23,7 @@
 #include <stddef.h>
 #include <stdint.h>
 #include <stdbool.h>
-#include "../utils/gcd.h"
+#include <stdlib.h>
 
 /* Exponent vectors for digits 1..9: [e2, e3, e5, e7] */
 static const int digit_vec[10][4] = {
@@ -73,20 +74,29 @@ static seq_t count_seq(int e2, int e3, int e5, int e7, int k)
     return res;
 }
 
-/* Compute binomial coefficient C(n, k) using exact division with gcd at each step. */
-static seq_t binom_idx(idx_t n, idx_t k)
+static uint32_t *A373641_P = NULL;
+static int A373641_np = 0;
+static uint64_t A373641_lim = 0;
+
+/* C(N,K) as the product of p^e, e from Legendre's formula: exact mod 2^w */
+static seq_t A373641_C(uint64_t N, uint64_t K)
 {
-    if (k > n - k)
-        k = n - k;
-    seq_t res = (seq_t)1;
-    for (idx_t i = 1; i <= k; ++i) {
-        seq_t num = (seq_t)(n - k + i);
-        seq_t den = (seq_t)i;
-        seq_t g = gcd(num, den);
-        num /= g;
-        den /= g;
-        res *= num;
-        res /= den;
+    if (K > N) return 0;
+    if (N > A373641_lim) {
+        uint64_t L = 2 * N + 64;
+        free(A373641_P);
+        A373641_P = (uint32_t *)malloc(sizeof(uint32_t) * (L + 1));
+        unsigned char *s = (unsigned char *)calloc(L + 1, 1);
+        A373641_np = 0;
+        for (uint64_t i = 2; i <= L; i++) if (!s[i]) { A373641_P[A373641_np++] = (uint32_t)i; for (uint64_t j = i * i; j <= L; j += i) s[j] = 1; }
+        free(s);
+        A373641_lim = L;
+    }
+    seq_t res = 1;
+    for (int i = 0; i < A373641_np && A373641_P[i] <= N; i++) {
+        uint64_t p = A373641_P[i], e = 0;
+        for (uint64_t q = p; q <= N; q *= p) { e += N / q - K / q - (N - K) / q; if (q > N / p) break; }
+        for (uint64_t t = 0; t < e; t++) res *= (seq_t)p;
     }
     return res;
 }
@@ -121,7 +131,7 @@ seq_t a(idx_t n)
         seq_t ways = count_seq(e2, e3, e5, e7, k);
         if (ways == 0)
             continue;
-        seq_t comb = binom_idx(n, k);
+        seq_t comb = A373641_C((uint64_t)n, (uint64_t)k);
         ans += comb * ways;
     }
 

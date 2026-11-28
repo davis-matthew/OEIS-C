@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n + 3, 3) * 9^n
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 16, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 400 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

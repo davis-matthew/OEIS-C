@@ -7,7 +7,7 @@
  * Formula:   a(n) = n!*Sum_{d|n} (-1)^(d+1)/(d!*(n/d)^d)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 423 (2026-11-02)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            digit missing from the factorial-base representation of n
  * Range:     u8 n <= 66, u16 n <= 10077, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 89 terms through n = 8181 (2026-11-01)
+ * Validated: full, pass, 10081 terms through n = 10080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

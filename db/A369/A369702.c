@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, look
  * Formula:   a(n) = smallest k > n such that the decimal expansion of k*n
  *            contains the decimal expansion of n as a consecutive substring
- * Range:     u8 n <= 10, u16 n <= 156, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 100, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9663 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

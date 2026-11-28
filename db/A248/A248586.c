@@ -8,9 +8,9 @@
  *            linear recurrence: n^2*a(n) + (-19*n^2+19*n-5)*a(n-1) +
  *            35*(n-1)^2*a(n-2) - 17*(n-1)*(n-2)*a(n-3) = 0 Initial values:
  *            a(0)=1, a(1)=5, a(2)=45
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 31,
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 812 (2026-11-03)
+ * Validated: full, pass, 816 terms through n = 815 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

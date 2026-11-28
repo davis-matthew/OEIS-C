@@ -5,9 +5,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^6 - 30*n^4 + 45*n^3 + 206*n^2 - 576*n + 384)/6
- * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 42, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 40, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 46 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

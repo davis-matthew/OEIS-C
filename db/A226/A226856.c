@@ -8,7 +8,7 @@
  *            divisor-closure search with a smallest-prime-factor sieve
  * Range:     u8 n <= 27, u16 n <= 226, u32 n <= 400, u64 n <= 400,
  *            u128 n <= 400, big any n
- * Validated: standard, pass, 83 terms through n = 395 (2026-11-07)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   for n >= 7 a(n) = binom(n-1,5)/2 if n is odd a(n) = (
  *            binom(n-1,5) - binom(n/2-1,2) ) / 2 if n is even where
  *            binom(m,k) = m choose k
- * Range:     u8 n <= 11, u16 n <= 26, u32 n <= 254, u64 n <= 1000,
+ * Range:     u8 n <= 11, u16 n <= 26, u32 n <= 223, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

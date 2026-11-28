@@ -11,8 +11,8 @@
  *            The sequence is produced by writing, for each m in increasing
  *            order, the pairs (r, m) for every r ∈ R(m). That...
  * Range:     u8 n <= 39639, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
- *            u128 n <= 100000, big any n
- * Validated: standard, pass, 110 terms through n = 7886 (2026-11-01)
+ *            u128 n <= 100000, big n <= 34946
+ * Validated: full, timeout, 34947 terms through n = 34946 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

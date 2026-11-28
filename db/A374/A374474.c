@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if the least prime dividing the sum of divisors of n
  *            equals the least prime not dividing n, else a(n) = 0. n starts
  *            at 1
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 8204 (2026-11-01)
+ * Range:     u8 n <= 195, u16 n <= 22049, u32 n <= 100000, u64 n <= 100000,
+ *            u128 n <= 100000, big any n
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   build_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

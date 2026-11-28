@@ -9,7 +9,7 @@
  * Formula:   a(n) = Π_{k=0}^{n-1} ( n(n+1)/2 + k·n ) (n ≥ 1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 215 terms through n = 215 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

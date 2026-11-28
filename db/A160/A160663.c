@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of distinct values in the multiset {k^2 : 1 ≤ k ≤
  *            n} ∪ {k^2 + l^2 : 1 ≤ k,l ≤ n}
- * Range:     u8 n <= 23, u16 n <= 453, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9213 (2026-11-01)
+ * Range:     u8 n <= 23, u16 n <= 453, u32 n <= 6258, u64 n <= 6230,
+ *            u128 n <= 6163, big n <= 5504
+ * Validated: full, timeout, 5504 terms through n = 5504 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

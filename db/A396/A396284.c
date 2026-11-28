@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{k=1..n} (n mod k)^3
- * Range:     u8 n <= 10, u16 n <= 44, u32 n <= 50, u64 n <= 50, u128 n <= 50,
- *            big any n
- * Validated: partial, pass, 50 terms through n = 50 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 44, u32 n <= 702, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

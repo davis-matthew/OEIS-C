@@ -9,7 +9,7 @@
  *            least prime factor
  * Range:     u8 n <= 282, u16 n <= 2047, u32 n <= 2047, u64 n <= 2047,
  *            u128 n <= 2047, big any n
- * Validated: standard, pass, 97 terms through n = 2025 (2026-11-07)
+ * Validated: full, pass, 2047 terms through n = 2047 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

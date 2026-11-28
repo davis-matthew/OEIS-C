@@ -10,8 +10,8 @@
  *            + 1/m. * The sequence is read row by row, starting with a(0)=0.
  *            * For n >= 0 the function returns the nth term
  * Range:     i8 n <= 14, i16 n <= 28, i32 n <= 67, i64 n <= 174,
- *            i128 n <= 470, big any n
- * Validated: standard, pass, 61 terms through n = 1302 (2026-11-01)
+ *            i128 n <= 444, big any n
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

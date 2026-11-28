@@ -8,8 +8,8 @@
  * Formula:   a(n) = Σ_{S subset of distinct Fibonacci numbers} (|S|)! for
  *            subsets S summing to n
  * Range:     u8 n <= 31, u16 n <= 141, u32 n <= 984, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9626 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9646
+ * Validated: full, timeout, 9647 terms through n = 9646 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

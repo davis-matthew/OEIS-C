@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = d(phi(n)) (number of divisors of Euler’s totient)
- * Range:     u8 n <= 293, u16 n <= 2000, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 255, u16 n <= 2000, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 116 terms through n = 1935 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

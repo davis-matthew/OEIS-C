@@ -9,7 +9,7 @@
  *            n, k = n - (r-1)r/2
  * Range:     u8 n <= 13, u16 n <= 26, u32 n <= 54, u64 n <= 149,
  *            u128 n <= 402, big any n
- * Validated: standard, pass, 61 terms through n = 1645 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

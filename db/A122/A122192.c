@@ -11,7 +11,7 @@
  *            -(759*a(n-2)+2576*a(n-3)+759*a(n-4)+a(n-6))
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 6, i64 n <= 13, i128 n <= 26,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 468 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

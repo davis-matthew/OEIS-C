@@ -11,7 +11,7 @@
  *            an alphabet of size n whose minimal run length equals exactly 9
  * Range:     u8 n <= 17, u16 n <= 28, u32 n <= 47, u64 n <= 80, u128 n <= 143,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 172 (2026-11-01)
+ * Validated: full, pass, 172 terms through n = 180 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

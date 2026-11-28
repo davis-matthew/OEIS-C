@@ -9,7 +9,7 @@
  * Formula:   a(n) = 4*(3906 + 189*2^n + 4^n) (for n ≥ 1)
  * Range:     u8 none, u16 n <= 5, u32 n <= 14, u64 n <= 30, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 140 (2026-11-01)
+ * Validated: full, pass, 147 terms through n = 147 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

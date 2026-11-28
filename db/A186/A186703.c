@@ -7,9 +7,9 @@
  * Formula:   a(n) is the n-th integer that is not divisible by the sum of its
  *            balanced ternary digits (unless the digit sum is 0). The value
  *            is found by brute‑force scan
- * Range:     u8 n <= 52, u16 n <= 52, u32 n <= 52, u64 n <= 52, u128 n <= 52,
- *            big any n
- * Validated: partial, pass, 52 terms through n = 52 (2026-11-01)
+ * Range:     u8 n <= 83, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8611
+ * Validated: full, timeout, 8611 terms through n = 8611 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,46 +6,34 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = (2^row * (6*col - 3 - 2*(-1)^row) - 1)/3, where (row,col)
- *            are the coordinates found by reading the infinite array A upward
- *            antidiagonally (first the 1‑st diagonal, then the 2‑nd, etc.)
- * Range:     u8 n <= 28, u16 n <= 120, u32 n <= 497, u64 n <= 2017,
+ * Formula:   A(n,k) = (2^n (6k - 3 - 2(-1)^n) - 1)/3; antidiagonal d lists k = 1..d with n = d-k+1
+ * Range:     u8 n <= 29, u16 n <= 121, u32 n <= 497, u64 n <= 2017,
  *            u128 n <= 8129, big any n
- * Validated: standard, pass, 71 terms through n = 9520 (2026-11-01)
- * Helpers:   pow2
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include "../utils/pow2.h"
+#include <stdint.h>
 
-seq_t a(idx_t n) {
-    /* n is 1‑based index in the sequence */
-    idx_t remaining = n;
-    idx_t d = 2;                     /* current diagonal number (≥2) */
+/* the division by 3 is exact: in fixed widths a multiplication by 3^-1 mod 2^128 */
+static seq_t div3(seq_t x)
+{
+#ifdef __cplusplus
+    return x / (seq_t)3;
+#else
+    unsigned __int128 inv3 = ((unsigned __int128)0xAAAAAAAAAAAAAAAAull << 64) | 0xAAAAAAAAAAAAAAABull;
+    return (seq_t)((unsigned __int128)x * inv3);
+#endif
+}
 
-    /* Find the diagonal that contains the n‑th term
-       (stop when remaining fits in this diagonal)          */
-    while (remaining > d - 1) {
-        remaining -= (d - 1);
-        ++d;
-    }
-
-    idx_t pos = remaining;           /* position in diagonal (1‑based) */
-    idx_t row = d - pos;             /* n‑coordinate of the cell      */
-    idx_t col = pos;                 /* k‑coordinate of the cell      */
-
-    /* Compute A(row,col) by the explicit formula */
-    int sign = (row & 1) ? -1 : 1;   /* (-1)^row */
-
-    seq_t t = 6 * (seq_t)col - 3;    /* start with 6*col - 3          */
-    if (sign == -1)
-        t += 2;                      /* if n odd: add 2                */
-    else
-        t -= 2;                      /* if n even: subtract 2           */
-
-    /* A(row,col) = (2^row * t - 1) / 3 */
-    seq_t val = (pow2(row) * t - 1) / 3;
-    return val;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, d = 1;
+    while (d * (d + 1) / 2 < N) d++;
+    uint64_t k = N - d * (d - 1) / 2, n = d - k + 1;
+    seq_t p = 1;
+    for (uint64_t i = 0; i < n; i++) p *= (seq_t)2;
+    return div3(p * (seq_t)(6 * k - 3 - ((n & 1) ? -2 : 2)) - (seq_t)1);
 }

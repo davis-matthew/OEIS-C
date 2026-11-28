@@ -9,7 +9,7 @@
  *            -prevprime(p) otherwise
  * Range:     i8 n <= 136, i16 n <= 20000, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 99 terms through n = 9414 (2026-11-02)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

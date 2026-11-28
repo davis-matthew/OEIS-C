@@ -6,35 +6,31 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   * a(n) = (100*10^n - 1)/99 for n even * a(n) = (10*100^n -
- *            (1000*10^n-1)/11 - 1)/9 for n odd * (i.e. a(n) = (10*10^(2n+1) -
- *            (10^(n+3)-1)/11 - 1)/9) * These formulas are integer‑valued for
- *            all n ≥ 0
- * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
+ * Formula:   even n: (100 10^n - 1)/99; odd n: (10^(2n+1) - (10^(n+3) - 1)/11 - 1)/9 (exact)
+ * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 10, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 968 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    /* Even indices */
-    if ((n & 1ULL) == 0) {
-        seq_t pow10n = ipow(10, (seq_t)n);          /* 10^n   */
-        seq_t num    = (seq_t)100 * pow10n - 1;       /* 100*10^n - 1 */
-        return num / (seq_t)99;                       /* divide by 99 */
+    uint64_t N = (uint64_t)n;
+    bn x = {0}, y = {0};
+    if (N % 2 == 0) {
+        bn_pow_u64(&x, 10, N + 2); bn_sub_u64(&x, 1); bn_divmod_u32(&x, 99);
+    } else {
+        bn_pow_u64(&x, 10, 2 * N + 1);
+        bn_pow_u64(&y, 10, N + 3); bn_sub_u64(&y, 1); bn_divmod_u32(&y, 11);
+        bn_sub(&x, &x, &y); bn_sub_u64(&x, 1); bn_divmod_u32(&x, 9);
     }
-    /* Odd indices */
-    else {
-        seq_t t1 = ipow(10, (seq_t)(2*n + 1));      /* 10^(2n+1) = 10*100^n */
-        seq_t t2 = (ipow(10, (seq_t)(n + 3)) - 1) / (seq_t)11; /* (1000*10^n-1)/11 */
-        seq_t temp = t1 - t2 - 1;
-        return temp / (seq_t)9;                       /* divide by 9 */
-    }
+    seq_t v = bn_to_seq(&x);
+    bn_free(&x); bn_free(&y);
+    return v;
 }

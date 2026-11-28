@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (11*n^4 + 98*n^3 + 193*n^2 + 82*n + 12) / 12 with offset
  *            1 (a(1)=33)
- * Range:     u8 none, u16 n <= 6, u32 n <= 153, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 none, u16 n <= 6, u32 n <= 138, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 164 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

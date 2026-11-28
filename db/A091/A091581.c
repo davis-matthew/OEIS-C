@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into distinct decimal
  *            palindromes
  * Range:     u8 n <= 103, u16 n <= 450, u32 n <= 1773, u64 n <= 7093,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 86 terms through n = 9763 (2026-11-03)
+ *            u128 n <= 20000, big n <= 15361
+ * Validated: full, timeout, 15362 terms through n = 15361 (2026-11-20)
  * Helpers:   is_palindrome_base, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

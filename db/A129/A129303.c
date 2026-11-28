@@ -9,9 +9,9 @@
  *            - a(p^e) = p^e if p = 2 or 5; - a(p^e) = (p^(e+1) - 1)/(p – 1)
  *            if p ≡ 1 or 9 (mod 10); - a(p^e) = (p^(e+1) + (-1)^e)/(p + 1) if
  *            p ≡ 3 or 7 (mod 10)
- * Range:     u8 n <= 16, u16 n <= 418, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 84 terms through n = 938 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

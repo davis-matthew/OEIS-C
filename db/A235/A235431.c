@@ -9,9 +9,9 @@
  *            first n primes) ± k is prime. Algorithm: compute the sum S of
  *            the first n primes, then increment k from 1 until either S-k or
  *            S+k is prime
- * Range:     u8 n <= 14, u16 n <= 209, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 14, u16 n <= 156, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9848 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

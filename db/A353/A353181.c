@@ -9,7 +9,7 @@
  *            decimal digits
  * Range:     u8 n <= 66, u16 n <= 5222, u32 n <= 30000, u64 n <= 30000,
  *            u128 n <= 30000, big any n
- * Validated: standard, pass, 77 terms through n = 9917 (2026-11-03)
+ * Validated: full, pass, 30000 terms through n = 30000 (2026-11-20)
  * Helpers:   digit_counts, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            a(4)=T(2,1), a(5)=T(2,2), ... and so on. This us...
  * Range:     u8 n <= 39, u16 n <= 99, u32 n <= 339, u64 n <= 1157,
  *            u128 n <= 4334, big any n
- * Validated: standard, pass, 82 terms through n = 9102 (2026-11-03)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -67,7 +67,7 @@ ensure_table(idx_t max_row)
 
     /* Grow the array of row pointers if necessary. */
     if (table_size == 0) {
-        table = (seq_t **)calloc(1, sizeof(seq_t *));
+        table = (seq_t **)calloc((size_t)(max_row + 1), sizeof(seq_t *));
     } else {
         seq_t **tmp = (seq_t **)realloc(table,
                                         (size_t)(max_row + 1) * sizeof(seq_t *));

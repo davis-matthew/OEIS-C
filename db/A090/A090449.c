@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n^4*(n-1)^3*(n-2)^2*(n-3))/(1!*2!*3!*4!)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 17, u64 n <= 149, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 925 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

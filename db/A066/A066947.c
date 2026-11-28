@@ -9,7 +9,7 @@
  *            multiplier is * c(0)=1, c(1)=4, c(2)=28, c(m)=9*4^{m-1}+32 (m>2)
  * Range:     u8 n <= 11, u16 n <= 119, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9983 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_uint64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

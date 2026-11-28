@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of divisors of the n-th prime signature number
  *            (the n-th smallest integer of the form p1^e1 * p2^e2 * ... with
  *            e1 >= e2 >= ...). The value is d(p1^e1 * p2^e2 * ...) = Π (ei+1)
- * Range:     u8 n <= 16, u16 n <= 72, u32 n <= 1988, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 72, u32 n <= 979, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 7933 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

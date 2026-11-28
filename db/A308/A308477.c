@@ -12,7 +12,7 @@
  *            (with d≥1). Then k = d - 1 + 1? See implementation for mappi...
  * Range:     u8 n <= 40, u16 n <= 82, u32 n <= 195, u64 n <= 472,
  *            u128 n <= 1188, big any n
- * Validated: standard, pass, 94 terms through n = 9720 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

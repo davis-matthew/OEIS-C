@@ -10,9 +10,9 @@
  *            of n equals k. Here the modified Collatz function is: f(x) = x/2
  *            if x is even, (3x+1)/2 if x is odd. The initial term n is
  *            counted as term zero
- * Range:     u8 n <= 26, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 936, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 123 terms through n = 7867 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

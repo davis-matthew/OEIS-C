@@ -9,7 +9,7 @@
  *            σᵤ(m) = ∏_{p^e‖m} (1 + p^e)
  * Range:     u8 none, u16 n <= 30, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9288 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

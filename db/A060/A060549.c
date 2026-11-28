@@ -11,57 +11,26 @@
  * Formula:   not stated
  * Range:     u8 n <= 16, u16 n <= 32, u32 n <= 64, u64 n <= 128,
  *            u128 n <= 256, big any n
- * Validated: standard, pass, 58 terms through n = 474 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-22)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Sequence A060549
-   a(n) = 2^ceil(n/2) – 2^(floor((n+3)/6)+d(n)),
-   where d(n)=1 if n≡1 (mod 6), else 0.  */
-/* This implementation works for any build where seq_t and idx_t
-   are provided.  It handles small native integer types
-   (uint64_t, unsigned __int128) specially to avoid overflow,
-   and falls back to generic multiplication for arbitrary‑precision
-   integer types. */
+/* a(n) = 2^ceil(n/2) - 2^(floor((n+3)/6) + d(n)), d(n) = 1 if n = 1 (mod 6),
+   else 0. pow2 wraps modulo 2^w at a fixed width, so the difference is right
+   whenever the term fits, including 2^w - 2^ep when ceil(n/2) = w. (The old
+   code chose a branch by sizeof(seq_t); oeis_big is 16 bytes too, so the
+   arbitrary-precision build took the 128-bit branch and returned -2^ep at
+   n = 255, 256.) */
 #include <stdint.h>
 #include "../utils/pow2.h"
 
 seq_t a(idx_t n)
 {
+    idx_t e1, ep;
     if (n < 1) return 0;
-
-    /* exponents for the two powers of two */
-    idx_t e1 = (n + 1) / 2;          /* ceil(n/2)   */
-    idx_t e2 = (n + 3) / 6;          /* floor((n+3)/6) */
-    idx_t d  = (n % 6 == 1) ? 1 : 0; /* d(n) */
-    idx_t ep = e2 + d;                /* exponent of the subtracted term */
-
-    /* Special handling for native unsigned integer types to avoid
-       overflow when e1 is equal to the bit width.  For arbitrary‑
-       precision types no special case is needed. */
-    if (sizeof(seq_t) <= 8) {                /* uint64_t */
-        if (e1 < 64) {
-            return pow2(e1) - pow2(ep);
-        }
-        if (e1 == 64) {
-            /* 2^64 = 0 (mod 2^64); so 2^64 – x == -x (unsigned) */
-            return (seq_t)(-(pow2(ep)));
-        }
-        /* e1 > 64: not expected for a 64‑bit build that verifies
-           only values which fit into uint64_t.  Fall back to generic
-           computation (may overflow but the value is not required). */
-        return pow2(e1) - pow2(ep);
-    } else if (sizeof(seq_t) <= 16) {        /* unsigned __int128 */
-        if (e1 < 128) {
-            return pow2(e1) - pow2(ep);
-        }
-        if (e1 == 128) {
-            return (seq_t)(-(pow2(ep)));
-        }
-        return pow2(e1) - pow2(ep);
-    } else {                                 /* arbitrary‑precision */
-        return pow2(e1) - pow2(ep);
-    }
+    e1 = (n + 1) / 2;                         /* ceil(n/2) */
+    ep = (n + 3) / 6 + (n % 6 == 1 ? 1 : 0);  /* floor((n+3)/6) + d(n) */
+    return pow2(e1) - pow2(ep);
 }

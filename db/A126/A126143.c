@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn, base
  * Formula:   a(n) is the n‑th prime p such that the sum of the decimal digits
  *            of p³ is also a prime
- * Range:     u8 none, u16 n <= 4, u32 n <= 100, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 n <= 4, u32 n <= 83, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 863 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow, is_prime_seq, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

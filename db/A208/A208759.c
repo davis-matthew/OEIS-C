@@ -12,7 +12,7 @@
  *            linearization of this triangle, starting with...
  * Range:     u8 n <= 25, u16 n <= 62, u32 n <= 204, u64 n <= 729,
  *            u128 n <= 2680, big any n
- * Validated: standard, pass, 82 terms through n = 4457 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

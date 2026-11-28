@@ -9,7 +9,7 @@
  *            binomial(ceil(n/2), k)
  * Range:     u8 n <= 13, u16 n <= 23, u32 n <= 43, u64 n <= 81, u128 n <= 157,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 491 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            implementation builds a sieve up to 2*n and uses it to evaluate
  *            * the required differences. The function is memoized with a
  *            static * sieve that grows as needed
- * Range:     u8 n <= 2242, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2068, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9752 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

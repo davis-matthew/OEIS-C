@@ -12,7 +12,7 @@
  *            Σ_{t=1}^{⌊r/k⌋} binom(r – t(k-1) – 1, t-1) – Σ_{t=1}^{⌊r/(k+...
  * Range:     u8 n <= 45, u16 n <= 153, u32 n <= 561, u64 n <= 2145,
  *            u128 n <= 8385, big any n
- * Validated: standard, pass, 107 terms through n = 9513 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

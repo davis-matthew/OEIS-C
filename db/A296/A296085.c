@@ -8,9 +8,9 @@
  * Formula:   a(n) = restricted‑growth transform of P( A296078(n), A296092(n)
  *            ), where P is the Cantor pairing function A000027(k,l) =
  *            (k+l)*(k+l+1)/2 + k
- * Range:     u8 n <= 63, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 63, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9919 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            floor(n/d) - floor((n+1)/d), which is 0 or 1 for d >= 2
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 38 (2026-11-03)
+ * Validated: full, pass, 41 terms through n = 40 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

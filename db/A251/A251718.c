@@ -12,7 +12,7 @@
  *            <=2 prime factors iff m = 1 or m is prime
  * Range:     u8 n <= 509, u16 n <= 509, u32 n <= 509, u64 n <= 509,
  *            u128 n <= 509, big any n
- * Validated: standard, pass, 136 terms through n = 504 (2026-11-07)
+ * Validated: full, pass, 509 terms through n = 509 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = round( sqrt(3)^n ) OEIS A017914: a(2k) = 3^k, a(2k+1) =
  *            round( sqrt(3) * 3^k )
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 18, u64 n <= 80, u128 n <= 160,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 18, u64 n <= 40, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 3603 (2026-11-01)
+ * Validated: full, timeout, 4001 terms through n = 4000 (2026-11-20)
  * Helpers:   ipow_i32, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

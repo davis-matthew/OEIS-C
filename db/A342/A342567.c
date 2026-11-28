@@ -5,9 +5,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  sign, easy
  * Formula:   a(n) = (prime(n)^2 - prime(n-1)*prime(n+1))/2, n ≥ 3
- * Range:     i8 n <= 9, i16 n <= 428, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 9, i16 n <= 216, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9067 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            divisors of k. The computation is performed by searching
  *            integers in increasing order and collecting those that satisfy
  *            the condition. Results are cached in a static array so...
- * Range:     u8 n <= 26, u16 n <= 3414, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 3174, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9334 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

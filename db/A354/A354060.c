@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabf
  * Formula:   a(n) = T(n,k) where rows are read sequentially: a(1)=T(1,1),
  *            a(2)=T(2,1), a(3)=T(3,1), a(4)=T(3,2), a(5)=T(4,1),
- * Range:     u8 n <= 715, u16 n <= 8346, u32 n <= 8346, u64 n <= 8346,
+ * Range:     u8 n <= 255, u16 n <= 8346, u32 n <= 8346, u64 n <= 8346,
  *            u128 n <= 8346, big any n
- * Validated: standard, pass, 100 terms through n = 7089 (2026-11-01)
+ * Validated: full, pass, 8346 terms through n = 8346 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

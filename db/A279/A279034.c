@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (13*n^3 + 3*(3*(n mod 2)+1)*n^2 - (28-9*(n mod 2))*n -
  *            6*(n mod 4)) / 24
- * Range:     u8 n <= 2, u16 n <= 16, u32 n <= 710, u64 n <= 998,
+ * Range:     u8 n <= 2, u16 n <= 16, u32 n <= 691, u64 n <= 998,
  *            u128 n <= 998, big any n
- * Validated: standard, pass, 59 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 998 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

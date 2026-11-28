@@ -11,8 +11,8 @@
  *            n*a(n) = -2 * Sum_{j>=1, j^2<=n} (20*j^2 + n) * a(n-j^2), a(0) =
  *            1
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 8, i64 n <= 23, i128 n <= 69,
- *            big any n
- * Validated: standard, pass, 34 terms through n = 8407 (2026-11-03)
+ *            big n <= 6746
+ * Validated: full, timeout, 6747 terms through n = 6746 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

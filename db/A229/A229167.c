@@ -11,7 +11,7 @@
  *            out. It splits on bit k-1 and is memoized
  * Range:     u8 n <= 10, u16 n <= 19, u32 n <= 36, u64 n <= 46, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 46 (2026-11-07)
+ * Validated: full, pass, 47 terms through n = 46 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

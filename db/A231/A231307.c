@@ -8,7 +8,7 @@
  * Formula:   a(n) = a(n-2) + n^8, a(0)=0, a(1)=1
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 15, u64 n <= 189, u128 n <= 9999,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 9346 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

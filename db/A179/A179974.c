@@ -10,7 +10,7 @@
  *            (A036036 reversed) and the rows are read one after another
  * Range:     u8 n <= 43, u16 n <= 137, u32 n <= 506, u64 n <= 2713,
  *            u128 n <= 2713, big any n
- * Validated: standard, pass, 109 terms through n = 2516 (2026-11-01)
+ * Validated: full, pass, 2714 terms through n = 2713 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

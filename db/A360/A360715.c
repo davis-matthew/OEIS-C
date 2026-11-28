@@ -8,7 +8,7 @@
  * Formula:   a(n) = (n/4)*(3^(n-1) + 3)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 39, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 807 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

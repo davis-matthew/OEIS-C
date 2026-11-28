@@ -8,7 +8,7 @@
  * Formula:   a(n) = #{ (x,y,z) ∈ Z³ : x² + 2·y² + 3·z² = n }
  * Range:     u8 n <= 875, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 8386 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

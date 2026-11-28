@@ -7,7 +7,7 @@
  * Formula:   a(n) = 15*(n+1)*binomial(n+3,10)
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 24, u64 n <= 175,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 41 terms through n = 811 (2026-11-01)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            arbitrary order of n are efficient
  * Range:     i8 n <= 6, i16 n <= 9, i32 n <= 13, i64 n <= 21, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 431 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 451 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

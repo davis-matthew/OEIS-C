@@ -8,9 +8,9 @@
  *            12*y^2 with x, y ≥ 0 (discriminant = -47). The routine searches
  *            primes in increasing order and tests the representation
  *            condition
- * Range:     u8 n <= 1, u16 n <= 578, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 172, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9508 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

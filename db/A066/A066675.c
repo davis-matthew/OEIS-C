@@ -7,9 +7,9 @@
  * Formula:   a(n) = min{ m : φ(m) == 0 (mod p(n)) } The minimal m is the
  *            smallest prime q ≡ 1 (mod p(n)), so a(n) = (q-1)/p(n) = k where
  *            q = k·p(n)+1
- * Range:     u8 n <= 10, u16 n <= 448, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 283, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9812 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3^prime(n) - 2^prime(n) - 1
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 8, u64 n <= 12, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 314 (2026-11-01)
+ * Validated: full, pass, 320 terms through n = 320 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

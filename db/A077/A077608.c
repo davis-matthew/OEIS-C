@@ -12,7 +12,7 @@
  *            a(n−t) where T = {twin primes ≤ n}
  * Range:     u8 n <= 27, u16 n <= 48, u32 n <= 91, u64 n <= 176,
  *            u128 n <= 346, big any n
- * Validated: standard, pass, 70 terms through n = 8700 (2026-11-03)
+ * Validated: full, pass, 8835 terms through n = 8834 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

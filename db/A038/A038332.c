@@ -9,7 +9,7 @@
  *            enumeration of the triangle)
  * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 44, u64 n <= 139, u128 n <= 533,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 8601 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

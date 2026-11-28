@@ -7,7 +7,7 @@
  * Formula:   a(n) = n * 2^(n-4) (for n ≥ 4)
  * Range:     u8 n <= 8, u16 n <= 15, u32 n <= 31, u64 n <= 62, u128 n <= 125,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 962 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

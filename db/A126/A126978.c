@@ -7,7 +7,7 @@
  * Formula:   a(n) = 104*n + 9977
  * Range:     u8 none, u16 n <= 534, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9930 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            using dynamic programming over partition parts. The im...
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 19, u64 n <= 35, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 1535 (2026-11-03)
+ * Validated: full, pass, 1589 terms through n = 1588 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            utility functions pow2(idx_t) and binomial(idx_t,idx_t)
  * Range:     u8 n <= 30, u16 n <= 84, u32 n <= 266, u64 n <= 970,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1306 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

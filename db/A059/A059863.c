@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{i=3..n} (prime(i) – 4) a(1)=a(2)=1
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 11, u64 n <= 17, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 330 (2026-11-01)
+ * Validated: full, pass, 350 terms through n = 350 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

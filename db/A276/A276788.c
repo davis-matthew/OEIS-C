@@ -9,7 +9,7 @@
  *            b->ac, c->a (computed by building the word)
  * Range:     u8 n <= 10608, u16 n <= 10608, u32 n <= 10608, u64 n <= 10608,
  *            u128 n <= 10608, big any n
- * Validated: standard, pass, 116 terms through n = 8674 (2026-11-08)
+ * Validated: full, pass, 10608 terms through n = 10608 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

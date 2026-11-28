@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = 4 * sum_{k=1}^n phi(k)
  * Range:     u8 n <= 13, u16 n <= 231, u32 n <= 49999, u64 n <= 49999,
- *            u128 n <= 49999, big any n
- * Validated: standard, pass, 67 terms through n = 9956 (2026-11-03)
+ *            u128 n <= 49999, big n <= 38497
+ * Validated: full, timeout, 38498 terms through n = 38497 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

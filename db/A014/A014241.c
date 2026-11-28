@@ -7,7 +7,7 @@
  * Formula:   a(n) = A000045(n+1) - A001690(n)
  * Range:     i8 n <= 11, i16 n <= 22, i32 n <= 45, i64 n <= 91, i128 n <= 183,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

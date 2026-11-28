@@ -12,7 +12,7 @@
  *            triangle entries of A086145 read by rows
  * Range:     u8 n <= 5067, u16 n <= 5067, u32 n <= 5067, u64 n <= 5067,
  *            u128 n <= 5067, big any n
- * Validated: standard, pass, 99 terms through n = 5028 (2026-11-01)
+ * Validated: full, pass, 5067 terms through n = 5067 (2026-11-20)
  * Helpers:   powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

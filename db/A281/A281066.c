@@ -10,7 +10,7 @@
  *            (with leading zeros from trailing zeros preserved)
  * Range:     u8 n <= 269, u16 n <= 20008, u32 n <= 20008, u64 n <= 20008,
  *            u128 n <= 20008, big any n
- * Validated: standard, pass, 96 terms through n = 9794 (2026-11-01)
+ * Validated: full, pass, 20008 terms through n = 20008 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

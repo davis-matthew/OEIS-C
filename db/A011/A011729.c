@@ -9,7 +9,7 @@
  *            a(0)=0,...,a(14)=0, a(15)=1 (period 65535)
  * Range:     u8 n <= 66000, u16 n <= 66000, u32 n <= 66000, u64 n <= 66000,
  *            u128 n <= 66000, big any n
- * Validated: standard, pass, 97 terms through n = 9916 (2026-11-03)
+ * Validated: full, pass, 66001 terms through n = 66000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

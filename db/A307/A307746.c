@@ -9,7 +9,7 @@
  *            d; row 1 = {1}; row i>1 has A001222(i) terms (flattened by rows)
  * Range:     u8 n <= 674, u16 n <= 9135, u32 n <= 9135, u64 n <= 9135,
  *            u128 n <= 9135, big any n
- * Validated: standard, pass, 97 terms through n = 8450 (2026-11-08)
+ * Validated: full, pass, 9135 terms through n = 9135 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

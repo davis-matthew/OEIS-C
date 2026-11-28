@@ -8,7 +8,7 @@
  *            r(r+1)/2 >= n c = n - r(r-1)/2 (1-based column index)
  * Range:     u8 n <= 32, u16 n <= 127, u32 n <= 480, u64 n <= 1981,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 77 terms through n = 5953 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

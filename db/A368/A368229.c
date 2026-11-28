@@ -11,7 +11,7 @@
  *            OEIS entry A368229
  * Range:     u8 n <= 243, u16 n <= 6560, u32 n <= 6560, u64 n <= 6560,
  *            u128 n <= 6560, big any n
- * Validated: standard, pass, 81 terms through n = 6541 (2026-11-03)
+ * Validated: full, pass, 6561 terms through n = 6560 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

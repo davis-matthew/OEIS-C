@@ -8,7 +8,7 @@
  * Formula:   Numbers n such that n^5 < d(n)^13 (i.e., n < d(n)^(26/10))
  * Range:     u8 n <= 105, u16 n <= 1380, u32 n <= 2046, u64 n <= 2046,
  *            u128 n <= 2046, big any n
- * Validated: full, pass, 2046 terms through n = 2046 (2026-11-03)
+ * Validated: full, pass, 2046 terms through n = 2046 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

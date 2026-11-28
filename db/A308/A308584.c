@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of quadruples (a,b,c,d) with * a <= b, a,b,c,d >=
  *            0 such that * n = a*(a+1)/2 + b*(b+1)/2 + 5^c * 8^d
- * Range:     u8 n <= 886, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 135, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 8651 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

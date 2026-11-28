@@ -8,7 +8,7 @@
  * Formula:   a(n) = (967 * a(n-1) + 3041) mod 14406, a(1) = 1
  * Range:     u8 n <= 1, u16 n <= 14406, u32 n <= 14406, u64 n <= 14406,
  *            u128 n <= 14406, big any n
- * Validated: standard, pass, 59 terms through n = 9669 (2026-11-01)
+ * Validated: full, pass, 14406 terms through n = 14406 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

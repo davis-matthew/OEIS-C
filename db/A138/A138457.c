@@ -7,7 +7,7 @@
  * Formula:   a(n) = ((p_n)^6-(p_n)^4)/8 where p_n is the n-th prime
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 16, u64 n <= 342, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 948 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

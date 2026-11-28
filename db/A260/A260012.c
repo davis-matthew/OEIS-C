@@ -12,7 +12,7 @@
  *            a(8)=4380288, a(9)=16773440, a(10)=58243968, a(11)=23170...
  * Range:     u8 none, u16 n <= 4, u32 n <= 13, u64 n <= 30, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 186 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

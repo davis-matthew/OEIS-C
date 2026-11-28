@@ -11,7 +11,7 @@
  *            do a full squarefree test
  * Range:     u8 n <= 5, u16 n <= 30, u32 n <= 109, u64 n <= 109,
  *            u128 n <= 109, big any n
- * Validated: standard, pass, 64 terms through n = 105 (2026-11-10)
+ * Validated: full, pass, 109 terms through n = 109 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

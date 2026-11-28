@@ -12,7 +12,7 @@
  *            U(x,y) ) The flattened index n is mapped to ro...
  * Range:     u8 n <= 28, u16 n <= 69, u32 n <= 237, u64 n <= 794,
  *            u128 n <= 2883, big any n
- * Validated: standard, pass, 71 terms through n = 7369 (2026-11-03)
+ * Validated: full, pass, 7381 terms through n = 7380 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

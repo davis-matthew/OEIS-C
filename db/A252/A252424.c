@@ -9,7 +9,7 @@
  *            k>=0
  * Range:     u8 n <= 5, u16 n <= 21, u32 n <= 53, u64 n <= 56, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 55 (2026-11-01)
+ * Validated: full, pass, 56 terms through n = 56 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

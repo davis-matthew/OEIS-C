@@ -9,9 +9,9 @@
  * Formula:   a(n) = least positive primitive root g < prime(n) such that g is
  *            the sum of the first k primes for some k > 0, or 0 if no such g
  *            exists
- * Range:     u8 n <= 54, u16 n <= 7015, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9310 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

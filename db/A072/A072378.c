@@ -9,9 +9,9 @@
  *            with fast doubling for Fibonacci modulo m (m = 12*k). The first
  *            24 terms are:
  *            1,2,3,4,5,6,8,9,10,12,14,15,16,18,20,24,25,27,28,30,32,36,40,42
- * Range:     u8 n <= 88, u16 n <= 2795, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9310 (2026-11-01)
+ * Range:     u8 n <= 88, u16 n <= 2795, u32 n <= 6284, u64 n <= 6196,
+ *            u128 n <= 6080, big n <= 6190
+ * Validated: full, timeout, 6190 terms through n = 6190 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

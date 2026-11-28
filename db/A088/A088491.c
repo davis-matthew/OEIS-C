@@ -10,7 +10,7 @@
  *            A004001(n-A004001(n-1)), A004001(1)=A004001(2)=1
  * Range:     u8 n <= 255, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 102 terms through n = 4863 (2026-11-07)
+ * Validated: full, pass, 4999 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

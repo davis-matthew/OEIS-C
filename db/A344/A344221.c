@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{k=1..n} tau(gcd(k,n)^3) Computed via
  *            multiplicativity: for a prime power p^e a(p^e) =
  *            (p^e*(p+2)-3)/(p-1)
- * Range:     u8 n <= 16, u16 n <= 2892, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9981 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

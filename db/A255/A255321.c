@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{k=1..n} k^(k^3) (OEIS A255321)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 2, u64 n <= 3, u128 n <= 3,
  *            big any n
- * Validated: standard, pass, 7 terms through n = 7 (2026-11-01)
+ * Validated: full, pass, 7 terms through n = 7 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

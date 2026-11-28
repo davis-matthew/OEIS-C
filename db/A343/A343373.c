@@ -11,7 +11,7 @@
  * Formula:   a(n) = 21*15^(n-2) - 36*7^(n-2) + 17*3^(n-2) - 2
  * Range:     u8 none, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 825 (2026-11-01)
+ * Validated: full, pass, 847 terms through n = 850 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

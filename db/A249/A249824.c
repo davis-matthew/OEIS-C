@@ -8,9 +8,9 @@
  * Formula:   a(n) = # { k ≤ A003961(A003961(2*n)) : 5 | k, k not divisible by
  *            2 or 3 }. Equivalently, b = A003961(A003961(2*n)) a(n) = ⌊b/5⌋ −
  *            ⌊b/10⌋ − ⌊b/15⌋ + ⌊b/30⌋
- * Range:     u8 n <= 7, u16 n <= 215, u32 n <= 255, u64 n <= 255,
+ * Range:     u8 n <= 7, u16 n <= 63, u32 n <= 255, u64 n <= 255,
  *            u128 n <= 255, big any n
- * Validated: standard, pass, 79 terms through n = 246 (2026-11-03)
+ * Validated: full, pass, 255 terms through n = 255 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

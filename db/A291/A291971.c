@@ -10,7 +10,7 @@
  *            largest k with k(k+1)/2≤n. a(n) is the triangle read by rows
  * Range:     u8 n <= 52, u16 n <= 201, u32 n <= 1054, u64 n <= 6193,
  *            u128 n <= 9981, big any n
- * Validated: standard, pass, 88 terms through n = 9806 (2026-11-01)
+ * Validated: full, pass, 9982 terms through n = 9981 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

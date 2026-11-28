@@ -12,7 +12,7 @@
  *            equals the number of partitions of k that fit...
  * Range:     u8 n <= 168, u16 n <= 717, u32 n <= 3084, u64 n <= 10447,
  *            u128 n <= 10447, big any n
- * Validated: standard, pass, 104 terms through n = 8840 (2026-11-03)
+ * Validated: full, pass, 10448 terms through n = 10447 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

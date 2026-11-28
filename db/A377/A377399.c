@@ -7,7 +7,7 @@
  * Formula:   a(0) = 1 a(n) = 4^n - 8*3^n + 3*2^(n+3) - 32 (n > 0)
  * Range:     i8 n <= 4, i16 n <= 8, i32 n <= 15, i64 n <= 31, i128 n <= 63,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 906 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

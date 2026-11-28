@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*prime(n+1) - pi(2*prime(n+1)) - prime(n) + n
  * Range:     u8 n <= 60, u16 n <= 7100, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 97 terms through n = 8570 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

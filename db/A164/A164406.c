@@ -12,7 +12,7 @@
  *            with no forbidden 4‑bit pattern
  * Range:     u8 n <= 9, u16 n <= 22, u32 n <= 49, u64 n <= 105, u128 n <= 219,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 1842 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            tribonacci, a(0)=1, a(1)=1, a(2)=2, a(3)=6
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 35, u64 n <= 71, u128 n <= 144,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 389 (2026-11-03)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = 0 if n = 1; a(n) = a(A071324(n)) + 1 where A071324(n) is
  *            the absolute value of the alternating sum of the divisors of n
  *            sorted in ascending order, starting with a positive sign
- * Range:     u8 n <= 76, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9973 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(n-1)/2 + Sum_{k=4..n, 2|k} n! / ((n-k)! * 2*k)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 376 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) is the coefficient of x^n in the rational function
  *            ∏_{i=1}^{7} (1 - x^{m_i+1}) / ((1 - x)^7 ∏_{i=1}^{7} (1 -
  *            x^{m_i})), where m_i = 1,3,5,7,9,11,13
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 91, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 68, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -123,8 +123,9 @@ ensure_cache_size(size_t n)
         seq_t add_sum = 0; /* sum for negative q_k coefficients and for p_k ≥ 0 */
         seq_t sub_sum = 0; /* sum for positive q_k coefficients and for p_k < 0 */
 
-        /* handle numerator coefficient p_i */
-        int16_t p = p_coeff[i];
+        /* handle numerator coefficient p_i (zero past the numerator's degree;
+           reading p_coeff[i] there ran off the end of the array) */
+        int16_t p = (i <= p_deg) ? p_coeff[i] : 0;
         if (p >= 0) {
             add_sum += (seq_t)p;
         } else {

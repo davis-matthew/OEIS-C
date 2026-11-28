@@ -11,7 +11,7 @@
  *            Here a(n)/((n+1)! lcm(1..n+2)) is the coeffic...
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 7, i64 n <= 14, i128 n <= 24,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 94 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

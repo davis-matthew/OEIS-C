@@ -7,8 +7,8 @@
  * Formula:   a(n) = (1/n)*Sum_{k=1..n} a(n-k)*b(k), a(0) = 1, b(k) =
  *            -Sum_{d|k} d*prime(d)
  * Range:     i8 n <= 13, i16 n <= 33, i32 n <= 76, i64 n <= 177,
- *            i128 n <= 445, big any n
- * Validated: standard, pass, 63 terms through n = 9590 (2026-11-03)
+ *            i128 n <= 411, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

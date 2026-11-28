@@ -11,7 +11,7 @@
  *            and idx_t supplied by * the harness. The function m...
  * Range:     u8 n <= 16143, u16 n <= 16143, u32 n <= 16143, u64 n <= 16143,
  *            u128 n <= 16143, big any n
- * Validated: standard, pass, 145 terms through n = 9734 (2026-11-01)
+ * Validated: full, pass, 16144 terms through n = 16143 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

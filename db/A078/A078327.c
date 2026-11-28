@@ -7,7 +7,7 @@
  * Formula:   numbers k such that A078142(k)=A006530(k)
  * Range:     u8 n <= 29, u16 n <= 277, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   isqrt, largest_prime_factor, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

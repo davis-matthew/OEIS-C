@@ -5,9 +5,9 @@
  * Offset:    32    (a(32) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = floor(5*(n-32)/9) (offset 32)
- * Range:     u8 n <= 357, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 91 terms through n = 960 (2026-11-01)
+ * Validated: full, pass, 969 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

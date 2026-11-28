@@ -9,7 +9,7 @@
  *            (∏_{j=1..k}(1-x^(2j))·∏_{j=1..k+7}(1-x^(2j)))
  * Range:     u8 n <= 30, u16 n <= 62, u32 n <= 161, u64 n <= 481,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 977 (2026-11-03)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

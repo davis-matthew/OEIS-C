@@ -8,7 +8,7 @@
  * Formula:   a(1) = 1; for n > 1, a(n) = concat(a(n-1), digit_len(a(n-1)))
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 15, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 355 (2026-11-03)
+ * Validated: full, pass, 355 terms through n = 355 (2026-11-20)
  * Helpers:   mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

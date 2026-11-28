@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = prime(n), where the prime satisfies gcd(n,
  *            prime(n-1)+prime(n+1)) > 1 (OEIS A336381)
- * Range:     u8 n <= 21, u16 n <= 3982, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 21, u16 n <= 2218, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 7277 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if the odd part of n is noncomposite (1 or an odd
  *            prime), 0 otherwise
- * Range:     u8 n <= 2253, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 256, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 7630 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

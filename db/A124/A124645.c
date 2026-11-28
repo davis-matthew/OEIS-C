@@ -11,7 +11,7 @@
  *            binomial(floor((r+1)/2), k-floor(r/2))
  * Range:     i8 n <= 202, i16 n <= 654, i32 n <= 1325, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 107 terms through n = 1238 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

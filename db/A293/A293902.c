@@ -12,7 +12,7 @@
  *            empty subset
  * Range:     u8 n <= 47, u16 n <= 143, u32 n <= 431, u64 n <= 1727,
  *            u128 n <= 8639, big any n
- * Validated: standard, pass, 121 terms through n = 9421 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

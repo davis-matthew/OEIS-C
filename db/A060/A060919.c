@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2^n+2)*(2^n+4)/6 (OEIS A060919, offset 1)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 33, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 197 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

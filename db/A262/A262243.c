@@ -7,9 +7,9 @@
  * Formula:   a(n) = A262224(n+1) - A262224(n) = A047813(A262224(n)), with
  *            A262224(0) = 1 and A262224(k+1) = A262224(k) +
  *            A047813(A262224(k))
- * Range:     u8 n <= 10, u16 n <= 193, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 146, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9908 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

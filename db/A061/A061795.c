@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of distinct values of φ(i)+φ(j) for 1 ≤ i ≤ j ≤ n,
  *            where φ(k) is Euler's totient function
- * Range:     u8 n <= 137, u16 n <= 300, u32 n <= 300, u64 n <= 300,
+ * Range:     u8 n <= 130, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 88 terms through n = 285 (2026-11-03)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            sequence lazily using static storage. For each * new index it
  *            searches upward for the smallest unused integer whose * addition
  *            to the current partial sum satisfies the...
- * Range:     u8 n <= 21, u16 n <= 610, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 21, u16 n <= 361, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9153 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

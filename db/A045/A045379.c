@@ -8,7 +8,7 @@
  *            = 1 (this is the recurrence listed in the OEIS entry)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 12, u64 n <= 21, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 472 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -37,6 +37,8 @@ seq_t a(idx_t n)
         for (idx_t i = cache_size; i < new_cap; ++i) cache[i] = (seq_t)0;
         cache_size = new_cap;
     }
+
+    cache[0] = (seq_t)1;               /* a(0) = 1 (a first call may have n > 0) */
 
     /* base case */
     if (n == 0) {

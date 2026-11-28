@@ -9,7 +9,7 @@
  *            A004001: t(n) = t(t(n-1)) + t(n-t(n-1)), t(1) = t(2) = 1
  * Range:     i8 n <= 64, i16 n <= 1034, i32 n <= 32768, i64 n <= 32768,
  *            i128 n <= 32768, big any n
- * Validated: standard, pass, 91 terms through n = 9586 (2026-11-08)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

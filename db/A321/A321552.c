@@ -4,85 +4,50 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
- * Formula:   a(n) = Sum_{d|n} (-1)^(n/d+1)*d^7 The function implements the
- *            multiplicative formula: a(2^e) = (63*2^(7e+1)+1)/127 a(p^e) =
- *            (p^(7e+7)-1)/(p^7-1) for odd primes p
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 15, u64 n <= 565,
+ * Formula:   a(n) = Sum_{d|n} (-1)^(n/d+1) d^7, multiplicative: a(2^e) = (63 2^(7e+1) + 1)/127,
+ *            a(p^e) = 1 + p^7 + ... + p^(7e) for odd p
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 23, u64 n <= 565,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 45 terms through n = 9737 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
 
-/* Helper: multiply two seq_t numbers (may be arbitrary precision). */
-static inline seq_t mul_seq(seq_t a, seq_t b)
+/* the division by 127 is exact: in fixed widths a multiplication by
+   127^-1 mod 2^128 (products and sums only otherwise) */
+static seq_t div127(seq_t x)
 {
-    return a * b;
+#ifdef __cplusplus
+    return x / (seq_t)127;
+#else
+    unsigned __int128 inv = 1, d = 127;
+    for (int i = 0; i < 7; i++) inv *= 2 - d * inv;
+    return (seq_t)((unsigned __int128)x * inv);
+#endif
 }
 
-/* Helper: compute base^exp with small integer exp (exp <= 428). */
-static inline seq_t pow_int_seq(seq_t base, unsigned exp)
-{
-    seq_t result = 1;
-    while (exp--) result = mul_seq(result, base);
-    return result;
-}
-
-/* Main sequence function */
 seq_t a(idx_t n)
 {
-    if (n == 0) return 0;          /* outside the OEIS offset, not used */
-    seq_t result = 1;
-
-    idx_t temp = n;
-    /* handle factor 2 separately */
-    unsigned e2 = 0;
-    while ((temp & 1ULL) == 0 && temp != 0) {
-        ++e2;
-        temp >>= 1;
+    uint64_t m = (uint64_t)n, e2 = 0;
+    seq_t r = 1;
+    while (m % 2 == 0) { m /= 2; e2++; }
+    if (e2) {
+        seq_t p = 1;
+        for (uint64_t i = 0; i < 7 * e2 + 1; i++) p *= (seq_t)2;
+        r *= div127((seq_t)63 * p + (seq_t)1);
     }
-    if (e2 > 0) {
-        /* compute 2^(7*e2+1) */
-        idx_t exp2 = 7 * e2 + 1;
-        seq_t pow2 = pow_int_seq((seq_t)2, (unsigned)exp2);
-        seq_t numerator = mul_seq(pow2, (seq_t)63) + 1;
-        seq_t val2 = numerator / 127;   /* exact division */
-        result = mul_seq(result, val2);
+    for (uint64_t p = 3; m > 1; p += 2) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        uint64_t e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        seq_t p7 = 1, s = 1, pw = 1;
+        for (int i = 0; i < 7; i++) p7 *= (seq_t)p;
+        for (uint64_t k = 1; k <= e; k++) { pw *= p7; s += pw; }
+        r *= s;
     }
-
-    /* factor odd primes */
-    for (idx_t p = 3; p * p <= temp; p += 2) {
-        if (temp % p != 0) continue;
-        unsigned exp = 0;
-        while (temp % p == 0) {
-            temp /= p;
-            ++exp;
-        }
-        /* compute p^7 */
-        seq_t base = (seq_t)p;
-        seq_t pow_p7 = pow_int_seq(base, 7);
-        /* geometric sum: 1 + p^7 + p^14 + ... + p^(7*exp) */
-        seq_t sum = 1;
-        seq_t power = 1;
-        for (unsigned k = 1; k <= exp; ++k) {
-            power = mul_seq(power, pow_p7);
-            sum += power;
-        }
-        result = mul_seq(result, sum);
-    }
-
-    /* remaining prime factor > sqrt(temp) */
-    if (temp > 1) {
-        seq_t base = (seq_t)temp;          /* temp is prime */
-        /* exp = 1 */
-        seq_t pow_p7 = pow_int_seq(base, 7);
-        seq_t sum = 1 + pow_p7;            /* 1 + p^7 */
-        result = mul_seq(result, sum);
-    }
-
-    return result;
+    return r;
 }

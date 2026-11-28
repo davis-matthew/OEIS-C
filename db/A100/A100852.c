@@ -8,7 +8,7 @@
  *            index and k = n - r*(r+1)/2 is the column index within that row
  * Range:     u8 n <= 11, u16 n <= 32, u32 n <= 102, u64 n <= 349,
  *            u128 n <= 1323, big any n
- * Validated: standard, pass, 60 terms through n = 9828 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

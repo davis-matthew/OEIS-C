@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Sum_{k=0..⌊(n-1)/4⌋} a(k) * a(n-1-4*k) (offset 0)
  * Range:     u8 n <= 13, u16 n <= 26, u32 n <= 53, u64 n <= 106,
  *            u128 n <= 212, big any n
- * Validated: standard, pass, 57 terms through n = 1947 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

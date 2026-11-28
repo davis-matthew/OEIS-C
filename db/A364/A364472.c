@@ -8,7 +8,7 @@
  *            binom(6*k,k)/(5*k+1)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 27, u128 n <= 51,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

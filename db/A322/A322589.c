@@ -10,9 +10,9 @@
  *            <= the first occurrence of f(n)'s class; computed by a sieve.
  *            First occurrence: 3 for f=0 (odd primes), 4p for squarefree part
  *            an odd prime p, else the squarefree part itself
- * Range:     u8 n <= 412, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 257, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8953 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

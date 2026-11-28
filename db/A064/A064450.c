@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{j=0..n} phi(C(n,j)) (C(n,j) = binomial coefficient)
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 34, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

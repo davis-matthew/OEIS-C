@@ -7,9 +7,9 @@
  * Formula:   a(n) = least d>0 such that floor(n/d)-floor(n/(d+1)) ≤ 1.
  *            Observation: the answer is always ≤ ceil(sqrt(n)), so we search
  *            d from 1 up to ceil(sqrt(n))
- * Range:     u8 n <= 688, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9866 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

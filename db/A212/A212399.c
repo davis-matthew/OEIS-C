@@ -9,7 +9,7 @@
  *            consecutive block of 10 bits contains at most 5 ones
  * Range:     u8 none, u16 n <= 8, u32 n <= 26, u64 n <= 63, u128 n <= 136,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 208 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem, popcount_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

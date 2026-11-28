@@ -9,9 +9,9 @@
  *            with * multiplicity 2 for k≠0 (k∈ℤ) and 1 for k=0. Equivalently,
  *            * a(n) = #{(u,v)∈ℕ×ℤ : u(u+1)+15v² = n}, with each non‑zero v
  *            counted twice
- * Range:     u8 n <= 754, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
+ * Range:     u8 n <= 255, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 103 terms through n = 2358 (2026-11-01)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

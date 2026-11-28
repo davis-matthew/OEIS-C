@@ -13,7 +13,7 @@
  *            T(n,k) read row‑wise: 1, 0,1, 0,3,1, 0,4,6,1,...
  * Range:     u8 n <= 30, u16 n <= 95, u32 n <= 285, u64 n <= 1008,
  *            u128 n <= 3775, big any n
- * Validated: standard, pass, 82 terms through n = 9454 (2026-11-03)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

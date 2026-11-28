@@ -8,9 +8,9 @@
  * Formula:   a(n) = squarefree_part(sigma(n)) - squarefree_part(n) where
  *            squarefree_part(x) = x divided by the largest square dividing x
  *            (i.e. product of the primes of x to odd exponents)
- * Range:     i8 n <= 59, i16 n <= 11519, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 59, i16 n <= 9239, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 92 terms through n = 9645 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            terms up to length ℓ) Sℓ = Σ_{m=1}^ℓ m! (cumulative...
  * Range:     u8 n <= 1331, u16 n <= 40327, u32 n <= 40327, u64 n <= 40327,
  *            u128 n <= 40327, big any n
- * Validated: standard, pass, 93 terms through n = 9675 (2026-11-01)
+ * Validated: full, pass, 40328 terms through n = 40327 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,52 +7,36 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,c) where r,c are the row and column of the (n+1)-st
- *            element of the triangular indexing, and T(r,c) is given by the
- *            piecewise formulas of OEIS A283434
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 13, u64 n <= 25, u128 n <= 42,
+ * Formula:   T(n,m) = (5^(nm) + 5^(ceil(n/2) m) + 5^(n ceil(m/2)) + 5^ceil(nm/2))/4 (Burnside),
+ *            rows n >= 0, m = 0..n (exact)
+ * Range:     u8 n <= 7, u16 n <= 8, u32 n <= 13, u64 n <= 25, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 737 (2026-11-01)
- * Helpers:   ipow
+ * Validated: full, pass, 741 terms through n = 740 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n)
+/* Burnside over {identity, row reversal, column reversal, 180-degree turn}:
+   T(n,m) = (K^(nm) + K^(ceil(n/2) m) + K^(n ceil(m/2)) + K^ceil(nm/2))/4, K = 5 (exact) */
+seq_t a(idx_t idx)
 {
-    /* Find row r and column c for the triangular indexing.
-       The first element of row r starts at index start = r*(r+1)/2.  */
-    idx_t r = 0;
-    while ((r + 1) * (r + 2) / 2 <= n)
-        ++r;
-    idx_t start = r * (r + 1) / 2;
-    idx_t c = n - start;        /* column index (0 <= c <= r) */
-
-    /* Basic powers of 5 */
-    seq_t prod = (seq_t)r * (seq_t)c;          /* r * c = m * n */
-    seq_t pow5 = ipow((seq_t)5, prod);      /* 5^(m*n)      */
-    seq_t half = ipow((seq_t)5, prod / 2);  /* 5^(m*n/2)    */
-
-    seq_t result = 0;
-
-    if ((r & 1) == 0 && (c & 1) == 0) {          /* even r, even c */
-        result = (pow5 + 3 * half) / 4;
-    } else if ((r & 1) == 0 && (c & 1) == 1) {   /* even r, odd c */
-        seq_t pow_nm = ipow((seq_t)5, (prod + r) / 2); /* 5^((mn+n)/2) */
-        result = (pow5 + pow_nm + 2 * half) / 4;
-    } else if ((r & 1) == 1 && (c & 1) == 0) {   /* odd r, even c */
-        seq_t pow_cm = ipow((seq_t)5, (prod + c) / 2); /* 5^((mn+m)/2) */
-        result = (pow5 + pow_cm + 2 * half) / 4;
-    } else {                                     /* odd r, odd c */
-        seq_t pow_nm = ipow((seq_t)5, (prod + r) / 2);
-        seq_t pow_cm = ipow((seq_t)5, (prod + c) / 2);
-        seq_t pow_mid = ipow((seq_t)5, (prod + 1) / 2);
-        result = (pow5 + pow_nm + pow_cm + pow_mid) / 4;
-    }
-
-    return result;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    const uint64_t K = 5;
+    uint64_t m = k;
+    bn s = {0}, t = {0};
+    bn_pow_u64(&s, K, n * m);
+    bn_pow_u64(&t, K, (n + 1) / 2 * m); bn_add(&s, &s, &t);
+    bn_pow_u64(&t, K, n * ((m + 1) / 2)); bn_add(&s, &s, &t);
+    bn_pow_u64(&t, K, (n * m + 1) / 2); bn_add(&s, &s, &t);
+    bn_shr(&s, 2);
+    seq_t v = bn_to_seq(&s);
+    bn_free(&s); bn_free(&t);
+    return v;
 }

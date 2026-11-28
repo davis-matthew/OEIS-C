@@ -9,7 +9,7 @@
  *            a(2)=1, and R(x) being the digit reversal A004086
  * Range:     u8 n <= 11, u16 n <= 18, u32 n <= 30, u64 n <= 57, u128 n <= 114,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 970 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

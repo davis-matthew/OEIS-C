@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor(s*sqrt(n)) + 1, where s = A275817(n) is the least s
  *            with a square k^2 in (s^2*n, s^2*(n+1)); found by search over s
  *            (a(0) = 1)
- * Range:     u8 n <= 7, u16 n <= 501, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 7, u16 n <= 142, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 97 terms through n = 966 (2026-11-08)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

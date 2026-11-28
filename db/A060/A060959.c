@@ -10,7 +10,7 @@
  *            index n to an antidiagonal of the two‑dimensional table T
  * Range:     u8 n <= 79, u16 n <= 173, u32 n <= 411, u64 n <= 1088,
  *            u128 n <= 3015, big any n
- * Validated: standard, pass, 107 terms through n = 4807 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

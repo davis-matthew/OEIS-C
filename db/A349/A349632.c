@@ -12,7 +12,7 @@
  *            table A083221 to row nextprime(p), keeping its...
  * Range:     i8 n <= 65, i16 n <= 3989, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 97 terms through n = 9470 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, next_prime, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

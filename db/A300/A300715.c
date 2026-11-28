@@ -10,7 +10,7 @@
  *            routine over the allowed square parts
  * Range:     u8 n <= 54, u16 n <= 94, u32 n <= 173, u64 n <= 333,
  *            u128 n <= 648, big any n
- * Validated: standard, pass, 92 terms through n = 4044 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

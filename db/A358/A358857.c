@@ -7,9 +7,9 @@
  * Keywords:  sign, base
  * Formula:   a(n) = least k such that k is in A031443 (balanced binary) and
  *            k*n is also in A031443; a(n) = -1 if no such k exists
- * Range:     i8 n <= 2, i16 n <= 8, i32 n <= 2045, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9869 (2026-11-03)
+ * Range:     i8 n <= 2, i16 n <= 8, i32 n <= 128, i64 n <= 2048,
+ *            i128 n <= 2046, big n <= 510
+ * Validated: full, timeout, 510 terms through n = 510 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

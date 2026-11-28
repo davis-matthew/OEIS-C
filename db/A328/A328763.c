@@ -9,7 +9,7 @@
  *            A328613 iterates x -> floor(x/p) over successive primes
  * Range:     u8 n <= 8, u16 n <= 28, u32 n <= 178, u64 n <= 1858,
  *            u128 n <= 2559, big any n
- * Validated: standard, pass, 91 terms through n = 2516 (2026-11-08)
+ * Validated: full, pass, 2560 terms through n = 2559 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

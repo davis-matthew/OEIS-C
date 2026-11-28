@@ -9,9 +9,9 @@
  *            = [n=1], H_h(n) = E_h(n-1), and E_h is the Euler transform of
  *            H_{h-1}: E_h(0) = 1, m*E_h(m) = Sum_{k=1..m} c(k)*E_h(m-k), with
  *            c(k) = Sum_{d|k} d*H_{h-1}(d)
- * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 27, u64 n <= 51, u128 n <= 99,
+ * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 27, u64 n <= 51, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 179 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

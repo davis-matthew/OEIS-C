@@ -7,9 +7,9 @@
  * Formula:   a(n) = restricted growth sequence transform of the triple [n mod
  *            2, A003557(n), A051953(n)]; computed by scanning m = 1..n and
  *            numbering distinct triples in order of first appearance
- * Range:     u8 n <= 381, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 117 terms through n = 9957 (2026-11-08)
+ * Range:     u8 n <= 381, u16 n <= 43260, u32 n <= 42422, u64 n <= 43659,
+ *            u128 n <= 43011, big n <= 41905
+ * Validated: full, timeout, 41905 terms through n = 41905 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

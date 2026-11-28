@@ -8,7 +8,7 @@
  * Formula:   a(n) = n^2 - 2*(n - 1)*tau(n) - 1 (tau = divisor_count_u64)
  * Range:     i8 n <= 16, i16 n <= 186, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9981 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            a(i), 1 ≤ i < n. Then a(n) = x
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 15, u64 n <= 28, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 160 (2026-11-03)
+ * Validated: full, pass, 168 terms through n = 168 (2026-11-20)
  * Helpers:   bit_length, gcd, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

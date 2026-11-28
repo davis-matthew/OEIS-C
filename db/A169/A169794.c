@@ -8,7 +8,7 @@
  *            (coefficients of the expansion of ((1-x)/(1-2x))^7)
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 19, u64 n <= 45, u128 n <= 103,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 981 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            (A131644(1) = 0, A131644(k) = 2^A131644(k-1) mod k); a(1) = 1
  * Range:     u8 n <= 29, u16 n <= 615, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 8910 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

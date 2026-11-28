@@ -11,8 +11,8 @@
  *            -2; 9, 0; 10, 3; 11, 1; 12, 2; 13, 1; 14, 3; 15, 1; 16, -4; 17,
  *            1; 18, 4; 19, 1; 20, 2; 21, 1; 22, 3; 23,...
  * Range:     i8 n <= 479, i16 n <= 60479, i32 n <= 65537, i64 n <= 65537,
- *            i128 n <= 65537, big any n
- * Validated: standard, pass, 115 terms through n = 8436 (2026-11-03)
+ *            i128 n <= 65537, big n <= 51551
+ * Validated: full, timeout, 51551 terms through n = 51551 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

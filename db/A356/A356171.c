@@ -9,7 +9,7 @@
  *            factors (odd numbers not divisible by two consecutive primes)
  * Range:     u8 n <= 112, u16 n <= 28905, u32 n <= 28906, u64 n <= 28906,
  *            u128 n <= 28906, big any n
- * Validated: standard, pass, 90 terms through n = 9445 (2026-11-01)
+ * Validated: full, pass, 28906 terms through n = 28906 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

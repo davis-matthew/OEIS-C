@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of integers g with 0 < g < prime(n) such that * g
  *            is a primitive root mod prime(n) and g is a partition number
  * Range:     u8 none, u16 none, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9123 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5294
+ * Validated: full, timeout, 5294 terms through n = 5294 (2026-11-20)
  * Helpers:   powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

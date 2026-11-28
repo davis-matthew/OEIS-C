@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = ∏_{p^e || n} (p^e - 1) * Σ_{p^e || n} 1/(p^e - 1) =
  *            Σ_{p^e || n} ( ∏_{p^f || n} (p^f - 1) ) / (p^e - 1)
- * Range:     u8 n <= 414, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9564 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime that can be written as 2x^2 + xy + 4y^2
  * Range:     u8 n <= 19, u16 n <= 2197, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9969 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

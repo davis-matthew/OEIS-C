@@ -7,9 +7,9 @@
  * Keywords:  nonn, look, changed
  * Formula:   a(n) = GCD of binomial(n,k) for k = 2 … n‑2 (the interior
  *            entries of row n of Pascal's triangle)
- * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9757 (2026-11-01)
+ * Range:     u8 n <= 256, u16 n <= 9727, u32 n <= 9564, u64 n <= 9715,
+ *            u128 n <= 9773, big n <= 9620
+ * Validated: full, timeout, 9617 terms through n = 9620 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

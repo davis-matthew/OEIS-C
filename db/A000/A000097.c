@@ -10,7 +10,7 @@
  *            A000070(n) + a(n-2), a(0) = 1, a(1) = 2
  * Range:     u8 n <= 10, u16 n <= 29, u32 n <= 95, u64 n <= 341,
  *            u128 n <= 1280, big any n
- * Validated: standard, pass, 57 terms through n = 7122 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

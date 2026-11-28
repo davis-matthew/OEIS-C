@@ -12,7 +12,7 @@
  *            = i, k = d - i. Computed by generating S_k and coin-change DP
  * Range:     u8 n <= 1981, u16 n <= 10010, u32 n <= 10010, u64 n <= 10010,
  *            u128 n <= 10010, big any n
- * Validated: standard, pass, 107 terms through n = 9468 (2026-11-07)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

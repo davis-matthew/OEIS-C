@@ -10,7 +10,7 @@
  *            with f(x)=7*x+3. a(n) is the flattened triangle with a(0)=1
  * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 37, u64 n <= 95, u128 n <= 262,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1288 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

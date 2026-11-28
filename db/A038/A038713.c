@@ -10,9 +10,9 @@
  *            Equivalently, a(n) is the decimal * number consisting of tz(n)+1
  *            digits each equal to 1. * This computes the nim-sum n XOR (n-1)
  *            represented as a decimal integer
- * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 511, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 85 terms through n = 874 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

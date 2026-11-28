@@ -9,9 +9,9 @@
  *            coefficients are * p = {81, -486, 1458, -2577, 2766, -1790, 672,
  *            -135, 12} * C(m, 8) is the binomial coefficient (m choose 8). *
  *            This implements the exact (not empirical) definition of A255625
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 52, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 42, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 192 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

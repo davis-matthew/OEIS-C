@@ -8,9 +8,9 @@
  *            integer with k + 2^(k/2) - 1/2 < n < (k+1)+2^((k+1)/2) - 1/2
  *            (i.e. f(k) < n < f(k+1) with f(k) = k + 2^(k/2) - 1/2 ) The
  *            function works for all n ≥ 1
- * Range:     u8 n <= 16, u16 n <= 83, u32 n <= 1859, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 83, u32 n <= 1646, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9232 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

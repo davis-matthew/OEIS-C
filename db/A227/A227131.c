@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{d|n, 25∤d} d (a(0)=1)
  * Range:     u8 n <= 107, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 93 terms through n = 9982 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -38,10 +38,9 @@ static seq_t _sigma_u64(idx_t n)
     seq_t result = (seq_t)1;
     idx_t temp = n;
 
-    /* Iterate over primes up to √temp. */
-    for (size_t i = 0; i < sizeof _primes_upto_100 / sizeof _primes_upto_100[0]; ++i) {
-        idx_t p = _primes_upto_100[i];
-        if (p * p > temp) break;
+    /* trial division by every candidate up to sqrt(temp) (the old loop used
+       the primes below 100 only, so 101^2 = 10201 was taken for a prime) */
+    for (idx_t p = 2; p * p <= temp; p += (p == 2 ? 1 : 2)) {
         if (temp % p == 0) {
             seq_t term = (seq_t)1;      /* term = 1 + p + p^2 + … + p^e */
             seq_t power = (seq_t)1;     /* power = p^k */

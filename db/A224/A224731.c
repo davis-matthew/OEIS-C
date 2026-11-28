@@ -8,7 +8,7 @@
  *            b(n-1) + #{k<n : b(k) <= n-1}
  * Range:     u8 n <= 221, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 76 terms through n = 7419 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

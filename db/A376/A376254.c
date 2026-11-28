@@ -9,9 +9,9 @@
  *            each prime factor base and its exponent in the factorization of
  *            k. The implementation searches integers incrementally, memoises
  *            the qualifying numbers and returns the requ...
- * Range:     u8 n <= 1, u16 n <= 363, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 1, u16 n <= 93, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 68 terms through n = 9869 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   build_primes_upto, mem, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -14,7 +14,7 @@
  *            / [ (m‑k+1)! · e(1)! e(2)! … e(j)! ]. The funct...
  * Range:     u8 n <= 59, u16 n <= 453, u32 n <= 5563, u64 n <= 11731,
  *            u128 n <= 11731, big any n
- * Validated: standard, pass, 95 terms through n = 9222 (2026-11-03)
+ * Validated: full, pass, 11731 terms through n = 11731 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

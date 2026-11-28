@@ -11,7 +11,7 @@
  *            for a powerful r and a squarefree q coprime...
  * Range:     u8 n <= 7, u16 n <= 138, u32 n <= 3557, u64 n <= 3557,
  *            u128 n <= 3557, big any n
- * Validated: standard, pass, 64 terms through n = 3509 (2026-11-10)
+ * Validated: full, pass, 3557 terms through n = 3557 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

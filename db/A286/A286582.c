@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A001222(A048673(n)), where A048673(n) = (A003961(n)+1)/2
  *            and A003961 shifts each prime factor of n to the next prime
- * Range:     u8 n <= 47, u16 n <= 7175, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 122 terms through n = 9205 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

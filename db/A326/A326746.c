@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = digit_sum(n) mod digit_sum(n+1)
- * Range:     u8 n <= 489, u16 n <= 19999, u32 n <= 19999, u64 n <= 19999,
+ * Range:     u8 n <= 254, u16 n <= 19999, u32 n <= 19999, u64 n <= 19999,
  *            u128 n <= 19999, big any n
- * Validated: standard, pass, 108 terms through n = 9989 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 19999 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

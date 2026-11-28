@@ -9,7 +9,7 @@
  * Formula:   a(n) = Product_{d|n, d>1} A000040(A297113(d))
  * Range:     u8 n <= 11, u16 n <= 47, u32 n <= 119, u64 n <= 479,
  *            u128 n <= 2519, big any n
- * Validated: standard, pass, 80 terms through n = 9980 (2026-11-02)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

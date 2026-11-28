@@ -8,7 +8,7 @@
  *            a(n) = 3*a(n-1) - a(n-2) + 4 for n >= 2
  * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 19, u64 n <= 42, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 195 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -26,7 +26,8 @@ static void ensure_cache_size(idx_t n)
     if (cache == NULL) {
         cache_cap = 2;
         cache = mem_new(seq_t, cache_cap);
-    } else if ((size_t)n >= cache_cap) {
+    }
+    if ((size_t)n >= cache_cap) {
         size_t new_cap = cache_cap;
         while ((size_t)n >= new_cap)
             new_cap <<= 1;

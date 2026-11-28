@@ -7,7 +7,7 @@
  * Formula:   a(n) = (4*n+3) * 2^(2*n+1) * (2*n+1)!
  * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 187 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

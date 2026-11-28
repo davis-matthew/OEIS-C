@@ -10,9 +10,9 @@
  *            n*(n+1)/2, where Tn itself is excluded. The algorithm searches
  *            over increasing lengths of the candidate triangular number; for
  *            each length it computes the minimal n that yield...
- * Range:     u8 none, u16 n <= 6, u32 n <= 35, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 6, u32 n <= 163, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 9990 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, num_digits, triangular_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

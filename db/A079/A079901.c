@@ -9,7 +9,7 @@
  *            0≤k≤r)
  * Range:     u8 n <= 13, u16 n <= 33, u32 n <= 64, u64 n <= 151,
  *            u128 n <= 404, big any n
- * Validated: standard, pass, 70 terms through n = 7926 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   isqrt_i128_to_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

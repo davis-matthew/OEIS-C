@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = largest divisor of n that is a term of A003418 (the least
  *            common multiple of 1,2,…,k)
- * Range:     u8 n <= 419, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
+ * Range:     u8 n <= 255, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
  *            u128 n <= 5040, big any n
- * Validated: standard, pass, 100 terms through n = 4999 (2026-11-01)
+ * Validated: full, pass, 5040 terms through n = 5040 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

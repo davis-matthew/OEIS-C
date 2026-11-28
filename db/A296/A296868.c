@@ -8,8 +8,8 @@
  * Formula:   a(n) is the nth natural number whose base‑5 digits contain
  *            strictly more pits than peaks (found by exhaustive search)
  * Range:     u8 n <= 44, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9765 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9356
+ * Validated: full, timeout, 9356 terms through n = 9356 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

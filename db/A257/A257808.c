@@ -8,9 +8,9 @@
  * Formula:   a(0) = 0; for n >= 1, a(n) = a(n-1) + (1 if A233271(n) is even
  *            and nonzero, else 0), where A233271(0) = 0, A233271(k+1) =
  *            A233271(k) + 1 + (number of 0's in binary of A233271(k))
- * Range:     u8 n <= 73, u16 n <= 8911, u32 n <= 16405, u64 n <= 16405,
+ * Range:     u8 n <= 73, u16 n <= 8734, u32 n <= 16405, u64 n <= 16405,
  *            u128 n <= 16405, big any n
- * Validated: standard, pass, 105 terms through n = 9718 (2026-11-07)
+ * Validated: full, pass, 16406 terms through n = 16405 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

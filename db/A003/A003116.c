@@ -9,7 +9,7 @@
  *            1, a(j) = Sum_{i=1..j} Q[i]*a(j-i) - Sum_{i=1..j} P[i]*a(j-i)
  * Range:     u8 n <= 10, u16 n <= 20, u32 n <= 40, u64 n <= 80, u128 n <= 161,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 4017 (2026-11-03)
+ * Validated: full, pass, 4177 terms through n = 4176 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

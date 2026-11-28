@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n+m if 4*n > m*(m-1)*(m^2+3*m+4) otherwise a(n) = n+m-1,
  *            where m = floor((4*n)^(1/4))
- * Range:     u8 n <= 15, u16 n <= 3923, u32 n <= 11011, u64 n <= 11011,
+ * Range:     u8 n <= 15, u16 n <= 4095, u32 n <= 11011, u64 n <= 11011,
  *            u128 n <= 11011, big any n
- * Validated: standard, pass, 83 terms through n = 9306 (2026-11-01)
+ * Validated: full, pass, 11011 terms through n = 11011 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

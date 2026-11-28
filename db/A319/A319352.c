@@ -10,7 +10,7 @@
  *            2, 2 for prime 3, …)
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 83, u64 n <= 335,
  *            u128 n <= 1259, big any n
- * Validated: standard, pass, 83 terms through n = 8188 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   build_primes_upto, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

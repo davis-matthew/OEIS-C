@@ -8,9 +8,9 @@
  * Formula:   a(n) = 32*binomial(n/2+4,5) - 16*binomial(n/2+3,4) if n even
  *            (4*((n+1)/2)*(((n+1)/2)^4 + 5*((n+1)/2)^3 + 10*((n+1)/2)^2 +
  *            10*((n+1)/2) + 4)) / 15 if n odd
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 200, u64 n <= 200,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 166, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 56 terms through n = 158 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

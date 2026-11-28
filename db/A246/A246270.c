@@ -9,7 +9,7 @@
  *            nextprime(p) == 3 (mod 4), else 0
  * Range:     u8 n <= 10080, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 112 terms through n = 9895 (2026-11-07)
+ * Validated: full, pass, 10080 terms through n = 10080 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

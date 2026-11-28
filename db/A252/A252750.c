@@ -9,7 +9,7 @@
  *            factor by factor (each prime replaced by the next prime)
  * Range:     i8 n <= 26, i16 n <= 233, i32 n <= 4087, i64 n <= 16383,
  *            i128 n <= 16383, big any n
- * Validated: standard, pass, 101 terms through n = 9349 (2026-11-07)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

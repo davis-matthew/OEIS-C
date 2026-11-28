@@ -11,7 +11,7 @@
  *            bound; the count for each is found by a DP over its div...
  * Range:     u8 n <= 13, u16 n <= 34, u32 n <= 76, u64 n <= 76, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 75 (2026-11-08)
+ * Validated: full, pass, 76 terms through n = 76 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

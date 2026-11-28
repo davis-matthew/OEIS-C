@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = [A030057(n) > n] – characteristic function of practical
  *            numbers (A005153). A(n)=1 iff *n* is practical
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 513, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 9935 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

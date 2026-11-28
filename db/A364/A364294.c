@@ -11,7 +11,7 @@
  *            of k
  * Range:     u8 n <= 25, u16 n <= 766, u32 n <= 15157, u64 n <= 15157,
  *            u128 n <= 15157, big any n
- * Validated: standard, pass, 83 terms through n = 9847 (2026-11-10)
+ * Validated: full, pass, 15157 terms through n = 15157 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

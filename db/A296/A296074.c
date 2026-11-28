@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, d<n} (2*d - sigma(d))
  * Range:     i8 n <= 215, i16 n <= 10079, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 116 terms through n = 9625 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

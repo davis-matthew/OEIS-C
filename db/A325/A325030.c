@@ -9,7 +9,7 @@
  * Formula:   a(n) = Product_{d|n} (sigma(d)*pod(d))
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 11, u64 n <= 23, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 893 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

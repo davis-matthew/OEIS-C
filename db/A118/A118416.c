@@ -9,7 +9,7 @@
  *            T(r,k) from the given triangle
  * Range:     u8 n <= 19, u16 n <= 86, u32 n <= 394, u64 n <= 1743,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 69 terms through n = 5013 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,8 +9,8 @@
  *            part has an odd number of prime divisors counted with
  *            multiplicity (i.e. ω(part) is odd)
  * Range:     u8 n <= 58, u16 n <= 152, u32 n <= 457, u64 n <= 1523,
- *            u128 n <= 5451, big any n
- * Validated: standard, pass, 87 terms through n = 8731 (2026-11-03)
+ *            u128 n <= 5451, big n <= 6952
+ * Validated: full, timeout, 6953 terms through n = 6952 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

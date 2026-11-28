@@ -9,9 +9,9 @@
  * Formula:   a(n) = length of the trajectory of n under n -> n-1 + n/gpf(n)
  *            (0 if no prime is reached). The function stops when a prime or 1
  *            is encountered because such numbers are fixed points of the map
- * Range:     u8 n <= 789, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 215, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 8762 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -3,16 +3,16 @@
  *          antidiagonals.
  * https://oeis.org/A098358
  *
- * Offset:    0    (a(0) is the first term)
+ * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   a(n) is the antidiagonal reading of the rectangular table *
  *            a(m,n) = m*(m+1)*n*(n+1)/4 (m,n ≥ 1). For an index n, * let r be
  *            the unique integer with r*(r+1)/2 ≤ n < (r+1)*(r+2)/2. * Let c =
  *            n - r*(r+1)/2. Then the value is * a(n) = ( (c+1)*(c+2)/2 ) * (
  *            (r+1-c)*(r+2-c)/2 )
- * Range:     u8 n <= 47, u16 n <= 963, u32 n <= 1274, u64 n <= 1274,
- *            u128 n <= 1274, big any n
- * Validated: standard, pass, 79 terms through n = 1223 (2026-11-01)
+ * Range:     u8 n <= 48, u16 n <= 964, u32 n <= 1275, u64 n <= 1275,
+ *            u128 n <= 1275, big any n
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -34,6 +34,11 @@ static idx_t find_row(idx_t n) {
 }
 
 seq_t a(idx_t n) {
+    /* the OEIS offset is 1 (it was 0 when this was written); the table
+       below is read from position n - 1 */
+    if (n < 1) return 0;
+    n -= 1;
+
     /* Determine coordinates (m, k) in the triangular table */
     idx_t r = find_row(n);                     /* row (starting from 0)   */
     unsigned __int128 tri_r = (unsigned __int128)r * (r + 1) / 2;

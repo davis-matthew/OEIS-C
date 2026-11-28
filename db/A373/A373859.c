@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 3, i16 n <= 10, i32 n <= 30, i64 n <= 30, i128 n <= 30,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 386 (2026-11-03)
+ * Validated: full, pass, 448 terms through n = 448 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

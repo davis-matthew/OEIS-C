@@ -8,8 +8,8 @@
  * Formula:   n is in the sequence iff for each prime p ≡ 2 (mod 3) dividing
  *            n, the exponent is even
  * Range:     u8 n <= 82, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9649 (2026-11-01)
+ *            u128 n <= 10000, big n <= 4283
+ * Validated: full, timeout, 4283 terms through n = 4283 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

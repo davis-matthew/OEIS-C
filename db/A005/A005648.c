@@ -11,7 +11,7 @@
  *            bignum, so intermediates never overflow seq_t
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 20, u64 n <= 37, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1660 (2026-11-01)
+ * Validated: full, pass, 1666 terms through n = 1665 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

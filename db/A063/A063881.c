@@ -8,7 +8,7 @@
  *            = B(x)^2, B(x) = g.f. of A000151); r(1) = 1
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 29, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 96 (2026-11-07)
+ * Validated: full, pass, 99 terms through n = 100 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

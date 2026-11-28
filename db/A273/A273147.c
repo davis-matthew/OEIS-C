@@ -11,7 +11,7 @@
  *            a(6)=77
  * Range:     i8 n <= 9, i16 n <= 127, i32 n <= 127, i64 n <= 127,
  *            i128 n <= 127, big any n
- * Validated: standard, pass, 63 terms through n = 117 (2026-11-03)
+ * Validated: full, pass, 128 terms through n = 127 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

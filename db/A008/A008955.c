@@ -9,7 +9,7 @@
  *            t(m,k) read row by row (row 0: 1; row 1: 1,1; row 2: 1,5,4; …)
  * Range:     u8 n <= 11, u16 n <= 24, u32 n <= 50, u64 n <= 101,
  *            u128 n <= 248, big any n
- * Validated: standard, pass, 61 terms through n = 5123 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

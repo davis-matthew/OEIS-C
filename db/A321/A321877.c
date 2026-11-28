@@ -12,7 +12,7 @@
  *            = 0,1,2,… output A(0,s), A(1,s‑1), … , A(...
  * Range:     u8 n <= 38, u16 n <= 70, u32 n <= 142, u64 n <= 284,
  *            u128 n <= 541, big any n
- * Validated: standard, pass, 82 terms through n = 8627 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

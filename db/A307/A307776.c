@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n+1) = Σ_{d|n} (-1)^{(n/d)+1} * a(d)
  * Range:     i8 n <= 118, i16 n <= 510, i32 n <= 2566, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9771 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

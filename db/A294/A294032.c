@@ -12,7 +12,7 @@
  *            S(n,k)=k*S(n-1,k)+S(n-1,k-1) (indexed by n,k >= 0)
  * Range:     u8 n <= 9, u16 n <= 22, u32 n <= 59, u64 n <= 163, u128 n <= 480,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1268 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

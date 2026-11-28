@@ -12,7 +12,7 @@
  *            ≥ 0 | 2^j divides i })
  * Range:     u8 n <= 130, u16 n <= 261, u32 n <= 261, u64 n <= 261,
  *            u128 n <= 261, big any n
- * Validated: standard, pass, 136 terms through n = 249 (2026-11-01)
+ * Validated: full, pass, 261 terms through n = 261 (2026-11-20)
  * Helpers:   ctz
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

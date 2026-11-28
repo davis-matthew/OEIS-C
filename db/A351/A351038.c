@@ -11,7 +11,7 @@
  *            generates * terms by searching successive integers
  * Range:     u8 n <= 62, u16 n <= 2005, u32 n <= 28472, u64 n <= 28472,
  *            u128 n <= 28472, big any n
- * Validated: standard, pass, 88 terms through n = 9811 (2026-11-03)
+ * Validated: full, pass, 28472 terms through n = 28472 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

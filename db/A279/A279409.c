@@ -10,9 +10,9 @@
  *            a(2)=T(2,1), a(3)=T(2,2), ... This implementation finds the row
  *            r of index n and the column m, then evaluates the explicit
  *            formula described in the OEIS entry
- * Range:     u8 n <= 526, u16 n <= 7875, u32 n <= 7875, u64 n <= 7875,
+ * Range:     u8 n <= 297, u16 n <= 7875, u32 n <= 7875, u64 n <= 7875,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 94 terms through n = 7567 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

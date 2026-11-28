@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{k=0}^{15} Δ^k a(1) * C(n-1, k) (Newton forward form)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 22, u64 n <= 116, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 204 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

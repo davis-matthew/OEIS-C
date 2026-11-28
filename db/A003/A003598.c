@@ -8,7 +8,7 @@
  *            products exceeding a(n-1) (two-pointer merge, Hamming-style)
  * Range:     u8 n <= 7, u16 n <= 21, u32 n <= 75, u64 n <= 280,
  *            u128 n <= 1065, big any n
- * Validated: standard, pass, 52 terms through n = 9715 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

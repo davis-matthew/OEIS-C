@@ -9,7 +9,7 @@
  * Formula:   a(n) = -a(n-1) + a(n-2); initial values: a(-2) = 1, a(-1) = 1
  * Range:     i8 n <= 11, i16 n <= 23, i32 n <= 46, i64 n <= 92, i128 n <= 184,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 4356 (2026-11-03)
+ * Validated: full, pass, 4776 terms through n = 4773 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

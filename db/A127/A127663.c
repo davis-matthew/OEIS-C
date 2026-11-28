@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 18, u16 n <= 72, u32 n <= 72, u64 n <= 72, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 72 (2026-11-03)
+ * Validated: full, pass, 72 terms through n = 72 (2026-11-20)
  * Helpers:   build_spf, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

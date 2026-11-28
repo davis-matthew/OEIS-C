@@ -8,7 +8,7 @@
  *            is the arithmetic derivative and A069359(n) = n*Sum_{p|n} 1/p
  * Range:     u8 n <= 95, u16 n <= 12012, u32 n <= 12012, u64 n <= 12012,
  *            u128 n <= 12012, big any n
- * Validated: standard, pass, 114 terms through n = 9987 (2026-11-10)
+ * Validated: full, pass, 12011 terms through n = 12012 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

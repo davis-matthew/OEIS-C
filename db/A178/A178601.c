@@ -7,7 +7,7 @@
  * Formula:   a(n) = s(s(n)), where s(n) = σ(n) – n (sum of proper divisors)
  * Range:     u8 n <= 89, u16 n <= 10079, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 112 terms through n = 9896 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 6*a(n-1) + 11*a(n-2); a(0)=0, a(1)=1
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 12, u64 n <= 23, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -22,6 +22,7 @@ static void ensure_cache(idx_t n)
 {
     if (n < cache_len) return;               /* already computed */
 
+    idx_t old_len = cache_len;
     idx_t new_len = n + 1;
     if (new_len < 2) new_len = 2;             /* at least for a(0) and a(1) */
 
@@ -43,15 +44,14 @@ static void ensure_cache(idx_t n)
 #endif
 
     /* Initialise base values if we are building the table from scratch */
-    if (cache_len == 2) {
+    if (old_len == 0) {
         cache[0] = 0;
         cache[1] = 1;
-        /* No further values to compute when n < 2 */
-        return;
+        old_len = 2;
     }
 
-    /* Compute any new entries that are now required */
-    for (idx_t i = 2; i <= n; ++i) {
+    /* Compute the entries the new length added */
+    for (idx_t i = old_len; i < cache_len; ++i) {
         cache[i] = 6 * cache[i - 1] + 11 * cache[i - 2];
     }
 }

@@ -9,9 +9,9 @@
  *            intermediate values. For builds where seq_t is a native integer
  *            type of at most 64 bits an intermediate __int128 type is used to
  *            keep the computation exact; for arbitrary‑...
- * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 32,
+ * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 662 (2026-11-01)
+ * Validated: full, pass, 839 terms through n = 838 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

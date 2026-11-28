@@ -13,7 +13,7 @@
  *            (convolution of a with itself) c_m = Σ_{i=1...
  * Range:     u8 n <= 14, u16 n <= 22, u32 n <= 37, u64 n <= 65, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 2529 (2026-11-01)
+ * Validated: full, pass, 2604 terms through n = 2604 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the nth non‑negative integer k such that 1·k·1
  *            (concatenation of decimal digits “1k1”) is prime
- * Range:     u8 n <= 5, u16 n <= 951, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 266, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9489 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

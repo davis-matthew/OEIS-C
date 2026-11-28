@@ -9,9 +9,9 @@
  *            A046523(A075159(n+1)); computed by comparing sorted exponent
  *            vectors (prime signatures) of A075159(k+1), k = 0..n, and
  *            numbering them in order of first appearance from 1
- * Range:     u8 n <= 33215, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 125 terms through n = 9673 (2026-11-08)
+ * Range:     u8 n <= 33215, u16 n <= 46477, u32 n <= 46753, u64 n <= 46680,
+ *            u128 n <= 46714, big n <= 46069
+ * Validated: full, timeout, 46070 terms through n = 46069 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

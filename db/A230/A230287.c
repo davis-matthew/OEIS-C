@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = digit_sum(b(n))/3 where b(1) = 3, b(k+1) = b(k) +
  *            digit_sum(b(k)) (A016052); equals (b(n+1)-b(n))/3
- * Range:     u8 n <= 32, u16 n <= 3760, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 32, u16 n <= 3280, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 119 terms through n = 9157 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

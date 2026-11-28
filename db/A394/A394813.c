@@ -10,7 +10,7 @@
  *            T(n-1,k-1) + (n-k+1) * Σ_{j=1..n-k} ( j * T(j+k-2, k-1) )
  * Range:     u8 n <= 12, u16 n <= 31, u32 n <= 61, u64 n <= 162,
  *            u128 n <= 395, big any n
- * Validated: standard, pass, 61 terms through n = 9337 (2026-11-03)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

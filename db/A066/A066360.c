@@ -7,9 +7,9 @@
  * Keywords:  nonn, nice
  * Formula:   a(n) = #{(x,y,z)∈N³ | xy + xz + yz = n, gcd(x,y,z)=1, and x ≤ y
  *            ≤ z}
- * Range:     u8 n <= 563, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 247, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9572 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

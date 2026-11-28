@@ -6,11 +6,10 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(1) = 1; For n > 1: a(n) = a(n-1) / phi(n) if phi(n) divides
- *            a(n-1) a(n) = a(n-1) * phi(n) otherwise
+ * Formula:   a(1) = 1; a(n) = a(n-1)/phi(n) if phi(n) | a(n-1), else a(n-1) phi(n) (prime exponents)
  * Range:     u8 n <= 10, u16 n <= 23, u32 n <= 87, u64 n <= 179,
  *            u128 n <= 330, big any n
- * Validated: standard, pass, 64 terms through n = 2396 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-26)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -19,82 +18,37 @@
 #include <stdint.h>
 #include <stdlib.h>
 
-/* Euler totient function implemented by trial division */
-static seq_t my_phi(idx_t m)
-{
-    seq_t result = (seq_t)m;          /* result holds the current value of phi   */
-    uint64_t temp = (uint64_t)m;      /* working copy for factorisation         */
+static uint32_t *E = NULL;
+static uint64_t ecap = 0, done = 1;
 
-    for (uint64_t p = 2; p * p <= temp; ++p)
-    {
-        if (temp % p == 0)
-        {
-            while (temp % p == 0) temp /= p;
-            result -= result / (seq_t)p;   /* result -= result / p   */
-        }
-    }
-    if (temp > 1)                       /* last prime factor > 1     */
-    {
-        result -= result / (seq_t)temp;
-    }
-    return result;
+static void need(uint64_t m)
+{
+    if (m < ecap) return;
+    uint64_t nc = ecap ? ecap : 1024;
+    while (nc <= m) nc *= 2;
+    E = (uint32_t *)realloc(E, nc * sizeof(uint32_t));
+    for (uint64_t i = ecap; i < nc; i++) E[i] = 0;
+    ecap = nc;
 }
 
+static uint64_t phi(uint64_t m) { uint64_t r = m; for (uint64_t p = 2; p * p <= m; p++) if (m % p == 0) { while (m % p == 0) m /= p; r -= r / p; } if (m > 1) r -= r / m; return r; }
+
+/* products only: exact mod 2^w in fixed widths */
 seq_t a(idx_t n)
 {
-    if (n < 1) return (seq_t)0;          /* undefined for n < 1, return 0 */
-
-    /* Dynamic cache for computed values */
-    static seq_t *cache = NULL;
-    static idx_t cache_size = 0;      /* highest index that has been computed */
-
-    /* Allocate or grow the cache if necessary */
-    if (cache == NULL)
-    {
-#ifdef __cplusplus
-        cache = new seq_t[n + 2];      /* add room for index 0 and n          */
-#else
-        cache = (seq_t *)malloc((n + 2) * sizeof(seq_t));
-#endif
-        if (!cache) abort();
-        cache_size = 0;
+    uint64_t N = (uint64_t)n;
+    if (N < done) { for (uint64_t i = 0; i < ecap; i++) E[i] = 0; done = 1; }
+    need(N + 2);
+    for (; done < N; done++) {
+        uint64_t m = phi(done + 1), pr[64], ex[64];
+        int c = 0, divides = 1;
+        for (uint64_t p = 2; p * p <= m; p++)
+            if (m % p == 0) { pr[c] = p; ex[c] = 0; while (m % p == 0) { m /= p; ex[c]++; } c++; }
+        if (m > 1) { pr[c] = m; ex[c] = 1; c++; }
+        for (int k = 0; k < c; k++) if (E[pr[k]] < ex[k]) divides = 0;
+        for (int k = 0; k < c; k++) E[pr[k]] = divides ? E[pr[k]] - (uint32_t)ex[k] : E[pr[k]] + (uint32_t)ex[k];
     }
-    else if (n > cache_size)
-    {
-        /* Allocate a larger array and copy old values */
-#ifdef __cplusplus
-        seq_t *tmp = new seq_t[n + 2];
-#else
-        seq_t *tmp = (seq_t *)malloc((n + 2) * sizeof(seq_t));
-#endif
-        if (!tmp) abort();
-        for (idx_t i = 1; i <= cache_size; ++i) tmp[i] = cache[i];
-#ifdef __cplusplus
-        delete[] cache;
-#else
-        free(cache);
-#endif
-        cache = tmp;
-    }
-
-    /* Compute missing values up to index n */
-    for (idx_t i = cache_size + 1; i <= n; ++i)
-    {
-        if (i == 1)
-        {
-            cache[1] = (seq_t)1;          /* initial value */
-        }
-        else
-        {
-            seq_t phi_i = my_phi(i);
-            seq_t prev   = cache[i - 1];
-            if (prev % phi_i == 0)
-                cache[i] = prev / phi_i;
-            else
-                cache[i] = prev * phi_i;
-        }
-    }
-    cache_size = n;
-
-    return cache[n];
+    seq_t v = 1;
+    for (uint64_t p = 2; p < ecap; p++) for (uint32_t j = 0; j < E[p]; j++) v *= (seq_t)p;
+    return v;
 }

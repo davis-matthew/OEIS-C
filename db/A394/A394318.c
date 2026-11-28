@@ -14,7 +14,7 @@
  *            reading the triangle row‑by‑row: * a(0)=T(0,0), a(1)=T...
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 16, u64 n <= 39, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 9601 (2026-11-03)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+8,8)*7^n
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 15, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 293 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   binomial, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

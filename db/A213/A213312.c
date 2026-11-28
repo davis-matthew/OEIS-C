@@ -10,7 +10,7 @@
  *            are counted as nonprime). Computed by a brute‑force search
  * Range:     u8 n <= 48, u16 n <= 1245, u32 n <= 1330, u64 n <= 1330,
  *            u128 n <= 1330, big any n
- * Validated: standard, pass, 60 terms through n = 1286 (2026-11-03)
+ * Validated: full, pass, 1330 terms through n = 1330 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

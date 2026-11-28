@@ -12,7 +12,7 @@
  *            parts ≡0 (mod 7), * P2(n) = partitions of n using o...
  * Range:     u8 n <= 66, u16 n <= 161, u32 n <= 459, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 865 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

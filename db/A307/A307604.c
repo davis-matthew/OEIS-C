@@ -12,7 +12,7 @@
  *            arbitrary-precision * seq_t the equivalent recurrence...
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 38, u64 n <= 91, u128 n <= 224,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 4862 (2026-11-08)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

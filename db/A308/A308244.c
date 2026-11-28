@@ -12,7 +12,7 @@
  *            triangle row‑wise: let r be the unique integer with r(...
  * Range:     i8 n <= 22, i16 n <= 68, i32 n <= 236, i64 n <= 832,
  *            i128 n <= 3108, big any n
- * Validated: standard, pass, 77 terms through n = 9988 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -14,7 +14,7 @@
  *            even. The array is read by antidiagonals A(1,d), A(2,d-1), .....
  * Range:     u8 n <= 25, u16 n <= 120, u32 n <= 120, u64 n <= 120,
  *            u128 n <= 120, big any n
- * Validated: standard, pass, 82 terms through n = 120 (2026-11-07)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

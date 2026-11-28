@@ -12,7 +12,7 @@
  *            v+(L+1)^2+(L+2)^2, then w = v+L^2-4 at index L+3. Afte...
  * Range:     u8 n <= 8, u16 n <= 18, u32 n <= 38, u64 n <= 41, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 41 (2026-11-08)
+ * Validated: full, pass, 42 terms through n = 41 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

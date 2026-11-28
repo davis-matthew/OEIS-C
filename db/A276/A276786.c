@@ -10,9 +10,9 @@
  *            1. When a number m is extracted, insert 2m+1 and 3m+1 into a
  *            min‑heap. Output the numbers in increasing order, keeping
  *            duplicates, and return the nth (1‑based) output
- * Range:     u8 n <= 31, u16 n <= 4328, u32 n <= 29993, u64 n <= 29993,
+ * Range:     u8 n <= 31, u16 n <= 2495, u32 n <= 29993, u64 n <= 29993,
  *            u128 n <= 29993, big any n
- * Validated: standard, pass, 85 terms through n = 8922 (2026-11-03)
+ * Validated: full, pass, 29993 terms through n = 29993 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

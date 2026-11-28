@@ -10,7 +10,7 @@
  *            prime. Counts start at n = 1
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 54, u64 n <= 2800,
  *            u128 n <= 2800, big any n
- * Validated: standard, pass, 41 terms through n = 2732 (2026-11-01)
+ * Validated: full, pass, 2800 terms through n = 2800 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

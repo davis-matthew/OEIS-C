@@ -8,7 +8,7 @@
  * Formula:   a(n) = max_{x+y+z=n, x,y,z≥1} sigma(x)*sigma(y)*sigma(z)
  * Range:     u8 n <= 11, u16 n <= 55, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 60 terms through n = 479 (2026-11-03)
+ * Validated: full, pass, 498 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

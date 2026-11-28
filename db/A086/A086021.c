@@ -8,7 +8,7 @@
  *            + 81*C(n-1,4) + 40*C(n-1,5) + 8*C(n-1,6))
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 18, u64 n <= 180, u128 n <= 5000,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 4706 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

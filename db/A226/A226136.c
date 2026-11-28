@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = a(n-1)+a(n-3) for n>6; a(1)=1, a(2)=2, a(3)=4, a(4)=7,
  *            a(5)=10, a(6)=15
- * Range:     u8 n <= 13, u16 n <= 27, u32 n <= 42, u64 n <= 42, u128 n <= 42,
- *            big any n
- * Validated: partial, pass, 42 terms through n = 42 (2026-11-03)
+ * Range:     u8 n <= 13, u16 n <= 27, u32 n <= 56, u64 n <= 114,
+ *            u128 n <= 231, big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

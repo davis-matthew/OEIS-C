@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = A344875(n) / gcd(A011772(n), A344875(n)); A011772 by
  *            search, A344875 multiplicative by trial division
- * Range:     u8 n <= 187, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 151, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 111 terms through n = 8666 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

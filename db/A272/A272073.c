@@ -8,7 +8,7 @@
  * Formula:   a(n) = 4*a(n-2) - a(n-4), with a(2)=0, a(3)=3, a(4)=6, a(5)=15
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 34, u64 n <= 68, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 987 (2026-11-03)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

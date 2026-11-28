@@ -13,9 +13,9 @@
  *            32*n*(n-1)*(n-2)*(3*n+2)*a(n-3) * * with initial values a(0) =
  *            1, a(1) = 0, a(2) = 3. * The implementation computes the
  *            recurrence iteratively, usi...
- * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 25, u128 n <= 47,
+ * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 14, u64 n <= 25, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

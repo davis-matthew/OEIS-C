@@ -8,7 +8,7 @@
  *            (n+1)*2^(v2(n+2)-1) * odd part of C(2n+2,n+1)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 428 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,8 +6,8 @@
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1 - x^{k^4})
  * Range:     i8 n <= 100000, i16 n <= 100000, i32 n <= 100000,
- *            i64 n <= 100000, i128 n <= 100000, big any n
- * Validated: standard, pass, 102 terms through n = 9268 (2026-11-03)
+ *            i64 n <= 100000, i128 n <= 100000, big n <= 37923
+ * Validated: full, timeout, 37924 terms through n = 37923 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

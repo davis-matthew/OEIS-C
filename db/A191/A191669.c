@@ -11,7 +11,7 @@
  *            is mapped to coordinates (i,j) by traver...
  * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 153, u64 n <= 561,
  *            u128 n <= 2145, big any n
- * Validated: standard, pass, 69 terms through n = 4891 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   ipow_u64_idx, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

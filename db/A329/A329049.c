@@ -9,7 +9,7 @@
  *            anti‑diagonally starting at a(0)=2. See OEIS A329049
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 19, u64 n <= 26, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 73 (2026-11-01)
+ * Validated: full, pass, 78 terms through n = 77 (2026-11-20)
  * Helpers:   ipow, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

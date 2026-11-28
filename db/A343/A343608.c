@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(n/5) * (floor(n/5) - 1) * (3*n - 10*(floor(n/5)+1))
  *            / 6
- * Range:     u8 n <= 23, u16 n <= 218, u32 n <= 4974, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 122, u32 n <= 4757, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9143 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

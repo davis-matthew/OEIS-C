@@ -8,7 +8,7 @@
  * Formula:   a(n) = (1/n) * Σ_{d|n} μ(d) * 16^(n/d)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 730 (2026-11-01)
+ * Validated: full, pass, 825 terms through n = 825 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

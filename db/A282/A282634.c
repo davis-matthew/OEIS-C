@@ -8,9 +8,9 @@
  * Formula:   a(n) is the n-th term of the row‑wise listing of the Ramanujan
  *            sum table c_q(t) = Sum_{d|gcd(q,t)} d·μ(q/d), where μ is the
  *            Möbius function
- * Range:     i8 n <= 8237, i16 n <= 9870, i32 n <= 9870, i64 n <= 9870,
+ * Range:     i8 n <= 8128, i16 n <= 9870, i32 n <= 9870, i64 n <= 9870,
  *            i128 n <= 9870, big any n
- * Validated: standard, pass, 90 terms through n = 9695 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   gcd, mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

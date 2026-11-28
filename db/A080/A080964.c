@@ -8,9 +8,9 @@
  * Formula:   a(0)=1; for n≥1, a(n) = (1/n) * Σ_{k=1..n} (Σ_{d|k} d * c_d) *
  *            a(n-k), where c_d = 2,-3,2,1,2,-3,2,-6,2,-3,2,1,2,-3,2,-3
  *            repeating
- * Range:     i8 n <= 19, i16 n <= 734, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 19, i16 n <= 411, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 115 terms through n = 9345 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

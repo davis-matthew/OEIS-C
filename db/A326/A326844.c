@@ -13,7 +13,7 @@
  *            A001222(n) * A061395(n) - A056239(n) when the partitions are...
  * Range:     u8 n <= 2907, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9929 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

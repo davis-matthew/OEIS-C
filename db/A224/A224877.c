@@ -10,9 +10,9 @@
  *            condition: * Let D = 1 + 120n and m = √D (integer). * If m ≡ 1
  *            or 59 (mod 60) → a(n)=1, * if m ≡ 19 or 41 (mod 60) → a(n)=-1, *
  *            otherwise a(n)=0. Checked via integer arithmetic
- * Range:     i8 n <= 0, i16 n <= 85, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 0, i16 n <= 136, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 102 terms through n = 978 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

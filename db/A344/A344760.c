@@ -9,7 +9,7 @@
  *            d_i=0), rad = prod of p_i with e_i>0, a(n) = sum e_i * rad/p_i
  * Range:     u8 n <= 40, u16 n <= 2578, u32 n <= 13860, u64 n <= 13860,
  *            u128 n <= 13860, big any n
- * Validated: standard, pass, 95 terms through n = 9941 (2026-11-10)
+ * Validated: full, pass, 13861 terms through n = 13860 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = (357*3^n - 168*2^n + 69)/2
  * Range:     u8 none, u16 n <= 4, u32 n <= 14, u64 n <= 35, u128 n <= 75,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 204 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

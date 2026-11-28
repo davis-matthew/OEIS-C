@@ -10,7 +10,7 @@
  *            T(n,k)=0 for k > A316355(n); a(n) is the triangle read by rows
  * Range:     u8 n <= 30, u16 n <= 84, u32 n <= 242, u64 n <= 710,
  *            u128 n <= 2047, big any n
- * Validated: standard, pass, 81 terms through n = 9814 (2026-11-08)
+ * Validated: full, pass, 9997 terms through n = 9997 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

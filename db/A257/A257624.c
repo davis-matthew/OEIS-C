@@ -10,7 +10,7 @@
  *            (3*(n-k)+5)·T(n-1,k-1), with T(n,0) = 5·T(n-1,0)
  * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 38, u64 n <= 110, u128 n <= 334,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 1182 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

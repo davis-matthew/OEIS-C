@@ -10,7 +10,7 @@
  *            by powers of 2 and sorted
  * Range:     u8 n <= 79, u16 n <= 1790, u32 n <= 12193, u64 n <= 12193,
  *            u128 n <= 12193, big any n
- * Validated: standard, pass, 84 terms through n = 9811 (2026-11-08)
+ * Validated: full, pass, 12193 terms through n = 12193 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

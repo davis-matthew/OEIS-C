@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^2 - n + 4)/2 for n ≥ 2, a(0) = 1, a(1) = 1
- * Range:     u8 n <= 15, u16 n <= 325, u32 n <= 2500, u64 n <= 2500,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 70 terms through n = 2468 (2026-11-01)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

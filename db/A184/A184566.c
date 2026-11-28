@@ -11,7 +11,7 @@
  *            nondecreasing rows and columns
  * Range:     u8 none, u16 n <= 1, u32 n <= 10, u64 n <= 59, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 197 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

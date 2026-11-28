@@ -9,9 +9,9 @@
  *            even decimal digits of n with negative powers of 10 * and odd
  *            digits with positive powers of 10. The fraction is * reduced to
  *            lowest terms and the numerator is returned
- * Range:     u8 n <= 119, u16 n <= 999, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 99, u16 n <= 999, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 91 terms through n = 942 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

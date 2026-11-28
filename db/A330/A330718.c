@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
  * Formula:   a(n) = numerator(sum_{k=1..n} (2^k-2)/k)
- * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 21, u64 n <= 40, u128 n <= 80,
+ * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 21, u64 n <= 40, u128 n <= 78,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 953 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

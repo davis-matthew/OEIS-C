@@ -9,7 +9,7 @@
  *            floor(n/2)
  * Range:     u8 n <= 22, u16 n <= 45, u32 n <= 91, u64 n <= 183,
  *            u128 n <= 368, big any n
- * Validated: standard, pass, 68 terms through n = 975 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

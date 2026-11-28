@@ -8,9 +8,9 @@
  * Formula:   a(n) = maximum number of ordered pairs (i,j) with 1≤i,j≤n such
  *            that i·j equals a fixed value, i.e. the largest multiplicity in
  *            the n×n multiplication table
- * Range:     u8 n <= 20000, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 9601 (2026-11-02)
+ * Range:     u8 n <= 4913, u16 n <= 4869, u32 n <= 4758, u64 n <= 4735,
+ *            u128 n <= 5035, big n <= 5070
+ * Validated: full, timeout, 5070 terms through n = 5070 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            The sequence is built incrementally and cache...
  * Range:     u8 n <= 182, u16 n <= 5540, u32 n <= 5540, u64 n <= 5540,
  *            u128 n <= 5540, big any n
- * Validated: standard, pass, 83 terms through n = 5279 (2026-11-03)
+ * Validated: full, pass, 5540 terms through n = 5540 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

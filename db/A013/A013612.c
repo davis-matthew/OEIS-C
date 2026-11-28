@@ -9,7 +9,7 @@
  *            T(n,k) = 5^k * binomial(n, k) of (1+5*x)^n
  * Range:     u8 n <= 12, u16 n <= 32, u32 n <= 114, u64 n <= 370,
  *            u128 n <= 1365, big any n
- * Validated: standard, pass, 71 terms through n = 9730 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

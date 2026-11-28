@@ -12,7 +12,7 @@
  *            concatenation * of all these values. Algorithm: find the di...
  * Range:     u8 n <= 49, u16 n <= 98, u32 n <= 221, u64 n <= 514,
  *            u128 n <= 1257, big any n
- * Validated: standard, pass, 94 terms through n = 1058 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

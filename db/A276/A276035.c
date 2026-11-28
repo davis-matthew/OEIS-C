@@ -4,18 +4,18 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = least k > 0 such that n divides φ(k^k) (k > 0). φ(k^k) =
- *            k^(k‑1) · ∏_{p|k}(p‑1). The function searches k from 1 upward
- *            and stops at the first one that satisfies the divisibility test
- * Range:     u8 n <= 240, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Formula:   a(n) = least k > 0 such that n divides phi(k^k) = k^(k-1) *
+ *            (k/rad(k)) * prod_{p|k} (p-1), searched from k = 1 upward
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9197 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdlib.h>
+#include <stdint.h>
 #include <stdbool.h>
 
 /* ------------------------------------------------------------------ */
@@ -44,39 +44,21 @@ static void build_spf(idx_t limit)
 }
 
 /* ------------------------------------------------------------------ */
-/* Safe modular multiplication: result = (a * b) mod mod.
-   Works for any seq_t that supports +, & and %= operations, including
-   built‑in unsigned types and arbitrary‑precision integer classes. */
-static inline seq_t mul_mod(seq_t a, seq_t b, idx_t mod)
+/* Arithmetic mod n (n < 2^64): every residue fits in 64 bits, so this is
+   done in uint64_t with 128-bit products whatever seq_t is (the seq_t
+   double-and-add version was too slow under big). */
+static inline uint64_t mul_mod(uint64_t a, uint64_t b, uint64_t mod)
 {
-    if (mod == 0) return 0;                      /* avoid % 0 */
-
-    seq_t res = 0;
-    seq_t aa  = a % (seq_t)mod;
-    idx_t bb  = (idx_t)b;            /* cast for loop condition */
-
-    while (bb) {
-        if (bb & 1U) {
-            res = (res + aa) % (seq_t)mod;
-        }
-        aa = (aa + aa) % (seq_t)mod;
-        bb >>= 1U;
-    }
-    return res;
+    return (uint64_t)((unsigned __int128)a * b % mod);
 }
 
-/* ------------------------------------------------------------------ */
-/* Modular exponentiation: base^exp mod mod.  exp is idx_t. */
-static seq_t pow_mod(seq_t base, idx_t exp, idx_t mod)
+static uint64_t pow_mod(uint64_t base, uint64_t exp, uint64_t mod)
 {
-    if (mod == 0) return 0;
-    seq_t result = 1 % (seq_t)mod;
-    seq_t b = base % (seq_t)mod;
-    idx_t e = exp;
-    while (e) {
-        if (e & 1U) result = mul_mod(result, b, mod);
+    uint64_t result = 1 % mod, b = base % mod;
+    while (exp) {
+        if (exp & 1) result = mul_mod(result, b, mod);
         b = mul_mod(b, b, mod);
-        e >>= 1U;
+        exp >>= 1;
     }
     return result;
 }
@@ -92,22 +74,24 @@ seq_t a(idx_t n)
     build_spf(n);
 
     for (idx_t k = 1; k <= n; ++k) {          /* k > 0 */
-        seq_t mod_phi = pow_mod((seq_t)k, k - 1, n);
+        uint64_t mod_phi = pow_mod((uint64_t)k, (uint64_t)k - 1, (uint64_t)n);
 
-        /* Multiply by (p-1) for each distinct prime divisor of k. */
+        /* phi(k^k) = k^(k-1) * (k / rad(k)) * prod_{p | k} (p - 1): multiply
+           by (p-1) and by p^(e-1) for each p^e || k (the old code left out
+           k / rad(k), so it was wrong for k not squarefree: phi(4^4) = 128) */
         idx_t tmp = k;
-        seq_t prod = 1 % (seq_t)n;
-        idx_t last_p = 0;
+        uint64_t prod = 1 % (uint64_t)n;
         while (tmp > 1) {
             idx_t p = spf[tmp];
-            if (p != last_p) {
-                prod = mul_mod(prod, (seq_t)(p - 1), n);
-                last_p = p;
+            prod = mul_mod(prod, (uint64_t)(p - 1), (uint64_t)n);
+            tmp /= p;
+            while (tmp % p == 0) {
+                prod = mul_mod(prod, (uint64_t)p, (uint64_t)n);
+                tmp /= p;
             }
-            while (tmp % p == 0) tmp /= p;
         }
 
-        seq_t phi_kk = mul_mod(mod_phi, prod, n);
+        uint64_t phi_kk = mul_mod(mod_phi, prod, (uint64_t)n);
         if (phi_kk == 0) return (seq_t)k;   /* first suitable k found */
     }
 

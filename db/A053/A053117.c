@@ -12,7 +12,7 @@
  *            (-1)^(t+k) * 2^k * binomial(t, k)
  * Range:     i8 n <= 32, i16 n <= 112, i32 n <= 394, i64 n <= 1411,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 107 terms through n = 4810 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

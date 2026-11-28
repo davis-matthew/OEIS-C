@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ways to write n as x*(3*x+1)/2 +
  *            y*(y+1)*(y+2)/2 + z*(z+1)*(z+2)/6, where x is a nonzero integer,
  *            and y,z are nonnegative integers
- * Range:     u8 n <= 1039, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 209, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9171 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

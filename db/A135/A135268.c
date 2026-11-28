@@ -8,7 +8,7 @@
  *            integer greatest common divisor
  * Range:     u8 n <= 24, u16 n <= 364, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 982 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -57,7 +57,7 @@ static void ensure_capacity(idx_t n)
 seq_t a(idx_t n)
 {
     /* Handle base case first */
-    if (n == 0) {
+    if (n == 0 || !cache) {
         /* Ensure cache is initialized for a(0) */
         if (!cache) {
             cache_cap = 16;
@@ -66,7 +66,7 @@ seq_t a(idx_t n)
             cache[0] = (seq_t)1;
             cache_len = 1;
         }
-        return cache[0];
+        if (n == 0) return cache[0];
     }
 
     /* Extend cache if necessary */

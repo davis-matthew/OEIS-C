@@ -7,9 +7,9 @@
  * Keywords:  nonn, hear, look
  * Formula:   a(n) = smallest k>0 such that popcount(a(n-k)) == popcount(n).
  *            If no such k exists, a(n) = n. (1-indexed, a(1)=1)
- * Range:     u8 n <= 364, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 255, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 95 terms through n = 7919 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

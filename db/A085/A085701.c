@@ -12,7 +12,7 @@
  *            and stops searching if no square‑free sum can be found within...
  * Range:     u8 n <= 77, u16 n <= 319, u32 n <= 319, u64 n <= 319,
  *            u128 n <= 319, big any n
- * Validated: full, pass, 319 terms through n = 319 (2026-11-03)
+ * Validated: full, pass, 319 terms through n = 319 (2026-11-20)
  * Helpers:   is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

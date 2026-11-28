@@ -10,9 +10,9 @@
  *            gcd(n,phi(n)), gcd(sigma(n),phi(n)), gcd(n,A003961(n)),
  *            A342671(n)]; computed by scanning k=1..n and numbering distinct
  *            tuples in order of first appearance
- * Range:     u8 n <= 91, u16 n <= 5055, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 91, u16 n <= 4351, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 117 terms through n = 9831 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

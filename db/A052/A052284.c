@@ -8,7 +8,7 @@
  *            Σ_{d=1..n, d not prime} a(n-d), a(0) = 1
  * Range:     u8 n <= 15, u16 n <= 28, u32 n <= 54, u64 n <= 107,
  *            u128 n <= 211, big any n
- * Validated: standard, pass, 57 terms through n = 4563 (2026-11-03)
+ * Validated: full, pass, 5438 terms through n = 5437 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

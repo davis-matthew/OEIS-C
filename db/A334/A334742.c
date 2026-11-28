@@ -13,7 +13,7 @@
  *            * spiral starting to the right of the centre
  * Range:     u8 n <= 45, u16 n <= 120, u32 n <= 338, u64 n <= 994,
  *            u128 n <= 3005, big any n
- * Validated: standard, pass, 78 terms through n = 9717 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the nth integer m such that 2*m+5, 4*m+5, 6*m+5, and
  *            8*m+5 are all prime. The sequence is indexed from 0
- * Range:     u8 n <= 4, u16 n <= 65, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 52, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 64 terms through n = 945 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

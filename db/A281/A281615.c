@@ -9,8 +9,8 @@
  *            triangular numbers. The generating function is \sum_{t
  *            triangular} \frac{x^t}{1-x^t} / \prod_{t triangular} (1-x^t)
  * Range:     u8 n <= 20, u16 n <= 78, u32 n <= 377, u64 n <= 2134,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 8621 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9164
+ * Validated: full, timeout, 9164 terms through n = 9164 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

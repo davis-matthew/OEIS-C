@@ -7,7 +7,7 @@
  * Formula:   a(n) = A049345(A000040(n))
  * Range:     u8 n <= 7, u16 n <= 228, u32 n <= 317, u64 n <= 317,
  *            u128 n <= 317, big any n
- * Validated: standard, pass, 71 terms through n = 309 (2026-11-01)
+ * Validated: full, pass, 317 terms through n = 317 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            T(x,k+1)=next(T(x,k)) where next(y) = y/2 if y even, 3*y+1 if y
  *            odd, and stops when y==1. The sequences stop at 1; only common
  *            values up to that step are counted
- * Range:     u8 n <= 54, u16 n <= 7086, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 1022, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9192 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

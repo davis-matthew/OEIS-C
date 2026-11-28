@@ -9,9 +9,9 @@
  *            positions 2^k) to well beyond the needed precision, then
  *            repeatedly multiplying by 10 and taking the integer carry as the
  *            next digit
- * Range:     u8 n <= 20000, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 8374 (2026-11-01)
+ * Range:     u8 n <= 18647, u16 n <= 18712, u32 n <= 18693, u64 n <= 18728,
+ *            u128 n <= 18779, big n <= 18990
+ * Validated: full, timeout, 18991 terms through n = 18990 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

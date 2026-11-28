@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime p such that p < 2310 and 2310 - p is also prime
  * Range:     u8 n <= 29, u16 n <= 228, u32 n <= 228, u64 n <= 228,
  *            u128 n <= 228, big any n
- * Validated: full, pass, 228 terms through n = 228 (2026-11-03)
+ * Validated: full, pass, 228 terms through n = 228 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

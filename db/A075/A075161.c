@@ -11,7 +11,7 @@
  *            words of the same size s, computed by a ba...
  * Range:     u8 n <= 17, u16 n <= 35, u32 n <= 71, u64 n <= 161,
  *            u128 n <= 347, big any n
- * Validated: standard, pass, 73 terms through n = 1024 (2026-11-07)
+ * Validated: full, pass, 1025 terms through n = 1024 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 39, u64 n <= 59, u128 n <= 119,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 3300 (2026-11-01)
+ * Validated: full, pass, 3359 terms through n = 3359 (2026-11-20)
  * Helpers:   bigomega, ipow_idx, omega, radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

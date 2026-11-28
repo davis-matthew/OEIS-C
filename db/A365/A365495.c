@@ -9,9 +9,9 @@
  * Formula:   a(n) = parity of the k-th iterate of the 3x+1 function, where
  *            (n,k) is obtained by unfolding the square array T(n,k) along its
  *            ascending antidiagonals
- * Range:     u8 n <= 5747, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
+ * Range:     u8 n <= 1351, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 107 terms through n = 9879 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

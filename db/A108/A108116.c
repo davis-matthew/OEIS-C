@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 1, u64 n <= 20120, u128 n <= 20120,
  *            big any n
- * Validated: full, pass, 20120 terms through n = 20120 (2026-11-02)
+ * Validated: full, pass, 20120 terms through n = 20120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

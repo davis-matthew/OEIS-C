@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{p prime} p^{ Sum_{k≥0} floor((n-1)/((p-1)p^k)) }
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 506 (2026-11-01)
+ * Validated: full, pass, 541 terms through n = 541 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

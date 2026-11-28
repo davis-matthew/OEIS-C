@@ -8,7 +8,7 @@
  *            length palindromes, in increasing order)
  * Range:     u8 n <= 2, u16 n <= 22, u32 n <= 2222, u64 n <= 2222,
  *            u128 n <= 2222, big any n
- * Validated: standard, pass, 58 terms through n = 2191 (2026-11-01)
+ * Validated: full, pass, 2222 terms through n = 2222 (2026-11-20)
  * Helpers:   reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

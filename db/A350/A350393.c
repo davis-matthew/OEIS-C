@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(n*(n+1)/4) for n >= 10; special values for n < 10
  *            are precomputed as shown in OEIS
- * Range:     u8 n <= 15, u16 n <= 270, u32 n <= 500, u64 n <= 500,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 79 terms through n = 462 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

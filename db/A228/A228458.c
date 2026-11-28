@@ -11,7 +11,7 @@
  *            for n ≥ 17; initial values a(1)=6,…,a(16)=873867641)
  * Range:     u8 n <= 3, u16 n <= 8, u32 n <= 17, u64 n <= 35, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 106 (2026-11-03)
+ * Validated: full, pass, 111 terms through n = 111 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

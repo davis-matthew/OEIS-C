@@ -8,7 +8,7 @@
  *            x^n in (1+n·x+n·x^2)^n)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 343 (2026-11-01)
+ * Validated: full, pass, 382 terms through n = 381 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

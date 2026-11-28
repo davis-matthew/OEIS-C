@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..floor((n+1)/2)} A000032(k) * A023533(n-k+1)
  * Range:     u8 n <= 30, u16 n <= 57, u32 n <= 101, u64 n <= 211,
  *            u128 n <= 403, big any n
- * Validated: standard, pass, 75 terms through n = 4310 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

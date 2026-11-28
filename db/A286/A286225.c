@@ -11,7 +11,7 @@
  *            Σ_{k=1..i, evenΩ(k)} dp[i-k]
  * Range:     u8 n <= 21, u16 n <= 39, u32 n <= 75, u64 n <= 148,
  *            u128 n <= 292, big any n
- * Validated: standard, pass, 70 terms through n = 6716 (2026-11-03)
+ * Validated: full, pass, 7001 terms through n = 7000 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

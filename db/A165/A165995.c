@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{p > n} floor(n^2 / p) , p prime
- * Range:     u8 n <= 15, u16 n <= 318, u32 n <= 2236, u64 n <= 2236,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 2236, u64 n <= 2236,
  *            u128 n <= 2236, big any n
- * Validated: standard, pass, 67 terms through n = 2139 (2026-11-01)
+ * Validated: full, pass, 2236 terms through n = 2236 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

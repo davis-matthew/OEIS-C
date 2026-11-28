@@ -7,9 +7,9 @@
  * Formula:   a(n) = largest term of A094589 that is <= n; A094589: b(1)=1,
  *            b(m+1) = b(m) + (largest b(k) <= m). Equivalently a(n) = b(n+1)
  *            - b(n)
- * Range:     u8 n <= 260, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 241, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9744 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = the nth positive integer that has no parent under the
  *            successive-absolute-differences mapping (Orphans A271639)
  * Range:     u8 none, u16 n <= 7394, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9698 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6910
+ * Validated: full, timeout, 6910 terms through n = 6910 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

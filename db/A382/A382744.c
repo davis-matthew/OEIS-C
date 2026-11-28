@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n-th positive integer whose exponent of 5 in its
  *            prime factorization is even
- * Range:     u8 n <= 211, u16 n <= 8333, u32 n <= 8333, u64 n <= 8333,
+ * Range:     u8 n <= 209, u16 n <= 8333, u32 n <= 8333, u64 n <= 8333,
  *            u128 n <= 8333, big any n
- * Validated: standard, pass, 87 terms through n = 7842 (2026-11-01)
+ * Validated: full, pass, 8333 terms through n = 8333 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

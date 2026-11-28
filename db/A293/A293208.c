@@ -13,8 +13,8 @@
  *            with b(k) ≠ b(k+1) and b(k) ≠ b(k+2) and such that the complex
  *            numbers f(n) are all distinct
  * Range:     i8 n <= 33265, i16 n <= 59999, i32 n <= 59999, i64 n <= 59999,
- *            i128 n <= 59999, big any n
- * Validated: standard, pass, 90 terms through n = 9804 (2026-11-03)
+ *            i128 n <= 59999, big n <= 57525
+ * Validated: full, timeout, 57526 terms through n = 57525 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

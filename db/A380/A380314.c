@@ -10,7 +10,7 @@
  *            reduced fraction
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 29, u64 n <= 54, u128 n <= 102,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 2308 (2026-11-01)
+ * Validated: full, pass, 2346 terms through n = 2346 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

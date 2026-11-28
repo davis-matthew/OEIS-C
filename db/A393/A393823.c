@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of unit cubes in the integer lattice that have
  *            exactly 3 vertices strictly inside the sphere x^2 + y^2 + z^2 =
  *            n and 5 vertices strictly outside, divided by 24
- * Range:     u8 n <= 63, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 63, u16 n <= 9585, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9493 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

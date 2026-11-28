@@ -8,8 +8,8 @@
  *            (-x)^j) - 1)/x and Product_{j>=1} (1 - (-x)^j) = Sum_{k} (-1)^k
  *            (-x)^(k(3k-1)/2) (pentagonal number theorem)
  * Range:     i8 n <= 3, i16 n <= 14, i32 n <= 1423, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 50 terms through n = 9703 (2026-11-01)
+ *            i128 n <= 10000, big n <= 6085
+ * Validated: full, timeout, 6085 terms through n = 6085 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

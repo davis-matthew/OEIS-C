@@ -9,7 +9,7 @@
  *            function (1-x²)/(1 - x - 3x² + x³ + x⁴))
  * Range:     u8 n <= 8, u16 n <= 15, u32 n <= 30, u64 n <= 60, u128 n <= 120,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 930 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

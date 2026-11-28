@@ -9,7 +9,7 @@
  *            - Σ_{i=1}^{k} A124859(p^i) * a(p^{k-i})
  * Range:     i8 n <= 31, i16 n <= 127, i32 n <= 1023, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 100 terms through n = 9927 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

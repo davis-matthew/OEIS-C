@@ -7,9 +7,9 @@
  * Formula:   a(n) = sqrt(A227744(n)), where A227744 lists the squares
  *            occurring in A173318(k) = Sum_{i=0..k} A005811(i), A005811(i) =
  *            popcount(i XOR (i>>1)); computed by a running scan
- * Range:     u8 n <= 6, u16 n <= 60, u32 n <= 937, u64 n <= 937,
+ * Range:     u8 n <= 6, u16 n <= 62, u32 n <= 937, u64 n <= 937,
  *            u128 n <= 937, big any n
- * Validated: standard, pass, 76 terms through n = 876 (2026-11-07)
+ * Validated: full, pass, 937 terms through n = 937 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

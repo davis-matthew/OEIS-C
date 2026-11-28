@@ -7,8 +7,8 @@
  * Formula:   a(n) = Number of partitions of n into parts of the form 4k‑1.
  *            G.f.: 1 / ∏_{j≥1} (1 – x^(4j–1))
  * Range:     u8 n <= 78, u16 n <= 190, u32 n <= 535, u64 n <= 1697,
- *            u128 n <= 5873, big any n
- * Validated: standard, pass, 92 terms through n = 9802 (2026-11-03)
+ *            u128 n <= 5873, big n <= 8793
+ * Validated: full, timeout, 8794 terms through n = 8793 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

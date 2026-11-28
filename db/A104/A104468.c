@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of the generating function ∏_{k≥1}
  *            (1−x^(9k−2))(1−x^(9k−7)) / ((1−x^(9k−3))(1−x^(9k−6)))
  * Range:     i8 n <= 41, i16 n <= 122, i32 n <= 383, i64 n <= 1304,
- *            i128 n <= 4700, big any n
- * Validated: standard, pass, 84 terms through n = 9225 (2026-11-01)
+ *            i128 n <= 4700, big n <= 4911
+ * Validated: full, timeout, 4912 terms through n = 4911 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

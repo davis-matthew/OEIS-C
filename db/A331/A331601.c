@@ -10,7 +10,7 @@
  *            x=1,y=0; for each bit from LSB: bit ? y+=x : x+=y; result y
  * Range:     u8 n <= 45, u16 n <= 121, u32 n <= 297, u64 n <= 673,
  *            u128 n <= 1621, big any n
- * Validated: standard, pass, 109 terms through n = 8740 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, nth_prime, prime_pi_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

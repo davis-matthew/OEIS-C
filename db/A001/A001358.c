@@ -7,8 +7,8 @@
  * Formula:   a(n) = n-th semiprime, where semiprimes are numbers with exactly
  *            2 prime factors (counting multiplicity)
  * Range:     u8 n <= 82, u16 n <= 15658, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 77 terms through n = 8380 (2026-11-01)
+ *            u128 n <= 20000, big n <= 7160
+ * Validated: full, timeout, 7160 terms through n = 7160 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

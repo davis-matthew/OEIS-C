@@ -9,9 +9,9 @@
  *            floor((sqrt(8*n+1)-1)/2) is the row index and k = n - r*(r+1)/2
  *            is the position within the row. This implements OEIS A157458,
  *            the triangle read by rows using a double tent function
- * Range:     u8 n <= 9999, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8385, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9512 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

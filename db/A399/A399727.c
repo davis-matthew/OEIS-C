@@ -13,7 +13,7 @@
  *            for the subset size s. For each integer * sol...
  * Range:     u8 n <= 41, u16 n <= 541, u32 n <= 3449, u64 n <= 25673,
  *            u128 n <= 84675, big any n
- * Validated: standard, pass, 96 terms through n = 9794 (2026-11-02)
+ * Validated: full, pass, 84676 terms through n = 84675 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

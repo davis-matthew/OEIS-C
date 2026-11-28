@@ -10,7 +10,7 @@
  *            a divisor-sum sieve over all n up to the requested index
  * Range:     i8 n <= 46, i16 n <= 440, i32 n <= 8176, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 96 terms through n = 9823 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

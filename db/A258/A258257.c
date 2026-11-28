@@ -10,9 +10,9 @@
  *            check if n itself is triangular (minimal number 1). If not,
  *            count unordered pairs of triangular numbers that sum to n; if
  *            any exist, the minimal number is 2. Otherwise the...
- * Range:     u8 n <= 742, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 151, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9878 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

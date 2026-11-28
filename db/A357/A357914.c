@@ -12,7 +12,7 @@
  *            positive n, let D be the unique integer with D(D+1)/2 ≥ n. Th...
  * Range:     i8 n <= 82, i16 n <= 238, i32 n <= 718, i64 n <= 2515,
  *            i128 n <= 9109, big any n
- * Validated: standard, pass, 94 terms through n = 9572 (2026-11-03)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

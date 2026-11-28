@@ -10,7 +10,7 @@
  *            irreducibility test, cached)
  * Range:     u8 n <= 2398, u16 n <= 10007, u32 n <= 10007, u64 n <= 10007,
  *            u128 n <= 10007, big any n
- * Validated: standard, pass, 106 terms through n = 9442 (2026-11-07)
+ * Validated: full, pass, 10008 terms through n = 10007 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

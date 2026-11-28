@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if and only if n can be written as 4*k^2 - 3*k for some
  *            integer k (equivalently, if 9 + 16*n is a perfect square s with
  *            s ≡ 3 or 5 (mod 8)); otherwise a(n) = 0
- * Range:     u8 n <= 3, u16 n <= 971, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 1023, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9180 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

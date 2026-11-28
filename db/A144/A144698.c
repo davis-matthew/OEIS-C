@@ -11,7 +11,7 @@
  *            rows in memory so that a(n) can be obtained in...
  * Range:     u8 n <= 15, u16 n <= 28, u32 n <= 74, u64 n <= 201,
  *            u128 n <= 545, big any n
- * Validated: standard, pass, 61 terms through n = 1328 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1329 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

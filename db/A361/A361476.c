@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=2..n+2} (k^(n-k+2)-1)/(k-1)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 16, u64 n <= 27, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 579 (2026-11-01)
+ * Validated: full, pass, 597 terms through n = 596 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

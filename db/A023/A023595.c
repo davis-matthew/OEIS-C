@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A001222(A072055(n)) where A072055(n) = 2*prime(n)+1 and
  *            A001222 counts prime factors with multiplicity (Ω)
- * Range:     u8 n <= 32, u16 n <= 3779, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 32, u16 n <= 3513, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 8717 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

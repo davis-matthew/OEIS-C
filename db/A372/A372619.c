@@ -8,9 +8,9 @@
  * Formula:   a(n) = T(i,j) where T(i,j) = (1/φ(j))·∑_{k=1..i}φ(k·j), and
  *            (i,j) is chosen so that the terms are read by antidiagonals
  *            downwards with OEIS offset 1. (See sequence A372619.)
- * Range:     u8 n <= 220, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 146, u16 n <= 6398, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 94 terms through n = 9189 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

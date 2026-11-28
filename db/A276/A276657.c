@@ -9,7 +9,7 @@
  * Formula:   a(n) = Sum_{2m+3k=n} (m+k-1)! * C(m+k,m) * 2^k * k! * (m+k)!
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 16, u64 n <= 25, u128 n <= 41,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 94 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

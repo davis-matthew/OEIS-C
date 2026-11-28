@@ -9,7 +9,7 @@
  *            odd prime p, e ≥ 3 In particular, a(n) = 0 if n ≡ 2 (mod 4)
  * Range:     i8 n <= 511, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 96 terms through n = 8878 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   ipow, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

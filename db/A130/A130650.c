@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest k such that A014612(n+1) = A014612(n) +
  *            (A014612(n) mod k), 0 if no such k exists
- * Range:     u8 n <= 62, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 60, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 69 terms through n = 9925 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

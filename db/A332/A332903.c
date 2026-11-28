@@ -8,7 +8,7 @@
  *            A333123(1) = 1, A333123(n) = Sum_{p|n, p prime} A333123(n - n/p)
  * Range:     i8 n <= 104, i16 n <= 986, i32 n <= 10200, i64 n <= 10200,
  *            i128 n <= 10200, big any n
- * Validated: standard, pass, 107 terms through n = 8730 (2026-11-08)
+ * Validated: full, pass, 10200 terms through n = 10200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

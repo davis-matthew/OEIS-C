@@ -9,7 +9,7 @@
  *            where the multiplicative order of 10 mod p is exactly (p-1)/2
  * Range:     u8 n <= 16, u16 n <= 1180, u32 n <= 1180, u64 n <= 1180,
  *            u128 n <= 1180, big any n
- * Validated: standard, pass, 70 terms through n = 1169 (2026-11-03)
+ * Validated: full, pass, 1180 terms through n = 1180 (2026-11-20)
  * Helpers:   is_prime_u64, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -14,7 +14,7 @@
  *            (3n-3)*m(n-2)) / (n+2) (n ≥ 2) * Row sums of the t...
  * Range:     u8 n <= 56, u16 n <= 134, u32 n <= 376, u64 n <= 1174,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 94 terms through n = 1233 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

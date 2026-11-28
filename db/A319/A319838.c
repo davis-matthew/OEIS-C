@@ -10,7 +10,7 @@
  *            those that satisfy the above property
  * Range:     u8 n <= 62, u16 n <= 10641, u32 n <= 15917, u64 n <= 15917,
  *            u128 n <= 15917, big any n
- * Validated: standard, pass, 75 terms through n = 8928 (2026-11-03)
+ * Validated: full, pass, 15917 terms through n = 15917 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

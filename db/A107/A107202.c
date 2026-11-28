@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth prime p for which p ≡ 1, 9, 25, 49 or 81 (mod 88)
  * Range:     u8 n <= 4, u16 n <= 778, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9922 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

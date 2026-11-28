@@ -13,7 +13,7 @@
  *            k_{t+1} = 0). Then a(n) = ∏_{i=1..t} cum_i ^ dif...
  * Range:     u8 n <= 360, u16 n <= 2808, u32 n <= 10201, u64 n <= 10201,
  *            u128 n <= 10201, big any n
- * Validated: standard, pass, 121 terms through n = 9208 (2026-11-01)
+ * Validated: full, pass, 10201 terms through n = 10201 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

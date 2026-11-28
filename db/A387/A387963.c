@@ -10,7 +10,7 @@
  *            largest term is 67379 (104 terms)
  * Range:     u8 n <= 36, u16 n <= 101, u32 n <= 104, u64 n <= 104,
  *            u128 n <= 104, big any n
- * Validated: full, pass, 104 terms through n = 104 (2026-11-02)
+ * Validated: full, pass, 104 terms through n = 104 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

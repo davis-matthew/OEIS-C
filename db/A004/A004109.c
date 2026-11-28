@@ -13,7 +13,7 @@
  *            binomial(2n,2d)*12^d*(2d-1)!!*Z(2n-2d), Z(M) = Sum_{A=0...
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 5, u64 n <= 8, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 93 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

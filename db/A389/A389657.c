@@ -8,9 +8,9 @@
  * Formula:   a(n) = 0 if n is a square; otherwise a(n) = (x² – 1) / 8 where x
  *            is the smallest odd integer > 1 such that n·x² + 1 – n is a
  *            perfect square
- * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 127, u64 n <= 348,
+ * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 103, u64 n <= 348,
  *            u128 n <= 348, big any n
- * Validated: standard, pass, 76 terms through n = 314 (2026-11-01)
+ * Validated: full, pass, 348 terms through n = 348 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

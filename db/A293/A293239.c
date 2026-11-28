@@ -8,9 +8,9 @@
  *            mod 4 = 1 4 if n mod 4 = 2 6 if n mod 4 = 3 This follows from
  *            the complex‑exponential representation a(n) = (5 + (-1)^n +
  *            (1-i)(-i)^n + (1+i)i^n + 2n + 4n^2)/8
- * Range:     u8 n <= 7, u16 n <= 142, u32 n <= 500, u64 n <= 500,
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 70 terms through n = 499 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

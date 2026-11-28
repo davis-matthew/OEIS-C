@@ -8,7 +8,7 @@
  * Formula:   a(n) = 3*2^(2*n-1)*(n-1)*n^3*binomial(2*n,n)^2 (offset 0)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 9, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 491 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

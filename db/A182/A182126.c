@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = prime(n)*prime(n+1) mod prime(n+2)
- * Range:     u8 n <= 52, u16 n <= 4888, u32 n <= 7017, u64 n <= 10000,
+ * Range:     u8 n <= 52, u16 n <= 4791, u32 n <= 6542, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 8633 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

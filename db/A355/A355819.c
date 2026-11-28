@@ -6,103 +6,66 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, mult
- * Formula:   a(n) is the Dirichlet inverse of A270419(n) (multiplicative).
- *            a(1) = 1; for n > 1: a(n) = - Σ_{d|n, d<n} A270419(n/d) · a(d)
+ * Formula:   multiplicative, the Dirichlet inverse of A270419; at prime powers
+ *            g(p^0) = 1, g(p^e) = -sum_{k=1..e} f(p^k) g(p^(e-k)), with f(p^k)
+ *            = A270419(p^k) = p^max(0, -A065620(k)) and A065620(k) the
+ *            alternating sum of the set bits of k from the lowest (+, -, +, ...)
  * Range:     i8 n <= 511, i16 n <= 16383, i32 n <= 16383, i64 n <= 16383,
  *            i128 n <= 16383, big any n
- * Validated: standard, pass, 112 terms through n = 9619 (2026-11-01)
- * Helpers:   ipow_i32
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-22)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* The arithmetic function A270419 is multiplicative, with
-   A270419(p^e) = p^h(e),  where     h(e) = { 0              if e ≤ 2
-                                                e−2           if e is odd and e≥3
-                                                max(e−4,0)    if e is even and e≥4 }.
-   Consequently the Dirichlet inverse a is multiplicative as well.
-   For each prime power p^k we compute the table a(p^0…p^k) by the
-   recurrence a(p^k) = - Σ_{i=0}^{k−1} A270419(p^{k−i}) · a(p^i). */
-
 #include <stdint.h>
-#include <stddef.h>
-#include "../utils/ipow_i32.h"
 
-/* Small prime list sufficient for factorisation up to 10 000
-   (sqrt(10000)=100). */
-static const uint64_t SMALL_PRIMES[] = {
-    2ULL,3ULL,5ULL,7ULL,11ULL,13ULL,17ULL,
-    19ULL,23ULL,29ULL,31ULL,37ULL,41ULL,43ULL,
-    47ULL,53ULL,59ULL,61ULL,67ULL,71ULL,73ULL,
-    79ULL,83ULL,89ULL,97ULL
-};
-static const size_t N_SMALL_PRIMES = sizeof(SMALL_PRIMES)/sizeof(SMALL_PRIMES[0]);
-
-/* Compute A270419(p^e).  The exponent of p in the value is
-   given by the rule described in the comment above. */
-static seq_t
-a270419_prime_power(uint64_t p, size_t e)
+/* The old code used a closed form for the inverse at prime powers that fails from e = 7 (a(128) = -4, not -35). */
+static seq_t ipow_s(seq_t b, uint64_t e)
 {
-    int exp;                       /* exponent of p in the value */
-    if (e <= 2) {
-        exp = 0;
-    } else if (e & 1) {            /* odd e >= 3 */
-        exp = (int)e - 2;
-    } else {                       /* even e >= 4 */
-        exp = (int)e - 4;
-        if (exp < 0) exp = 0;
-    }
-    return ipow_i32((seq_t)p, exp);
+    seq_t r = 1;
+    while (e) { if (e & 1) r *= b; b *= b; e >>= 1; }
+    return r;
 }
 
-/* Compute a(p^k) for a prime p and exponent k >= 0.
-   a(0) = 1.  The recurrence is applied for k >= 1. */
-static seq_t
-a_prime_power(uint64_t p, size_t k)
+static int64_t A355819_alt(uint64_t k)      /* A065620 */
 {
-    seq_t a[16];          /* max exponent needed for n <= 10000 is < 16 */
-    a[0] = (seq_t)1;
-    for (size_t m = 1; m <= k; ++m) {
-        seq_t sum = (seq_t)0;
-        for (size_t i = 0; i < m; ++i) {
-            size_t exp_f = m - i;                     /* exponent for A270419 */
-            seq_t f = a270419_prime_power(p, exp_f);
-            sum += f * a[i];
-        }
-        a[m] = -sum;
-    }
-    return a[k];
+    int64_t s = 0, sg = 1;
+    unsigned b;
+    for (b = 0; b < 64; b++)
+        if (k >> b & 1) { s += sg * (int64_t)((uint64_t)1 << b); sg = -sg; }
+    return s;
 }
 
-/* Main function required by the evaluator. */
-seq_t
-a(idx_t n)
+static seq_t A355819_pp(seq_t p, uint64_t e)
 {
-    if (n == 1) return (seq_t)1;
+    seq_t g[64];
+    uint64_t i, k;
+    g[0] = 1;
+    for (i = 1; i <= e; i++) {
+        seq_t s = 0;
+        for (k = 1; k <= i; k++) {
+            int64_t v = A355819_alt(k);
+            s += (v < 0 ? ipow_s(p, (uint64_t)(-v)) : (seq_t)1) * g[i - k];
+        }
+        g[i] = (seq_t)0 - s;
+    }
+    return g[e];
+}
 
-    uint64_t remaining = (uint64_t)n;
-    seq_t result = (seq_t)1;
-
-    /* trial division using the small prime list */
-    for (size_t pi = 0; pi < N_SMALL_PRIMES; ++pi) {
-        uint64_t p = SMALL_PRIMES[pi];
-        if (p * p > remaining)
-            break;
-        if (remaining % p == 0) {
-            size_t e = 0;
-            while (remaining % p == 0) {
-                remaining /= p;
-                ++e;
-            }
-            result *= a_prime_power(p, e);
+seq_t a(idx_t n)
+{
+    uint64_t m = (uint64_t)n, P;
+    seq_t r = 1;
+    if (n < 1) return (seq_t)0;
+    for (P = 2; m > 1; P = (P == 2 ? 3 : P + 2)) {
+        uint64_t e = 0;
+        if (P > m / P) P = m;                 /* what is left is prime */
+        while (m % P == 0) { m /= P; e++; }
+        if (e) {
+            seq_t p = (seq_t)P;
+            r *= A355819_pp(p, e);
         }
     }
-
-    /* If anything remains, it is a prime (greater than sqrt(original n)) */
-    if (remaining > 1) {
-        /* remaining is a prime factor with exponent 1 */
-        result *= a_prime_power(remaining, 1);
-    }
-
-    return result;
+    return r;
 }

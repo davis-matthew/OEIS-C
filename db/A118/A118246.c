@@ -9,7 +9,7 @@
  *            most once and odd parts occur at most twice
  * Range:     u8 n <= 23, u16 n <= 65, u32 n <= 201, u64 n <= 674,
  *            u128 n <= 2410, big any n
- * Validated: standard, pass, 69 terms through n = 9951 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) is the n-th smallest integer m ≥ 6 such that * there exist
  *            divisors x < y of m with (x + y) also dividing m
  * Range:     u8 n <= 38, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9349 (2026-11-01)
+ *            u128 n <= 10000, big n <= 4311
+ * Validated: full, timeout, 4311 terms through n = 4311 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

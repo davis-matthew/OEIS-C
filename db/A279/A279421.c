@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   numbers k such that k^2 has an odd number of decimal digits and
  *            the middle digit of k^2 is 1
- * Range:     u8 n <= 1, u16 n <= 14, u32 n <= 2499, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9449 (2026-11-01)
+ * Range:     u8 n <= 1, u16 n <= 14, u32 n <= 2319, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5038
+ * Validated: full, timeout, 5038 terms through n = 5038 (2026-11-20)
  * Helpers:   ipow_idx, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

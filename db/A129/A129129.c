@@ -13,7 +13,7 @@
  *            the offset‑th partition of r in graded rev...
  * Range:     u8 n <= 65, u16 n <= 913, u32 n <= 11731, u64 n <= 11731,
  *            u128 n <= 11731, big any n
- * Validated: standard, pass, 83 terms through n = 9632 (2026-11-01)
+ * Validated: full, pass, 11732 terms through n = 11731 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

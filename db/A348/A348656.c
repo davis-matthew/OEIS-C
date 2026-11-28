@@ -8,9 +8,9 @@
  * Formula:   a(n) = the nth integer m such that the denominator of the *
  *            harmonic mean of the unitary divisors of m sets a new record. *
  *            The sequence starts 1, 2, 4, 8, 16, 26, 32, 50, 58, 64, 98, 106,
- * Range:     u8 n <= 11, u16 n <= 112, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 364, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9253 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

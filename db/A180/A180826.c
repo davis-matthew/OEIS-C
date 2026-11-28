@@ -11,7 +11,7 @@
  *            three pairs and order within each pair
  * Range:     u8 n <= 9, u16 n <= 22, u32 n <= 186, u64 n <= 444,
  *            u128 n <= 444, big any n
- * Validated: standard, pass, 55 terms through n = 432 (2026-11-01)
+ * Validated: full, pass, 444 terms through n = 444 (2026-11-20)
  * Helpers:   triangular_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

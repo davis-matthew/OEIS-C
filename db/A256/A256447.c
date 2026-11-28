@@ -11,7 +11,7 @@
  *            that interval marking numbers divisible by any prime < p_n
  * Range:     u8 n <= 60, u16 n <= 564, u32 n <= 564, u64 n <= 564,
  *            u128 n <= 564, big any n
- * Validated: standard, pass, 97 terms through n = 454 (2026-11-01)
+ * Validated: full, pass, 564 terms through n = 564 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

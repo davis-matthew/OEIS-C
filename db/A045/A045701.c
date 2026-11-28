@@ -8,7 +8,7 @@
  * Formula:   a(n) = #{ (p,q) : p,q prime and p^2 + q^3 = n }
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9831 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -66,7 +66,9 @@ static void ensure_primes_up_to(idx_t limit)
     if (limit <= primes_limit) return;
 
     /* grow capacity */
-    size_t new_cap = primes_cap ? primes_cap * 2 : 16;
+    /* grow only when needed (the old code doubled on every call that
+       raised the limit: a 1e9-entry realloc by n = 676) */
+    size_t new_cap = primes_cap ? primes_cap : 16;
     while (new_cap < limit + 1) new_cap *= 2;
     if (primes_cap < new_cap) {
         uint64_t *tmp = (uint64_t *)realloc(primes, new_cap * sizeof(uint64_t));

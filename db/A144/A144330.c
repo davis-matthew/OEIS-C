@@ -10,7 +10,7 @@
  *            T(row,col>0) = row*(row+1)/2 - col*(col-1)/2
  * Range:     u8 n <= 275, u16 n <= 1325, u32 n <= 1325, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1286 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

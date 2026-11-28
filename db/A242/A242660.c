@@ -9,7 +9,7 @@
  *            numbers of the form x^2+xy-2y^2
  * Range:     u8 n <= 114, u16 n <= 22223, u32 n <= 22223, u64 n <= 22223,
  *            u128 n <= 22223, big any n
- * Validated: standard, pass, 98 terms through n = 9082 (2026-11-01)
+ * Validated: full, pass, 22223 terms through n = 22223 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

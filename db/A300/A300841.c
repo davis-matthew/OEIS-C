@@ -9,9 +9,9 @@
  *            A052330(2*A052331(n)). The implementation builds the unique
  *            factorization sequence A050376 and multiplies the successors of
  *            its distinct factors
- * Range:     u8 n <= 1, u16 n <= 14039, u32 n <= 32768, u64 n <= 32768,
- *            u128 n <= 32768, big any n
- * Validated: standard, pass, 95 terms through n = 9806 (2026-11-03)
+ * Range:     u8 n <= 1, u16 n <= 996, u32 n <= 996, u64 n <= 996,
+ *            u128 n <= 996, big n <= 996
+ * Validated: full, timeout, 996 terms through n = 996 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = odious(n) + 1 where odious(n) is the n-th integer with an
  *            odd number of 1 bits in binary
- * Range:     u8 n <= 128, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 935 (2026-11-03)
+ * Range:     u8 n <= 128, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

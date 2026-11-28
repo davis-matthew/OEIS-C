@@ -12,7 +12,7 @@
  *            of a(n) (converted to idx_t); values are gua...
  * Range:     u8 n <= 3000, u16 n <= 3000, u32 n <= 3000, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 116 terms through n = 2880 (2026-11-03)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,7 +51,7 @@ seq_t a(idx_t n)
         cnt[0] = 0;
         cnt[1] = 1;      /* value 1 has occurred once */
 
-        return seq[1];
+        if (n <= 1) return seq[1];
     }
 
     /* If the requested index is already computed, just return it */

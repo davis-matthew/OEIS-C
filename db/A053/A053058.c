@@ -7,8 +7,8 @@
  * Formula:   a(n) = the n-th cube k³ whose decimal digit sum is also a
  *            perfect cube
  * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 129, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9940 (2026-11-01)
+ *            u128 n <= 10000, big n <= 4614
+ * Validated: full, timeout, 4614 terms through n = 4614 (2026-11-20)
  * Helpers:   digit_sum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

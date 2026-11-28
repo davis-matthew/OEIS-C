@@ -11,7 +11,7 @@
  *            * S[n] = (n%2==0 ? S[n/2] : 0) + (n==1?9:0) * and the...
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 12, i64 n <= 23, i128 n <= 45,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 284 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

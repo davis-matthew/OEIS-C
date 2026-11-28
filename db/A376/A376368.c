@@ -8,9 +8,9 @@
  * Formula:   a(n) = least k such that n is a multinomial coefficient of k
  *            (i.e., n = k!/(x1! * … * xj!) for some partition k = x1 + … +
  *            xj)
- * Range:     u8 n <= 63, u16 n <= 4799, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 8355 (2026-11-01)
+ * Range:     u8 n <= 63, u16 n <= 435, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 9131
+ * Validated: full, timeout, 9131 terms through n = 9131 (2026-11-20)
  * Helpers:   binomial, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

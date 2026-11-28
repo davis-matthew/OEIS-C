@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with A349509(k) = 3; found by search over
  *            multiples of 3 (A349509(k)=3 iff k>1 and no carry occurs in base
  *            3 when adding k^3 and 6k^2-6k+3)
- * Range:     u8 n <= 14, u16 n <= 175, u32 n <= 2137, u64 n <= 2137,
- *            u128 n <= 2137, big any n
- * Validated: standard, pass, 67 terms through n = 1988 (2026-11-10)
+ * Range:     u8 n <= 14, u16 n <= 175, u32 n <= 1661, u64 n <= 1656,
+ *            u128 n <= 1660, big n <= 1650
+ * Validated: full, timeout, 1650 terms through n = 1650 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

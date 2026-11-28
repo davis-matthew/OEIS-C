@@ -7,7 +7,7 @@
  * Formula:   Let T(n,k) be the eigentriangle of the binomial matrix
  * Range:     u8 n <= 27, u16 n <= 54, u32 n <= 135, u64 n <= 350,
  *            u128 n <= 945, big any n
- * Validated: standard, pass, 82 terms through n = 4912 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-25)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,10 +49,13 @@ ensure_rows(idx_t upto)
 
         if (r > 0) {
             /* precompute binomial coefficients bin(r-1, j) for j=0..r-1 */
+            /* row r-1 of Pascal's triangle by additions (exact mod 2^w) */
             seq_t *bin = mem_new(seq_t, r);
             bin[0] = 1;
-            for (idx_t j = 1; j < r; ++j)
-                bin[j] = bin[j - 1] * ((seq_t)(r - 1 - (j - 1))) / (seq_t)j;
+            for (idx_t m = 1; m < r; ++m) {
+                bin[m] = 1;
+                for (idx_t j = m - 1; j >= 1; --j) bin[j] += bin[j - 1];
+            }
 
             /* fill row entries for k = 0 .. r-1 */
             for (idx_t k = 0; k < r; ++k) {

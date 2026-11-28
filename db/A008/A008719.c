@@ -8,7 +8,7 @@
  *            coefficient of x^n in 1/((1-x)*(1-x^4)*(1-x^6)*(1-x^12))
  * Range:     u8 n <= 65, u16 n <= 471, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 85 terms through n = 932 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

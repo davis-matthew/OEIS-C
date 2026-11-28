@@ -7,7 +7,7 @@
  * Formula:   a(n) = (29*n)^2
  * Range:     u8 n <= 0, u16 n <= 8, u32 n <= 750, u64 n <= 750, u128 n <= 750,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 697 (2026-11-01)
+ * Validated: full, pass, 751 terms through n = 750 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

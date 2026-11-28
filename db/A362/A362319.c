@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n! * Sum_{k=0..⌊n/5⌋} (n/5)^k / (k! * (n-5k)!)
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 11, u64 n <= 19, u128 n <= 32,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 11, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 417 (2026-11-01)
+ * Validated: full, pass, 435 terms through n = 434 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = -14237 + 46170*2^n - 32004*4^n + 12960*n*4^n + 72*n*2^n
  * Range:     u8 none, u16 n <= 1, u32 n <= 7, u64 n <= 22, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 883 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

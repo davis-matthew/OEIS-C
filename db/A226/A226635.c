@@ -12,7 +12,7 @@
  *            whenever the required bound grows
  * Range:     u8 n <= 15, u16 n <= 40, u32 n <= 121, u64 n <= 400,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 62 terms through n = 970 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            T(r,k) = C(r,k) * C(C(r,2), r−k) (C = binomial)
  * Range:     u8 n <= 7, u16 n <= 27, u32 n <= 54, u64 n <= 135, u128 n <= 350,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1293 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

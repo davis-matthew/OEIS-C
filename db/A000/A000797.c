@@ -9,7 +9,7 @@
  *            such numbers exist, largest is 343867
  * Range:     u8 none, u16 none, u32 n <= 241, u64 n <= 241, u128 n <= 241,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 240 (2026-11-03)
+ * Validated: full, pass, 241 terms through n = 241 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

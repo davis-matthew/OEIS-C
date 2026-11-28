@@ -10,7 +10,7 @@
  *            numbers and a 0/1 knapsack counting DP
  * Range:     u8 n <= 37, u16 n <= 95, u32 n <= 277, u64 n <= 883,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 76 terms through n = 945 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_uint64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

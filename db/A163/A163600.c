@@ -10,7 +10,7 @@
  *            33·a(n‑2) + 33·a(n‑3) + 33·a(n‑4) – 561·a(n‑5)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 12, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 649 (2026-11-03)
+ * Validated: full, pass, 651 terms through n = 650 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = least k >= 0 such that n*(n+1)/2 + k^2 is a perfect
  *            square; -1 if no such k
- * Range:     i8 n <= 15, i16 n <= 1230, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 15, i16 n <= 255, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 8881 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

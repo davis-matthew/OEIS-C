@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{i=1..12} ((-9)^(n-i+1)-1)/((-9)^i-1)
  * Range:     u8 none, u16 none, u32 none, u64 n <= 13, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 23 terms through n = 86 (2026-11-01)
+ * Validated: full, pass, 89 terms through n = 100 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

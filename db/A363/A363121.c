@@ -11,7 +11,7 @@
  *            n-1 > 0, A070941(n-1) = ⌊log₂(n-1)⌋ + 2
  * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9765 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

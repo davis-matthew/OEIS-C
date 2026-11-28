@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of q^n in ∏_{d|46} θ₃(q^d)
  * Range:     u8 n <= 575, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9879 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8040
+ * Validated: full, timeout, 8041 terms through n = 8040 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

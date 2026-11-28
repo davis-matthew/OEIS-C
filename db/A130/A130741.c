@@ -7,7 +7,7 @@
  * Formula:   a(n) = 4^(4^n) + 3; offset 0
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 1, u64 n <= 2, u128 n <= 2,
  *            big any n
- * Validated: standard, pass, 6 terms through n = 5 (2026-11-01)
+ * Validated: full, pass, 6 terms through n = 5 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,8 +10,8 @@
  *            greater than 2. The function determines this value by exhaustive
  *            search
  * Range:     u8 n <= 94, u16 n <= 7592, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9727 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9935
+ * Validated: full, timeout, 9935 terms through n = 9935 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

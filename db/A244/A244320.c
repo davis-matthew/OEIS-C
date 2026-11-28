@@ -9,7 +9,7 @@
  *            number <= n); computed greedily
  * Range:     u8 n <= 261, u16 n <= 4862, u32 n <= 4862, u64 n <= 4862,
  *            u128 n <= 4862, big any n
- * Validated: standard, pass, 91 terms through n = 3979 (2026-11-07)
+ * Validated: full, pass, 4863 terms through n = 4862 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

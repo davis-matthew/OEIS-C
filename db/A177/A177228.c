@@ -10,7 +10,7 @@
  *            otherwise T(r,k) = -C(r,k)
  * Range:     i8 n <= 58, i16 n <= 178, i32 n <= 610, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 81 terms through n = 1324 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,69 +5,36 @@
  *
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = numerator of ∑ a/(n−a) over all a with 1 ≤ a < n/2 and
- *            gcd(a,n)=1
- * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 22, u64 n <= 46, u128 n <= 96,
+ * Formula:   numerator of Sum p/q over reduced fractions p/q < 1 with p + q = n (exact)
+ * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 26, u64 n <= 46, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 976 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-25)
+ * Helpers:   bigrat
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Euclidean algorithm for unsigned 64‑bit integers. */
-static inline idx_t gcd_uint(idx_t a, idx_t b)
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bigrat.h"
+
+static uint64_t g64(uint64_t x, uint64_t y) { while (y) { uint64_t t = x % y; x = y; y = t; } return x; }
+
+/* Sum of p/(n-p) over 0 < p < n - p with gcd(p, n-p) = 1 (exact) */
+static void sumf(br *s, uint64_t n)
 {
-    while (b != 0) {
-        idx_t t = b;
-        b = a % b;
-        a = t;
-    }
-    return a;
+    br t = {{0}, {0}, 0};
+    br_set_i64(s, 0, 1);
+    for (uint64_t p = 1; 2 * p < n; p++)
+        if (g64(p, n - p) == 1) { br_set_i64(&t, (int64_t)p, n - p); br_add(s, s, &t); }
+    br_free(&t);
 }
 
-/* Euclidean algorithm for seq_t values (works for built‑in integers
-   and for arbitrary‑precision types that overload % and ==). */
-static inline seq_t gcd_seq(seq_t a, seq_t b)
-{
-    while (b != 0) {
-        seq_t r = a % b;
-        a = b;
-        b = r;
-    }
-    return a;
-}
-
-/* Compute OEIS A245677. */
 seq_t a(idx_t n)
 {
-    if (n < 3) {
-        return (seq_t)0;  /* undefined for n < 3 */
-    }
-
-    seq_t P = (seq_t)0; /* numerator of the sum */
-    seq_t Q = (seq_t)1; /* denominator of the sum */
-
-    for (idx_t a_val = 1; a_val * 2 < n; ++a_val) {
-        if (gcd_uint(a_val, n) != 1) {
-            continue;        /* skip non‑coprime terms */
-        }
-
-        /* Current term: a_val / (n - a_val) */
-        idx_t denom_ui = n - a_val;
-        seq_t denom = (seq_t)denom_ui;
-
-        /* New numerator: P*denom + a_val*Q */
-        seq_t newP = P * denom + (seq_t)a_val * Q;
-        /* New denominator: Q*denom */
-        seq_t newQ = Q * denom;
-
-        /* Reduce the fraction */
-        seq_t g = gcd_seq(newP, newQ);
-        P = newP / g;
-        Q = newQ / g;
-    }
-
-    /* Return the numerator of the reduced fraction. */
-    return P;
+    br s = {{0}, {0}, 0};
+    sumf(&s, (uint64_t)n);
+    seq_t v = br_num_seq(&s);
+    br_free(&s);
+    return v;
 }

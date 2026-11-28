@@ -10,7 +10,7 @@
  *            sum_{ S ⊆ [1..n], sum(S) ≡ 0 (mod k) } sum(S)
  * Range:     u8 n <= 35, u16 n <= 220, u32 n <= 2600, u64 n <= 22100,
  *            u128 n <= 22100, big any n
- * Validated: standard, pass, 100 terms through n = 9073 (2026-11-01)
+ * Validated: full, pass, 22100 terms through n = 22100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

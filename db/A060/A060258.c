@@ -8,9 +8,9 @@
  * Formula:   the n‑th term of OEIS A060258: numbers k such that prime(k) and
  *            prime(k+1) are both full reptend primes (10 is a primitive root
  *            modulo each). (Offset = 1)
- * Range:     u8 n <= 9, u16 n <= 893, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 891, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 8828 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factorize, mem, next_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

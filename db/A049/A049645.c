@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n-th k such that τ(k)^2 divides σ(k)
- * Range:     u8 n <= 4, u16 n <= 523, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 4, u16 n <= 64, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 70 terms through n = 4781 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

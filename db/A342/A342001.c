@@ -10,9 +10,9 @@
  *            | n} p and the sum is over all distinct prime divisors p of n
  *            with exponent v. This follows from: n' = n * Σ v/p and a(n) =
  *            n'/gcd(n,n') which leads to a(n) = rad(n)*Σ v/p = Σ v*rad(n)/p
- * Range:     u8 n <= 301, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 257, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 107 terms through n = 9518 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n-2)^4 - a(n-1) - a(n-2), a(1)=0, a(2)=0
  * Range:     u8 n <= 6, u16 n <= 22, u32 n <= 337, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 53 terms through n = 4857 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

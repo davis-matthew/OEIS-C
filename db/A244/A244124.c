@@ -9,7 +9,7 @@
  *            r(r+1)/2, T(r,0)=0; for k>0, T(r,k) = (1-k)^(k-1)*(1+k)^(r-k)
  * Range:     i8 n <= 18, i16 n <= 34, i32 n <= 75, i64 n <= 169,
  *            i128 n <= 432, big any n
- * Validated: standard, pass, 71 terms through n = 4726 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   a(n) = 90*3^n - 40*2^n + 13
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 16, u64 n <= 36, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 208 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

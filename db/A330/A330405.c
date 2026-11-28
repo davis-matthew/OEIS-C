@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(1) = 0; for n > 1: a(n) = (a(n-1)^2 + 1) mod n
- * Range:     u8 n <= 20, u16 n <= 679, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 20, u16 n <= 288, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 9415 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

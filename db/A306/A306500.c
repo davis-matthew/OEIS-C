@@ -11,7 +11,7 @@
  *            too far to sieve)
  * Range:     u8 none, u16 none, u32 none, u64 n <= 3043, u128 n <= 3043,
  *            big any n
- * Validated: standard, pass, 89 terms through n = 2961 (2026-11-08)
+ * Validated: full, pass, 3043 terms through n = 3043 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

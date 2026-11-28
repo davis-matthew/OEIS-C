@@ -8,7 +8,7 @@
  * Formula:   a(n) = 16^n + 4*9^n - 4*8^n + 3*7^n - 6*6^n + 2*5^n
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 498 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

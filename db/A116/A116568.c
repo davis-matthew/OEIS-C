@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n - | n - 2*π(n) | * where π(n) is the number of primes ≤
  *            n
- * Range:     u8 n <= 272, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 255, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 89 terms through n = 4970 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

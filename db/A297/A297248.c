@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = Σ |d_i – d_{i-1}|, where (d_m … d_0) are the base‑16
  *            digits of n. This is the total variation of base‑16 digits of n
- * Range:     u8 n <= 859, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9848 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

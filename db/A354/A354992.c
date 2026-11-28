@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{d|n} [ A344005(d) < A344005(n) ] where A344005(m) =
  *            smallest k>0 such that m | k*(k+1)
- * Range:     u8 n <= 16, u16 n <= 3008, u32 n <= 65536, u64 n <= 65537,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 65536, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9897 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

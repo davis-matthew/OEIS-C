@@ -11,7 +11,7 @@
  *            = floor((sqrt(8*n+1)-1)/2), c = n - r*(r+1)/2
  * Range:     i8 n <= 17, i16 n <= 31, i32 n <= 60, i64 n <= 145,
  *            i128 n <= 393, big any n
- * Validated: standard, pass, 61 terms through n = 4616 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

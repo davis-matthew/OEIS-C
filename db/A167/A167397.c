@@ -7,7 +7,7 @@
  * Formula:   a(n) = A007510(n) - A000027(n) (n ≥ 1)
  * Range:     u8 n <= 24, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 70 terms through n = 2448 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -46,8 +46,10 @@ static inline idx_t estimate_limit(idx_t n)
 /* --- rebuild all tables up to new_limit (inclusive) ------------------- */
 static void rebuild_tables(idx_t new_limit)
 {
-    /* Allocate or resize the is_comp array. */
-    size_t new_size = (size_t)new_limit + 1;
+    /* Allocate or resize the is_comp array: two past the limit, so a prime
+       p <= limit whose twin p + 2 is past it is not taken for a single prime
+       (the old sieve stopped at the limit and did that) */
+    size_t new_size = (size_t)new_limit + 3;
     uint8_t *tmp = (uint8_t *)realloc(is_comp, new_size * sizeof(uint8_t));
     if (!tmp) exit(EXIT_FAILURE);
     is_comp = tmp;
@@ -56,9 +58,10 @@ static void rebuild_tables(idx_t new_limit)
 
     /* Eratosthenes sieve. */
     size_t sqrt_lim = (size_t)sqrt((double)new_limit);
+    sqrt_lim = (size_t)sqrt((double)(new_limit + 2)) + 1;
     for (size_t i = 2; i <= sqrt_lim; ++i) {
         if (!is_comp[i]) {
-            for (size_t j = i * i; j <= new_limit; j += i) {
+            for (size_t j = i * i; j <= (size_t)new_limit + 2; j += i) {
                 is_comp[j] = 1;
             }
         }
@@ -106,7 +109,7 @@ static void rebuild_tables(idx_t new_limit)
         }
         int twin = 0;
         if (p >= 3 && !is_comp[p - 2]) twin = 1;             /* p-2 is prime */
-        if (!twin && p + 2 <= new_limit && !is_comp[p + 2]) twin = 1; /* p+2 is prime */
+        if (!twin && !is_comp[p + 2]) twin = 1;              /* p+2 is prime */
         if (!twin) {                                         /* single prime */
             if (singles_cnt >= singles_cap) {
                 singles_cap <<= 1;

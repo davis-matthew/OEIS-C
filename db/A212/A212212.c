@@ -10,7 +10,7 @@
  *            antidiagonals. i+j is the diagonal index
  * Range:     i8 n <= 4950, i16 n <= 4950, i32 n <= 4950, i64 n <= 4950,
  *            i128 n <= 4950, big any n
- * Validated: standard, pass, 121 terms through n = 4901 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4950 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

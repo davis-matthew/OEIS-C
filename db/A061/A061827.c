@@ -11,7 +11,7 @@
  *            computed by the classic coin‑change DP with coin...
  * Range:     u8 n <= 122, u16 n <= 1022, u32 n <= 10233, u64 n <= 15000,
  *            u128 n <= 15000, big any n
- * Validated: standard, pass, 114 terms through n = 9975 (2026-11-03)
+ * Validated: full, pass, 15000 terms through n = 15000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

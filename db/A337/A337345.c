@@ -7,9 +7,9 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) = number of divisors d of n for which A003961(d) > 2*d
  *            where A003961 is fully multiplicative with a(p) = nextprime(p)
- * Range:     u8 n <= 55, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 55, u16 n <= 2015, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 7008 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

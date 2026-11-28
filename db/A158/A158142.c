@@ -11,7 +11,7 @@
  *            sum 0 and sum of absolute values 2n
  * Range:     u8 n <= 7, u16 n <= 24, u32 n <= 178, u64 n <= 689,
  *            u128 n <= 689, big any n
- * Validated: standard, pass, 54 terms through n = 677 (2026-11-03)
+ * Validated: full, pass, 689 terms through n = 689 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

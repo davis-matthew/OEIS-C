@@ -10,7 +10,7 @@
  *            is read by antidiagonals from T(n,k) (a(0) = 0)
  * Range:     u8 n <= 17, u16 n <= 31, u32 n <= 48, u64 n <= 71, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 71 terms through n = 1423 (2026-11-03)
+ * Validated: full, pass, 1540 terms through n = 1539 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

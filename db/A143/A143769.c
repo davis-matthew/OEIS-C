@@ -7,7 +7,7 @@
  * Formula:   a(n) = (3/2) * ((2*(-1)^n - 3) * (-3)^⌊n/2⌋ - 3*(-1)^n)
  * Range:     i8 n <= 6, i16 n <= 16, i32 n <= 36, i64 n <= 76, i128 n <= 158,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 914 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

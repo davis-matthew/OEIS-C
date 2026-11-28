@@ -9,7 +9,7 @@
  *            r(n)=r(n-1)+r(n-2)/(2*(n-1)) (n≥2)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 412 (2026-11-03)
+ * Validated: full, pass, 427 terms through n = 426 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

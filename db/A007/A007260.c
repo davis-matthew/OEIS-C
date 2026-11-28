@@ -11,7 +11,7 @@
  *            done with sparse products and sparse series divis...
  * Range:     i8 n <= 1, i16 n <= 6, i32 n <= 23, i64 n <= 87, i128 n <= 330,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 4596 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

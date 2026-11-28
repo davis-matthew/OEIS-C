@@ -9,7 +9,7 @@
  *            odd then a(n) = n * a((n-1)/2)
  * Range:     u8 n <= 14, u16 n <= 62, u32 n <= 254, u64 n <= 2046,
  *            u128 n <= 4100, big any n
- * Validated: standard, pass, 145 terms through n = 3458 (2026-11-03)
+ * Validated: full, pass, 4101 terms through n = 4100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

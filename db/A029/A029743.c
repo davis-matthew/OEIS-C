@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime whose decimal digits are all distinct
  * Range:     u8 n <= 41, u16 n <= 2272, u32 n <= 283086, u64 n <= 283086,
  *            u128 n <= 283086, big any n
- * Validated: full, pass, 283086 terms through n = 283086 (2026-11-03)
+ * Validated: full, pass, 283086 terms through n = 283086 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

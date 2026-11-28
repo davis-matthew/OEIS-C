@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product((2*i)!, i = 1..n) - ((n+1)!)^n
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 28 (2026-11-01)
+ * Validated: full, pass, 29 terms through n = 28 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

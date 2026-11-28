@@ -8,7 +8,7 @@
  *            k(k+1)/2, a(n) = (-1)^k * (2k+1)^3
  * Range:     i8 n <= 5, i16 n <= 135, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 104 terms through n = 4944 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

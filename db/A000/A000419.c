@@ -6,8 +6,8 @@
  * Keywords:  nonn, nice, easy
  * Formula:   numbers that require exactly 3 nonzero squares
  * Range:     u8 n <= 117, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9923 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7901
+ * Validated: full, timeout, 7901 terms through n = 7901 (2026-11-20)
  * Helpers:   is_square, isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

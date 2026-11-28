@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^2 - primefloor(n)*primeceiling(n)
  * Range:     i8 n <= 35, i16 n <= 1327, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 101 terms through n = 8872 (2026-11-01)
+ * Validated: full, pass, 65536 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

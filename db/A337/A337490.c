@@ -9,9 +9,9 @@
  * Formula:   a(0)=1; for n>0, let S=∑_{k=0}^{n-1}a(k). If gcd(n,S) has not
  *            yet appeared in the sequence, a(n)=gcd(n,S); otherwise
  *            a(n)=a(n-1)+n
- * Range:     u8 n <= 17, u16 n <= 170, u32 n <= 4639, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 104, u32 n <= 3893, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9706 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

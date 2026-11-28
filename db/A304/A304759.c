@@ -8,9 +8,9 @@
  * Formula:   a(n) = A289813(A048673(n)); A048673(n) = (A003961(n)+1)/2;
  *            A289813(0)=0, A289813(3k)=2*A289813(k),
  *            A289813(3k+1)=2*A289813(k)+1, A289813(3k+2)=2*A289813(k)
- * Range:     u8 n <= 47, u16 n <= 5199, u32 n <= 16383, u64 n <= 16383,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 110 terms through n = 8674 (2026-11-08)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

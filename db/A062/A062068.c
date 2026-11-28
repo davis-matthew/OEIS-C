@@ -10,9 +10,9 @@
  *            uses trial division with a precomputed prime list up to 1 000
  *            000. * It works for all n ≥ 1 and is fast for n up to at least
  *            10 000 * (≈ 10⁶ elementary operations)
- * Range:     u8 n <= 229, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 107, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8227 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            satisfy h(i,j)=h(j,i)=h(n-j,n-i). Only the fundamental triangle
  *            i<=j, i+j<=n is enumerated, one row at a time. With e(i,j) =
  *            (h(i,j)-j+i)/2, row 0 is all 0; then e(i,j) is e...
- * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 16, u64 n <= 24, u128 n <= 34,
+ * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 16, u64 n <= 24, u128 n <= 33,
  *            big n <= 34
- * Validated: standard, timeout, 28 terms through n = 34 (2026-11-03)
+ * Validated: full, timeout, 34 terms through n = 34 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

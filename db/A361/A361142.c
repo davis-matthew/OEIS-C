@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{k=0..n} (n+k+1)^(k-1) * binomial(n-1, n-k)/k!
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 8, u64 n <= 13, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 311 (2026-11-01)
+ * Validated: full, pass, 339 terms through n = 338 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

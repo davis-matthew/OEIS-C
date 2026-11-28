@@ -8,7 +8,7 @@
  *            digit that is not a prime digit (i.e. not in {2,3,5,7})
  * Range:     u8 n <= 19, u16 n <= 854, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 985 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

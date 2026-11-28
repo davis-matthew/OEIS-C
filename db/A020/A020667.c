@@ -8,7 +8,7 @@
  *            has all decimal digits 0–9)
  * Range:     u8 none, u16 none, u32 n <= 2, u64 n <= 16, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 3218 (2026-11-01)
+ * Validated: full, pass, 3321 terms through n = 3321 (2026-11-20)
  * Helpers:   digit_counts, ipow_idx, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

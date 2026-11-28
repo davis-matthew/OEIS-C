@@ -13,8 +13,8 @@
  *            k-ary words of length m with non-increasing letter counts; the
  *            flattened index is read by rows
  * Range:     u8 n <= 23, u16 n <= 49, u32 n <= 103, u64 n <= 249,
- *            u128 n <= 658, big any n
- * Validated: standard, pass, 71 terms through n = 9149 (2026-11-08)
+ *            u128 n <= 658, big n <= 7356
+ * Validated: full, timeout, 7357 terms through n = 7356 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

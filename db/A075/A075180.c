@@ -8,7 +8,7 @@
  *            a(n)=∏_{p prime, p-1 | n+1} p^{1+v_p((n+1)/(p-1))}
  * Range:     u8 n <= 10, u16 n <= 28, u32 n <= 70, u64 n <= 418,
  *            u128 n <= 2518, big any n
- * Validated: standard, pass, 90 terms through n = 9979 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   ipow_u64_idx, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

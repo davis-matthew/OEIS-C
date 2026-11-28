@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of steps needed to reach 1 by repeatedly reversing
  *            the digits of the current value in the smallest base for which
  *            the reversal is strictly smaller than the current value
- * Range:     u8 n <= 82, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 82, u16 n <= 6598, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9063 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

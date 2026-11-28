@@ -5,47 +5,32 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) is the triangular array read by rows, with entries T(r,c) =
- *            (c+1) * 2^(r-c) * C(2*(r+1), r-c) / (r+1), for 0 ≤ c ≤ r. Here
- *            a(0)=1, a(1)=4, a(2)=1, a(3)=20, …
- * Range:     u8 n <= 5, u16 n <= 20, u32 n <= 90, u64 n <= 299,
+ * Formula:   T(0,0) = 1; T(n,k) = T(n-1,k-1) + 4 T(n-1,k) + 4 T(n-1,k+1) (exact mod 2^w)
+ * Range:     u8 n <= 9, u16 n <= 27, u32 n <= 90, u64 n <= 299,
  *            u128 n <= 1080, big any n
- * Validated: standard, pass, 64 terms through n = 8694 (2026-11-01)
- * Helpers:   binomial, pow2
+ * Validated: full, pass, 9045 terms through n = 9044 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/binomial.h"
-#include "../utils/pow2.h"
+#include "../utils/mem.h"
 
-static idx_t _row_from_index(idx_t n)
+seq_t a(idx_t idx)
 {
-    idx_t r = 0;
-    while (1) {
-        __uint128_t next = (__uint128_t)(r + 1) * (r + 2) / 2;
-        if (next <= n)
-            r++;
-        else
-            break;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    seq_t *r = mem_new(seq_t, n + 3), *s = mem_new(seq_t, n + 3);
+    r[0] = 1;
+    for (uint64_t i = 1; i <= n; i++) {
+        for (uint64_t j = 0; j <= i; j++)
+            s[j] = (j ? r[j - 1] : (seq_t)0) + (seq_t)4 * r[j] + (seq_t)4 * r[j + 1];
+        s[i + 1] = 0;
+        seq_t *t = r; r = s; s = t;
     }
-    return r;
-}
-
-seq_t a(idx_t n)
-{
-    /* Find row r and column c from the linear index n */
-    idx_t r = _row_from_index(n);
-    __uint128_t r_tri = (__uint128_t)r * (r + 1) / 2;
-    idx_t c = n - (idx_t)r_tri;
-
-    /* Compute T(r,c) via the closed form */
-    seq_t val = binomial(2 * (r + 1), r - c);          /* C(2*(r+1), r-c) */
-    val = val * pow2(r - c);                       /* * 2^(r-c) */
-    val = val * (seq_t)(c + 1);                    /* * (c+1) */
-    val = val / (seq_t)(r + 1);                    /* / (r+1) */
-
-    return val;
+    seq_t v = r[k];
+    mem_free(r); mem_free(s);
+    return v;
 }

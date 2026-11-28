@@ -11,7 +11,7 @@
  *            (n - ((m-1)^3+2(m-1))/3 - 1)
  * Range:     u8 n <= 249, u16 n <= 9951, u32 n <= 9951, u64 n <= 9951,
  *            u128 n <= 9951, big any n
- * Validated: standard, pass, 93 terms through n = 9361 (2026-11-01)
+ * Validated: full, pass, 9952 terms through n = 9951 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

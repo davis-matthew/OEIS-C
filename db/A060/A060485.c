@@ -8,7 +8,7 @@
  *            70*5^n - 945*4^n - 525*3^n + 2450*2^n - 1470) / 5040
  * Range:     u8 none, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 195 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   ipow_u128_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

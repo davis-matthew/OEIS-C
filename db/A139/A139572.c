@@ -6,7 +6,7 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A000040(n)^36
  * Range:     u8 none, u16 none, u32 none, u64 n <= 2, u128 n <= 5, big any n
- * Validated: standard, pass, 22 terms through n = 919 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

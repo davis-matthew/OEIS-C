@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = phi(n-th composite number)
- * Range:     u8 n <= 225, u16 n <= 1200, u32 n <= 1200, u64 n <= 1200,
+ * Range:     u8 n <= 200, u16 n <= 1200, u32 n <= 1200, u64 n <= 1200,
  *            u128 n <= 1200, big any n
- * Validated: standard, pass, 89 terms through n = 1191 (2026-11-01)
+ * Validated: full, pass, 1200 terms through n = 1200 (2026-11-20)
  * Helpers:   is_prime, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

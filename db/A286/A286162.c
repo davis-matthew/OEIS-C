@@ -9,9 +9,9 @@
  *            3m)/2; A001511(n) = 2-adic valuation of 2n; A278222(n) = least
  *            number whose prime signature is the multiset of lengths of the
  *            runs of 1's in binary n
- * Range:     u8 n <= 20, u16 n <= 170, u32 n <= 5460, u64 n <= 10000,
+ * Range:     u8 n <= 20, u16 n <= 170, u32 n <= 2778, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9182 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

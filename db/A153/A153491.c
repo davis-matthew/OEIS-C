@@ -9,7 +9,7 @@
  *            is the offset within that row
  * Range:     u8 n <= 30, u16 n <= 126, u32 n <= 541, u64 n <= 1034,
  *            u128 n <= 1034, big any n
- * Validated: standard, pass, 75 terms through n = 1024 (2026-11-01)
+ * Validated: full, pass, 1035 terms through n = 1034 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

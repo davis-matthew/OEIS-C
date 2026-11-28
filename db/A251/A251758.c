@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(n² / s), s = Σ d_i · d_{i+1} over the sorted
  *            divisors of n
- * Range:     u8 n <= 15, u16 n <= 824, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 8736 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

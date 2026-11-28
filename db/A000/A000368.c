@@ -11,7 +11,7 @@
  *            Sum_{j=1..k-1} C(j)*T(k-j), C(j) = Sum_{d|j} d...
  * Range:     u8 n <= 10, u16 n <= 15, u32 n <= 26, u64 n <= 47, u128 n <= 89,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1608 (2026-11-01)
+ * Validated: full, pass, 1997 terms through n = 2000 (2026-11-20)
  * Helpers:   triangular_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

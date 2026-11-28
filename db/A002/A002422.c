@@ -8,7 +8,7 @@
  *            + 2*(-2*n+7)*a(n-1) = 0)
  * Range:     i8 n <= 8, i16 n <= 13, i32 n <= 23, i64 n <= 40, i128 n <= 74,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 950 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

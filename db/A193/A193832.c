@@ -11,7 +11,7 @@
  *            times, even numbers appear i/2 times
  * Range:     u8 n <= 24512, u16 n <= 33825, u32 n <= 33825, u64 n <= 33825,
  *            u128 n <= 33825, big any n
- * Validated: standard, pass, 93 terms through n = 9926 (2026-11-01)
+ * Validated: full, pass, 33825 terms through n = 33825 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            2*#{s = 8x^2+2y^2+64z^2} = #{s = 8x^2+2y^2+16z^2}
  * Range:     u8 n <= 140, u16 n <= 5742, u32 n <= 5742, u64 n <= 5742,
  *            u128 n <= 5742, big any n
- * Validated: standard, pass, 81 terms through n = 5587 (2026-11-01)
+ * Validated: full, pass, 5742 terms through n = 5742 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

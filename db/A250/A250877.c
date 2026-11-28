@@ -12,9 +12,9 @@
  *            (124*j³+312*j²+260*j+72)·4^i * - (135*j³+243*j²+108*j)·3^i * +
  *            6·(9*j³-9*j)·2^i * + (5*j³-15*j²+16*j) *
  *            -------------------------------- * 18 *...
- * Range:     u8 none, u16 n <= 8, u32 n <= 76, u64 n <= 160, u128 n <= 160,
+ * Range:     u8 none, u16 n <= 8, u32 n <= 75, u64 n <= 160, u128 n <= 160,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 160 (2026-11-01)
+ * Validated: full, pass, 160 terms through n = 160 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

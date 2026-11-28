@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=0}^{n-3} C(n-3, k) * a(k); a(0)=1, a(1)=a(2)=0
  * Range:     u8 n <= 10, u16 n <= 15, u32 n <= 23, u64 n <= 36, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 269 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

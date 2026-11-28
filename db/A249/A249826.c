@@ -9,7 +9,7 @@
  *            7*S with S = A003961^3(n), so a(n) = #{ j <= S : gcd(j,30)=1 }
  * Range:     u8 n <= 7, u16 n <= 63, u32 n <= 127, u64 n <= 127,
  *            u128 n <= 127, big any n
- * Validated: standard, pass, 99 terms through n = 119 (2026-11-07)
+ * Validated: full, pass, 127 terms through n = 127 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

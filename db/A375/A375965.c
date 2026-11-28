@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   not stated
- * Range:     u8 n <= 17, u16 n <= 1617, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 8123, big any n
- * Validated: standard, pass, 70 terms through n = 9475 (2026-11-03)
+ * Range:     u8 n <= 17, u16 n <= 1389, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -104,6 +104,13 @@ seq_t a(idx_t n)
             }
 
             if (ok) {
+                if (terms_len == terms_cap) {      /* a cold call may need many terms */
+                    size_t new_cap = terms_cap << 1;
+                    seq_t *tmp = mem_resize(seq_t, terms, new_cap);
+                    if (tmp == NULL) return 0;
+                    terms     = tmp;
+                    terms_cap = new_cap;
+                }
                 terms[terms_len++] = (seq_t)curr_prime;
             }
         }

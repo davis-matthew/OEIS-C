@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = φ(r/k) if r mod k == 0 else 0, * where r is the row index
  *            such that r(r+1)/2 ≥ n, * and k = n – (r−1)r/2 (1 ≤ k ≤ r)
- * Range:     u8 n <= 7, u16 n <= 1313, u32 n <= 7875, u64 n <= 7875,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 7875, u64 n <= 7875,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 109 terms through n = 7717 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   ipow_i32, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

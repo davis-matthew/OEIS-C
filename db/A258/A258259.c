@@ -7,8 +7,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of subsets of {1,…,⌊n/2⌋} summing to n
  * Range:     u8 n <= 32, u16 n <= 79, u32 n <= 237, u64 n <= 791,
- *            u128 n <= 2821, big any n
- * Validated: standard, pass, 73 terms through n = 9956 (2026-11-03)
+ *            u128 n <= 2821, big n <= 5974
+ * Validated: full, timeout, 5975 terms through n = 5974 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

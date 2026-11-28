@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = sum_{k=0}^n wt(k)! where wt(k) is the Hamming weight of k
- * Range:     u8 n <= 30, u16 n <= 253, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 948 (2026-11-01)
+ * Range:     u8 n <= 30, u16 n <= 253, u32 n <= 7678, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (3*n^15 + 42*n^13 + 168*n^11 + 206*n^9 - 11*n^7 - 56*n^5
  *            + 32*n^3)/384
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 26, u128 n <= 510,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 26, u128 n <= 344,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 9604 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

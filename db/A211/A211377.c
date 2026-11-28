@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabl
  * Formula:   a(n) = ((t + 2)^2 - 4*j + 3 + (-1)^j - t*(-1)^t)/2 where t =
  *            floor((sqrt(8*n - 7) - 1)/2) j = ((t*t + 3*t + 4)/2) - n
- * Range:     u8 n <= 8, u16 n <= 925, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 8, u16 n <= 2048, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 83 terms through n = 9502 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

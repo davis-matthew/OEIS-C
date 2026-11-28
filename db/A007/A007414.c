@@ -8,9 +8,9 @@
  *            computed by a bitset subset-sum sieve over primes >= prime(n),
  *            stopped once a run of representable numbers [x,y] has length >=
  *            the next prime (then every number >= x is representable)
- * Range:     u8 n <= 20, u16 n <= 2445, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9718 (2026-11-01)
+ * Range:     u8 n <= 20, u16 n <= 2445, u32 n <= 3972, u64 n <= 3975,
+ *            u128 n <= 3994, big n <= 3936
+ * Validated: full, timeout, 3936 terms through n = 3936 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

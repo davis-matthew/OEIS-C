@@ -8,9 +8,9 @@
  * Formula:   a(n) = numerator of the partial alternating sum Sum_{k=1..n}
  *            (-1)^(k+1) / A000688(k), where A000688(k) is the number of
  *            abelian groups of order k
- * Range:     u8 n <= 23, u16 n <= 207, u32 n <= 8182, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 67, u32 n <= 7807, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9654 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

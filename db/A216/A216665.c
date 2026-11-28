@@ -10,7 +10,7 @@
  *            (offset 3)
  * Range:     u8 n <= 10013, u16 n <= 10013, u32 n <= 10013, u64 n <= 10013,
  *            u128 n <= 10013, big any n
- * Validated: standard, pass, 107 terms through n = 9691 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10013 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

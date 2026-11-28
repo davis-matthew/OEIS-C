@@ -10,7 +10,7 @@
  *            Σ_{j=0..m} binomial(m-j,j) * 3^j
  * Range:     i8 n <= 29, i16 n <= 105, i32 n <= 378, i64 n <= 1433,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 71 terms through n = 5021 (2026-11-03)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, mem, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

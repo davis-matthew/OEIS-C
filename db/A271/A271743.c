@@ -8,7 +8,7 @@
  * Formula:   a(n) = 4 + 2^(n-2) + 3^(n-4) for n > 4; a(4) = 10
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 24, u64 n <= 44, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

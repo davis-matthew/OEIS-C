@@ -10,9 +10,9 @@
  *            n≥2, concat(a(n-1),a(n)) is divisible by
  *            digit_sum(a(n-1))+digit_sum(a(n)) and the quotients are all
  *            distinct. a(1)=0. (OEIS A400658)
- * Range:     u8 n <= 4, u16 n <= 133, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 79, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 84 terms through n = 834 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

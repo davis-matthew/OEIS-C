@@ -9,9 +9,9 @@
  *            P(A046523(n), A052126(n)) for n ≥ 1, where A046523(n) = number
  *            of distinct prime factors of n, A052126(n) = n / (largest prime
  *            dividing n)
- * Range:     u8 n <= 2020, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 143, u16 n <= 8449, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9846 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

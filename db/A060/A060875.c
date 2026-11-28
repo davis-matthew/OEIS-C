@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = nth smallest integer that is a 5‑digit palindrome ABBBBA
  *            in some base b ≥ 2 (digits a∈[1,b‑1], d∈[0,b‑1], c∈[0,b‑1])
- * Range:     u8 n <= 5, u16 n <= 2994, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 2680, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9939 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

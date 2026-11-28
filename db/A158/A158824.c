@@ -9,9 +9,9 @@
  *            >= n, c = n - r(r-1)/2. T(r,1) = binom(r+2,3) T(r,c) =
  *            (c-1)*binom(r-c+2,2) for c >= 2 This reads the triangle
  *            row‑by‑row
- * Range:     u8 n <= 28, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 28, u16 n <= 1225, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1244 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

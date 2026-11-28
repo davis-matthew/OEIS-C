@@ -10,7 +10,7 @@
  *            a(n)=a(n-1)-a(n-2)+a(n-3)+a(n-5)+a(n-7)+a(n-9) for n≥10
  * Range:     u8 n <= 19, u16 n <= 38, u32 n <= 74, u64 n <= 147,
  *            u128 n <= 294, big any n
- * Validated: standard, pass, 65 terms through n = 986 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

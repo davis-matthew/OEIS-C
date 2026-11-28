@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into parts each equal to 1 mod
  *            5
  * Range:     u8 n <= 66, u16 n <= 181, u32 n <= 563, u64 n <= 1911,
- *            u128 n <= 6898, big any n
- * Validated: standard, pass, 87 terms through n = 9660 (2026-11-03)
+ *            u128 n <= 6898, big n <= 5365
+ * Validated: full, timeout, 5366 terms through n = 5365 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

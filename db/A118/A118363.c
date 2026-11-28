@@ -10,8 +10,8 @@
  *            divisible by the sum of its factorial‑base digits by brute‑force
  *            search
  * Range:     u8 n <= 54, u16 n <= 5565, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9803 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6530
+ * Validated: full, timeout, 6530 terms through n = 6530 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

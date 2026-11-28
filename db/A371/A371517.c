@@ -10,9 +10,9 @@
  *            4*(n+4)*(91*n^2+824*n+1869)*a(n+3) +
  *            3*(n+5)*(3*n+14)*(3*n+16)*a(n+4) = 0 with a(0)=1, a(1)=4,
  *            a(2)=26, a(3)=188. For general n >= 0 the function returns a(n)
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 38,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 20, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 959 (2026-11-03)
+ * Validated: full, pass, 981 terms through n = 980 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

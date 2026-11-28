@@ -5,62 +5,50 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(1) = 1; a(n) = a(n-1) for prime n, a(n-1)/n if n | a(n-1), else n a(n-1)
+ *            (kept as prime exponents)
  * Range:     u8 n <= 9, u16 n <= 19, u32 n <= 47, u64 n <= 99, u128 n <= 206,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 1000 (2026-11-03)
- * Helpers:   is_prime, mem
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Sequence A088304.  For n ≥ 1:
- * a(1) = 1.
- * For n > 1:
- *   if n is prime            → a(n) = a(n-1);
- *   else if a(n-1) divisible by n  → a(n) = a(n-1) / n;
- *   else                     → a(n) = a(n-1) * n.  */
+#include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/is_prime.h"
-#include "../utils/mem.h"
 
-/* Static cache: cache[i] holds a(i) for i ≥ 1 (cache[0] unused).  */
-static seq_t *cache = NULL;
-static idx_t cache_size = 0;   /* largest index stored in the cache */
+static uint32_t *E = NULL;
+static uint64_t ecap = 0, done = 1;
 
+static void need(uint64_t m)
+{
+    if (m < ecap) return;
+    uint64_t nc = ecap ? ecap : 1024;
+    while (nc <= m) nc *= 2;
+    E = (uint32_t *)realloc(E, nc * sizeof(uint32_t));
+    for (uint64_t i = ecap; i < nc; i++) E[i] = 0;
+    ecap = nc;
+}
+
+/* products only: exact mod 2^w in fixed widths */
 seq_t a(idx_t n)
 {
-    if (n == 0)                /* undefined; return 0 safely */
-        return 0;
-
-    /* Initialise cache on first call.  */
-    if (cache == NULL) {
-        cache = mem_new(seq_t, 2);
-        if (!cache) return 0;          /* allocation failed */
-        cache[1] = 1;                  /* a(1) = 1 */
-        cache_size = 1;
+    uint64_t N = (uint64_t)n;
+    if (N < done) { for (uint64_t i = 0; i < ecap; i++) E[i] = 0; done = 1; }
+    need(N + 1);
+    for (uint64_t i = done + 1; i <= N; i++) {
+        uint64_t pr[64], ex[64], m = i;
+        int c = 0, divides = 1;
+        for (uint64_t p = 2; p * p <= m; p++)
+            if (m % p == 0) { pr[c] = p; ex[c] = 0; while (m % p == 0) { m /= p; ex[c]++; } c++; }
+        if (m > 1) { pr[c] = m; ex[c] = 1; c++; }
+        if (c == 1 && ex[0] == 1) continue;           /* prime: unchanged */
+        for (int k = 0; k < c; k++) if (E[pr[k]] < ex[k]) divides = 0;
+        for (int k = 0; k < c; k++) E[pr[k]] = divides ? E[pr[k]] - (uint32_t)ex[k] : E[pr[k]] + (uint32_t)ex[k];
     }
-
-    /* Grow cache and compute missing terms up to n.  */
-    if (n > cache_size) {
-        seq_t *tmp = mem_resize(seq_t, cache, (size_t)(n + 1));
-        if (!tmp) return 0;            /* allocation failed */
-        cache = tmp;
-        for (idx_t i = cache_size + 1; i <= n; ++i) {
-            seq_t prev = cache[i - 1];
-            if (is_prime(i)) {
-                cache[i] = prev;               /* prime → unchanged */
-            } else {
-                if (prev % (seq_t)i == 0) {     /* divisible → divide */
-                    cache[i] = prev / (seq_t)i;
-                } else {                       /* otherwise multiply */
-                    cache[i] = prev * (seq_t)i;
-                }
-            }
-        }
-        cache_size = n;
-    }
-
-    return cache[n];
+    done = N;
+    seq_t v = 1;
+    for (uint64_t p = 2; p <= N; p++) for (uint32_t j = 0; j < E[p]; j++) v *= (seq_t)p;
+    return v;
 }

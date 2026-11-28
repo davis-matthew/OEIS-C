@@ -8,7 +8,7 @@
  *            η(q^6) η(q^14) η(q^21))/(η(q^2) η(q^3) η(q^7) η(q^42)))^2
  * Range:     u8 n <= 22, u16 n <= 64, u32 n <= 200, u64 n <= 679,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 983 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

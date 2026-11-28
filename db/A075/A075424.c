@@ -8,7 +8,7 @@
  *            a(n) = rad(rad(n) - 1) - 1
  * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9827 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

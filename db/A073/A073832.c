@@ -11,7 +11,7 @@
  *            computed exactly in native 64-bit arithmetic
  * Range:     u8 n <= 16, u16 n <= 860, u32 n <= 2600, u64 n <= 2600,
  *            u128 n <= 2600, big any n
- * Validated: standard, pass, 66 terms through n = 2219 (2026-11-07)
+ * Validated: full, pass, 2600 terms through n = 2600 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

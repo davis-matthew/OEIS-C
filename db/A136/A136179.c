@@ -9,7 +9,7 @@
  * Formula:   a(n) = ∏_{k=1}^{d(n)-1} gcd(b_k , b_{k+1})
  * Range:     u8 n <= 31, u16 n <= 71, u32 n <= 215, u64 n <= 719,
  *            u128 n <= 796, big any n
- * Validated: standard, pass, 85 terms through n = 723 (2026-11-03)
+ * Validated: full, pass, 796 terms through n = 796 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

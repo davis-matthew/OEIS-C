@@ -10,7 +10,7 @@
  *            1<k≤n (triangle read by rows)
  * Range:     u8 n <= 16, u16 n <= 30, u32 n <= 69, u64 n <= 158,
  *            u128 n <= 413, big any n
- * Validated: standard, pass, 66 terms through n = 4991 (2026-11-03)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            computed as Product_{p^e||n} p^(e*phi(n) - phi(n)/(p-1))
  * Range:     i8 n <= 6, i16 n <= 10, i32 n <= 10, i64 n <= 18, i128 n <= 28,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 387 (2026-11-01)
+ * Validated: full, pass, 388 terms through n = 388 (2026-11-20)
  * Helpers:   ipow_idx, totient_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

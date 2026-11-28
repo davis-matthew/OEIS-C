@@ -8,9 +8,9 @@
  * Keywords:  sign, look
  * Formula:   a(n) = #{k ≤ n : (prime(k)+3*prime(k+1))/2 is prime} - #{k ≤ n :
  *            (prime(k)+3*prime(k+2))/2 is prime}
- * Range:     i8 n <= 10, i16 n <= 2678, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 10, i16 n <= 1028, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9559 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

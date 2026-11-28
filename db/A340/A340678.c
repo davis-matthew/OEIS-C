@@ -7,9 +7,9 @@
  * Formula:   a(n) = A008472(n) / gcd(A007947(n), A008472(n)), where A008472 =
  *            sum of distinct primes dividing n and A007947 = product of
  *            distinct primes dividing n
- * Range:     u8 n <= 513, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 257, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 114 terms through n = 9749 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

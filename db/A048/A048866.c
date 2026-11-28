@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = φ(n) - 2 * (number of primes in the reduced residue
  *            system of n)
- * Range:     i8 n <= 221, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 128, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 92 terms through n = 917 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, is_prime_u128, is_prime_u64, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

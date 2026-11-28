@@ -8,7 +8,7 @@
  *            a(n-k) with a(0)=1, a(1)=0, a(2)=0
  * Range:     i8 n <= 7, i16 n <= 11, i32 n <= 16, i64 n <= 24, i128 n <= 40,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 492 (2026-11-03)
+ * Validated: full, pass, 537 terms through n = 536 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

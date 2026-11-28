@@ -8,7 +8,7 @@
  *            -(2n-1)*A000806(n-1) + A000806(n-2)
  * Range:     i8 n <= 4, i16 n <= 7, i32 n <= 10, i64 n <= 17, i128 n <= 29,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 385 (2026-11-01)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

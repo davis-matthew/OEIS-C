@@ -7,7 +7,7 @@
  * Formula:   a(2k-1) = Fibonacci(k), a(2k) = Fibonacci(k+2)
  * Range:     u8 n <= 23, u16 n <= 45, u32 n <= 91, u64 n <= 183,
  *            u128 n <= 369, big any n
- * Validated: standard, pass, 66 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

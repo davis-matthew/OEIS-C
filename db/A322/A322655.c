@@ -7,9 +7,9 @@
  * Formula:   a(n) = numerator( (Sum_{d|n} sigma(d)) / sigma(n) ) a(n) =
  *            A007429(n) / gcd( A000203(n), A007429(n) ) where A007429(n) =
  *            Sum_{d|n} sigma(d) and A000203(n) = sigma(n)
- * Range:     u8 n <= 47, u16 n <= 8447, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 47, u16 n <= 6299, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 82 terms through n = 9837 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd, ipow_idx_to_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

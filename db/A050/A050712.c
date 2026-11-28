@@ -8,9 +8,9 @@
  *            that inserting the digit '2' between every pair of adjacent
  *            digits of n produces a prime number. The sequence starts with
  *            17, 23, 27, 29, …
- * Range:     u8 n <= 4, u16 n <= 123, u32 n <= 1001, u64 n <= 1001,
+ * Range:     u8 n <= 4, u16 n <= 69, u32 n <= 1001, u64 n <= 1001,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 70 terms through n = 962 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-20)
  * Helpers:   get_digits, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

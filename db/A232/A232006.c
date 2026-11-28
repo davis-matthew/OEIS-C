@@ -12,7 +12,7 @@
  *            r^(r-k-1) (1 <= k <= r-1, r>0)
  * Range:     u8 n <= 21, u16 n <= 36, u32 n <= 78, u64 n <= 171,
  *            u128 n <= 435, big any n
- * Validated: standard, pass, 82 terms through n = 2727 (2026-11-01)
+ * Validated: full, pass, 2926 terms through n = 2925 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

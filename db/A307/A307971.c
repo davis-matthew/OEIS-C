@@ -11,7 +11,7 @@
  *            using a simple O(n^2) routine, which is fast enough for n...
  * Range:     u8 n <= 16, u16 n <= 28, u32 n <= 50, u64 n <= 93, u128 n <= 178,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 3714 (2026-11-03)
+ * Validated: full, pass, 4001 terms through n = 4000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

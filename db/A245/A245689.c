@@ -10,7 +10,7 @@
  *            supplied by the build
  * Range:     u8 n <= 256, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 93 terms through n = 996 (2026-11-02)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

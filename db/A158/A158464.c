@@ -8,7 +8,7 @@
  *            coefficients C(n,k) for k = 0..n (Pascal's triangle rows)
  * Range:     u8 n <= 11111, u16 n <= 11111, u32 n <= 11111, u64 n <= 11111,
  *            u128 n <= 11111, big any n
- * Validated: standard, pass, 122 terms through n = 9637 (2026-11-01)
+ * Validated: full, pass, 11112 terms through n = 11111 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

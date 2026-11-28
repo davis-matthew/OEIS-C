@@ -6,106 +6,53 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = A373158(n) / gcd(A108951(n), A373158(n))
- * Range:     u8 n <= 20, u16 n <= 33, u32 n <= 57, u64 n <= 117,
+ * Formula:   a(n) = S / gcd(S, P), S = A373158(n) = Sum e*p#, P = A108951(n) = Prod (p#)^e; S is a
+ *            bignum and gcd(S, P) = Prod_q q^min(v_q(S), Sum_{p>=q, p|n} e_p)
+ * Range:     u8 n <= 21, u16 n <= 33, u32 n <= 61, u64 n <= 117,
  *            u128 n <= 205, big any n
- * Validated: standard, pass, 90 terms through n = 4016 (2026-11-01)
- * Helpers:   build_primes_upto, gcd, smallest_prime_factor
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*          A373158(n) = Σ e · p#  (prime power p^e ∥ n)   */
-/*          A108951(n) = Π (p#)^e  (prime power p^e ∥ n)   */
-
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
+#include "../utils/bignum.h"
 
-#include <stddef.h>
-#include "../utils/build_primes_upto.h"
-#include "../utils/gcd.h"
-#include "../utils/smallest_prime_factor.h"
-
-/* Global data: list of primes up to the maximum prime needed so far. */
-static uint64_t *prime_list   = NULL;   /* array of primes, sorted ascending */
-static size_t   prime_cnt    = 0;        /* number of primes currently stored */
-
-/* Ensure that the prime list contains all primes ≤ limit.  If it
-   already contains at least limit, nothing is done.  A new list is
-   built with build_primes_upto, the old list is freed. */
-static void ensure_primes_upto(uint64_t limit)
-{
-    if (prime_cnt != 0 && prime_list[prime_cnt - 1] >= limit)
-        return;                     /* already sufficient */
-
-    uint64_t *new_primes;
-    size_t    new_cnt;
-    build_primes_upto(limit, &new_primes, &new_cnt);  /* allocates with malloc */
-
-    free(prime_list);              /* free old list (or NULL, no-op) */
-    prime_list = new_primes;
-    prime_cnt  = new_cnt;
-}
-
-/* Return the primorial (product of all primes ≤ p) for a given prime p.
-   The list of primes is assumed to contain p (ensure_primes_upto(p) must
-   have been called before).  The primorial is calculated by walking
-   through the prime list and multiplying until p is reached.  Since
-   seq_t may be an arbitrary‑precision class, we use the type directly
-   without any risk of UB. */
-static seq_t primorial_of_prime(uint64_t p)
-{
-    seq_t prod = 1;
-    for (size_t i = 0; i < prime_cnt; ++i)
-    {
-        prod *= (seq_t)prime_list[i];
-        if (prime_list[i] == p)
-            return prod;
-    }
-    /* Should never happen – rebuild if needed */
-    ensure_primes_upto(p);
-    prod = 1;
-    for (size_t i = 0; i < prime_cnt; ++i)
-    {
-        prod *= (seq_t)prime_list[i];
-        if (prime_list[i] == p)
-            return prod;
-    }
-    return prod;  /* fallback; in practice unreachable */
-}
-
-/* The requested OEIS sequence. */
 seq_t a(idx_t n)
 {
-    /* OEIS offset is 1.  For n==1 the definition yields 0. */
-    if (n == 1)
-        return 0;
-
-    uint64_t temp = (uint64_t)n;
-    seq_t    sum  = 0;   /* A373158(n)   */
-    seq_t    prod = 1;   /* A108951(n)   */
-
-    while (temp != 1)
-    {
-        uint64_t prime = smallest_prime_factor(temp);
-        int      exp   = 0;
-        while (temp % prime == 0)
-        {
-            temp /= prime;
-            ++exp;
-        }
-
-        ensure_primes_upto(prime);
-        seq_t prim = primorial_of_prime(prime);
-
-        sum += (seq_t)exp * prim;
-
-        /* Multiply prod by prim^exp.  For p^e, A108951 multiplies (p#)^e. */
-        for (int i = 0; i < exp; ++i)
-            prod *= prim;
+    uint64_t m = (uint64_t)n;
+    if (m == 1) return 0;
+    uint64_t pp[64]; unsigned pe[64]; int c = 0;
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        unsigned e = 0;
+        while (m % p == 0) { m /= p; e++; }
+        pp[c] = p; pe[c] = e; c++;
     }
-
-    seq_t g = gcd(prod, sum);
-    return sum / g;
+    uint64_t P = pp[c - 1];
+    unsigned char *s = (unsigned char *)calloc(P + 1, 1);
+    bn S = {0}, prim = {0}, t = {0};
+    bn_set_u64(&S, 0); bn_set_u64(&prim, 1);
+    int j = 0;
+    for (uint64_t q = 2; q <= P; q++) {
+        if (s[q]) continue;
+        for (uint64_t r = q * q; r <= P; r += q) s[r] = 1;
+        bn_mul_u64(&prim, q);
+        if (j < c && pp[j] == q) { bn_copy(&t, &prim); bn_mul_u64(&t, pe[j]); bn_add(&S, &S, &t); j++; }
+    }
+    /* strip gcd(S, P) */
+    unsigned E = 0;
+    for (int i = 0; i < c; i++) E += pe[i];
+    j = 0;
+    for (uint64_t q = 2; q <= P; q++) {
+        if (s[q]) continue;
+        while (j < c && pp[j] < q) { E -= pe[j]; j++; }   /* E = Sum_{p >= q} e_p */
+        for (unsigned k = 0; k < E && bn_mod_u32(&S, (uint32_t)q) == 0; k++) bn_divmod_u32(&S, (uint32_t)q);
+    }
+    seq_t res = bn_to_seq(&S);
+    free(s); bn_free(&S); bn_free(&prim); bn_free(&t);
+    return res;
 }

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + [n odd && n≥3] + [n mod 3 == 0 && n≥6]
  * Range:     u8 n <= 10005, u16 n <= 10005, u32 n <= 10005, u64 n <= 10005,
  *            u128 n <= 10005, big any n
- * Validated: standard, pass, 102 terms through n = 9953 (2026-11-01)
+ * Validated: full, pass, 10005 terms through n = 10005 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

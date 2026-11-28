@@ -7,7 +7,7 @@
  * Formula:   a(n) = A002144(n)^4 (fourth power of the n‑th prime ≡1 (mod 4))
  * Range:     u8 none, u16 n <= 2, u32 n <= 24, u64 n <= 3257, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 9554 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

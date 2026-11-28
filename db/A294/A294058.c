@@ -9,7 +9,7 @@
  * Formula:   a(n) = A287281(n) - A287280(n)
  * Range:     u8 none, u16 n <= 11, u32 n <= 16, u64 n <= 28, u128 n <= 51,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 985 (2026-11-03)
+ * Validated: full, pass, 991 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

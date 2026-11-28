@@ -8,9 +8,9 @@
  * Formula:   a(0) = 1; a(n) = least m not already in the sequence with rad(m)
  *            | A019565(n); computed by search (Hamming-style enumeration of
  *            the numbers built from the primes of A019565(n))
- * Range:     u8 n <= 51, u16 n <= 1471, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 51, u16 n <= 1439, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 82 terms through n = 9851 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

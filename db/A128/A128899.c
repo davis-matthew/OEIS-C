@@ -11,7 +11,7 @@
  *            successive triangular numbers. That is, for n > 0: * l...
  * Range:     u8 n <= 28, u16 n <= 67, u32 n <= 210, u64 n <= 667,
  *            u128 n <= 2416, big any n
- * Validated: standard, pass, 82 terms through n = 9766 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

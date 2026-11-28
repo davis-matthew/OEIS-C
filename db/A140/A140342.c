@@ -8,7 +8,7 @@
  *            a(1)=0, a(2)=0, a(3)=0, a(4)=0, a(5)=1
  * Range:     i8 n <= 11, i16 n <= 20, i32 n <= 40, i64 n <= 76, i128 n <= 152,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 951 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

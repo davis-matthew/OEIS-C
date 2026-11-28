@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of distinct prime residues of k^n (mod n) for
  *            k=0..n-1 (computed by brute‑force enumeration of all residues)
- * Range:     u8 n <= 429, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9720 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

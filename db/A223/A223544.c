@@ -7,9 +7,9 @@
  * Formula:   a(n) = r * k - 1 * where * r = floor((sqrt(8*n-7) + 1)/2), * k =
  *            n - r*(r-1)/2 (1 ≤ k ≤ r) * * The function computes the n‑th
  *            term of triangle T(n,k) = n*k - 1 * read by rows (offset 1)
- * Range:     u8 n <= 8, u16 n <= 1925, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 8, u16 n <= 2048, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 94 terms through n = 9148 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

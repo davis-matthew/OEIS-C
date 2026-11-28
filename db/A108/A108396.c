@@ -11,7 +11,7 @@
  *            overflow, and finally evaluates the result *...
  * Range:     u8 n <= 13, u16 n <= 26, u32 n <= 63, u64 n <= 151,
  *            u128 n <= 404, big any n
- * Validated: standard, pass, 67 terms through n = 6451 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7874 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

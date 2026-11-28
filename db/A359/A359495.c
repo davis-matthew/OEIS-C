@@ -10,7 +10,7 @@
  *            ⌊log₂(n)⌋ + 1 (k = 0 for n = 0)
  * Range:     i8 n <= 16383, i16 n <= 16383, i32 n <= 16383, i64 n <= 16383,
  *            i128 n <= 16383, big any n
- * Validated: standard, pass, 88 terms through n = 8982 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

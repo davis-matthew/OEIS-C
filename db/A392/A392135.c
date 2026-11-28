@@ -8,7 +8,7 @@
  *            5^j*t_j*(t_j+1)/2 - (2n+1)*Sum_{j>=1} t_j, t_j = floor(n/5^j)
  * Range:     u8 n <= 74, u16 n <= 7499, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9597 (2026-11-10)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            enumeration
  * Range:     u8 n <= 4, u16 n <= 84, u32 n <= 21844, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 122 terms through n = 9043 (2026-11-10)
+ * Validated: full, pass, 21846 terms through n = 21845 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

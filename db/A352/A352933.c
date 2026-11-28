@@ -7,9 +7,9 @@
  * Formula:   a(n) = A121216(n+1) - A121216(n); A121216 is built by greedy
  *            search: b(1)=1, b(2)=2, b(n)=smallest unused positive integer
  *            coprime to b(n-2)
- * Range:     i8 n <= 450, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 123, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9926 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

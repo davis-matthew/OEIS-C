@@ -7,7 +7,7 @@
  * Formula:   a(n) = Fibonacci(n) if n is a perfect cube, else 0
  * Range:     u8 n <= 26, u16 n <= 26, u32 n <= 63, u64 n <= 124,
  *            u128 n <= 215, big any n
- * Validated: standard, pass, 90 terms through n = 4051 (2026-11-01)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

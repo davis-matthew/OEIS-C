@@ -11,7 +11,7 @@
  *            the function returns 0, behaviour is irrelevant.)
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 33, u64 n <= 70, u128 n <= 142,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 904 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1003 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

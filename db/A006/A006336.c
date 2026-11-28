@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) + a([n/phi]), a(1) = 1, where phi = (1+sqrt(5))/2
  * Range:     u8 n <= 17, u16 n <= 62, u32 n <= 324, u64 n <= 3004,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 64 terms through n = 9406 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

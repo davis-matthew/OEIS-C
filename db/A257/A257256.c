@@ -9,7 +9,7 @@
  * Formula:   a(n) = A219178(n) - A000959(n)
  * Range:     u8 n <= 14, u16 n <= 767, u32 n <= 767, u64 n <= 767,
  *            u128 n <= 767, big any n
- * Validated: standard, pass, 75 terms through n = 734 (2026-11-03)
+ * Validated: full, pass, 767 terms through n = 767 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

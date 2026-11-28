@@ -10,9 +10,9 @@
  *            prime exists. The function searches primes * in increasing order
  *            and stops when a candidate cannot be smaller * than the current
  *            best. It uses the provided utilities for * genera...
- * Range:     u8 n <= 8, u16 n <= 517, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 8, u16 n <= 245, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 73 terms through n = 1992 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

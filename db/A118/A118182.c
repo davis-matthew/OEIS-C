@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} (3^k)^(n-2*k)
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 12, u64 n <= 17, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 118 (2026-11-01)
+ * Validated: full, pass, 126 terms through n = 125 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

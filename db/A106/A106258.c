@@ -8,7 +8,7 @@
  *            4*(2*n-1)*a(n-1) + 8*(n-1)*a(n-2)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 10, u64 n <= 21, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 191 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

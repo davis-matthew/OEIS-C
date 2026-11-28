@@ -10,7 +10,7 @@
  *            part equal to 1 (lexicographic order)
  * Range:     u8 n <= 1462, u16 n <= 10206, u32 n <= 10206, u64 n <= 10206,
  *            u128 n <= 10206, big any n
- * Validated: standard, pass, 99 terms through n = 9582 (2026-11-07)
+ * Validated: full, pass, 10206 terms through n = 10206 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

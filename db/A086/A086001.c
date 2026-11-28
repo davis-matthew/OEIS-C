@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest k ≥ 1 such that for p = prime(n) p*(1 +
  *            2*Ord(4,p)*k) is a composite base‑2 pseudoprime. Offset: 2 (a(2)
  *            is the first term listed)
- * Range:     u8 none, u16 n <= 22, u32 n <= 1136, u64 n <= 10001,
- *            u128 n <= 10001, big any n
- * Validated: standard, pass, 105 terms through n = 9158 (2026-11-03)
+ * Range:     u8 none, u16 n <= 22, u32 n <= 165, u64 n <= 4630,
+ *            u128 n <= 4527, big n <= 1877
+ * Validated: full, timeout, 1876 terms through n = 1877 (2026-11-20)
  * Helpers:   factorize, is_prime_u64, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

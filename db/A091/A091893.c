@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of partitions of n into parts that all have the
  *            same number of 1-bits in their binary representation
  * Range:     u8 n <= 31, u16 n <= 115, u32 n <= 392, u64 n <= 1472,
- *            u128 n <= 5434, big any n
- * Validated: standard, pass, 72 terms through n = 9889 (2026-11-03)
+ *            u128 n <= 5434, big n <= 5547
+ * Validated: full, timeout, 5547 terms through n = 5547 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

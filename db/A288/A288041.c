@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   Numbers k such that
  *            prime(k)+prime(k+1)+prime(k+2)+prime(k+3)+prime(k+4) is prime
- * Range:     u8 n <= 8, u16 n <= 834, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 431, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9232 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            m_{i+1} = 0. The DP below computes the number of ways...
  * Range:     u8 n <= 27, u16 n <= 76, u32 n <= 235, u64 n <= 787,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 916 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n - 1 + ceil((n*n - 2)/2) Equivalent to: if n even: a(n)
  *            = (n*n + 2*n - 4)/2 if n odd : a(n) = (n*n + 2*n - 3)/2
- * Range:     u8 n <= 15, u16 n <= 360, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 86 terms through n = 791 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

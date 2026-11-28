@@ -9,7 +9,7 @@
  *            base-3(n) )
  * Range:     u8 n <= 29524, u16 n <= 29524, u32 n <= 29524, u64 n <= 29524,
  *            u128 n <= 29524, big any n
- * Validated: standard, pass, 103 terms through n = 9724 (2026-11-01)
+ * Validated: full, pass, 29524 terms through n = 29524 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            A023900(A276086(n)); a(0) = 1)
  * Range:     i8 n <= 245, i16 n <= 32585, i32 n <= 32768, i64 n <= 32768,
  *            i128 n <= 32768, big any n
- * Validated: standard, pass, 96 terms through n = 9582 (2026-11-08)
+ * Validated: full, pass, 32769 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

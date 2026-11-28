@@ -11,7 +11,7 @@
  *            balance condition holds
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 25, u128 n <= 50,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 258 (2026-11-01)
+ * Validated: full, pass, 260 terms through n = 260 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

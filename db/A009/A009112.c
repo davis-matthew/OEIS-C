@@ -10,9 +10,9 @@
  *            enumerating all primitive Pythagorean triples (m,n) and then
  *            repeatedly inserting k²·area_primitive into a min‑heap; the heap
  *            always yields the next smallest unique area
- * Range:     u8 none, u16 none, u32 n <= 2390, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9951 (2026-11-03)
+ * Range:     u8 none, u16 none, u32 n <= 739, u64 n <= 10000, u128 n <= 10000,
+ *            big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

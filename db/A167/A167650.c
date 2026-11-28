@@ -11,7 +11,7 @@
  *            generating function in the OEIS entry
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 467 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -45,7 +45,8 @@ seq_t a(idx_t n) {
         buf       = seq_alloc_array(1);
         buf_cap   = 1;
         last_computed = 0;
-    } else if (buf_cap <= n) {
+    }
+    if (buf_cap <= n) {
         seq_t *newbuf = seq_alloc_array(n + 1);
         for (idx_t i = 0; i <= last_computed; ++i) newbuf[i] = buf[i];
         free_seq_array(buf);

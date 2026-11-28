@@ -8,7 +8,7 @@
  * Formula:   a(n) = A064989(A263273(A003961(n)))
  * Range:     u8 n <= 53, u16 n <= 2186, u32 n <= 6560, u64 n <= 6560,
  *            u128 n <= 6560, big any n
- * Validated: standard, pass, 89 terms through n = 6047 (2026-11-01)
+ * Validated: full, pass, 6560 terms through n = 6560 (2026-11-20)
  * Helpers:   factor_u64, is_prime, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            ((n-1)/2)*C(n-1)*(1 - hypergeom([-1/2,-n],[n-1],-4)))
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 27, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 962 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

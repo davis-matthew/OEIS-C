@@ -11,7 +11,7 @@
  *            all window paths reach the same node at level n, tha...
  * Range:     u8 n <= 10028, u16 n <= 10028, u32 n <= 10028, u64 n <= 10028,
  *            u128 n <= 10028, big any n
- * Validated: standard, pass, 137 terms through n = 8815 (2026-11-08)
+ * Validated: full, pass, 10029 terms through n = 10028 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            |difference|
  * Range:     u8 n <= 9, u16 n <= 108, u32 n <= 177, u64 n <= 177,
  *            u128 n <= 177, big any n
- * Validated: standard, pass, 75 terms through n = 170 (2026-11-07)
+ * Validated: full, pass, 178 terms through n = 177 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

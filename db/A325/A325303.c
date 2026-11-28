@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n+1) = -∑_{d|n} a(n/d) * a(d)
  * Range:     i8 n <= 9, i16 n <= 17, i32 n <= 33, i64 n <= 65, i128 n <= 129,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 2513 (2026-11-03)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

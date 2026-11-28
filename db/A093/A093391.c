@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(n/16) + floor((n+1)/16) + floor((n+2)/16) +
  *            floor((n+3)/16)
- * Range:     u8 n <= 301, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 100 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

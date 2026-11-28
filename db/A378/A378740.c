@@ -13,7 +13,7 @@
  *            needed. Each k with d = A378664(k) < k/spf(k) is kept, al...
  * Range:     u8 n <= 3, u16 n <= 31, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 65 terms through n = 8954 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

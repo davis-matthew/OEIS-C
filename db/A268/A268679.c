@@ -7,9 +7,9 @@
  * Formula:   a(n) = A268389(A001969(1+n)); A001969(1+n) = 2n+1 if popcount(n)
  *            is odd, else 2n; A268389(m) = largest k with (X+1)^k dividing
  *            the GF(2)[X] polynomial encoded by m
- * Range:     u8 n <= 666, u16 n <= 32767, u32 n <= 32768, u64 n <= 32768,
+ * Range:     u8 n <= 127, u16 n <= 32767, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 136 terms through n = 8827 (2026-11-07)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

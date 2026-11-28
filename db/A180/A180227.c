@@ -8,9 +8,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, tabl
  * Formula:   not stated
- * Range:     i8 n <= 2274, i16 n <= 10011, i32 n <= 10011, i64 n <= 10011,
+ * Range:     i8 n <= 593, i16 n <= 10011, i32 n <= 10011, i64 n <= 10011,
  *            i128 n <= 10011, big any n
- * Validated: standard, pass, 82 terms through n = 8169 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

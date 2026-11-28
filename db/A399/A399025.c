@@ -8,9 +8,9 @@
  * Formula:   a(2*n+2) = (1/3)*(n^2+2*n+3)*(n+1)^2 a(2*n+1) =
  *            (1/6)*n*(n+1)*(2*n^2+2*n+5) (n ≥ 0, here n is the index in the
  *            sequence, starting from 1)
- * Range:     u8 n <= 10, u16 n <= 42, u32 n <= 446, u64 n <= 1000,
+ * Range:     u8 n <= 10, u16 n <= 42, u32 n <= 430, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 65 terms through n = 904 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

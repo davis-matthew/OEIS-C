@@ -9,7 +9,7 @@
  *            A276086(n))
  * Range:     u8 n <= 19, u16 n <= 85, u32 n <= 416, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 93 terms through n = 2102 (2026-11-08)
+ * Validated: full, pass, 2310 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

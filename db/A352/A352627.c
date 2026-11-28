@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of quadruples (a,b,c,d) of non‑negative integers
  *            satisfying a^2 + 2*b^2 + c^4 + 4*d^4 + c^2*d^2 = n
  * Range:     u8 n <= 67, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9284 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7936
+ * Validated: full, timeout, 7937 terms through n = 7936 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

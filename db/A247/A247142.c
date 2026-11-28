@@ -9,7 +9,7 @@
  *            root‑mean‑square is an integer
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 59, u64 n <= 1249,
  *            u128 n <= 1249, big any n
- * Validated: standard, pass, 90 terms through n = 1206 (2026-11-01)
+ * Validated: full, pass, 1249 terms through n = 1249 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            Product_{k=0..m} (1-q^(2k+1))^2
  * Range:     u8 n <= 16, u16 n <= 46, u32 n <= 145, u64 n <= 497,
  *            u128 n <= 1811, big any n
- * Validated: standard, pass, 62 terms through n = 9029 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            v_{prime(k+1)}(n))), a(0)=1
  * Range:     u8 n <= 16, u16 n <= 58, u32 n <= 418, u64 n <= 2308,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 84 terms through n = 9514 (2026-11-10)
+ * Validated: full, pass, 11551 terms through n = 11550 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

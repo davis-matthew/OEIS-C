@@ -9,7 +9,7 @@
  *            row‑wise. The function lazily generates the terms as requested
  * Range:     u8 n <= 22438, u16 n <= 22438, u32 n <= 22438, u64 n <= 22438,
  *            u128 n <= 22438, big any n
- * Validated: standard, pass, 127 terms through n = 9176 (2026-11-01)
+ * Validated: full, pass, 22438 terms through n = 22438 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

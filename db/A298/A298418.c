@@ -9,7 +9,7 @@
  *            >= a(n) + n + 1 c(n) = a(n) + b(n) The function returns c(n)
  * Range:     u8 n <= 48, u16 n <= 1001, u32 n <= 1001, u64 n <= 1001,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 72 terms through n = 990 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1001 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

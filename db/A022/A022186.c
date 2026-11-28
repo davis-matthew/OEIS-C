@@ -4,82 +4,36 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = Gaussian binomial coefficient [r,k]_{22} where r is the
- *            row satisfying r*(r+1)/2 ≤ n < (r+1)*(r+2)/2 and k = n -
- *            r*(r+1)/2. The sequence is obtained by flattening the triangle
- *            of [n,k]_{22} left‑to‑right
- * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 22, u64 n <= 38, u128 n <= 70,
+ * Formula:   [n,k]_q = [n-1,k-1]_q + q^k [n-1,k]_q, [n,0] = [n,n] = 1; row n, k = 0..n
+ * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 22, u64 n <= 38, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 1325 (2026-11-01)
- * Helpers:   gcd, ipow_idx
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
-#include <stdlib.h>
 #include <stdint.h>
-#include "../utils/gcd.h"
-#include "../utils/ipow_idx.h"
+#include "../utils/mem.h"
 
-/* Compute [n,k]_{q} for q = 22. */
-static seq_t gaussian_binom(idx_t n, idx_t k)
-{
-    if (k == 0 || k == n)
-        return (seq_t)1;
-
-    const seq_t q = (seq_t)22;
-    seq_t result = (seq_t)1;
-
-    for (idx_t i = 1; i <= k; ++i)
-    {
-        /* numerator = q^(n+1-i) - 1 */
-        seq_t num = ipow_idx(q, n + 1 - i);
-        num -= (seq_t)1;
-
-        /* denominator = q^i - 1 */
-        seq_t den = ipow_idx(q, i);
-        den -= (seq_t)1;
-
-        /* Cancel common factors between result and the denominator. */
-        seq_t g = gcd(result, den);
-        if (g != (seq_t)1) {
-            result /= g;
-            den /= g;
-        }
-
-        /* Cancel remaining common factors between numerator and denominator. */
-        g = gcd(num, den);
-        if (g != (seq_t)1) {
-            num /= g;
-            den /= g;
-        }
-
-        /* Multiply the reduced numerator and divide by the reduced denominator. */
-        result = (result * num) / den;   /* den is 1 after cancellations. */
-    }
-
-    return result;
-}
-
-/* Find the row r such that r*(r+1)/2 ≤ n < (r+1)*(r+2)/2. */
-static idx_t find_row(idx_t n)
-{
-    idx_t r = 0;
-    while ((r + 1) * (r + 2) / 2 <= n)
-        ++r;
-    return r;
-}
-
-/* Public function required by the test harness. */
+/* Row r of the q-Pascal triangle from [i,k] = [i-1,k-1] + q^k [i-1,k]
+   (additions and multiplications only: exact mod 2^w in fixed widths, exact
+   in the big build). */
 seq_t a(idx_t n)
 {
-    if (n == 0)
-        return (seq_t)1;
-
-    idx_t r = find_row(n);
-    idx_t prev_terms = r * (r + 1) / 2;
-    idx_t k = n - prev_terms;
-
-    return gaussian_binom(r, k);
+    const int64_t Q = 22;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2;
+    seq_t *T = mem_new(seq_t, r + 1), *qp = mem_new(seq_t, r + 1);
+    qp[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) qp[i] = qp[i - 1] * (seq_t)Q;
+    T[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) {
+        T[i] = 1;
+        for (uint64_t j = i - 1; j >= 1; j--) T[j] = T[j - 1] + qp[j] * T[j];
+    }
+    seq_t v = T[k];
+    mem_free(T); mem_free(qp);
+    return v;
 }

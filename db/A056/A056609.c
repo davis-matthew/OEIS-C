@@ -8,9 +8,9 @@
  * Formula:   a(n) = rad(n!)/rad(A001142(n)) * a(n) is the unique prime p <= n
  *            missing in the prime factorization * of the nth row of Pascal's
  *            triangle, otherwise 1
- * Range:     u8 n <= 285, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 254, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 106 terms through n = 929 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

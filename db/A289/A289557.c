@@ -8,7 +8,7 @@
  * Formula:   a(0)=1; a(n)=a(n-1)*12*(12*n-5)*(12*n-11)/(n*n) for n>=1
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 6, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 245 (2026-11-03)
+ * Validated: full, pass, 310 terms through n = 309 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

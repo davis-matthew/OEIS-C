@@ -9,7 +9,7 @@
  * Formula:   a(n) = -4 if p=2; -p if p≡3 (mod 4); -4p if p≡1 (mod 4)
  * Range:     i8 n <= 11, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 62 terms through n = 940 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

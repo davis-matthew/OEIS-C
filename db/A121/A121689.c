@@ -7,7 +7,7 @@
  * Formula:   a(n) = \sum_{k=0}^{n} \binom{k^2}{\,n-k\,} (OEIS A121689)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 25, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 612 (2026-11-03)
+ * Validated: full, pass, 614 terms through n = 613 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

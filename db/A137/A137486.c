@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(n)^(22)
  * Range:     u8 none, u16 none, u32 n <= 1, u64 n <= 4, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest square that extends the n‑th decimal palindrome
  *            by at least one digit. The palindrome is taken in natural order
  *            starting at 1: 1,2,…,9,11,22,…,99,101,111,… etc
- * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 36, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 13, u32 n <= 208, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 52 terms through n = 9917 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

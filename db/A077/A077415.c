@@ -5,9 +5,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*(n+2)*(n-2)/3
- * Range:     u8 n <= 9, u16 n <= 58, u32 n <= 2187, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 58, u32 n <= 1625, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9783 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

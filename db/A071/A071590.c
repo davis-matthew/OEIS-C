@@ -9,7 +9,7 @@
  *            discarded)
  * Range:     u8 n <= 67, u16 n <= 5400, u32 n <= 5400, u64 n <= 5400,
  *            u128 n <= 5400, big any n
- * Validated: standard, pass, 79 terms through n = 5070 (2026-11-01)
+ * Validated: full, pass, 5400 terms through n = 5400 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

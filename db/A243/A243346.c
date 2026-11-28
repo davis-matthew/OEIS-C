@@ -12,7 +12,7 @@
  *            nonsquare‑free tables on demand
  * Range:     u8 n <= 90, u16 n <= 5630, u32 n <= 8189, u64 n <= 8189,
  *            u128 n <= 8189, big any n
- * Validated: standard, pass, 87 terms through n = 7452 (2026-11-03)
+ * Validated: full, pass, 8189 terms through n = 8189 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  * Formula:   Generate palindromic dates in DDMMYYYY format after Jan 1 1000
  * Range:     u8 none, u16 none, u32 n <= 335, u64 n <= 335, u128 n <= 335,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 334 (2026-11-03)
+ * Validated: full, pass, 335 terms through n = 335 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

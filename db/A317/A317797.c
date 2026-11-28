@@ -8,9 +8,9 @@
  * Formula:   a(n) = ∏_{p^e||n} f(p,e) where f(2,e) = 2^(2e+1) - 1 f(p,e) =
  *            ((p^(e+1)-1)/(p-1))^2 if p ≡ 1 (mod 4) f(p,e) =
  *            (p^(2e+2)-1)/(p^2-1) if p ≡ 3 (mod 4)
- * Range:     u8 n <= 6, u16 n <= 18, u32 n <= 1712, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 18, u32 n <= 262, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9854 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

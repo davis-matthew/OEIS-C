@@ -12,7 +12,7 @@
  *            sequence * incrementally and memoises previ...
  * Range:     u8 n <= 59, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 71 terms through n = 7428 (2026-11-03)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1, a(2) = 15; a(n) = 16*a(n-1) - a(n-2) (n ≥ 3)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 176 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

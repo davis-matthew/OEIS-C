@@ -9,7 +9,7 @@
  *            a(p^e)=(p-1)*p^(6e-4)*(p^3-(-1)^(3*(p-1)/2)) for odd prime p
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 40, u64 n <= 1626,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 45 terms through n = 1953 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

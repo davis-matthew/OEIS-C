@@ -5,96 +5,46 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabf
- * Formula:   not stated
- * Range:     u8 n <= 11, u16 n <= 37, u32 n <= 172, u64 n <= 631,
+ * Formula:   rows n = 0, 1: 1; row n >= 2, k = 0..n-2: T(n,k) = [k=0] Catalan(n-1) +
+ *            Sum_{j=k..n-2} (-1)^(j-k) (j+3) C(j,k) C(2n-j-2,n) / (n+1) (exact)
+ * Range:     u8 n <= 16, u16 n <= 56, u32 n <= 172, u64 n <= 631,
  *            u128 n <= 2347, big any n
- * Validated: standard, pass, 78 terms through n = 9926 (2026-11-03)
- * Helpers:   binomial, catalan, mem
+ * Validated: full, pass, 11177 terms through n = 11176 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/*  OEIS A135333
-    T(n,k) = d(0,k)*Catalan(n-1)
-             + Σ_{j=k}^{n-2} (-1)^(j-k)(j+3)C(j,k)C(2n-j-2,n)/(n+1)
-    a(n) is the flattened triangle read by rows.
-    a(0)=1, a(1)=1, a(2)=2, …
-    The function builds the triangle row by row, caching the values.
-*/
-
+#include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include <stddef.h>
-#include "../utils/binomial.h"
-#include "../utils/catalan.h"
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
 
-static seq_t *cache     = NULL;           /* cached values of a(n) */
-static size_t cache_len = 0;              /* number of values stored */
-static size_t cache_cap = 0;              /* allocated capacity */
-static idx_t  next_row   = 0;              /* next row to compute */
-
-/* Ensure the cache can hold at least 'needed' elements. */
-static void ensure_cache(size_t needed)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    if (needed <= cache_cap) return;
-    size_t new_cap = cache_cap ? cache_cap << 1 : 64;
-    while (new_cap < needed) new_cap <<= 1;
-    seq_t *new_cache = mem_resize(seq_t, cache, new_cap);
-    if (!new_cache) return;  /* on OOM we silently abort future work */
-    cache = new_cache;
-    cache_cap = new_cap;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-/* Compute the triangle row 'n' and append its entries to the cache. */
-static void compute_row(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* Number of terms to add for this row. */
-    idx_t add_terms = (n < 3) ? 1 : (n - 1);
-    ensure_cache(cache_len + (size_t)add_terms);
-
-    if (n == 0) {
-        cache[cache_len++] = (seq_t)1;                /* T(0,0) */
-    } else if (n == 1) {
-        cache[cache_len++] = (seq_t)1;                /* T(1,0) */
-    } else if (n == 2) {
-        cache[cache_len++] = (seq_t)2;                /* T(2,0) */
-    } else {
-        /* Rows n >= 3 contain n-1 entries, k = 0 .. n-2. */
-        for (idx_t k = 0; k < n - 1; ++k) {
-            seq_t sum_pos = 0;
-            seq_t sum_neg = 0;
-
-            for (idx_t j = k; j <= n - 2; ++j) {
-                seq_t bin_jk = binomial(j, k);
-                seq_t bin_jn = binomial(2 * n - j - 2, n);
-                seq_t term   = bin_jk * bin_jn;
-                term *= (seq_t)(j + 3);
-
-                if ((j - k) & 1)
-                    sum_neg += term;
-                else
-                    sum_pos += term;
-            }
-
-            seq_t denom = (seq_t)(n + 1);
-            seq_t value = (sum_pos - sum_neg) / denom;
-
-            if (k == 0)
-                value += catalan(n - 1);
-
-            cache[cache_len++] = value;
-        }
+    uint64_t N = (uint64_t)idx;
+    if (N <= 1) return 1;
+    uint64_t n = 2, cum = 2;
+    while (cum + n - 1 <= N) { cum += n - 1; n++; }
+    uint64_t k = N - cum;
+    bn pos = {0}, neg = {0}, t = {0}, u = {0};
+    bn_set_u64(&pos, 0); bn_set_u64(&neg, 0);
+    for (uint64_t j = k; j + 2 <= n; j++) {
+        binom(&t, j, k); binom(&u, 2 * n - j - 2, n);
+        bn_mul(&t, &t, &u); bn_mul_u64(&t, j + 3);
+        if ((j - k) & 1) bn_add(&neg, &neg, &t); else bn_add(&pos, &pos, &t);
     }
-}
-
-/* Public entry point requested by the harness. */
-seq_t a(idx_t n)
-{
-    /* Generate rows until we have at least n+1 cached terms. */
-    while (cache_len <= n) {
-        compute_row(next_row);
-        ++next_row;
-    }
-    return cache[n];
+    bn_sub(&pos, &pos, &neg);
+    bn_divmod_u32(&pos, (uint32_t)(n + 1));
+    if (k == 0) { binom(&t, 2 * n - 2, n - 1); bn_divmod_u32(&t, (uint32_t)n); bn_add(&pos, &pos, &t); }
+    seq_t v = bn_to_seq(&pos);
+    bn_free(&pos); bn_free(&neg); bn_free(&t); bn_free(&u);
+    return v;
 }

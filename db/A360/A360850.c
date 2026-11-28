@@ -5,58 +5,65 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) is read by antidiagonals from the table * T(m,n) =
- *            Σ_{j=1}^{min(m,n)} j!² · C(m,j) · C(n,j) · (1 + (m+n)/2 – j)
- *            (OEIS A360850) * * For a given index n (1‑based) we first
- *            determine the anti‑diagonal * containing the nth term, then
- *            compute T(m,n) exactly using the * definition above. All
- *            arith...
+ * Formula:   T(m,n) = Sum_{j=1..min(m,n)} j!^2 C(m,j) C(n,j) (1 + (m+n)/2 - j)
  * Range:     u8 n <= 17, u16 n <= 48, u32 n <= 112, u64 n <= 311,
  *            u128 n <= 799, big any n
- * Validated: standard, pass, 71 terms through n = 1123 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-26)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/binomial.h"
+#include "../utils/mem.h"
 
-seq_t a(idx_t n)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(int64_t ni, int64_t ki)
 {
-    if (n < 1) return 0;            /* outside the offset – not used */
-
-    /* Find smallest s such that (s-1)*s/2 >= n  (s is the diagonal sum) */
-    idx_t s = 1;
-    while ((unsigned __int128)(s - 1) * s / 2 < n)
-        ++s;
-
-    /* Number of terms before this diagonal */
-    idx_t prev_total = (idx_t)((unsigned __int128)(s - 2) * (s - 1) / 2);
-
-    /* Zero‑based offset within the diagonal */
-    idx_t d  = n - prev_total - 1;
-    idx_t m  = 1 + d;      /* first index in the diagonal starts at 1    */
-    idx_t k  = s - m;      /* second index follows from the sum s        */
-
-    idx_t min_mk = m < k ? m : k;
-    seq_t result = 0;
-
-    /* Incrementally compute j! for j = 1 .. min(m,k) */
-    seq_t fact = 1;
-    for (idx_t j = 1; j <= min_mk; ++j)
-    {
-        fact *= (seq_t)j;            /* fact = j!          */
-        seq_t fj   = fact;           /* j!                */
-        seq_t term = fj * fj;        /* j!²              */
-        term *= binomial(m, j);         /* × C(m,j)         */
-        term *= binomial(k, j);         /* × C(k,j)         */
-        /* The constant factor (1 + (m+k)/2 - j) = (m + k - 2j + 2)/2 */
-        seq_t num = (seq_t)(m + k - 2 * j + 2);   /* numerator */
-        term *= num;                 /* multiply by num   */
-        term /= 2;                   /* divide by 2       */
-        result += term;              /* accumulate sum   */
+    if (ni < 0 || ki < 0 || ki > ni) return 0;
+    uint64_t n = (uint64_t)ni, k = (uint64_t)ki;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
+    return PC[n * (R + 1) + k];
+}
 
-    return result;
+/* Sum_{j=1..min(m,n)} j!^2 C(m,j) C(n,j) (1 + (m+n)/2 - j): the j = 1 term is
+   m n (m+n)/2 (m n (m+n) is even), the others carry j!^2/2 (products only) */
+static seq_t T850(uint64_t m, uint64_t n)
+{
+    unsigned __int128 mn = (unsigned __int128)m * n * (m + n);
+    seq_t s = (seq_t)(mn / 2);
+    for (uint64_t j = 2; j <= (m < n ? m : n); j++) {
+        seq_t f = 1;
+        for (uint64_t i = 2; i <= j; i++) f *= (seq_t)i;
+        f *= f;                                                        /* j!^2 */
+        uint64_t w = 2 + m + n - 2 * j;                                /* 2 (1 + (m+n)/2 - j) */
+        seq_t h = 1;
+        for (uint64_t i = 3; i <= j; i++) h *= (seq_t)i;               /* j!/2 */
+        seq_t g = 1;
+        for (uint64_t i = 2; i <= j; i++) g *= (seq_t)i;               /* j! */
+        s += h * g * C((int64_t)m, (int64_t)j) * C((int64_t)n, (int64_t)j) * (seq_t)w;
+        (void)f;
+    }
+    return s;
+}
+
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, d = 1;
+    while (d * (d + 1) / 2 < N) d++;
+    uint64_t m = N - d * (d - 1) / 2, n = d + 1 - m;    /* T is symmetric, m, n >= 1 */
+    return T850(m, n);
 }

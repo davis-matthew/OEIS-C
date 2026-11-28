@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor(n*(n+1)/4) - 1 for n ≥ 9, with a(0) = 1, a(1) = 1,
  *            a(2) = 1, a(3) = 2, a(4) = 3, a(5) = 4, a(6) = 7, a(7) = 11,
  *            a(8) = 16
- * Range:     u8 n <= 15, u16 n <= 307, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 864 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

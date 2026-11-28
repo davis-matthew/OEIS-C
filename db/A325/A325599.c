@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A325597(n+1) - A325597(n); A325597 is built by search:
  *            a(n) = least number not 2a(m)+a(m-1) for any m < n
- * Range:     u8 n <= 155, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 101, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9937 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

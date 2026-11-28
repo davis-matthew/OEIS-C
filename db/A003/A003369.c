@@ -9,7 +9,7 @@
  *            (B+1)^7. B is doubled until a(n) is covered
  * Range:     u8 n <= 2, u16 n <= 10, u32 n <= 269, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 48 terms through n = 9978 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

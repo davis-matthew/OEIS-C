@@ -11,7 +11,7 @@
  *            n≥7. Hence a(n)=a(n-3) for n≥7, yielding the 3‑per...
  * Range:     u8 n <= 10005, u16 n <= 10005, u32 n <= 10005, u64 n <= 10005,
  *            u128 n <= 10005, big any n
- * Validated: standard, pass, 102 terms through n = 8922 (2026-11-01)
+ * Validated: full, pass, 10005 terms through n = 10005 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

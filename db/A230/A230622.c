@@ -10,7 +10,7 @@
  *            4i)^n = a_n + b_n i, where a(n) = min(|a_n|, |b_n|)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 15, u64 n <= 32, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 57918*a(n-34) - 327*a(n-68) + a(n-102) for n>=104
  * Range:     u8 n <= 17, u16 n <= 33, u32 n <= 68, u64 n <= 136,
  *            u128 n <= 256, big any n
- * Validated: standard, pass, 54 terms through n = 250 (2026-11-03)
+ * Validated: full, pass, 257 terms through n = 256 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

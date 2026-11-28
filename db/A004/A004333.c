@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(4*n, n-3) = Product_{i=1..n-3} (3*n+3+i)/i
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

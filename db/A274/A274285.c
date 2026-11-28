@@ -9,7 +9,7 @@
  *            products below a doubling limit, then sort and dedupe
  * Range:     u8 n <= 30, u16 n <= 310, u32 n <= 1817, u64 n <= 1817,
  *            u128 n <= 1817, big any n
- * Validated: standard, pass, 72 terms through n = 1810 (2026-11-08)
+ * Validated: full, pass, 1817 terms through n = 1817 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

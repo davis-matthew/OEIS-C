@@ -7,7 +7,7 @@
  * Formula:   a(n) = 120*6^n - 240*5^n + 150*4^n - 30*3^n + 2^n
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 9, u64 n <= 22, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 1267 (2026-11-01)
+ * Validated: full, pass, 1283 terms through n = 1282 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

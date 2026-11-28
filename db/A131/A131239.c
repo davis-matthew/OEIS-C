@@ -10,7 +10,7 @@
  *            standard elementary definition
  * Range:     u8 n <= 48, u16 n <= 160, u32 n <= 609, u64 n <= 2241,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 94 terms through n = 4587 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  *            +(-5*n+1)*a(n-1) +9*(n-1)*a(n-2) +12*(-n+2)*a(n-3)
  *            +2*(4*n-11)*a(n-4) +2*(-2*n+7)*a(n-5)=0 with a(0)=1, a(1)=1,
  *            a(2)=1, a(3)=2, a(4)=5
- * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 24, u64 n <= 44, u128 n <= 83,
+ * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 24, u64 n <= 44, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1989 (2026-11-03)
+ * Validated: full, pass, 2029 terms through n = 2028 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

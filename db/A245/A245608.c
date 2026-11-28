@@ -8,9 +8,9 @@
  * Formula:   a(n) = A048673(A245606(n)); A245606(1)=1, A245606(2m) = 1 +
  *            A003961(A245606(m)), A245606(2m+1) = A003961(1 + A245606(m));
  *            A048673(m) = (A003961(m)+1)/2
- * Range:     u8 n <= 22, u16 n <= 341, u32 n <= 5498, u64 n <= 10001,
+ * Range:     u8 n <= 22, u16 n <= 235, u32 n <= 5498, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 91 terms through n = 9648 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = largest digit of n! when written in base n (decimal
  *            value)
- * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9911 (2026-11-01)
+ * Range:     u8 n <= 256, u16 n <= 7007, u32 n <= 6939, u64 n <= 7028,
+ *            u128 n <= 7000, big n <= 6978
+ * Validated: full, timeout, 6978 terms through n = 6978 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

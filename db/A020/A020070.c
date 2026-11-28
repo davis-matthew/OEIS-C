@@ -8,9 +8,9 @@
  *            floor( ∏_{k=0}^{n-1} (8k+7) / 8^n ) Since all numerator factors
  *            are odd, the denominator is a power of two. The result is the
  *            product shifted right by 3*n bits (division by 8^n)
- * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 20, u128 n <= 25,
+ * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 20, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 421 (2026-11-01)
+ * Validated: full, pass, 446 terms through n = 445 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

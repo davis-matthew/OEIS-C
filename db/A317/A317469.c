@@ -8,7 +8,7 @@
  *            walk of A317467 (simulation of the walk, then scan for gaps)
  * Range:     u8 n <= 223, u16 n <= 13756, u32 n <= 13756, u64 n <= 13756,
  *            u128 n <= 13756, big any n
- * Validated: standard, pass, 87 terms through n = 9786 (2026-11-08)
+ * Validated: full, pass, 13756 terms through n = 13756 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

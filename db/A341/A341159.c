@@ -7,8 +7,8 @@
  * Keywords:  nonn, base
  * Formula:   not stated
  * Range:     u8 n <= 184, u16 n <= 1055, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 87 terms through n = 9666 (2026-11-03)
+ *            u128 n <= 20000, big n <= 6168
+ * Validated: full, timeout, 6148 terms through n = 6168 (2026-11-20)
  * Helpers:   is_palindrome_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

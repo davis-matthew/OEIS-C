@@ -8,7 +8,7 @@
  *            order
  * Range:     u8 n <= 1, u16 n <= 21, u32 n <= 838, u64 n <= 864,
  *            u128 n <= 864, big any n
- * Validated: full, pass, 864 terms through n = 864 (2026-11-03)
+ * Validated: full, pass, 864 terms through n = 864 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

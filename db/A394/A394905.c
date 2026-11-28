@@ -9,7 +9,7 @@
  * Formula:   a(n) = min { k > n : d_H(n, k) = R(n) and R(k) > R(n) }
  * Range:     u8 n <= 84, u16 n <= 500, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 81 terms through n = 462 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            representation of k and the Lucas representation of k contain
  *            the same * number of summands. The sequence is indexed with
  *            offset 1
- * Range:     u8 n <= 59, u16 n <= 8000, u32 n <= 8000, u64 n <= 8000,
+ * Range:     u8 n <= 71, u16 n <= 8000, u32 n <= 8000, u64 n <= 8000,
  *            u128 n <= 8000, big any n
- * Validated: standard, pass, 75 terms through n = 7936 (2026-11-03)
+ * Validated: full, pass, 8000 terms through n = 8000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

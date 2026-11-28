@@ -4,48 +4,31 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = abs(a(n-1) – 3*a(n-2)), a(1) = a(2) = 1, n ≥ 1
- * Range:     u8 n <= 14, u16 n <= 26, u32 n <= 50, u64 n <= 98, u128 n <= 195,
+ * Formula:   a(1) = a(2) = 1, a(n) = |a(n-1) - 3 a(n-2)| (exact)
+ * Range:     u8 n <= 14, u16 n <= 26, u32 n <= 50, u64 n <= 98, u128 n <= 196,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 940 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
 #include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    /* Handle the two base cases */
-    if (n <= 2)
-        return (seq_t)1;
-
-    /* Iterate the recurrence, keeping only the last two values.
-       No dynamic allocation or caching is needed for correctness
-       or for the compiler to handle arbitrary‐precision seq_t. */
-    seq_t prev2 = (seq_t)1;   /* a(n-2)  */
-    seq_t prev1 = (seq_t)1;   /* a(n-1)  */
-    seq_t cur;
-
-    for (idx_t i = 3; i <= n; ++i)
-    {
-        /* 3*a(n-2) */
-        seq_t prod = (seq_t)3 * prev2;
-
-        /* absolute difference without using a signed abs to avoid
-           possible overflow in the subtraction when seq_t is an
-           unsigned type.  */
-        if (prev1 >= prod)
-            cur = prev1 - prod;
-        else
-            cur = prod - prev1;
-
-        /* shift for next iteration */
-        prev2 = prev1;
-        prev1 = cur;
+    static bn x = {0}, y = {0};               /* a(at), a(at+1) */
+    static uint64_t at = 0;
+    if (!at || (uint64_t)n < at) { bn_set_u64(&x, 1); bn_set_u64(&y, 1); at = 1; }
+    while (at < (uint64_t)n) {
+        bn t = {0}, z = {0};
+        bn_copy(&t, &x); bn_mul_u32(&t, 3);
+        if (bn_cmp(&y, &t) >= 0) bn_sub(&z, &y, &t); else bn_sub(&z, &t, &y);
+        bn_copy(&x, &y); bn_copy(&y, &z);
+        bn_free(&t); bn_free(&z);
+        at++;
     }
-
-    return prev1;   /* a(n) is stored in prev1 after the loop */
+    return bn_to_seq(&x);
 }

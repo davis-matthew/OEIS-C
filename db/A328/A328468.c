@@ -8,7 +8,7 @@
  *            q(i), q(0)=1, q(i)=q(i-1)*prime(i+4)
  * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 128, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 56 terms through n = 7889 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

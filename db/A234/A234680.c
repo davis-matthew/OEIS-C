@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 14, u64 n <= 29, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 29 (2026-11-03)
+ * Validated: full, pass, 29 terms through n = 29 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

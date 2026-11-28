@@ -12,7 +12,7 @@
  *            triangle is read row by row: a(1) = 1, a(2) = 2, a(3) = 3, …
  * Range:     u8 n <= 560, u16 n <= 12288, u32 n <= 12288, u64 n <= 12288,
  *            u128 n <= 12288, big any n
- * Validated: standard, pass, 92 terms through n = 8462 (2026-11-01)
+ * Validated: full, pass, 12288 terms through n = 12288 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

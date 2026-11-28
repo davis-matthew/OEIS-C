@@ -10,7 +10,7 @@
  *            of decimal digits. The sequence is sorted increasingly
  * Range:     u8 none, u16 n <= 2, u32 n <= 10369, u64 n <= 10369,
  *            u128 n <= 10369, big any n
- * Validated: standard, pass, 69 terms through n = 9748 (2026-11-03)
+ * Validated: full, pass, 10369 terms through n = 10369 (2026-11-20)
  * Helpers:   build_primes_upto, mem, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            * non‑zero, satisfying x1*x2 + x2*x3 + x3*x4 = 0
  * Range:     u8 n <= 5, u16 n <= 49, u32 n <= 135, u64 n <= 135,
  *            u128 n <= 135, big any n
- * Validated: standard, pass, 57 terms through n = 129 (2026-11-01)
+ * Validated: full, pass, 135 terms through n = 135 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

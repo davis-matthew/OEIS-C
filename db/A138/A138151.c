@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 4630, u16 n <= 4630, u32 n <= 4630, u64 n <= 4630,
  *            u128 n <= 4630, big any n
- * Validated: standard, pass, 121 terms through n = 4536 (2026-11-03)
+ * Validated: full, pass, 4630 terms through n = 4630 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

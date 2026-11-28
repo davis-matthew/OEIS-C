@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of divisors d of n such that d or n/d is odd.
  *            Equivalent to: if n is odd, a(n) = τ(n); if n is even, let m = n
  *            / 2^e be the odd part of n, then a(n) = 2 * τ(m)
- * Range:     u8 n <= 460, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9977 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

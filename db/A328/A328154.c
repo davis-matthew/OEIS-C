@@ -7,7 +7,7 @@
  * Formula:   a(2n) = a(n) - 2n, a(2n+1) = 2n+1 (with a(1)=1)
  * Range:     i8 n <= 79, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 8839 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

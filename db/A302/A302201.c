@@ -8,7 +8,7 @@
  *            = 1, a(n) = Sum_{k=1..n} binomial(n-1,k-1) * A002408(k) * a(n-k)
  * Range:     i8 n <= 3, i16 n <= 6, i32 n <= 11, i64 n <= 18, i128 n <= 32,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 199 (2026-11-08)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

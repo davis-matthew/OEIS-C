@@ -11,7 +11,7 @@
  *            = (3-6m) a_m + (2-11(m-1)) m a_{m-1} - 6(m-2) m(m-1) a_...
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 9, i64 n <= 15, i128 n <= 27,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 381 (2026-11-03)
+ * Validated: full, pass, 389 terms through n = 388 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

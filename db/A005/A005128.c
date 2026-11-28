@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = #{k : S(n,k) mod n != 0}, where S(i,k) = k*S(i-1,k) +
  *            S(i-1,k-1) mod n, S(0,0) = 1 (a(0) = 1)
- * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9523 (2026-11-01)
+ * Range:     u8 n <= 255, u16 n <= 6086, u32 n <= 6095, u64 n <= 6064,
+ *            u128 n <= 6079, big n <= 6091
+ * Validated: full, timeout, 6092 terms through n = 6091 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

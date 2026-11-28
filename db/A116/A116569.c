@@ -9,9 +9,9 @@
  *            X0(p_n) * for the n-th prime p_n. The genus for a prime p > 3 is
  *            * * g = floor((p + 1) / 12) , * with the adjustment g -= 1 if p
  *            > 13 and p ≡ 1 (mod 12)
- * Range:     u8 n <= 34, u16 n <= 153, u32 n <= 2228, u64 n <= 10000,
+ * Range:     u8 n <= 34, u16 n <= 153, u32 n <= 2214, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9344 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (k+3)*(k+4)/2 - (k+2)*n*(k*n+n+3*k+7)/4 (for n,k ≥ 1)
  * Range:     u8 n <= 17, u16 n <= 96, u32 n <= 449, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 95 terms through n = 1188 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

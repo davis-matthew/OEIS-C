@@ -9,7 +9,7 @@
  * Formula:   a(0)=0, a(1)=1, a(n)=a(n-2)+3^(n-1)+1 for n≥2
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 21, u64 n <= 41, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 2063 (2026-11-01)
+ * Validated: full, pass, 2071 terms through n = 2070 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

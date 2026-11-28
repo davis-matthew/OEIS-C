@@ -10,9 +10,9 @@
  *            a(n) = (n+1)/2, * except a(5)=a(13)=6 and a(29)=7 * if n =
  *            3*2^(k-1)-2 (k>=2) → a(n) = n+1 * if n = 2^(k+1)-2 (k>=1) → a(n)
  *            = n+1
- * Range:     u8 n <= 253, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 252, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 9885 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

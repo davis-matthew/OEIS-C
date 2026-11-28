@@ -12,7 +12,7 @@
  *            {3,3} and a(33) = 3^3 = 27. n = 27 gives digits {7,2} a...
  * Range:     u8 n <= 36, u16 n <= 66, u32 n <= 266, u64 n <= 378,
  *            u128 n <= 597, big any n
- * Validated: standard, pass, 83 terms through n = 9432 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

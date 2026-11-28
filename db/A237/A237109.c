@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac, mult
  * Formula:   a(n) = numerator of 2*n / ((n+2)*(n+3)) = 2*n / gcd(2*n,
  *            (n+2)*(n+3))
- * Range:     u8 n <= 14, u16 n <= 401, u32 n <= 2500, u64 n <= 2500,
+ * Range:     u8 n <= 14, u16 n <= 254, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 88 terms through n = 2402 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

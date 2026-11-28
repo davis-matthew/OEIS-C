@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(n)=2*(3*n-1)*a(n-1) (equivalently a(n)=(6*n-2)*a(n-1))
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 339 (2026-11-03)
+ * Validated: full, pass, 341 terms through n = 340 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

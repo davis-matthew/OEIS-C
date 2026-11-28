@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = odd_part(1 + odd_part(n)) // odd_part(n) = largest odd
  *            divisor of n
- * Range:     u8 n <= 93, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 254, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 109 terms through n = 9966 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

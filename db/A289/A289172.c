@@ -10,7 +10,7 @@
  *            (A051265(r)); computed by sieve and row scan
  * Range:     u8 n <= 2154, u16 n <= 15549, u32 n <= 15549, u64 n <= 15549,
  *            u128 n <= 15549, big any n
- * Validated: standard, pass, 90 terms through n = 9776 (2026-11-08)
+ * Validated: full, pass, 15549 terms through n = 15549 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

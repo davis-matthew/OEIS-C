@@ -10,7 +10,7 @@
  *            allowed part p ≤ n * for i = p .. n * dp[i] += dp[i – p]
  * Range:     u8 n <= 19, u16 n <= 54, u32 n <= 167, u64 n <= 561,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 924 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

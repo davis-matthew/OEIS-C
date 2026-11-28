@@ -10,9 +10,9 @@
  *            A033879(n)]: a(n) = 1 + number of distinct pairs first seen
  *            before the first occurrence of the pair at n (computed by
  *            scanning k = 1..n)
- * Range:     u8 n <= 278, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 109 terms through n = 9900 (2026-11-08)
+ * Range:     u8 n <= 127, u16 n <= 12065, u32 n <= 12167, u64 n <= 12188,
+ *            u128 n <= 11538, big n <= 5891
+ * Validated: full, timeout, 5891 terms through n = 5891 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

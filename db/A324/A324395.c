@@ -10,7 +10,7 @@
  *            valuations of sigma(q^e) factors
  * Range:     u8 n <= 55, u16 n <= 487, u32 n <= 15855, u64 n <= 16500,
  *            u128 n <= 16500, big any n
- * Validated: standard, pass, 105 terms through n = 9887 (2026-11-08)
+ * Validated: full, pass, 16501 terms through n = 16500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

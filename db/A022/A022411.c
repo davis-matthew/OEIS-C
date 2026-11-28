@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) + a(n-2) + 1 with a(0) = 3, a(1) = 12
  * Range:     u8 n <= 7, u16 n <= 19, u32 n <= 42, u64 n <= 88, u128 n <= 180,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 4457 (2026-11-03)
+ * Validated: full, pass, 4501 terms through n = 4500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

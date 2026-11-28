@@ -9,7 +9,7 @@
  *            that each distinct part used appears at least 8 times
  * Range:     u8 n <= 169, u16 n <= 615, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 110 terms through n = 947 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

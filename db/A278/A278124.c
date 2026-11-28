@@ -7,7 +7,7 @@
  * Formula:   a(n) = 172*2^n - 176
  * Range:     i8 n <= 0, i16 n <= 7, i32 n <= 23, i64 n <= 55, i128 n <= 119,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 969 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

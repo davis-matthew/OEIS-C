@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (3*(2*n + 7)*(-1)^n + 2*n^4 + 28*n^3 + 136*n^2 + 266*n +
  *            171) / 192
- * Range:     u8 n <= 0, u16 n <= 10, u32 n <= 368, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 10, u32 n <= 211, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9574 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            computed by simulation
  * Range:     u8 n <= 54, u16 n <= 841, u32 n <= 841, u64 n <= 841,
  *            u128 n <= 841, big any n
- * Validated: standard, pass, 88 terms through n = 743 (2026-11-10)
+ * Validated: full, pass, 841 terms through n = 841 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

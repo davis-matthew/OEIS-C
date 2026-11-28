@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = [A346241(n) < 0] (Dirichlet inverse of the sequence whose
  *            n-th term is the arithmetic derivative d(n) with d(1)=1)
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9935 (2026-11-01)
+ * Range:     u8 n <= 34330, u16 n <= 34771, u32 n <= 33849, u64 n <= 34082,
+ *            u128 n <= 34718, big n <= 34662
+ * Validated: full, timeout, 34662 terms through n = 34662 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

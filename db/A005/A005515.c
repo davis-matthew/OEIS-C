@@ -11,7 +11,7 @@
  *            reflection count from the term (1+x)/(1-x^2)^6 in the OEIS g.f.)
  * Range:     u8 n <= 15, u16 n <= 24, u32 n <= 73, u64 n <= 804,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 991 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial_u64_to_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

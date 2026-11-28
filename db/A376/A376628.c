@@ -8,7 +8,7 @@
  *            x^{k*(k+1)} / Product_{j=1..k} (1 - x^{2*j-1})
  * Range:     u8 n <= 52, u16 n <= 142, u32 n <= 442, u64 n <= 1504,
  *            u128 n <= 5458, big any n
- * Validated: standard, pass, 82 terms through n = 9764 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

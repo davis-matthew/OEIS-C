@@ -8,7 +8,7 @@
  *            δ_p}, where δ_p = 1 if p ∤ v_p(n!), else 0
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 17, u64 n <= 26, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

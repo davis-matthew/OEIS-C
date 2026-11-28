@@ -9,9 +9,9 @@
  *            only integer arithmetic plus long‑double computations of
  *            fractional parts of logarithms, which is sufficient for n ≤
  *            10000
- * Range:     u8 n <= 38, u16 n <= 500, u32 n <= 500, u64 n <= 500,
- *            u128 n <= 500, big any n
- * Validated: standard, pass, 94 terms through n = 494 (2026-11-01)
+ * Range:     u8 n <= 38, u16 n <= 127, u32 n <= 127, u64 n <= 127,
+ *            u128 n <= 127, big n <= 127
+ * Validated: full, timeout, 127 terms through n = 127 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

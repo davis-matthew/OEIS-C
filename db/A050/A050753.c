@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th sixth power with no consecutive equal digits
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 17, u64 n <= 313, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 980 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

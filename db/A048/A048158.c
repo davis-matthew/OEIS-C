@@ -9,9 +9,9 @@
  *            index) This implementation finds the row containing the nth term
  *            via binary search on the triangular number N*(N+1)/2, then
  *            computes k = n - N*(N-1)/2 and returns N % k
- * Range:     u8 n <= 45, u16 n <= 4149, u32 n <= 10011, u64 n <= 10011,
+ * Range:     u8 n <= 45, u16 n <= 722, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 121 terms through n = 9977 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

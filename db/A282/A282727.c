@@ -9,7 +9,7 @@
  *            residues < p/2 * * where p = n‑th prime ≡ 3 (mod 8)
  * Range:     u8 n <= 3, u16 n <= 22, u32 n <= 2782, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 60 terms through n = 3724 (2026-11-01)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

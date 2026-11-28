@@ -7,7 +7,7 @@
  * Formula:   a(n) = radical(lcm(binomial(n,0), …, binomial(n,n)))
  * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 28, u64 n <= 54, u128 n <= 102,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 2324 (2026-11-01)
+ * Validated: full, pass, 2372 terms through n = 2371 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

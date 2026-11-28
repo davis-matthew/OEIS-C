@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(k)*2 − prime(k‑1) (k > 1)
  * Range:     u8 n <= 7, u16 n <= 580, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 61 terms through n = 1854 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   the n‑th integer m such that m + digit_product(m) is a perfect
  *            square. The algorithm scans integers in increasing order and
  *            memoises the found terms, allowing any order of queries
- * Range:     u8 n <= 3, u16 n <= 93, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 94, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 63 terms through n = 937 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   digit_product, ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

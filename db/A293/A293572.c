@@ -11,7 +11,7 @@
  *            3*(n+4)*(n+5)*a(n+4) + (9+2*n)*a(n+5) + a(n+6) = 0
  * Range:     i8 n <= 4, i16 n <= 8, i32 n <= 12, i64 n <= 19, i128 n <= 33,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 399 (2026-11-03)
+ * Validated: full, pass, 447 terms through n = 446 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

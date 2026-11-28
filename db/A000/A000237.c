@@ -12,7 +12,7 @@
  *            a(i)a(m-i) + C(a(m/2),2) (unordered unequal end pairs)
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 19, u64 n <= 34, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 498 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

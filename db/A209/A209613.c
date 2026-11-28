@@ -10,9 +10,9 @@
  *            a(2^e) = (-1)^e - if p = 3: a(3^e) = (-3)^e - if p > 3: let f =
  *            Kronecker(3, p) (Legendre/Jacobi symbol (3|p)) then a(p^e) =
  *            (-1)^{e*(p mod 12 > 6)} * (p^{e+1} - f^{e+1})/(p - f) T...
- * Range:     i8 n <= 12, i16 n <= 856, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9618 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

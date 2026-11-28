@@ -10,9 +10,9 @@
  *            prime powers p^e | n of gcd(n-1, |U(p^(2e))|). For odd p, |U| is
  *            cyclic with order |U| = p^(2e-1)(p-1). For p=2, U(2^k) ≅ C2 ×
  *            C2^(k-2) (k≥3) or cyclic for k=2. Thus the count fo...
- * Range:     u8 n <= 18, u16 n <= 1606, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 262, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 8731 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            and k is the column within that row: r = max...
  * Range:     u8 n <= 10, u16 n <= 22, u32 n <= 38, u64 n <= 59, u128 n <= 124,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 1107 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

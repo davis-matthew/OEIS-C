@@ -8,9 +8,9 @@
  * Formula:   a(n) = (n^6 + 3*n^5 + 175*n^4 + 1905*n^3 + 19984*n^2 + 134172*n
  *            + 4320)/720 a(1) = 64, a(2) = 377, a(3) = 848, a(4) = 1422
  *            (valid for n ≥ 1)
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 45, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 38, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 210 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

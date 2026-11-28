@@ -9,7 +9,7 @@
  *            A002487(2k+1)=A002487(k)+A002487(k+1))
  * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 18, u64 n <= 24, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 54 (2026-11-07)
+ * Validated: full, pass, 57 terms through n = 56 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

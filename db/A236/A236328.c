@@ -7,7 +7,7 @@
  * Formula:   a(n) = n + Sum_{d|n, d>1} d*(d^n - 1)/(d - 1)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 334 (2026-11-01)
+ * Validated: full, pass, 353 terms through n = 353 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

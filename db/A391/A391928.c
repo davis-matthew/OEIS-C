@@ -9,9 +9,9 @@
  *            its row * A062347(n) is the primorial of the n-th prime (product
  *            of all primes ≤ prime(n)). * The sequence is read row‑by‑row,
  *            with row 0 = {0} by convention
- * Range:     u8 n <= 6200, u16 n <= 18189, u32 n <= 18189, u64 n <= 18189,
+ * Range:     u8 n <= 6082, u16 n <= 18189, u32 n <= 18189, u64 n <= 18189,
  *            u128 n <= 18189, big any n
- * Validated: standard, pass, 117 terms through n = 8855 (2026-11-01)
+ * Validated: full, pass, 18190 terms through n = 18189 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

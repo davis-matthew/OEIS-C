@@ -7,8 +7,8 @@
  * Keywords:  nonn, base, easy
  * Formula:   numbers with equal non‑zero numbers of 5’s and 8’s in base 9
  * Range:     u8 n <= 6, u16 n <= 7663, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9907 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6899
+ * Validated: full, timeout, 6899 terms through n = 6899 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

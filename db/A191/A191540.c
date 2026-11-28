@@ -7,9 +7,9 @@
  * Formula:   a(n) = entry of the displacement array of s(k)=⌊2k√2⌋ enumerated
  *            by antidiagonals. a(1)=1, a(2)=2, a(3)=3, a(4)=5,
  * Range:     u8 n <= 21, u16 n <= 67, u32 n <= 253, u64 n <= 947,
- *            u128 n <= 1275, big any n
- * Validated: standard, pass, 73 terms through n = 1224 (2026-11-01)
- * Helpers:   none
+ *            u128 n <= 947, big any n
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-22)
+ * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -17,6 +17,8 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <stdbool.h>
+
+#include "../utils/isqrt_seq.h"
 
 /* integer square root for unsigned __int128 */
 static inline unsigned long long isqrt_uint128(unsigned __int128 v)
@@ -37,10 +39,15 @@ static inline unsigned long long isqrt_uint128(unsigned __int128 v)
 /* s(k) = ⌊2 k √2⌋ = ⌊√(8 k²)⌋, valid for any seq_t that fits in unsigned __int128 */
 static inline seq_t s_func(seq_t k)
 {
+#ifdef __cplusplus
+    /* (under big the old 128-bit intermediates cut values past 2^128) */
+    return isqrt_seq(k * k * (seq_t)8);
+#else
     unsigned __int128 kk = (unsigned __int128)k;
     unsigned __int128 val = kk * kk * 8;
     unsigned long long root = isqrt_uint128(val);
     return (seq_t)root;
+#endif
 }
 
 /* return the i‑th element of the complement of s (t(i)) */

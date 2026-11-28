@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 1/48*n^6 + 1/16*n^5 - 13/16*n^4 + 61/48*n^3 + 247/24*n^2
  *            - 293/6*n + 63 (for n >= 3)
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 75, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 39, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 49 terms through n = 914 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = if n mod 3 == 0: (11*n^4 + 60*n^3 + 138*n^2 + 108*n)/27 +
  *            1 if n mod 3 == 1: (11*n^4 + 52*n^3 + 96*n^2 + 76*n + 35)/27 if
  *            n mod 3 == 2: 11*(n + 1)^4/27 (All divisions are exact.)
- * Range:     u8 n <= 0, u16 n <= 7, u32 n <= 239, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 7, u32 n <= 139, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9158 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

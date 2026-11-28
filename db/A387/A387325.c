@@ -6,43 +6,24 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = (p << (h+1)) | ((1 << h) - 1) where p = number of
- *            trailing 1-bits in n, and h = n >> (p+1) (the head)
+ * Formula:   a(n) = p * 2^(h+1) + 2^h - 1, p = number of trailing 1-bits of n, h = n >> (p+1); the
+ *            powers of 2 are formed by doubling (exact mod 2^w)
  * Range:     u8 n <= 17, u16 n <= 33, u32 n <= 65, u64 n <= 129,
  *            u128 n <= 257, big any n
- * Validated: standard, pass, 66 terms through n = 592 (2026-11-01)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-26)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
+#include <stdint.h>
 
 seq_t a(idx_t n)
 {
-    /* Count the trailing 1-bits */
-    idx_t tmp = n;
-    idx_t p = 0;
-    while ((tmp & (idx_t)1) == (idx_t)1) {
-        ++p;
-        tmp >>= 1;
-    }
-
-    /* Head value (bits above the rightmost 0) */
-    seq_t h = (seq_t)(n >> (p + 1));
-
-    /* Shift amounts for the two parts.
-       shift_head = h + 1  (to make room for the separator zero),
-       shift_tail = h     (length of the block of ones). */
-    size_t shift_head = (size_t)h + 1;
-    size_t shift_tail = (size_t)h;
-
-    /* The block of ones coming from the old head value. */
-    seq_t tail_part = ((seq_t)1 << shift_tail) - ((seq_t)1 << 0);
-
-    /* Result is the new head part (p) shifted left by shift_head,
-       OR'ed with the block of ones. */
-    seq_t result = ((seq_t)p << shift_head) | tail_part;
-
-    return result;
+    uint64_t t = (uint64_t)n, p = 0;
+    while (t & 1) { p++; t >>= 1; }
+    uint64_t h = t >> 1;
+    seq_t pw = 1;
+    for (uint64_t i = 0; i < h; i++) pw *= 2;
+    return (seq_t)p * pw * 2 + pw - 1;
 }

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n * d(n) / gcd(n, d(n))^2 where d(n) is the number of
  *            divisors of n (A000005)
- * Range:     u8 n <= 35, u16 n <= 2099, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 1679, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9880 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

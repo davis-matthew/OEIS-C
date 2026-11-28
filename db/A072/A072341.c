@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = the least k such that k*sigma(n)+1 is prime
- * Range:     u8 n <= 15, u16 n <= 6737, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 15, u16 n <= 2309, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 119 terms through n = 9481 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

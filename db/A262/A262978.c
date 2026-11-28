@@ -11,7 +11,7 @@
  *            with * the orders of 2 modulo p² for all odd p...
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 608, u64 n <= 608, u128 n <= 608,
  *            big any n
- * Validated: standard, pass, 86 terms through n = 601 (2026-11-03)
+ * Validated: full, pass, 608 terms through n = 608 (2026-11-20)
  * Helpers:   build_primes, build_spf, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

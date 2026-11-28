@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} (-1)^k * binomial(n-k,k) *
  *            (2*(ceil(n/2)-k)-1)!! (n > 4; a(1)=a(2)=a(3)=a(4)=1)
- * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 20, u64 n <= 34, u128 n <= 57,
+ * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 20, u64 n <= 34, u128 n <= 56,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 446 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

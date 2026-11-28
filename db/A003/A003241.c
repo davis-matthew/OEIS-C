@@ -11,7 +11,7 @@
  *            sum_{s | n-1} Q(s)*min(2, floor(((n-1)/s - 1)/2))
  * Range:     u8 n <= 12, u16 n <= 34, u32 n <= 80, u64 n <= 80, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 75 (2026-11-03)
+ * Validated: full, pass, 80 terms through n = 80 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

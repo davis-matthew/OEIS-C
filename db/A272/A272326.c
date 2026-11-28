@@ -9,7 +9,7 @@
  *            3536*k + 1753
  * Range:     u8 none, u16 n <= 4, u32 n <= 73, u64 n <= 2457, u128 n <= 2457,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 2193 (2026-11-03)
+ * Validated: full, pass, 2457 terms through n = 2457 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

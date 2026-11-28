@@ -5,84 +5,38 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
- * Formula:   a(n) = gcd(2n+1, lcm{1 + d : d|2n+1}) - gcd(2n+1, sigma(2n+1))
- * Range:     i8 n <= 15, i16 n <= 51, i32 n <= 6506, i64 n <= 32768,
+ * Formula:   m = 2n+1: a(n) = gcd(m, lcm_{d|m}(d+1)) - gcd(m, sigma(m)); the first gcd is
+ *            Prod_{p|m} p^min(v_p(m), max_d v_p(d+1))
+ * Range:     i8 n <= 471, i16 n <= 16446, i32 n <= 32768, i64 n <= 32768,
  *            i128 n <= 32768, big any n
- * Validated: standard, pass, 140 terms through n = 9993 (2026-11-01)
- * Helpers:   factor_u64, gcd
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include <stdlib.h>
-#include "../utils/factor_u64.h"
-#include "../utils/gcd.h"
 
-/* Recursively generate all divisors of a number given its prime factorization. */
-static void gen_divisors_rec(const uint64_t *pr, const uint64_t *ex,
-                             size_t idx, size_t cnt,
-                             uint64_t current,
-                             uint64_t *divs, size_t *div_cnt)
-{
-    if (idx == cnt) {
-        divs[(*div_cnt)++] = current;
-        return;
-    }
-    uint64_t p = pr[idx];
-    uint64_t pow = 1;
-    for (uint64_t e = 0; e <= ex[idx]; ++e) {
-        gen_divisors_rec(pr, ex, idx + 1, cnt,
-                         current * pow, divs, div_cnt);
-        pow *= p;
-    }
-}
-
-/* Compute sigma(n) from its prime factorization. */
-static seq_t compute_sigma(const uint64_t *pr, const uint64_t *ex, size_t fac_cnt)
-{
-    seq_t sigma = 1;
-    for (size_t i = 0; i < fac_cnt; ++i) {
-        seq_t term = 1;
-        seq_t p_pow = 1;
-        for (uint64_t e = 0; e < ex[i]; ++e) {
-            p_pow *= (seq_t)pr[i];
-            term += p_pow;
-        }
-        sigma *= term;
-    }
-    return sigma;
-}
+static uint64_t g64(uint64_t x, uint64_t y) { while (y) { uint64_t t = x % y; x = y; y = t; } return x; }
 
 seq_t a(idx_t n)
 {
-    /* 2n+1 is odd; use 64‑bit integer to hold it safely. */
-    uint64_t m = 2 * (uint64_t)n + 1;
-
-    /* Factor m. */
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t fac_cnt = 0;
-    factor_u64(m, primes, exps, &fac_cnt);
-
-    /* Sum of divisors sigma(m). */
-    seq_t sigma = compute_sigma(primes, exps, fac_cnt);
-
-    /* All divisors of m. */
-    uint64_t divs[1024];
-    size_t div_cnt = 0;
-    gen_divisors_rec(primes, exps, 0, fac_cnt, 1, divs, &div_cnt);
-
-    /* lcm of (1 + d) for all divisors d. */
-    seq_t lcm_val = 1;
-    for (size_t i = 0; i < div_cnt; ++i) {
-        seq_t term = (seq_t)(divs[i] + 1);
-        seq_t g = gcd(lcm_val, term);
-        lcm_val = lcm_val / g * term;
+    uint64_t m = 2 * (uint64_t)n + 1, divs[8192], c = 0, sigma = 0;
+    for (uint64_t i = 1; i * i <= m; i++)
+        if (m % i == 0) { divs[c++] = i; if (i != m / i) divs[c++] = m / i; }
+    for (uint64_t i = 0; i < c; i++) sigma += divs[i];
+    uint64_t g1 = 1, t = m;
+    for (uint64_t p = 2; t > 1; p++) {
+        if (p * p > t) p = t;
+        if (t % p) continue;
+        uint64_t vm = 0, vmax = 0;
+        while (t % p == 0) { t /= p; vm++; }
+        for (uint64_t i = 0; i < c; i++) {
+            uint64_t x = divs[i] + 1, v = 0;
+            while (x % p == 0) { x /= p; v++; }
+            if (v > vmax) vmax = v;
+        }
+        for (uint64_t i = 0; i < (vm < vmax ? vm : vmax); i++) g1 *= p;
     }
-
-    seq_t gcd1 = gcd((seq_t)m, lcm_val);
-    seq_t gcd2 = gcd((seq_t)m, sigma);
-    return gcd1 - gcd2;
+    return (seq_t)((int64_t)g1 - (int64_t)g64(m, sigma));
 }

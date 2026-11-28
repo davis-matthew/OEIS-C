@@ -15,7 +15,7 @@
  *            T(i‑1,j‑2)+T(i‑1,j)
  * Range:     u8 n <= 70, u16 n <= 208, u32 n <= 702, u64 n <= 2548,
  *            u128 n <= 9694, big any n
- * Validated: standard, pass, 87 terms through n = 9968 (2026-11-03)
+ * Validated: full, pass, 10201 terms through n = 10201 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

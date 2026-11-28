@@ -9,7 +9,7 @@
  *            Σ_{u=0}^{min(t,k)} binom(t,u)*binom(t+k−u,k−u)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 29, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 77 terms through n = 180 (2026-11-01)
+ * Validated: full, pass, 181 terms through n = 180 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

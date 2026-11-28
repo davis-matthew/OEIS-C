@@ -12,7 +12,7 @@
  *            sparse series D(x) = (1-x)(1-x^2)*Sum_k (-1)^k x^(k...
  * Range:     u8 n <= 6, u16 n <= 17, u32 n <= 55, u64 n <= 186, u128 n <= 676,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 9126 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

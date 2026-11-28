@@ -8,7 +8,7 @@
  *            contains exactly four distinct digits
  * Range:     u8 none, u16 n <= 4536, u32 n <= 4536, u64 n <= 4536,
  *            u128 n <= 4536, big any n
- * Validated: standard, pass, 59 terms through n = 4316 (2026-11-01)
+ * Validated: full, pass, 4536 terms through n = 4536 (2026-11-20)
  * Helpers:   digit_counts
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

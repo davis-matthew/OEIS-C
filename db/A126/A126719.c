@@ -7,7 +7,7 @@
  * Formula:   a(n) = -n^2 + 9*n + 23
  * Range:     i8 n <= 17, i16 n <= 185, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

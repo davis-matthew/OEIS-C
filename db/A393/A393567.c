@@ -11,7 +11,7 @@
  *            Sum_{k=1..n} A000025(k)*a(n-k)
  * Range:     i8 n <= 6, i16 n <= 12, i32 n <= 24, i64 n <= 48, i128 n <= 95,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1839 (2026-11-10)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

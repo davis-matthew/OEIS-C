@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of iterations of x -> 2*x-5 to reach a non‑prime,
  *            starting from prime(n+3). The sequence is defined for n >= 1
- * Range:     u8 n <= 1, u16 n <= 4121, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 216, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9643 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

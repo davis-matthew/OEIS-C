@@ -13,7 +13,7 @@
  *            – 8 a(n-10) + 88 a(n-11) + 78 a(n-12) – 176 a(n...
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 23, u64 n <= 44, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 206 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

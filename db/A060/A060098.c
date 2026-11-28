@@ -12,7 +12,7 @@
  *            k = n - r(r+1)/2. Then a(n)=T(r,k)
  * Range:     u8 n <= 47, u16 n <= 142, u32 n <= 506, u64 n <= 1734,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 82 terms through n = 5115 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

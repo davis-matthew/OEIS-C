@@ -7,7 +7,7 @@
  * Formula:   a(n) = 10*A003592(n) (the Hamming numbers 2^i*5^j)
  * Range:     u8 n <= 9, u16 n <= 45, u32 n <= 199, u64 n <= 837,
  *            u128 n <= 3437, big any n
- * Validated: standard, pass, 57 terms through n = 9872 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

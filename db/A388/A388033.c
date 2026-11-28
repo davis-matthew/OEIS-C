@@ -9,7 +9,7 @@
  * Formula:   a(n) = gcd(A276086(sigma(n)), A276086(3*n))
  * Range:     u8 n <= 16, u16 n <= 65, u32 n <= 475, u64 n <= 6005,
  *            u128 n <= 11550, big any n
- * Validated: standard, pass, 83 terms through n = 9975 (2026-11-01)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

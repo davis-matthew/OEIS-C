@@ -12,7 +12,7 @@
  *            484*7^(n-2) + 79*3^(n-2) - 4 (n >= 3)
  * Range:     u8 none, u16 n <= 3, u32 n <= 5, u64 n <= 11, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 533 (2026-11-01)
+ * Validated: full, pass, 548 terms through n = 550 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

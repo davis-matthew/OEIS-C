@@ -12,7 +12,7 @@
  *            size 1. The value is the concatenation of the...
  * Range:     u8 n <= 14, u16 n <= 62, u32 n <= 511, u64 n <= 511,
  *            u128 n <= 511, big any n
- * Validated: standard, pass, 79 terms through n = 457 (2026-11-01)
+ * Validated: full, pass, 511 terms through n = 511 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

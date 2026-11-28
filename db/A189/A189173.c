@@ -10,7 +10,7 @@
  *            squares * of m consecutive integers.)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 590 (2026-11-01)
+ * Validated: full, pass, 603 terms through n = 603 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

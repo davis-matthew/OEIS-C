@@ -8,9 +8,9 @@
  * Formula:   a(n) = (1/24)*C(n+7,7) + (3/8)*C(⌊n/2⌋+3,3) +
  *            (1/3)*∑_{j=0}^{⌊n/3⌋}(n-3j+1)(j+1) + (1/4)*[n≡0 (mod 4)](n/4+1)
  *            (C(k,m)=binomial(k,m))
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 57, u64 n <= 100, u128 n <= 100,
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 56, u64 n <= 100, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

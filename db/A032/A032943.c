@@ -8,9 +8,9 @@
  * Formula:   a(n) is the nth positive integer whose base‑8 representation has
  *            digit 0 in every odd position when the most significant digit
  *            has index 0
- * Range:     u8 n <= 38, u16 n <= 638, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9946 (2026-11-01)
+ * Range:     u8 n <= 38, u16 n <= 638, u32 n <= 8052, u64 n <= 7945,
+ *            u128 n <= 7911, big n <= 8000
+ * Validated: full, timeout, 8000 terms through n = 8000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

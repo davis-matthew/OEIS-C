@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of unordered factorizations of n into distinct
  *            primes or semiprimes. Computation uses a 0‑1 DP over all primes
  *            and semiprimes ≤ n
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 121 terms through n = 9693 (2026-11-03)
+ * Range:     u8 n <= 10554, u16 n <= 10702, u32 n <= 10730, u64 n <= 10585,
+ *            u128 n <= 10489, big n <= 10254
+ * Validated: full, timeout, 10254 terms through n = 10254 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

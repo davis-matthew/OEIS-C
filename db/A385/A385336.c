@@ -8,7 +8,7 @@
  * Formula:   a(n) = (1541 * a(n-1) + 2957) mod 14000, with a(1) = 1
  * Range:     u8 n <= 1, u16 n <= 14000, u32 n <= 14000, u64 n <= 14000,
  *            u128 n <= 14000, big any n
- * Validated: standard, pass, 59 terms through n = 9719 (2026-11-01)
+ * Validated: full, pass, 14000 terms through n = 14000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

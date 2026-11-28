@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1 + A001617(n))/2 - r*A000003(n)/12 for n > 4, with r=4
  *            if n==3 (mod 8), r=6 if n==7 (mod 8), else r=3; a(n)=0 for n<=4
- * Range:     u8 n <= 955, u16 n <= 54321, u32 n <= 54321, u64 n <= 54321,
+ * Range:     u8 n <= 269, u16 n <= 43889, u32 n <= 54321, u64 n <= 54321,
  *            u128 n <= 54321, big any n
- * Validated: standard, pass, 118 terms through n = 9550 (2026-11-08)
+ * Validated: full, pass, 54321 terms through n = 54321 (2026-11-20)
  * Helpers:   gcd_u64, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

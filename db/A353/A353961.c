@@ -9,7 +9,7 @@
  *            derivative of d)
  * Range:     i8 n <= 47, i16 n <= 3071, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 82 terms through n = 8602 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -26,14 +26,16 @@ static void factorize_uint64(uint64_t n, uint64_t *primes, int *exps, int *cnt)
     };
     int idx = 0;
     *cnt = 0;
-    for (int i = 0; i < 25 && small_primes[i] * small_primes[i] <= n; ++i) {
+    /* trial division by every candidate up to sqrt (the old loop used a table of small primes only, so e.g. 101^2 = 10201 was taken for a prime) */
+    (void)small_primes;
+    for (uint64_t q = 2; q * q <= n; q += (q == 2 ? 1 : 2)) {
         int e = 0;
-        while (n % small_primes[i] == 0) {
-            n /= small_primes[i];
+        while (n % q == 0) {
+            n /= q;
             ++e;
         }
         if (e > 0) {
-            primes[*cnt]   = small_primes[i];
+            primes[*cnt]   = q;
             exps[*cnt]     = e;
             ++(*cnt);
         }

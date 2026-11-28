@@ -7,8 +7,8 @@
  * Formula:   a(n) = least positive palindrome divisible by n, or 0 if none
  *            exists. (equivalently a(n) = n * A050782(n))
  * Range:     u8 n <= 12, u16 n <= 80, u32 n <= 161, u64 n <= 8990,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 8230 (2026-11-01)
+ *            u128 n <= 8180, big n <= 8180
+ * Validated: full, timeout, 8181 terms through n = 8180 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

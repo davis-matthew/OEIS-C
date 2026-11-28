@@ -12,7 +12,7 @@
  *            (-1)^(r/2) if r even T(r,c) = (-1)^( (...
  * Range:     i8 n <= 39, i16 n <= 114, i32 n <= 396, i64 n <= 1463,
  *            i128 n <= 5150, big any n
- * Validated: standard, pass, 94 terms through n = 5111 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

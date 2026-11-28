@@ -7,7 +7,7 @@
  * Formula:   Fibonacci numbers written in base 3
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 24, u64 n <= 46, u128 n <= 90,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

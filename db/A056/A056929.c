@@ -8,9 +8,9 @@
  * Formula:   a(n) = n^2 - (prev_prime(n^2) + next_prime(n^2))/2 where
  *            prev_prime(x) is the largest prime < x and next_prime(x) is the
  *            smallest prime > x
- * Range:     i8 n <= 11, i16 n <= 603, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 11, i16 n <= 180, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9704 (2026-11-02)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

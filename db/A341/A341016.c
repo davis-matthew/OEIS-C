@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 2 such that A124440(k) == 0 (mod A066840(k));
  *            found by a linear search, using A124440(k) = k*phi(k)/2 -
  *            A066840(k) and inclusion-exclusion for A066840
- * Range:     u8 n <= 14, u16 n <= 264, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 14, u16 n <= 152, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 81 terms through n = 4409 (2026-11-10)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

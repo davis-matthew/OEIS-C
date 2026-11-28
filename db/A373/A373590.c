@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n‑th integer composed only of primes ≡1 (mod 3) whose
  *            total number of prime factors (with multiplicity) is a multiple
  *            of 3. Computed by linear search with trial division
- * Range:     u8 n <= 1, u16 n <= 442, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 70 terms through n = 9210 (2026-11-01)
+ * Range:     u8 n <= 1, u16 n <= 442, u32 n <= 5036, u64 n <= 5063,
+ *            u128 n <= 5037, big n <= 5196
+ * Validated: full, timeout, 5196 terms through n = 5196 (2026-11-20)
  * Helpers:   build_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

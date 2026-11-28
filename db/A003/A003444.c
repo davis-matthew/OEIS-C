@@ -10,7 +10,7 @@
  *            offset)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 21, u64 n <= 37, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 193 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 201 (2026-11-20)
  * Helpers:   binomial, gcd_u64, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

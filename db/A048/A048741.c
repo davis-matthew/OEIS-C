@@ -7,7 +7,7 @@
  * Formula:   a(n) = A007956(A002808(n))
  * Range:     u8 n <= 9, u16 n <= 23, u32 n <= 64, u64 n <= 186, u128 n <= 590,
  *            big any n
- * Validated: standard, pass, 65 terms through n = 9942 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, is_prime, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

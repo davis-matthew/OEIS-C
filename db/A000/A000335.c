@@ -10,7 +10,7 @@
  *            Sum_{d|k} d*b(d)
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 25, u64 n <= 57, u128 n <= 134,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 490 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   gcd_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

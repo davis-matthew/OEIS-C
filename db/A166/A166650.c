@@ -8,7 +8,7 @@
  *            10·(p+1))
  * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 127, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 57 terms through n = 9229 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

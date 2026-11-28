@@ -11,7 +11,7 @@
  *            T(n,m) = ∑_{d|n, 1<d≤m} T(n/d,d) + I(n≤m) (I=1 if true else 0)
  * Range:     u8 n <= 11325, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 121 terms through n = 9532 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

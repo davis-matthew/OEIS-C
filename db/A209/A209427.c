@@ -9,7 +9,7 @@
  *            triangle are flattened in the natural order)
  * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 30, u64 n <= 57, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 492 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

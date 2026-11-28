@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^n * n^(n-2) for n>=1; a(0) = 1
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 14, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 305 (2026-11-01)
+ * Validated: full, pass, 322 terms through n = 321 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            division + Miller-Rabin
  * Range:     u8 n <= 32, u16 n <= 305, u32 n <= 373, u64 n <= 373,
  *            u128 n <= 373, big any n
- * Validated: standard, pass, 72 terms through n = 365 (2026-11-08)
+ * Validated: full, pass, 373 terms through n = 373 (2026-11-20)
  * Helpers:   is_prime_u64, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

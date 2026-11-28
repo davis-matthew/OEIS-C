@@ -8,9 +8,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = prime(n+1) mod (10^k) where k is the least positive
  *            integer such that floor(prime(n)/10^k) = floor(prime(n+1)/10^k)
- * Range:     u8 n <= 53, u16 n <= 6652, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 53, u16 n <= 4202, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9160 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

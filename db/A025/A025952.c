@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 8, u64 n <= 18, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 744 (2026-11-03)
+ * Validated: full, pass, 901 terms through n = 900 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -37,7 +37,6 @@ seq_t a(idx_t n)
         /* pw2 and pw3 correspond to powers needed for n = 2: 2^2 and 3^2   */
         pw2 = (seq_t)4;     /* 2^(last_n+1) = 2^2   */
         pw3 = (seq_t)9;     /* 3^(last_n+1) = 3^2   */
-        return cache[n];
     }
 
     /* if requested index already computed, return it */

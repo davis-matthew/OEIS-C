@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of representations of n as a sum of distinct
  *            elements of the Fibonacci-type sequence 2,5,7,12,... (F_0=2,
  *            F_1=5, F_k=F_{k-1}+F_{k-2})
- * Range:     u8 n <= 104, u16 n <= 16114, u32 n <= 16114, u64 n <= 16114,
+ * Range:     u8 n <= 211, u16 n <= 16114, u32 n <= 16114, u64 n <= 16114,
  *            u128 n <= 16114, big any n
- * Validated: standard, pass, 121 terms through n = 9686 (2026-11-03)
+ * Validated: full, pass, 16115 terms through n = 16114 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

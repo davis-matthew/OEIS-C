@@ -6,8 +6,8 @@
  * Keywords:  nonn, base, easy
  * Formula:   not stated
  * Range:     u8 n <= 106, u16 n <= 32769, u32 n <= 32769, u64 n <= 32769,
- *            u128 n <= 32769, big any n
- * Validated: standard, pass, 73 terms through n = 9255 (2026-11-01)
+ *            u128 n <= 32769, big n <= 21412
+ * Validated: full, timeout, 21412 terms through n = 21412 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

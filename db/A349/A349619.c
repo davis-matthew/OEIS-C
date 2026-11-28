@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{d|n} A003415(n/d) * A349340(d), where A349340 is
  *            multiplicative with A349340(p^e) = -(p-1)^(e-1)
- * Range:     u8 n <= 302, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 256, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 104 terms through n = 9652 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

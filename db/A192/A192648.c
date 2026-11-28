@@ -8,9 +8,9 @@
  * Formula:   sequence described in OEIS A192648 by generating the set S:
  *            start with 2 and 3; whenever x>y in S then x^2-y^2 is added to
  *            S. The sequence lists S in increasing order
- * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 932, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 131, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 9235 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

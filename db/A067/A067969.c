@@ -10,9 +10,9 @@
  *            (4/15*t^5 + 2/3*t^4 + 8/3*t^3 + 10/3*t^2 + 46/15*t + 1) +
  *            (2*(t*(t+1)*(t^2+t+4))/3 + 1); (the fractions result in an
  *            integer value)
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 216, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 126, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9333 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

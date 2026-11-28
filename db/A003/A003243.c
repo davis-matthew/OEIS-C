@@ -11,7 +11,7 @@
  *            palindromes(n))/2 (computed by a recurrence,...
  * Range:     u8 n <= 12, u16 n <= 21, u32 n <= 40, u64 n <= 76, u128 n <= 149,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 3727 (2026-11-03)
+ * Validated: full, pass, 3770 terms through n = 3770 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

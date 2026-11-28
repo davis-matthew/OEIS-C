@@ -8,7 +8,7 @@
  * Formula:   a(n) = n! * sum_{d|n} 1/d! (n >= 1)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 20, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 403 (2026-11-01)
+ * Validated: full, pass, 449 terms through n = 449 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            Sum_{i=0..n-6} C3[i]*C3[n-6-i], C3 = C^3 (computed as (C*C)*C)
  * Range:     u8 n <= 9, u16 n <= 14, u32 n <= 24, u64 n <= 45, u128 n <= 87,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 853 (2026-11-03)
+ * Validated: full, pass, 995 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

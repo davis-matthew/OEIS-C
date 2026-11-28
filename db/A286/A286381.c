@@ -9,8 +9,8 @@
  *            3*A278236(n))/2
  * Range:     u8 n <= 8, u16 n <= 34, u32 n <= 190, u64 n <= 2038,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 81 terms through n = 9600 (2026-11-08)
- * Helpers:   none
+ * Validated: full, pass, 10080 terms through n = 10080 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -36,12 +36,16 @@ static seq_t A055881_a(idx_t n)
     return result;
 }
 
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
 static const unsigned A278236_p[] = {
     2, 3, 5, 7, 11, 13, 17, 19, 23, 29,
     31, 37, 41, 43, 47, 53, 59, 61, 67, 71
 };
 
-static seq_t A278236_a(idx_t n)
+/* A278236(n) into y, exact (multi-limb) */
+static void A278236_a(idx_t n, bn *y)
 {
     uint8_t exps[24];
     size_t cnt = 0;
@@ -62,19 +66,25 @@ static seq_t A278236_a(idx_t n)
                 exps[i] = exps[j];
                 exps[j] = t;
             }
-    seq_t result = 1;
-    for (size_t i = 0; i < cnt; ++i) {
-        seq_t prime = (seq_t)A278236_p[i];
+    bn_set_u64(y, 1);
+    for (size_t i = 0; i < cnt; ++i)
         for (uint8_t k = 0; k < exps[i]; ++k)
-            result *= prime;
-    }
-    return result;
+            bn_mul_u32(y, A278236_p[i]);
 }
 
 seq_t a(idx_t n)
 {
-    seq_t x = A055881_a(n);
-    seq_t y = A278236_a(n);
-    seq_t s = x + y;
-    return (2 + s * s - x - 3 * y) / 2;
+    /* P(x, y) = (2 + (x+y)^2 - x - 3y)/2, formed exactly so the halving is exact */
+    uint64_t x = (uint64_t)A055881_a(n);
+    bn y = {0}, s = {0}, t = {0};
+    A278236_a(n, &y);
+    bn_copy(&s, &y); bn_add_u64(&s, x);
+    bn_mul(&s, &s, &s);
+    bn_add_u64(&s, 2);
+    bn_sub_u64(&s, x);
+    bn_copy(&t, &y); bn_mul_u32(&t, 3); bn_sub(&s, &s, &t);
+    bn_shr(&s, 1);
+    seq_t v = bn_to_seq(&s);
+    bn_free(&y); bn_free(&s); bn_free(&t);
+    return v;
 }

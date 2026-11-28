@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n with each part ≤ floor(sqrt(n))
  * Range:     u8 n <= 24, u16 n <= 63, u32 n <= 176, u64 n <= 575,
- *            u128 n <= 1976, big any n
- * Validated: standard, pass, 70 terms through n = 8751 (2026-11-03)
+ *            u128 n <= 1976, big n <= 10948
+ * Validated: full, timeout, 10949 terms through n = 10948 (2026-11-20)
  * Helpers:   isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

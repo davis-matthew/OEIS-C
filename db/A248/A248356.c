@@ -9,7 +9,7 @@
  *            a monotone linear scan
  * Range:     u8 n <= 207, u16 n <= 9000, u32 n <= 9000, u64 n <= 9000,
  *            u128 n <= 9000, big any n
- * Validated: standard, pass, 81 terms through n = 8133 (2026-11-07)
+ * Validated: full, pass, 9000 terms through n = 9000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

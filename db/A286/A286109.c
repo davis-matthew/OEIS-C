@@ -11,7 +11,7 @@
  *            the antidiagonal coordinates of n
  * Range:     u8 n <= 252, u16 n <= 10584, u32 n <= 10584, u64 n <= 10584,
  *            u128 n <= 10584, big any n
- * Validated: standard, pass, 107 terms through n = 9902 (2026-11-01)
+ * Validated: full, pass, 10585 terms through n = 10584 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            min(b-1, n - b/2) with b = 2^⌊log2(n)⌋
  * Range:     u8 n <= 8, u16 n <= 15, u32 n <= 27, u64 n <= 51, u128 n <= 98,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 2235 (2026-11-03)
+ * Validated: full, pass, 2443 terms through n = 2442 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

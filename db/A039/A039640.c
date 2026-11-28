@@ -10,9 +10,9 @@
  *            For prime(n)-1 = 1 this gives a(n)=1. * * The sequence is
  *            defined for n >= 1. The routine tolerates * non‑increasing calls
  *            by always recomputing from the nth prime. * No memo...
- * Range:     u8 n <= 54, u16 n <= 6926, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9661 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            concatenate(1,10,11,…,binary(n),…,11,10,1)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 11, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 231 (2026-11-01)
+ * Validated: full, pass, 239 terms through n = 239 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

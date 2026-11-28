@@ -5,9 +5,9 @@
  * Offset:    4    (a(4) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 2*(2*n-3)*(n-3)*(2*n-5)!/((n-3)!^2*n)
- * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 30, u128 n <= 60,
+ * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 15, u64 n <= 30, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 197 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

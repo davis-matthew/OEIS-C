@@ -4,58 +4,44 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,k) read by rows, * where (r,k) is chosen so that n =
- *            r*(r+1)/2 + k with r>=0, 0<=k<=r. * T(r,k) = 1 if r==k or (r-k)
- *            is odd; * = 1 + binomial((r+k)/2, (r-k)/2) otherwise
+ * Formula:   T(n,n) = 1; T(n,k) = 1 + C((n+k)/2, (n-k)/2) for n-k even, 1 for n-k odd
  * Range:     u8 n <= 126, u16 n <= 388, u32 n <= 1346, u64 n <= 4890,
  *            u128 n <= 5150, big any n
- * Validated: standard, pass, 107 terms through n = 4926 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
+#include "../utils/mem.h"
 
-/* Integer square root: floor(sqrt(v)) for unsigned idx_t (uint64_t). */
-static inline idx_t isqrt_u64(idx_t v)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(uint64_t n, uint64_t k)
 {
-    idx_t lo = 0, hi = ((idx_t)1) << 32; /* hi is > sqrt(UINT64_MAX) */
-    while (lo < hi) {
-        idx_t mid = lo + (hi - lo) / 2;
-        __uint128_t sq = (__uint128_t)mid * (__uint128_t)mid;
-        if (sq > v)
-            hi = mid;
-        else
-            lo = mid + 1;
+    if (k > n) return 0;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
-    return lo - 1;
+    return PC[n * (R + 1) + k];
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* Determine row r so that r*(r+1)/2 <= n < (r+1)*(r+2)/2. */
-    idx_t t = (idx_t)(((__uint128_t)8 * n) + 1);          /* 8*n + 1 fits in 128 bits */
-    idx_t s = isqrt_u64(t);                              /* floor(sqrt(8*n+1)) */
-    idx_t r = (s - 1) / 2;                                /* row index */
-
-    /* Number of elements before row r */
-    idx_t prev = (idx_t)(((__uint128_t)r * (r + 1)) / 2);
-    idx_t k = n - prev;                                   /* column index */
-
-    /* Special case: diagonal always 1 */
-    if (k == r)
-        return (seq_t)1;
-
-    idx_t diff = r - k;
-    if (diff & 1) /* odd difference gives 1 */
-        return (seq_t)1;
-
-    /* Even difference: compute 1 + binomial((r+k)/2, (r-k)/2) */
-    idx_t d = diff / 2;                /* (r-k)/2 */
-    seq_t binom = 1;
-    for (idx_t i = 1; i <= d; ++i) {
-        binom = (binom * (seq_t)(k + i)) / (seq_t)i;
-    }
-    return binom + (seq_t)1;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;
+    if (k == n || ((n - k) & 1)) return 1;
+    return (seq_t)1 + C((n + k) / 2, (n - k) / 2);
 }

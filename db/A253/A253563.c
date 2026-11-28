@@ -11,7 +11,7 @@
  *            the next prime after p
  * Range:     u8 n <= 47, u16 n <= 447, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 96 terms through n = 7974 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   ipow_i32, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

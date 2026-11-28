@@ -9,7 +9,7 @@
  *            r with r*(r+1)/2 >= n and k = n - r*(r-1)/2
  * Range:     u8 n <= 31, u16 n <= 82, u32 n <= 219, u64 n <= 720,
  *            u128 n <= 2517, big any n
- * Validated: standard, pass, 82 terms through n = 4985 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   binomial, gcd, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, easy
  * Formula:   a(n) = n + Dedekind ψ(n) – σ(n)
- * Range:     i8 n <= 48, i16 n <= 1848, i32 n <= 16560, i64 n <= 16560,
+ * Range:     i8 n <= 48, i16 n <= 1368, i32 n <= 16560, i64 n <= 16560,
  *            i128 n <= 16560, big any n
- * Validated: standard, pass, 98 terms through n = 8976 (2026-11-01)
+ * Validated: full, pass, 16560 terms through n = 16560 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

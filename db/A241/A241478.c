@@ -9,7 +9,7 @@
  *            generating function G(x) = x/(1-4x)² + 1/√(1-4x)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 30, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 878 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

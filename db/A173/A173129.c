@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} binomial(2n,2k) * (n^2-1)^(n-k) * n^(2k)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 8, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 180 (2026-11-01)
+ * Validated: full, pass, 194 terms through n = 193 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

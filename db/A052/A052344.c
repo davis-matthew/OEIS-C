@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of unordered representations of n as a sum of two
  *            * non‑zero triangular numbers. That is, * a(n) = #{(i,j) | 1 ≤ i
  *            ≤ j, T_i + T_j = n}, * where T_k = k(k+1)/2
- * Range:     u8 n <= 234, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 248, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 118 terms through n = 9758 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

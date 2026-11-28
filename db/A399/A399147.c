@@ -10,7 +10,7 @@
  *            where val_2(r) is the exponent of 2 in r's prime factorisation
  * Range:     u8 n <= 9, u16 n <= 58, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 892 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   ctz, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

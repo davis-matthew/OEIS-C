@@ -11,6 +11,9 @@ which indices:
     standard   those, plus a seeded uniform random sample of the b-file beyond
                the listed terms (--samples, default 16)
     full       every term in the entry and in the b-file
+    last       only the last known term (the b-file's last line), with a
+               bisection for where the function stops being exact if it is
+               wrong there; a report, written to --report, not to the files
 
 Each fixed width is also run at the last index whose term still fits in it,
 where an intermediate overflow is most likely to show.
@@ -34,6 +37,7 @@ Examples
     validate.py                                   # every sequence, every width, standard
     validate.py A000045 --style full
     validate.py A000001-A000999 --width 64 --width big
+    validate.py --style last --report last.tsv    # every sequence at its last b-file index
     validate.py --summary                         # only rewrite status.tsv and STATUS.md
     validate.py --fetch-only                      # only download the b-files
 """
@@ -110,7 +114,7 @@ def as_ranges(ns):
 
 # oeis.org sits behind Cloudflare, which turns away urllib's default agent
 USER_AGENT = "OEIS-C validate.py"
-STYLES = ("partial", "standard", "full")
+STYLES = ("partial", "standard", "full", "last")
 COLUMNS = ["id", "status", "style", "result", "checked", "max_n", "known_to", "sign",
            "w8", "w16", "w32", "w64", "w128", "big", "note", "date"]
 WIDTH_COLS = {8: "w8", 16: "w16", 32: "w32", 64: "w64", 128: "w128", 0: "big"}
@@ -393,7 +397,12 @@ def exact_through(variant, known, values):
     """(n, first_wrong): n is the largest index through which every term fits and
     every checked one came out right, claimed no further than the variant was
     actually run; first_wrong is the first checked index within the fitting
-    range where it was wrong (an intermediate overflow), or None."""
+    range where it was wrong (an intermediate overflow), or None.
+
+    When a checked index is wrong, the bound is the last checked index before
+    it, not the index just before it: the indices in between were not run, and
+    a function that is wrong at the last fitting index (the edge, checked on
+    purpose) is often wrong well before it."""
     limit = fits_through(variant, known)
     if limit is None:
         return None, None
@@ -401,7 +410,9 @@ def exact_through(variant, known, values):
         if n > limit:
             break
         if n in values and values[n] != v:
-            return (n - 1 if n - 1 >= known[0][0] else None), n
+            # every checked index below n came out right (they come first here)
+            right = [m for m in values if m < n]
+            return (max(right) if right else None), n
     ran = [n for n in values if n <= limit]
     return (max(ran) if ran else None), None
 
@@ -596,9 +607,11 @@ def sample_bfile(entry, rows, cfg):
     return sorted(rng.sample(pool, min(cfg.samples, len(pool))))
 
 
-def validate(path, entry, rows, widths, cfg, builder):
-    """Check one function. Returns a dict: per-width bounds, the outcome, and
-    what was checked."""
+def prepare(path, entry, rows):
+    """What the function's header and the OEIS data say before anything runs:
+    (signed, notes, the entry's usable (n, a(n)) pairs, the usable b-file rows,
+    the index where the b-file contradicts the entry or None). Known errata are
+    left out of both; a b-file that contradicts the entry is not used."""
     head = path.read_text(errors="replace")
     keywords = re.split(r"[,\s]+", header_value(head, "Keywords") or "")
     signed = "nonn" not in keywords
@@ -606,15 +619,12 @@ def validate(path, entry, rows, widths, cfg, builder):
     notes = []
     if hoff and int(hoff.split()[0]) != entry.offset:
         notes.append(f"header offset {hoff.split()[0]} but the OEIS says {entry.offset}")
-
-    max_n = cfg.max_n if cfg.max_n is not None else float("inf")
     # an erratum row covers the term wherever it is listed: the entry's own
     # data (a typo there) as well as the b-file
     wrong_listed = [n for n, _ in entry.pairs if is_erratum(entry.anum, n)]
     if wrong_listed:
         notes.append(f"entry term at n = {as_ranges(wrong_listed)} left out (known erratum)")
     pairs = [(n, v) for n, v in entry.pairs if not is_erratum(entry.anum, n)]
-    listed = [(n, v) for n, v in pairs if n <= max_n]
     known = dict(pairs)
     wrong = [n for n, _ in rows if is_erratum(entry.anum, n)]
     if wrong:
@@ -626,6 +636,16 @@ def validate(path, entry, rows, widths, cfg, builder):
     if bad is not None:
         notes.append(f"b-file disagrees with the entry at n = {bad} (b-file not used)")
         rows = []
+    return signed, notes, pairs, rows, bad
+
+
+def validate(path, entry, rows, widths, cfg, builder):
+    """Check one function. Returns a dict: per-width bounds, the outcome, and
+    what was checked."""
+    signed, notes, pairs, rows, bad = prepare(path, entry, rows)
+    max_n = cfg.max_n if cfg.max_n is not None else float("inf")
+    listed = [(n, v) for n, v in pairs if n <= max_n]
+    known = dict(pairs)
     if cfg.style == "partial":
         base, style = listed, "partial"
     else:
@@ -698,6 +718,115 @@ def validate(path, entry, rows, widths, cfg, builder):
     checked = checked_big if checked_big is not None else sorted(base_d)
     res["checked"] = len(checked)
     res["max_n"] = max(checked) if checked else None
+    return res
+
+
+# ── LAST-TERM CHECK ────────────────────────────────────────────────────────
+
+LAST_RESULTS = ("mismatch", "runtime_error", "compile_error", "error", "timeout", "pass",
+                "no_bfile", "not_run")             # worst first; error: validate.py itself failed
+LAST_COLUMNS = ["id", "result", "last_n", "digits", "widths", "exact_through", "fails_at",
+                "got", "expected", "note"]
+
+
+def _short(v, keep=24):
+    """A value for the report: in full if short, else its ends and digit count."""
+    s = str(v)
+    return s if len(s) <= 2 * keep + 3 else f"{s[:keep]}...{s[-keep:]} ({len(s.lstrip('-'))} digits)"
+
+
+def _probe(builder, exe, n, expected):
+    """Run one index on its own: ('pass' | 'mismatch' | 'runtime_error' |
+    'timeout', the value it printed or None, why it stopped or None)."""
+    values, problem = builder.run(exe, [n])
+    if n in values:
+        return ("pass" if values[n] == expected else "mismatch"), values[n], None
+    kind, why = problem or ("runtime_error", "no output")
+    return kind, None, why
+
+
+def _bisect(builder, exe, points):
+    """points: sorted (n, a(n)) whose last one fails; the first is taken as
+    exact (it is an entry term, which every earlier validation checked).
+    Returns (an index found exact, the next index after it that fails). A
+    probe that times out ends the search there, leaving a wider bracket.
+    Failures need not be monotone in n, so this finds a boundary between an
+    exact index and a failing one, not necessarily the first failure."""
+    lo, hi = 0, len(points) - 1
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        n, v = points[mid]
+        outcome, _, _ = _probe(builder, exe, n, v)
+        if outcome == "pass":
+            lo = mid
+        elif outcome == "timeout":
+            break
+        else:
+            hi = mid
+    return (points[lo][0] if lo < hi else None), points[hi][0]
+
+
+def validate_last(path, entry, rows, widths, cfg, builder):
+    """The `last` style: run the function at the last index whose term the
+    OEIS knows (normally the b-file's last line), the index most likely to
+    break a bound that the earlier, sampled checks never reached: a sieve or
+    table sized too small, a loop limit, an index type too narrow. When it is
+    wrong (or crashes), bisect the b-file for where it stops being exact.
+
+    Nothing is written back: the result is a report row (see LAST_COLUMNS)."""
+    signed, notes, pairs, rows, bad = prepare(path, entry, rows)
+    known = dict(pairs)
+    known.update(rows)
+    max_n = cfg.max_n if cfg.max_n is not None else float("inf")
+    known = sorted((n, v) for n, v in known.items() if n <= max_n)
+    res = {"id": entry.anum, "result": "not_run", "last_n": "", "digits": "", "widths": "",
+           "exact_through": "", "fails_at": "", "got": "", "expected": "", "notes": notes}
+    if not rows or not known:
+        # without a b-file the last known term is the entry's own, which every
+        # style has already checked
+        res["result"] = "no_bfile"
+        if bad is None:
+            notes.append("no b-file")
+        return res
+    last_n, last_v = known[-1]
+    res.update(last_n=last_n, digits=len(str(abs(last_v))), expected=_short(last_v))
+    variants = [BIG if w == 0 else fixed(w, signed) for w in widths]
+    idx_ctype = index_type(entry.offset)
+    outcomes = {}
+    with tempfile.TemporaryDirectory(prefix="oeisc_", dir=cfg.tmpdir) as wd:
+        for v in variants:
+            if not fits(v, last_v):
+                outcomes[v.name] = "n/a"          # the term does not fit this width
+                continue
+            exe, log = builder.compile(path, v, idx_ctype, wd)
+            if exe is None:
+                first = next((l for l in log.splitlines() if "error" in l), log[:200])
+                notes.append(f"{v.name} does not compile: "
+                             + first.replace(str(path), path.name).strip()[:200])
+                outcomes[v.name] = "compile_error"
+                continue
+            outcome, got, why = _probe(builder, exe, last_n, last_v)
+            outcomes[v.name] = outcome
+            if outcome == "timeout":
+                notes.append(f"{v.name}: a({last_n}) not done within {cfg.run_timeout:.0f}s")
+            if outcome in ("mismatch", "runtime_error") and res["fails_at"] == "":
+                if got is not None:
+                    res["got"] = _short(got)
+                else:
+                    notes.append(f"{v.name}: a({last_n}) stopped: {why}")
+                points = [(n, x) for n, x in known if fits(v, x)]
+                good, fails = _bisect(builder, exe, points)
+                res["exact_through"] = "" if good is None else good
+                res["fails_at"] = fails
+                notes.append(f"{v.name}: exact at n = {good}, wrong or crashing at n = {fails}"
+                             if good is not None else
+                             f"{v.name}: fails at n = {fails}; no exact index found above the entry")
+    res["widths"] = " ".join(f"{k}:{o}" for k, o in outcomes.items())
+    ran = [o for o in outcomes.values() if o != "n/a"]
+    if ran:
+        res["result"] = min(ran, key=LAST_RESULTS.index)
+    else:
+        notes.append(f"a({last_n}) fits none of the widths asked for")
     return res
 
 
@@ -918,6 +1047,80 @@ def select(specs, files):
     return sorted(out)
 
 
+def main_last(cfg, widths, files, oeis):
+    """The last style: check each selected function at its last known index,
+    appending one row per sequence to the report as it goes (so --resume can
+    pick up an interrupted run). Headers, status.tsv and STATUS.md are left be."""
+    from collections import Counter
+    report = cfg.report or ROOT / "data" / "last_check.tsv"
+    done_ids = set()
+    if cfg.resume and report.is_file():
+        with report.open(newline="") as f:
+            done_ids = {r["id"] for r in csv.DictReader(f, delimiter="\t")}
+    todo = [a for a in select(cfg.seqs, files) if a not in done_ids]
+    if done_ids:
+        print(f"{len(done_ids)} sequences already in {report}; {len(todo)} to check",
+              file=sys.stderr)
+    if todo and not cfg.no_fetch:
+        oeis.prefetch(todo)
+    report.parent.mkdir(parents=True, exist_ok=True)
+    fresh = not (cfg.resume and report.is_file())
+    out = report.open("w" if fresh else "a", newline="")
+    writer = csv.DictWriter(out, LAST_COLUMNS, delimiter="\t", lineterminator="\n")
+    if fresh:
+        writer.writeheader()
+    counts = Counter()
+
+    def one(entry):
+        try:
+            text = oeis.bfile(entry.anum)
+            return validate_last(files[entry.anum], entry, parse_bfile(text) if text else [],
+                                 widths, cfg, builder)
+        except Exception as exc:             # one bad sequence does not stop the run
+            return {c: "" for c in LAST_COLUMNS} | {
+                "id": entry.anum, "result": "error", "notes": [f"{type(exc).__name__}: {exc}"]}
+
+    def record(res):
+        counts[res["result"]] += 1
+        note = "; ".join(res.pop("notes"))
+        line = f"{res['id']} {res['result']:<13} n = {res['last_n']}"
+        if res["fails_at"] != "":
+            line += f"  exact through {res['exact_through']}, fails at {res['fails_at']}"
+        if res["result"] not in ("pass", "no_bfile"):
+            print(line + (f"  # {note}" if note else ""), flush=True)
+        writer.writerow(res | {"note": note.replace("\t", " ").replace("\n", " ")})
+        if sum(counts.values()) % 1000 == 0:
+            out.flush()
+            print(f"  {sum(counts.values())}/{len(todo)}: " + ", ".join(
+                f"{k} {v}" for k, v in sorted(counts.items(), key=lambda kv: LAST_RESULTS.index(kv[0]))),
+                  file=sys.stderr, flush=True)
+
+    seen = set()
+    try:
+        with tempfile.TemporaryDirectory(prefix="oeisc_build_", dir=cfg.tmpdir) as scratch:
+            builder = Builder(cfg, scratch)
+            with ThreadPoolExecutor(max(1, cfg.jobs)) as pool:
+                pending = set()
+                for entry in oeis.entries(todo):
+                    seen.add(entry.anum)
+                    pending.add(pool.submit(one, entry))
+                    while len(pending) >= 4 * cfg.jobs:
+                        finished, pending = wait(pending, return_when=FIRST_COMPLETED)
+                        for f in finished:
+                            record(f.result())
+                for f in pending:
+                    record(f.result())
+    finally:
+        out.close()
+    for a in todo:
+        if a not in seen:
+            print(f"{a} not in oeisdata; not checked", file=sys.stderr)
+    print(", ".join(f"{k} {v}" for k, v in sorted(counts.items(),
+                                                  key=lambda kv: LAST_RESULTS.index(kv[0])))
+          + f"  (report: {report})", file=sys.stderr)
+    return 1 if counts["mismatch"] or counts["runtime_error"] else 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("Examples")[0],
                                  formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -932,6 +1135,10 @@ def main(argv=None):
     ap.add_argument("--no-write", action="store_true",
                     help="print the results; change no files")
     ap.add_argument("-j", "--jobs", type=int, default=os.cpu_count() or 1)
+    ap.add_argument("--report", type=Path,
+                    help="last style: the TSV report it writes (default: data/last_check.tsv)")
+    ap.add_argument("--resume", action="store_true",
+                    help="last style: keep the report's rows and check only sequences not in it")
 
     data = ap.add_argument_group("OEIS data")
     data.add_argument("--oeisdata", type=Path, default=Path(os.environ.get("OEISDATA", DEFAULT_OEISDATA)),
@@ -956,19 +1163,27 @@ def main(argv=None):
     bld.add_argument("--cc", default=os.environ.get("CC", "gcc"))
     bld.add_argument("--cxx", default=os.environ.get("CXX", "g++"))
     bld.add_argument("--compile-timeout", type=float, default=60.0)
-    bld.add_argument("--run-timeout", type=float, default=2.0, help="seconds allowed per index")
+    bld.add_argument("--run-timeout", type=float,
+                     help="seconds allowed per index (default 2, or 10 for the last style)")
     bld.add_argument("--batch-timeout", type=float, default=120.0,
                      help="wall-clock cap for one width's run")
     bld.add_argument("--mem-mb", type=int, default=2048, help="address-space cap (POSIX)")
     bld.add_argument("--tmpdir", help="scratch for builds")
     cfg = ap.parse_args(argv)
 
-    widths = sorted(set(cfg.width or (*WIDTHS, 0)), key=lambda w: w or 999)
+    last = cfg.style == "last"
+    if cfg.run_timeout is None:
+        cfg.run_timeout = 10.0 if last else 2.0
+    # the fixed widths already run at their last fitting index in every other
+    # style, so the last style defaults to the arbitrary-precision build
+    widths = sorted(set(cfg.width or ((0,) if last else (*WIDTHS, 0))), key=lambda w: w or 999)
     files = db_files()
     oeis = OEISData(cfg.oeisdata, cfg.bfile_cache, cfg.bfile_db)
     if cfg.fetch_only:
         oeis.prefetch(select(cfg.seqs, files))
         return 0
+    if last:
+        return main_last(cfg, widths, files, oeis)
     rows = {} if cfg.no_write else read_status()
     if not cfg.no_write:
         reconcile(rows, files, oeis.all_anums())

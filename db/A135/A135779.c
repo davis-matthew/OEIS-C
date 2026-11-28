@@ -11,7 +11,7 @@
  *            numbers, and returns the n‑th one
  * Range:     u8 n <= 21, u16 n <= 1500, u32 n <= 1500, u64 n <= 1500,
  *            u128 n <= 1500, big any n
- * Validated: standard, pass, 68 terms through n = 1481 (2026-11-03)
+ * Validated: full, pass, 1500 terms through n = 1500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

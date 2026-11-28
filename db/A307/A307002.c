@@ -9,7 +9,7 @@
  *            A319929(i,j))/2, i,j>1; found by sieve with doubling bound
  * Range:     u8 n <= 91, u16 n <= 4399, u32 n <= 4399, u64 n <= 4399,
  *            u128 n <= 4399, big any n
- * Validated: standard, pass, 77 terms through n = 3930 (2026-11-08)
+ * Validated: full, pass, 4399 terms through n = 4399 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

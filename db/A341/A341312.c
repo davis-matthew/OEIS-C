@@ -11,7 +11,7 @@
  *            2 (OEIS Offset: 0)
  * Range:     u8 n <= 20, u16 n <= 38, u32 n <= 76, u64 n <= 154,
  *            u128 n <= 301, big any n
- * Validated: standard, pass, 67 terms through n = 4095 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

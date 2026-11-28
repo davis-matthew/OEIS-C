@@ -10,8 +10,8 @@
  *            q^m)^{e_m} where e_m = 1 + [15|m] - [6|m] - [10|m] (e_m ∈
  *            {0,1,2})
  * Range:     u8 n <= 35, u16 n <= 96, u32 n <= 294, u64 n <= 984,
- *            u128 n <= 3517, big any n
- * Validated: standard, pass, 76 terms through n = 9565 (2026-11-03)
+ *            u128 n <= 3517, big n <= 5952
+ * Validated: full, timeout, 5953 terms through n = 5952 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

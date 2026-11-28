@@ -4,15 +4,12 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = A109852(2^n). For n ≥ 4, a(n) = the (2n–2)nd prime.
- *            Special cases: a(0)=1, a(1)=2, a(2)=5, a(3)=9. (The value for
- *            n=3 is composite and must be returned exactly as listed.) The
- *            sequence is
- *            1,2,5,9,13,19,29,37,43,53,61,71,79,89,101,107,113,131,139,
- *            151,163,173,181,193,
+ * Formula:   a(n) = A109852(2^n): a(0..3) = 1, 2, 4, 7 (A109852 computed
+ *            directly), and for n >= 4 the (2n-2)-th prime, which is the
+ *            entry's conjecture (Wilson) and matches every b-file term
  * Range:     u8 n <= 28, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 731 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -65,8 +62,9 @@ seq_t a(idx_t n) {
     /* special small indices */
     if (n == 0) return (seq_t)1;
     if (n == 1) return (seq_t)2;
-    if (n == 2) return (seq_t)5;
-    if (n == 3) return (seq_t)9;
+    /* A109852 = 1, 2, 3, 4, 6, 8, 5, 7, ...: a(2) = A109852(4) = 4, a(3) = A109852(8) = 7 */
+    if (n == 2) return (seq_t)4;
+    if (n == 3) return (seq_t)7;
 
     /* n ≥ 4 */
     init_primes();          /* ensure primes are ready */

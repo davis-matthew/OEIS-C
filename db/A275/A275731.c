@@ -9,7 +9,7 @@
  *            read by antidiagonals
  * Range:     u8 n <= 1829, u16 n <= 1829, u32 n <= 1829, u64 n <= 1829,
  *            u128 n <= 1829, big any n
- * Validated: standard, pass, 136 terms through n = 1648 (2026-11-08)
+ * Validated: full, pass, 1830 terms through n = 1829 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

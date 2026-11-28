@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   A167706 – union of isolated primes and averages of twin prime
  *            pairs
- * Range:     u8 n <= 32, u16 n <= 5682, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 32, u16 n <= 3564, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9643 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -50,14 +50,18 @@ static void build_sequence(idx_t bound)
     }
 
     /* sieve of Eratosthenes ---------------------------------------------------*/
-    size_t size = (size_t)(bound + 1);
+    /* sieve two past the bound, so a prime p <= bound with p + 2 > bound is
+       still classified correctly (at bound 660 the old code took 659 for an
+       isolated prime: its twin 661 was past the sieve) */
+    idx_t top = bound + 2;
+    size_t size = (size_t)(top + 1);
     uint8_t *is_prime = (uint8_t *)calloc(size, 1);
     if (!is_prime) return;  /* allocation failed */
 
-    for (idx_t i = 2; i <= bound; ++i) is_prime[i] = 1;
-    for (idx_t i = 2; (idx_t)i * i <= bound; ++i) {
+    for (idx_t i = 2; i <= top; ++i) is_prime[i] = 1;
+    for (idx_t i = 2; (idx_t)i * i <= top; ++i) {
         if (is_prime[i]) {
-            for (idx_t j = i * i; j <= bound; j += i) {
+            for (idx_t j = i * i; j <= top; j += i) {
                 is_prime[j] = 0;
             }
         }
@@ -74,7 +78,7 @@ static void build_sequence(idx_t bound)
         if (is_prime[p]) {
             bool has_twin = false;
             if (p > 2 && is_prime[p - 2]) has_twin = true;
-            if (p + 2 <= bound && is_prime[p + 2]) has_twin = true;
+            if (is_prime[p + 2]) has_twin = true;
             if (!has_twin) {
                 if (len == capacity) {
                     capacity <<= 1;
@@ -89,7 +93,7 @@ static void build_sequence(idx_t bound)
     }
 
     /* averages of twin prime pairs ---------------------------------------*/
-    for (idx_t p = 2; p + 2 <= bound; ++p) {
+    for (idx_t p = 2; p + 1 <= bound; ++p) {   /* averages p+1 <= bound */
         if (is_prime[p] && is_prime[p + 2]) {
             seq_t val = (seq_t)(p + 1);            /* (p + (p+2)) / 2 = p+1 */
             if (len == capacity) {

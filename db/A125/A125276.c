@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..n-1} a(k) * C(2*n,n-k-1)*(k+1)/n, a(0)=1
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 21, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 454 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

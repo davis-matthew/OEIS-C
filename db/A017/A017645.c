@@ -7,7 +7,7 @@
  * Formula:   a(n) = (12*n + 10)^5
  * Range:     u8 none, u16 none, u32 n <= 6, u64 n <= 593, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 9497 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

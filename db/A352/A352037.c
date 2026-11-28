@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, d<n, d odd} d^9
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 25, u64 n <= 277,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9811 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            S(m)), and a(n) = S(n+1). This is equivalent to A(x)...
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 33, u64 n <= 63, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 873 (2026-11-03)
+ * Validated: full, pass, 900 terms through n = 900 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

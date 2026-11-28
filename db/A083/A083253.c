@@ -11,7 +11,7 @@
  *            sieve with a doubling limit
  * Range:     u8 n <= 26, u16 n <= 257, u32 n <= 257, u64 n <= 257,
  *            u128 n <= 257, big any n
- * Validated: standard, pass, 80 terms through n = 253 (2026-11-07)
+ * Validated: full, pass, 258 terms through n = 257 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            Σ_{i=2}^{r} ⌊i/2⌋ ≥ n−1, and k = (n−1) − Σ_{i=2}^{r−1} ⌊i/2⌋
  * Range:     u8 n <= 2501, u16 n <= 2501, u32 n <= 2501, u64 n <= 2501,
  *            u128 n <= 2501, big any n
- * Validated: standard, pass, 112 terms through n = 2467 (2026-11-01)
+ * Validated: full, pass, 2500 terms through n = 2501 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

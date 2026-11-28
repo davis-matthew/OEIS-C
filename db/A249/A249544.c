@@ -5,43 +5,32 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) read by antidiagonals of array T(m,n) where T(m,n) =
- *            ((2^(n+1))^m - 1)*(2^n - 1)/(2^(n+1) - 1)
- * Range:     u8 n <= 8, u16 n <= 23, u32 n <= 49, u64 n <= 110, u128 n <= 219,
- *            big any n
- * Validated: standard, pass, 55 terms through n = 6135 (2026-11-01)
- * Helpers:   ipow, ipow_u64_idx
+ * Formula:   T(m,n) = (2^((n+1)m) - 1)(2^n - 1)/(2^(n+1) - 1); antidiagonal d lists m = 1..d,
+ *            n = d+1-m (exact)
+ * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 49, u64 n <= 110,
+ *            u128 n <= 219, big any n
+ * Validated: full, pass, 6441 terms through n = 6441 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
-#include "../utils/ipow_u64_idx.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t idx)
 {
-    /* find the diagonal s such that (s‑1)*s/2 >= idx   */
-    idx_t s = 1;
-    while ((s - 1) * s / 2 < idx) ++s;
-
-    /* elements before this diagonal */
-    idx_t prev   = (s - 2) * (s - 1) / 2;
-    idx_t offset = idx - prev - 1;      /* 0‑based offset on this diagonal */
-    idx_t m      = offset + 1;
-    idx_t n      = s - m;               /* n ≥ 1 */
-
-    /* compute powers of two */
-    seq_t two_n_plus1 = ipow_u64_idx(2ULL, n + 1);
-    seq_t two_n       = ipow_u64_idx(2ULL, n);
-
-    /* A = 2^(n+1) */
-    seq_t numerator   = ipow(two_n_plus1, (seq_t)m);
-    numerator -= 1;
-    seq_t denominator = two_n_plus1 - 1;
-
-    seq_t coeff   = numerator / denominator;   /* exact division */
-    seq_t result  = coeff * (two_n - 1);
-    return result;
+    uint64_t N = (uint64_t)idx, d = 1;
+    while (d * (d + 1) / 2 < N) d++;
+    uint64_t m = N - d * (d - 1) / 2, n = d + 1 - m;
+    bn x = {0}, y = {0}, z = {0}, q = {0};
+    bn_pow_u64(&x, 2, (n + 1) * m); bn_sub_u64(&x, 1);
+    bn_pow_u64(&y, 2, n); bn_sub_u64(&y, 1);
+    bn_mul(&x, &x, &y);
+    bn_pow_u64(&z, 2, n + 1); bn_sub_u64(&z, 1);
+    bn_divmod(&q, NULL, &x, &z);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&x); bn_free(&y); bn_free(&z); bn_free(&q);
+    return v;
 }

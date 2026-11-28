@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A135506(n) mod 4, where A135506(n) = x(n+1)/x(n) - 1,
  *            x(1) = 1, x(k) = x(k-1) + lcm(x(k-1), k)
- * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 9824 (2026-11-10)
+ * Range:     u8 n <= 254, u16 n <= 5997, u32 n <= 5873, u64 n <= 5848,
+ *            u128 n <= 5914, big n <= 5997
+ * Validated: full, timeout, 5997 terms through n = 5997 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

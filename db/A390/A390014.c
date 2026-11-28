@@ -8,7 +8,7 @@
  *            binomial(n-3k,k) / (n-3k)!
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 16, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 386 (2026-11-01)
+ * Validated: full, pass, 391 terms through n = 390 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

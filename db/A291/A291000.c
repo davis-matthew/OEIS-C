@@ -8,7 +8,7 @@
  *            values a(0)=1, a(1)=3, a(2)=9, a(3)=26 This is sequence A291000
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 21, u64 n <= 42, u128 n <= 84,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 968 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

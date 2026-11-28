@@ -12,7 +12,7 @@
  *            over a^2+2b^2 and 3c^2+6d^2
  * Range:     i8 n <= 26, i16 n <= 468, i32 n <= 1505, i64 n <= 1505,
  *            i128 n <= 1505, big any n
- * Validated: standard, pass, 97 terms through n = 1480 (2026-11-08)
+ * Validated: full, pass, 1506 terms through n = 1505 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

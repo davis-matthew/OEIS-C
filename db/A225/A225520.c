@@ -9,7 +9,7 @@
  *            elements are pairwise coprime
  * Range:     u8 n <= 359, u16 n <= 359, u32 n <= 359, u64 n <= 359,
  *            u128 n <= 359, big any n
- * Validated: standard, pass, 88 terms through n = 320 (2026-11-03)
+ * Validated: full, pass, 359 terms through n = 359 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

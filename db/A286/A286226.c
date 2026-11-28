@@ -9,7 +9,7 @@
  *            prime divisors (counted with multiplicity) is odd
  * Range:     u8 n <= 16, u16 n <= 30, u32 n <= 57, u64 n <= 112,
  *            u128 n <= 222, big any n
- * Validated: standard, pass, 63 terms through n = 4740 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   bigomega, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

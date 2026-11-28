@@ -7,8 +7,8 @@
  * Formula:   a(n) = Σ_{k=1}^{⌊(√(8n+1)-1)/2⌋} k! · k · A008289(n - k(k-1)/2,
  *            k)
  * Range:     u8 n <= 11, u16 n <= 26, u32 n <= 65, u64 n <= 173,
- *            u128 n <= 485, big any n
- * Validated: standard, pass, 57 terms through n = 9018 (2026-11-03)
+ *            u128 n <= 485, big n <= 5312
+ * Validated: full, timeout, 5312 terms through n = 5312 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

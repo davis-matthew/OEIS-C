@@ -6,9 +6,9 @@
  * Keywords:  easy, nice, nonn
  * Formula:   a(n) = number of integer pairs (x,y) with n^2 <= x^2 + y^2 <=
  *            (n+1)^2
- * Range:     u8 n <= 6, u16 n <= 257, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 6, u16 n <= 126, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy, less
  * Formula:   a(n) = floor(n*(sqrt(11)+sqrt(3)))
- * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 623, u64 n <= 1000,
+ * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 112, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 980 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

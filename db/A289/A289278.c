@@ -7,9 +7,9 @@
  * Formula:   a(n) = A005259(n) mod (2*n+1)^2, A005259(n) = Sum_{k=0..n}
  *            (C(n,k)*C(n+k,k))^2; terms tracked mod M=(2n+1)^2 as (unit part
  *            mod M) * (powers of the primes dividing 2n+1)
- * Range:     u8 n <= 7, u16 n <= 121, u32 n <= 1031, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9930 (2026-11-08)
+ * Range:     u8 n <= 7, u16 n <= 107, u32 n <= 127, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7121
+ * Validated: full, timeout, 7122 terms through n = 7121 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

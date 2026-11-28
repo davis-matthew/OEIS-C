@@ -8,9 +8,9 @@
  *            even leg 4*n. The triangle is parameterised by coprime m > n, of
  *            opposite parity, with even leg 2*m*n = 4*n. For each factor pair
  *            m*n = 2*n we compute m^2 - n^2 and take the minimum
- * Range:     u8 n <= 8, u16 n <= 255, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 942 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

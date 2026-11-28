@@ -11,7 +11,7 @@
  *            a(n‑1) and a(n)
  * Range:     u8 n <= 4, u16 n <= 69, u32 n <= 13981, u64 n <= 13981,
  *            u128 n <= 13981, big any n
- * Validated: standard, pass, 108 terms through n = 9850 (2026-11-03)
+ * Validated: full, pass, 13981 terms through n = 13981 (2026-11-20)
  * Helpers:   mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

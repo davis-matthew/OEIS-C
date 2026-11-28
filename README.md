@@ -115,6 +115,7 @@ git clone --bare --depth 1 https://github.com/oeis/oeisdata.git data/oeisdata.gi
 python3 tools/validate.py                                # every sequence, every width, standard style
 python3 tools/validate.py A000045 --style full
 python3 tools/validate.py A000001-A000999 -w 64 -w big   # some sequences, some widths
+python3 tools/validate.py --style last                   # every sequence at its last b-file index
 python3 tools/validate.py --summary                      # only bring status.tsv and STATUS.md up to date
 ```
 
@@ -125,6 +126,9 @@ The style sets which terms are checked:
 | `partial` | every term listed in the sequence entry |
 | `standard` (default) | those, plus a seeded random sample of the b-file terms beyond them: `--samples N`, default 16, which with `--seed` left alone is the same sample as at generation |
 | `full` | every term in the entry and the b-file |
+| `last` | only the last known term, normally the b-file's last line |
+
+The `last` style tests the bounds the other styles claim. Standard samples the b-file only up to n = 10000 (`--sample-max-n`), so a sieve, table or loop limit sized too small can pass every sampled term and still go wrong further on. It runs the arbitrary-precision build (pass `-w` for others) at the last index with a known term, allowing 10 s per index by default. When the result is wrong or the run crashes, it bisects the b-file to find an index where the function is still exact next to one where it fails. It changes no database files. Instead it writes one row per sequence to `data/last_check.tsv` (`--report`), with the outcome, the last index, the bisection bracket (`exact_through`, `fails_at`) and the values. `--resume` continues an interrupted run.
 
 Each fixed width is also run at the last index whose term still fits in it, where an intermediate overflow is most likely to show. Each index has a time limit (`--run-timeout`, default 2 s), and each width's run has an overall limit (`--batch-timeout`, default 120 s). A function that runs out of time is bounded by the terms it finished.
 

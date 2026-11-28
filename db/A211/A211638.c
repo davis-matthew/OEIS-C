@@ -10,9 +10,9 @@
  *            larger values cannot satisfy the inequality). For each pair
  *            (w,x) compute remaining space for y^2 and add the
  *            integer‑square‑root count. Complexity O(√n²) ~= O(n)
- * Range:     u8 n <= 62, u16 n <= 2578, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 64, u16 n <= 2578, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9763 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            lifted one digit at a time from those mod L_{d-1}
  * Range:     u8 n <= 16, u16 n <= 257, u32 n <= 1034, u64 n <= 1034,
  *            u128 n <= 1034, big any n
- * Validated: standard, pass, 67 terms through n = 1032 (2026-11-01)
+ * Validated: full, pass, 1034 terms through n = 1034 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

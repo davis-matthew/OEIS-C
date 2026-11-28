@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = smallest x such that n = x^2 + y^2 + z^2 with x>=y>=z>=0;
  *            return -1 if no such representation exists
- * Range:     i8 n <= 497, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 191, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 99 terms through n = 9217 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

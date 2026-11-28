@@ -8,7 +8,7 @@
  *            A006369(3q+1)=4q+1, A006369(3q+2)=4q+3
  * Range:     u8 n <= 8, u16 n <= 87, u32 n <= 307, u64 n <= 861,
  *            u128 n <= 1714, big any n
- * Validated: standard, pass, 64 terms through n = 9842 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

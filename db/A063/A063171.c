@@ -7,7 +7,7 @@
  * Formula:   a(n) = A071152(n)/2 (Dyck words interpreted as binary numbers)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 64, u64 n <= 23713,
  *            u128 n <= 23713, big any n
- * Validated: standard, pass, 44 terms through n = 9970 (2026-11-01)
+ * Validated: full, pass, 23714 terms through n = 23713 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

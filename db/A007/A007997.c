@@ -5,9 +5,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn, nice, easy
  * Formula:   a(n) = ceiling((n-3)(n-4)/6)
- * Range:     u8 n <= 19, u16 n <= 424, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 19, u16 n <= 259, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 968 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

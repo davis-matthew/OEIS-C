@@ -8,7 +8,7 @@
  *            p) (primes representable as x² + 27 y²)
  * Range:     u8 n <= 7, u16 n <= 1078, u32 n <= 17753, u64 n <= 17753,
  *            u128 n <= 17753, big any n
- * Validated: standard, pass, 63 terms through n = 9453 (2026-11-03)
+ * Validated: full, pass, 17753 terms through n = 17753 (2026-11-20)
  * Helpers:   is_prime, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

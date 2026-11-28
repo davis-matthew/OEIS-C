@@ -10,7 +10,7 @@
  *            representation of n as a contiguous substring
  * Range:     u8 n <= 33, u16 n <= 555, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 79 terms through n = 1003 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

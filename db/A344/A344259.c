@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = binary(n) truncated to the first ceil(bitlen(n)/2) bits *
  *            (i.e. a(n) = n >> floor(bitlen(n)/2), with a(0)=0)
- * Range:     u8 n <= 573, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 255, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 101 terms through n = 6507 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

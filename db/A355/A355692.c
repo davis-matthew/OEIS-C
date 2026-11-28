@@ -10,7 +10,7 @@
  *            A355442(m) = gcd(A003961(m), A276086(m))
  * Range:     i8 n <= 44, i16 n <= 719, i32 n <= 11550, i64 n <= 11550,
  *            i128 n <= 11550, big any n
- * Validated: standard, pass, 97 terms through n = 9727 (2026-11-10)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

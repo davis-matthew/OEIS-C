@@ -12,7 +12,7 @@
  *            798832,1272712,2086288,3350152,5585728,9225664,15403771
  * Range:     u8 none, u16 none, u32 n <= 26, u64 n <= 69, u128 n <= 156,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 187 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

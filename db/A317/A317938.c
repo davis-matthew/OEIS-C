@@ -12,7 +12,7 @@
  *            of 2 in the denominator are cancelled
  * Range:     i8 n <= 15, i16 n <= 511, i32 n <= 65535, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9287 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   bigomega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

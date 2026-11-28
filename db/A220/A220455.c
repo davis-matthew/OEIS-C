@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of pairs x>0 , y>0 with n = x + y such that *
  *            3x-2, 3x+2 and 2xy+1 are all prime
- * Range:     u8 n <= 22, u16 n <= 541, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 363, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9717 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

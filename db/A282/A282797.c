@@ -7,26 +7,23 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = a(n) = (10^(n+1) - 1) / 9 for n even a(n) = (10^n - 10) /
- *            99 for n odd
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 9, u64 n <= 19, u128 n <= 38,
+ * Formula:   even n: repunit of n+1 ones; odd n: (10^n - 10)/99 = 1010...10 ((n-1)/2 pairs)
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 126 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+
+/* products and sums only (exact mod 2^w) */
 seq_t a(idx_t n)
 {
-    seq_t p = 1;
-    if ((n & 1ULL) == 0) {          /* n even: 10^(n+1) */
-        for (idx_t i = 0; i <= n; ++i)
-            p *= 10;
-        return (p - 1) / 9;
-    } else {                        /* n odd: 10^n      */
-        for (idx_t i = 0; i < n; ++i)
-            p *= 10;
-        return (p - 10) / 99;
-    }
+    uint64_t N = (uint64_t)n;
+    seq_t r = 0;
+    if ((N & 1) == 0) { for (uint64_t i = 0; i <= N; i++) r = r * (seq_t)10 + (seq_t)1; return r; }
+    for (uint64_t i = 0; i < (N - 1) / 2; i++) r = r * (seq_t)100 + (seq_t)10;
+    return r;
 }

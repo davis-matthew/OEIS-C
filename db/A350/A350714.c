@@ -8,8 +8,8 @@
  * Formula:   a(n) = least positive integer m such that m^12*n = x^4 + y^3 +
  *            z^2 for some nonnegative integers x,y,z
  * Range:     u8 n <= 14, u16 n <= 6, u32 n <= 74, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9055 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7378
+ * Validated: full, timeout, 7379 terms through n = 7378 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

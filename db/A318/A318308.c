@@ -8,9 +8,9 @@
  *            A294898(n) = 2n - sigma(n) - popcount(n); a(n) = index (1-based)
  *            of A294898(n) among distinct values in order of first
  *            appearance. Computed by a divisor sieve plus a scan
- * Range:     u8 n <= 284, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 111 terms through n = 9822 (2026-11-08)
+ * Range:     u8 n <= 179, u16 n <= 17583, u32 n <= 16725, u64 n <= 16670,
+ *            u128 n <= 15052, big n <= 7537
+ * Validated: full, timeout, 7537 terms through n = 7537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

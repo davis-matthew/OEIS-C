@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th integer m such that sigma^*(m)-m-1 is prime *
  *            (sigma^*(m) = product over prime factors p^e of (1+p^e)) *
  *            Computed by incremental search with memoization
- * Range:     u8 n <= 43, u16 n <= 3187, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 43, u16 n <= 3073, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9711 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_u64_idx, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

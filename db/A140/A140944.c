@@ -8,9 +8,9 @@
  * Formula:   a(n) = T(r,k) r = floor( (-1 + sqrt(1+8n))/2 ) k = n - r(r+1)/2
  *            T(r,k)= (2^k - 2^r*(-1)^(r+k))/3, for r ≥ k ≥ 0 (see OEIS
  *            A140944)
- * Range:     i8 n <= 27, i16 n <= 149, i32 n <= 557, i64 n <= 1325,
+ * Range:     i8 n <= 27, i16 n <= 119, i32 n <= 495, i64 n <= 1325,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1262 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

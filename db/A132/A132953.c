@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum of isolated totatives of n
  * Range:     u8 n <= 31, u16 n <= 511, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 85 terms through n = 9884 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

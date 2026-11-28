@@ -8,9 +8,9 @@
  * Formula:   a(n) is the n-th positive integer k such that the
  *            reverse‑and‑add process reaches a palindrome after exactly 3
  *            iterations, k itself not being a palindrome
- * Range:     u8 none, u16 n <= 197, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 none, u16 n <= 151, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 876 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

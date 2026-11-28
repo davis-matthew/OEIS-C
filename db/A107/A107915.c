@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+4,4)*binomial(n+5,4)*binomial(n+6,4)/75
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 16, u64 n <= 124, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 891 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

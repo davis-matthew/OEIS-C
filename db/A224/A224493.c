@@ -8,9 +8,9 @@
  *            where p(n) is the n‑th prime. For n = 0 the function returns 0
  *            (offset not defined). The function memoizes results, so calls in
  *            any order or repeated indices remain fast
- * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 1305, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 826, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 99 terms through n = 9873 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

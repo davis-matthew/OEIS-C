@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{p^k‖n} (1 + p^(5k))
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 84, u64 n <= 7085,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 46 terms through n = 9840 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

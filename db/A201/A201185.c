@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime of the form 7*k^3 + 4 (OEIS A201185)
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 55, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 42 terms through n = 1792 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

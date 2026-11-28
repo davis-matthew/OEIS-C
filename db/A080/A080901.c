@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(1) = 2; * For n > 1: a(n) = a(n-1)-2 if n already occurs in
  *            the sequence, * otherwise a(n) = a(n-1)+5
- * Range:     u8 n <= 217, u16 n <= 1008, u32 n <= 1008, u64 n <= 1008,
+ * Range:     u8 n <= 201, u16 n <= 1008, u32 n <= 1008, u64 n <= 1008,
  *            u128 n <= 1008, big any n
- * Validated: standard, pass, 80 terms through n = 1001 (2026-11-03)
+ * Validated: full, pass, 1008 terms through n = 1008 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            direct search with a pre‑computed table of two‑square sums
  * Range:     u8 n <= 14, u16 n <= 124, u32 n <= 124, u64 n <= 124,
  *            u128 n <= 124, big any n
- * Validated: standard, pass, 83 terms through n = 112 (2026-11-03)
+ * Validated: full, pass, 124 terms through n = 124 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

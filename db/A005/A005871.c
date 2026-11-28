@@ -12,7 +12,7 @@
  *            layers: n = 8k^2 + 3v^2 + (3b+1)^2 with v == b (mod 2)
  * Range:     u8 n <= 999, u16 n <= 999, u32 n <= 999, u64 n <= 999,
  *            u128 n <= 999, big any n
- * Validated: standard, pass, 152 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 999 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

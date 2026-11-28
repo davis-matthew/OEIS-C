@@ -12,7 +12,7 @@
  *            * This implements the symmetric triangle of coeffici...
  * Range:     u8 n <= 21, u16 n <= 78, u32 n <= 276, u64 n <= 1081,
  *            u128 n <= 4279, big any n
- * Validated: standard, pass, 71 terms through n = 5081 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5151 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

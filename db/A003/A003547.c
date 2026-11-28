@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th smallest divisor of 2^42 - 1
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 98, u64 n <= 144, u128 n <= 144,
  *            big any n
- * Validated: full, pass, 144 terms through n = 144 (2026-11-03)
+ * Validated: full, pass, 144 terms through n = 144 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

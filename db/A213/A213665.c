@@ -10,7 +10,7 @@
  *            = 43. For n < 3 the return value is undefined (0 is returned)
  * Range:     u8 n <= 7, u16 n <= 17, u32 n <= 35, u64 n <= 71, u128 n <= 144,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 919 (2026-11-03)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

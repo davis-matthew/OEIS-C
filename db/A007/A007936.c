@@ -9,7 +9,7 @@
  *            leading zeros to L digits
  * Range:     u8 n <= 39, u16 n <= 6948, u32 n <= 6948, u64 n <= 6948,
  *            u128 n <= 6948, big any n
- * Validated: standard, pass, 73 terms through n = 6183 (2026-11-01)
+ * Validated: full, pass, 6948 terms through n = 6948 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = next_prime(n³) – n³ * (i.e., the difference between n³
  *            and the smallest prime larger than n³)
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 2147, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1625, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9911 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  * Formula:   a(n) = 1 if n has no prime p with p^p | n but its arithmetic
  *            derivative n' has some prime q with q^q | n', else 0; a(1) = 0
  *            by convention
- * Range:     u8 n <= 2184, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 197, u16 n <= 41249, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 139 terms through n = 9929 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

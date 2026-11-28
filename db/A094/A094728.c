@@ -7,9 +7,9 @@
  * Formula:   a(n) = T(m,k) = m*m - k*k * where m is the unique integer such
  *            that (m-1)*m/2 < n ≤ m*(m+1)/2, * and k = n - (m-1)*m/2 - 1. *
  *            This implements the triangle T(n,k) = n² – k² read by rows
- * Range:     u8 n <= 44, u16 n <= 4908, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 44, u16 n <= 722, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 82 terms through n = 4909 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

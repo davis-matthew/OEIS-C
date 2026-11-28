@@ -11,7 +11,7 @@
  *            Q = A^2*10^5 + 2*A*b + floor(b^2/10^5). For e...
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 51, u64 n <= 54, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 54 (2026-11-07)
+ * Validated: full, pass, 54 terms through n = 54 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

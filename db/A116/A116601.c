@@ -7,7 +7,7 @@
  * Formula:   a(n) = floor(sqrt(2^(n-2)-1)), a(0) = a(1) = 0
  * Range:     u8 n <= 18, u16 n <= 34, u32 n <= 66, u64 n <= 130,
  *            u128 n <= 130, big any n
- * Validated: standard, pass, 64 terms through n = 421 (2026-11-01)
+ * Validated: full, pass, 441 terms through n = 440 (2026-11-20)
  * Helpers:   isqrt_seq, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

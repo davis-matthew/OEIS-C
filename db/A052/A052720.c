@@ -10,7 +10,7 @@
  *            a(n) = a(n-1)*(n-4)*2*(2*n-7)/(n-6)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 15, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 328 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

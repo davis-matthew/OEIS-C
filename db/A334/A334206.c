@@ -9,7 +9,7 @@
  *            a(m) (fully additive)
  * Range:     u8 n <= 20879, u16 n <= 20879, u32 n <= 20879, u64 n <= 20879,
  *            u128 n <= 20879, big any n
- * Validated: standard, pass, 105 terms through n = 9427 (2026-11-08)
+ * Validated: full, pass, 20879 terms through n = 20879 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

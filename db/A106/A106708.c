@@ -7,7 +7,7 @@
  * Formula:   a(n) is the concatenation of the non‑trivial divisors of n
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 47, u64 n <= 119,
  *            u128 n <= 419, big any n
- * Validated: standard, pass, 67 terms through n = 4950 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

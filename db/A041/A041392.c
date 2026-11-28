@@ -11,7 +11,7 @@
  *            m_{k+1}) / d_{k+1} (integer division) Convergents:...
  * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 21, u64 n <= 41, u128 n <= 83,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 163 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,7 +49,8 @@ seq_t a(idx_t n)
         cf_m = 0;
         cf_d = 1;
         cf_a = SQRT_D;
-    } else if (n >= cache_len) {
+    }
+    if (n >= cache_len) {
         /* expand the cache if needed */
         if (n + 1 > cache_cap) {
             size_t new_cap = cache_cap;

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n-2} k^(n-k-2)*C(n-k,2)
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 17, u64 n <= 28, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 492 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

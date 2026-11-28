@@ -12,7 +12,7 @@
  *            of a Gaussian integer. N is 0‑based as in the OEIS entry
  * Range:     u8 n <= 2235, u16 n <= 20300, u32 n <= 20300, u64 n <= 20300,
  *            u128 n <= 20300, big any n
- * Validated: standard, pass, 97 terms through n = 8767 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

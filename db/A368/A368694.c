@@ -11,7 +11,7 @@
  *            is computed directly. a(0) = 1
  * Range:     i8 n <= 16, i16 n <= 134, i32 n <= 8198, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 93 terms through n = 9654 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

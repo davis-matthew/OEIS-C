@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n mod floor(sqrt(n))
- * Range:     u8 n <= 314, u16 n <= 1023, u32 n <= 1023, u64 n <= 1023,
+ * Range:     u8 n <= 288, u16 n <= 1023, u32 n <= 1023, u64 n <= 1023,
  *            u128 n <= 1023, big any n
- * Validated: standard, pass, 121 terms through n = 1008 (2026-11-01)
+ * Validated: full, pass, 1023 terms through n = 1023 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

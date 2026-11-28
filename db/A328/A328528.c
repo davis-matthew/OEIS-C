@@ -7,8 +7,8 @@
  * Formula:   G.f. = Phi(x)^3 where Phi = sum_{x,y in Z} q^(2x^2+xy+3y^2)
  *            (A028930); coefficient extraction by direct convolution
  * Range:     u8 n <= 15, u16 n <= 221, u32 n <= 5000, u64 n <= 5000,
- *            u128 n <= 5000, big any n
- * Validated: standard, pass, 65 terms through n = 4912 (2026-11-08)
+ *            u128 n <= 5000, big n <= 3497
+ * Validated: full, timeout, 3498 terms through n = 3497 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            c(k)*E(n-k), c(k) = Sum_{d|k} d*P(d). a(0)=0; for n...
  * Range:     u8 n <= 16, u16 n <= 24, u32 n <= 40, u64 n <= 70, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 986 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

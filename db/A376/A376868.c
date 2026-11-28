@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * 4^binomial(n, 2)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 7, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 54 (2026-11-01)
+ * Validated: full, pass, 56 terms through n = 55 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            ones in its binary representation
  * Range:     u8 n <= 6, u16 n <= 54, u32 n <= 6542, u64 n <= 6542,
  *            u128 n <= 6542, big any n
- * Validated: standard, pass, 73 terms through n = 6255 (2026-11-01)
+ * Validated: full, pass, 6541 terms through n = 6542 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

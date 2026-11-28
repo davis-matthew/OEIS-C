@@ -9,7 +9,7 @@
  *            q > 3 of p-1. a(n) = n-th prime of class 2
  * Range:     u8 n <= 27, u16 n <= 720, u32 n <= 13766, u64 n <= 13766,
  *            u128 n <= 13766, big any n
- * Validated: standard, pass, 71 terms through n = 9875 (2026-11-01)
+ * Validated: full, pass, 13766 terms through n = 13766 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

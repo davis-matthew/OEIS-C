@@ -9,9 +9,9 @@
  *            divisors of n using its prime factorisation and counts those
  *            that satisfy the congruence. It uses the helper functions
  *            build_primes() and floor_sqrt() from the utils library
- * Range:     u8 n <= 63, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 63, u16 n <= 16383, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9985 (2026-11-02)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   build_primes, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

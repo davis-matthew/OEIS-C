@@ -10,9 +10,9 @@
  *            row r=2 has length 2, etc. * For a given n (1‑based) we find the
  *            unique row r such that * ½ r (r−1) < n ≤ ½ r (r+1), * set k = n
  *            − ½ r (r−1), and return T(r,k)
- * Range:     u8 n <= 44, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 44, u16 n <= 1025, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 121 terms through n = 1264 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

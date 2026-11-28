@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A019565(2n) - 1) mod A000265(phi(A019565(2n)));
  *            A019565(2n) is squarefree, so phi = Product (p-1) over its
  *            primes
- * Range:     u8 n <= 13, u16 n <= 61, u32 n <= 3945, u64 n <= 8192,
+ * Range:     u8 n <= 13, u16 n <= 61, u32 n <= 894, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 110 terms through n = 7962 (2026-11-08)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

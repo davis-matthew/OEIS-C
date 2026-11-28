@@ -10,7 +10,7 @@
  *            T(r,k) = (-1)^((r+k)/2) * r! * binomial(r+1, k) otherwise
  * Range:     i8 n <= 11, i16 n <= 28, i32 n <= 68, i64 n <= 159,
  *            i128 n <= 445, big any n
- * Validated: standard, pass, 71 terms through n = 1143 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

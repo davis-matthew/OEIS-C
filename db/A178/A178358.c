@@ -8,7 +8,7 @@
  * Formula:   a(n) = ceil( digit_sum(n) / digits(n) ) * 10^digits(n) + n
  * Range:     u8 n <= 13, u16 n <= 1698, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 8762 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

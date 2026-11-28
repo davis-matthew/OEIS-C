@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum(k^6*sigma(k)*sigma(n-k),k=1..n-1)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 17, u64 n <= 197, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 988 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = prime(n)^4 mod prime(n-1), offset 2 (a(2) is the first
  *            term)
- * Range:     u8 n <= 54, u16 n <= 6547, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 8813 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

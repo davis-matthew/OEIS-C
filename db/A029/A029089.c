@@ -9,7 +9,7 @@
  *            (1-x)(1-x⁵)(1-x⁶)(1-x¹¹)·G(x)=1, where G(x)=∑a(n)xⁿ
  * Range:     u8 n <= 68, u16 n <= 494, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 73 terms through n = 825 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

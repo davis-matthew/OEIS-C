@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏ p^e‖n p^(e XOR 2e) (multiplicative)
  * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1625, u64 n <= 12167,
  *            u128 n <= 12167, big any n
- * Validated: standard, pass, 66 terms through n = 9621 (2026-11-01)
+ * Validated: full, pass, 12167 terms through n = 12167 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

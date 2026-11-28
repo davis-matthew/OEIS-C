@@ -11,7 +11,7 @@
  *            otherwise 0
  * Range:     u8 n <= 107520, u16 n <= 107520, u32 n <= 107520,
  *            u64 n <= 107520, u128 n <= 107520, big any n
- * Validated: standard, pass, 121 terms through n = 9762 (2026-11-01)
+ * Validated: full, pass, 107520 terms through n = 107520 (2026-11-20)
  * Helpers:   factor_u64, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

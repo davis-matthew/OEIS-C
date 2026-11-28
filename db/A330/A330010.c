@@ -10,7 +10,7 @@
  *            a(4)=30
  * Range:     u8 n <= 8, u16 n <= 19, u32 n <= 43, u64 n <= 89, u128 n <= 181,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 995 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -56,7 +56,8 @@ seq_t a(idx_t n)
         cache[3] = (seq_t)18;
         cache[4] = (seq_t)30;
         last_comp = 4;
-    } else {
+    }
+    {
         /* Ensure the cache can reach 'n'. */
         grow_cache(n, &cache, &cache_cap);
     }

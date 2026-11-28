@@ -9,9 +9,9 @@
  *            y2, y3) with y1² + y2² + y3² = 8·n + 3. This is equivalent to
  *            the number of ordered ways of writing n as the sum of three
  *            triangular numbers T_k = k(k+1)/2
- * Range:     u8 n <= 7, u16 n <= 1782, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 8609 (2026-11-01)
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 20000, u64 n <= 20000,
+ *            u128 n <= 20000, big n <= 11696
+ * Validated: full, timeout, 11697 terms through n = 11696 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

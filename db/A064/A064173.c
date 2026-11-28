@@ -8,7 +8,7 @@
  *            where p(m) is the partition function A000041(m)
  * Range:     u8 n <= 19, u16 n <= 47, u32 n <= 134, u64 n <= 428,
  *            u128 n <= 1479, big any n
- * Validated: standard, pass, 65 terms through n = 9699 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

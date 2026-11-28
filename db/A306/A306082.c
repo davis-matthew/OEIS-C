@@ -8,7 +8,7 @@
  *            A001156 = partitions into squares
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 10, u64 n <= 17, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 416 (2026-11-08)
+ * Validated: full, pass, 421 terms through n = 420 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

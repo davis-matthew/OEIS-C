@@ -8,7 +8,7 @@
  *            A159657: Numerator of Hermite(n, 1/20))
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 7, i64 n <= 13, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

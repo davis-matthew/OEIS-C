@@ -4,102 +4,42 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   not stated
+ * Formula:   a(0) = 1, a(n) = sum_{k=1..n} (n-1)!/(n-k)! k! 6^(k-1) a(n-k), all
+ *            integers, in seq_t
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 10, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 299 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-22)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* OEIS A393756
-   a(0) = 1
-   a(n) = (n-1)! * Σ_{k=1..n} [ k! * 6^(k-1) * a(n-k) / (n-k)! ],  n ≥ 1
-   (repeated use of factorials and powers of 6 with integer arithmetic) */
+#include <stdint.h>
+#include "../utils/mem.h"
 
-#include <stdlib.h>
-
-/* ----- static storage for memoisation ----- */
-static seq_t *a_vals   = NULL;   /* array of a(n) values   */
-static idx_t  a_cap    = 0;      /* capacity of a_vals    */
-static idx_t  a_last   = 0;      /* highest index computed */
-
-static seq_t *fact     = NULL;   /* factorial values      */
-static idx_t  fact_cap = 0;      /* capacity of fact      */
-static idx_t  fact_last= 0;      /* highest factorial index */
-
-static seq_t *pow6     = NULL;   /* powers of 6          */
-static idx_t  pow6_cap = 0;      /* capacity of pow6      */
-static idx_t  pow6_last= 0;      /* highest pow6 index    */
-
-/* ----- helper: grow an array to hold at least 'needed' elements ----- */
-static void *grow_array(void *ptr, idx_t *cap, idx_t needed)
-{
-    if ((idx_t)*cap > needed) return ptr;
-    idx_t new_cap = (*cap == 0) ? 16 : (*cap << 1);
-    while (new_cap <= needed) new_cap <<= 1;
-    *cap = new_cap;
-    return realloc(ptr, new_cap * sizeof(seq_t));
-}
-
-/* ----- initialise factorials and 6^k up to n ----- */
-static void init_fact_pow(idx_t n)
-{
-    /* factorials */
-    fact = (seq_t *)grow_array(fact, &fact_cap, n);
-    if (fact_last == 0) {          /* very first initialisation */
-        fact[0] = 1;
-        fact_last = 0;
-    }
-    for (idx_t i = fact_last + 1; i <= n; ++i)
-        fact[i] = fact[i-1] * (seq_t)i;
-    fact_last = n;
-
-    /* powers of 6 */
-    pow6 = (seq_t *)grow_array(pow6, &pow6_cap, n);
-    if (pow6_last == 0) {          /* very first initialisation */
-        pow6[0] = 1;
-        pow6_last = 0;
-    }
-    for (idx_t i = pow6_last + 1; i <= n; ++i)
-        pow6[i] = pow6[i-1] * (seq_t)6;
-    pow6_last = n;
-}
-
-/* ----- initialise a_vals up to n (recurrence) ----- */
-static void init_a(idx_t n)
-{
-    a_vals = (seq_t *)grow_array(a_vals, &a_cap, n);
-    if (a_last == 0) {            /* very first initialisation */
-        a_vals[0] = 1;
-        a_last = 0;
-    }
-
-    for (idx_t m = a_last + 1; m <= n; ++m)
-    {
-        seq_t sum = 0;
-        seq_t R   = 1;            /* R = (m-1)!/(m-k)! for current k */
-
-        for (idx_t k = 1; k <= m; ++k)
-        {
-            seq_t coeff = R * fact[k] * pow6[k-1];
-            sum += a_vals[m-k] * coeff;
-            if (k < m)            /* update R for next k */
-                R *= (seq_t)(m - k);
-        }
-        a_vals[m] = sum;
-    }
-    a_last = n;
-}
-
-/* ----- public function ----- */
+/* (The old code was wrong from a(35) on.) */
 seq_t a(idx_t n)
 {
-    if (n == 0) return (seq_t)1;
-
-    init_fact_pow(n);     /* ensures fact and pow6 arrays are ready */
-    init_a(n);            /* ensures a_vals[n] is computed */
-
-    return a_vals[n];
+    static seq_t *A = NULL;
+    static uint64_t have = 0;
+    uint64_t N = (uint64_t)n, m, k;
+    if (!A || N >= have) {
+        uint64_t cap = N + 1 > 64 ? N + 1 : 64;
+        seq_t *B = mem_new(seq_t, cap);
+        for (m = 0; m < have; m++) B[m] = A[m];
+        if (A) mem_free(A);
+        A = B;
+        if (have == 0) { A[0] = 1; have = 1; }
+        for (m = have; m <= N; m++) {
+            seq_t s = 0, ff = 1, kf = 1, p6 = 1;        /* (m-1)!/(m-k)!, k!, 6^(k-1) */
+            for (k = 1; k <= m; k++) {
+                if (k > 1) { ff *= (seq_t)(m - k + 1); p6 *= 6; }
+                kf *= (seq_t)k;
+                s += ff * kf * p6 * A[m - k];
+            }
+            A[m] = s;
+        }
+        have = N + 1;
+    }
+    return A[N];
 }

@@ -9,7 +9,7 @@
  *            2*Sum_{k>=1, k^2<=m} b(m-k^2), starting from b = 1
  * Range:     i8 n <= 1, i16 n <= 4, i32 n <= 13, i64 n <= 40, i128 n <= 130,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 9170 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

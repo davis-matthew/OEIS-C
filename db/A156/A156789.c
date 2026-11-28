@@ -9,7 +9,7 @@
  *            r = floor(sqrt(n)) and k = n - r*r
  * Range:     u8 n <= 11, u16 n <= 30, u32 n <= 75, u64 n <= 248,
  *            u128 n <= 886, big any n
- * Validated: standard, pass, 65 terms through n = 2541 (2026-11-01)
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-20)
  * Helpers:   binomial, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

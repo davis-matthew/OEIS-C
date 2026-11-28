@@ -9,9 +9,9 @@
  *            S)/2 where N = n + 4 If N even: e = N/2, o = e If n odd S = 0 If
  *            n even let m = n/2 S = (-1)^m * binom(e, m) If N odd: e = N/2, o
  *            = e + 1 If n even let m = n/2 S = (-1)...
- * Range:     u8 n <= 6, u16 n <= 32, u32 n <= 581, u64 n <= 1000,
+ * Range:     u8 n <= 6, u16 n <= 32, u32 n <= 564, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 60 terms through n = 915 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

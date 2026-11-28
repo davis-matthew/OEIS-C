@@ -12,7 +12,7 @@
  *            T(m, n - m^2)
  * Range:     i8 n <= 31, i16 n <= 59, i32 n <= 135, i64 n <= 280,
  *            i128 n <= 665, big any n
- * Validated: standard, pass, 85 terms through n = 2392 (2026-11-03)
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-20)
  * Helpers:   gcd_i64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

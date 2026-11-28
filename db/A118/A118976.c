@@ -13,8 +13,8 @@
  *            binomial(r-1,k)*binomial(r,k)/(k+1), and a is the triangle read
  *            by rows, 1‑based indexing
  * Range:     u8 n <= 23, u16 n <= 70, u32 n <= 218, u64 n <= 718,
- *            u128 n <= 2448, big any n
- * Validated: standard, pass, 82 terms through n = 4668 (2026-11-01)
+ *            u128 n <= 2310, big any n
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

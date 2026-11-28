@@ -5,72 +5,38 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign
- * Formula:   not stated
- * Range:     i8 n <= 23, i16 n <= 77, i32 n <= 251, i64 n <= 860,
+ * Formula:   (phi(q)/phi(q^9) - 1)/2 = (Sum_{k>=1} q^(k^2) - Sum_{k>=1} q^(9k^2)) / phi(q^9);
+ *            a(n) = its coefficient of q^(3n+1)
+ * Range:     i8 n <= 26, i16 n <= 77, i32 n <= 251, i64 n <= 860,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 782 (2026-11-03)
- * Helpers:   isqrt, mem
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * a(n) is the coefficient of q^(3n) in 
- *      (q^(-1) * (phi(q)/phi(q^9) - 1)) / 2.
- * Let c[0] = 1 and for n>0
- *     c[n] = phi[n] - 2 * Σ_{m ≥ 1 , 9*m*m ≤ n} c[n - 9*m*m] ,
- * where phi[n] = 1 if n==0, 2 if n is a perfect square, otherwise 0.
- * Then a(n) = c[3*n + 1] / 2.  All divisions are exact.
- */
-#include <stdlib.h>
-#include <stdbool.h>
-#include "../utils/isqrt.h"
+#include <stdint.h>
 #include "../utils/mem.h"
 
-/* Dynamic array to store the sequence c[n] */
-static seq_t *c_seq = NULL;   /* array of c values, indexed from 0 */
-static idx_t c_max = 0;       /* current allocated size minus one */
+/* the halving is done on the numerator (exactly), and the division by
+   phi(q^9) = 1 + 2 Sum q^(9k^2) is a power series division by a series with
+   constant term 1: products and sums only, exact mod 2^w */
+static seq_t *S = NULL;
+static uint64_t L = 0;
 
-/* Compute c up to desired index */
-static void ensure_c(idx_t need)
-{
-    if (need <= c_max) return;
-
-    size_t new_len = (size_t)(need + 1);
-    seq_t *new_c = mem_resize(seq_t, c_seq, new_len);
-    if (!new_c) exit(EXIT_FAILURE);                 /* out of memory */
-    c_seq = new_c;
-
-    /* Initialize missing entries */
-    for (idx_t i = c_max + 1; i <= need; ++i) {
-        /* phi[i] */
-        seq_t phi_val;
-        if (i == 0) {
-            phi_val = 1;
-        } else {
-            idx_t r = isqrt(i);
-            phi_val = (r * r == i) ? 2 : 0;
-        }
-
-        /* Σ 2 * c[i - 9*m^2] */
-        seq_t sum = 0;
-        for (idx_t m = 1; ; ++m) {
-            idx_t offset = 9ULL * m * m;
-            if (offset > i) break;
-            sum += (seq_t)2 * c_seq[i - offset];
-        }
-
-        c_seq[i] = phi_val - sum;
-    }
-
-    c_max = need;
-}
-
-/* Public function required by the exercise */
 seq_t a(idx_t n)
 {
-    idx_t need_index = 3 * n + 1;
-    ensure_c(need_index);
-    seq_t val = c_seq[need_index];
-    return val / 2;
+    uint64_t need = 3 * (uint64_t)n + 1;
+    if (need >= L) {
+        uint64_t NL = L ? 2 * L : 1024;
+        while (NL <= need) NL *= 2;
+        mem_free(S);
+        S = mem_new(seq_t, NL);
+        for (uint64_t k = 1; k * k < NL; k++) S[k * k] += 1;
+        for (uint64_t k = 1; 9 * k * k < NL; k++) S[9 * k * k] -= 1;
+        for (uint64_t i = 1; i < NL; i++)          /* S /= phi(q^9) in place */
+            for (uint64_t k = 1; 9 * k * k <= i; k++) S[i] -= (seq_t)2 * S[i - 9 * k * k];
+        L = NL;
+    }
+    return S[need];
 }

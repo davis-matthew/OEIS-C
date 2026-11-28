@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 10, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 181 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -83,12 +83,12 @@ seq_t a(idx_t n)
 
     /* grow cache if necessary */
     if ((size_t)size < n) {
-        size_t new_cap = n;
-        if (new_cap < cap * 2) new_cap = cap * 2;
-        seq_t *tmp = mem_resize(seq_t, cache, new_cap);
-        if (!tmp) return 0;                /* out of memory */
-        cache = tmp;
-        cap   = new_cap;
+        if ((size_t)n > cap) {             /* grow only when needed */
+            size_t new_cap = n;
+            if (new_cap < cap * 2) new_cap = cap * 2;
+            cache = mem_resize(seq_t, cache, new_cap);
+            cap   = new_cap;
+        }
 
         /* compute new terms using the recurrence, using seq_t arithmetic */
         for (idx_t idx = (idx_t)size; idx < n; ++idx) { /* idx is 0‑based for a(idx+1) */

@@ -7,9 +7,9 @@
  * Formula:   a(n) is the n-th smallest positive integer of the form
  *            (2*j-1)*(2^k-1) with j≥1, k≥2; sorted ascendingly and indexed
  *            from 1
- * Range:     u8 n <= 29, u16 n <= 8227, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 29, u16 n <= 7401, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9813 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

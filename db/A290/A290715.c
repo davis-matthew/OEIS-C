@@ -8,7 +8,7 @@
  *            2*Sum_{i=1..n-2} binomial(n-1,i)*A053530(i))
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 14, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 99 (2026-11-08)
+ * Validated: full, pass, 98 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor((3^n - 1)/n)
- * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 43, u128 n <= 83,
+ * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 20, u64 n <= 43, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 253 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

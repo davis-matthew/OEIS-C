@@ -8,9 +8,9 @@
  * Formula:   a(n) = least index k with prime(n) | A386482(k); computed by
  *            simulating A386482 (a(1)=1, a(2)=2) until a term divisible by
  *            prime(n) appears
- * Range:     u8 n <= 37, u16 n <= 3870, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 87 terms through n = 9901 (2026-11-10)
+ * Range:     u8 n <= 37, u16 n <= 3870, u32 n <= 21114, u64 n <= 20768,
+ *            u128 n <= 20537, big n <= 20233
+ * Validated: full, timeout, 20233 terms through n = 20233 (2026-11-20)
  * Helpers:   nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

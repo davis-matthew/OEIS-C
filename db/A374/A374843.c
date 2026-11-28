@@ -12,8 +12,8 @@
  *            the number of terms in that trajectory (including i and 1).
  *            Trajectories that do not finish are counted as 1
  * Range:     u8 n <= 10, u16 n <= 40, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 84 terms through n = 9701 (2026-11-01)
+ *            u128 n <= 20000, big n <= 10712
+ * Validated: full, timeout, 10712 terms through n = 10712 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

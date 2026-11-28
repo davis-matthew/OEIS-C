@@ -11,7 +11,7 @@
  *            odd, -1 for k even). Then a(0) = 0 a(n) = B_...
  * Range:     u8 n <= 11, u16 n <= 32, u32 n <= 104, u64 n <= 362,
  *            u128 n <= 1333, big any n
- * Validated: standard, pass, 59 terms through n = 9789 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

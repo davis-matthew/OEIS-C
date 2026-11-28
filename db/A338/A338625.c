@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1) = 1; For n > 1: a(n) = ceil(a(n-1)/2)+3 if gcd(a(n-1),n)=1,
  *            else a(n) = gcd(a(n-1),n)*2+1
- * Range:     u8 n <= 349, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 94 terms through n = 973 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

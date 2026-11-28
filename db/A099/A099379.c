@@ -12,7 +12,7 @@
  *            for p ≡ 3 (mod 4) : contribution = (n/p) * e - fo...
  * Range:     u8 n <= 63, u16 n <= 2048, u32 n <= 2048, u64 n <= 2048,
  *            u128 n <= 2048, big any n
- * Validated: standard, pass, 90 terms through n = 1938 (2026-11-01)
+ * Validated: full, pass, 2049 terms through n = 2048 (2026-11-20)
  * Helpers:   factor_u64, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

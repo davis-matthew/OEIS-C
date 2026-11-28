@@ -8,7 +8,7 @@
  *            a(n) = Σ_{k=0}^{m-1} d_{m-1-k} · a(n-1-k)
  * Range:     u8 n <= 13, u16 n <= 22, u32 n <= 43, u64 n <= 79, u128 n <= 157,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 1605 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

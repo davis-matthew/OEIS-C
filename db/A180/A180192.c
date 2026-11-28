@@ -10,7 +10,7 @@
  *            are derangements (d(0)=1,d(1)=0, d(i)=(i-1)*(d(i-1)+d(i-2)))
  * Range:     u8 n <= 14, u16 n <= 28, u32 n <= 62, u64 n <= 130,
  *            u128 n <= 340, big any n
- * Validated: standard, pass, 61 terms through n = 9970 (2026-11-03)
+ * Validated: full, pass, 10301 terms through n = 10300 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

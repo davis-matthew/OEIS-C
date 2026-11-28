@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 33332, i16 n <= 33332, i32 n <= 33332, i64 n <= 33332,
  *            i128 n <= 33332, big any n
- * Validated: standard, pass, 89 terms through n = 9469 (2026-11-01)
+ * Validated: full, pass, 33332 terms through n = 33332 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

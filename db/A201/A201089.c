@@ -8,9 +8,9 @@
  * Formula:   a(n) = (101*n^4 + 202*n^3 + 190*n^2 + (92 or 86)*n + (24 or 21))
  *            / 24 with the linear and constant terms depending on parity: if
  *            n is even → 92*n + 24 if n is odd → 86*n + 21
- * Range:     u8 none, u16 n <= 4, u32 n <= 83, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 4, u32 n <= 80, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 206 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

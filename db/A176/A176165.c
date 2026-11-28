@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime p such that (p-2)/11 is not a prime number
  * Range:     u8 n <= 52, u16 n <= 6420, u32 n <= 9800, u64 n <= 9800,
  *            u128 n <= 9800, big any n
- * Validated: standard, pass, 74 terms through n = 8996 (2026-11-01)
+ * Validated: full, pass, 9800 terms through n = 9800 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

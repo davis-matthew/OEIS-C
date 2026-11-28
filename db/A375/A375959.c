@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{k=1..n} (2*(k-2^{⌊log2 k⌋}) + 1), a(0) = 1
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 17, u64 n <= 26, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 430 (2026-11-01)
+ * Validated: full, pass, 507 terms through n = 506 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

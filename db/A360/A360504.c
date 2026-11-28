@@ -8,7 +8,7 @@
  *            1,2,…,n-1,n,n-1,…,2,1, with the resulting decimal value
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 4, u64 n <= 6, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 122 (2026-11-01)
+ * Validated: full, pass, 123 terms through n = 123 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

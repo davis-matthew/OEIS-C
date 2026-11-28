@@ -10,9 +10,9 @@
  *            (3 * (1 + 2 * v5(n) - b(n-1)) ) (n > 0), where v5(n) is the
  *            5‑adic valuation of n. The implementation evaluates b(n) as a
  *            reduced fraction and returns its denominator
- * Range:     u8 n <= 779, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 311, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 9901 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

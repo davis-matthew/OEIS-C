@@ -7,7 +7,7 @@
  * Formula:   a(n) = denominator of (2*n+1)/((n²+1)*((n+1)²+1))
  * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 255, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 46 terms through n = 1919 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

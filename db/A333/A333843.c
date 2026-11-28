@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, mult
  * Formula:   a(n) = Product_{p^e||n} (p^(⌊e/3⌋+1) - 1)/(p - 1) (sum of
  *            divisors of the cube root of the largest cube divisor)
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4912, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 124 terms through n = 9880 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

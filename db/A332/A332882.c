@@ -7,9 +7,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = numerator of Product_{p^k||n} (1 + 1/p^k) = \
  *            Product_{p^k||n} (p^k + 1) / gcd(Product_{p^k||n} (p^k + 1), n)
- * Range:     u8 n <= 200, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 137, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 86 terms through n = 9713 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

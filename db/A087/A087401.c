@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn, tabl
  * Formula:   a(n) = k * (2*r - k - 1) / 2 where r = floor((sqrt(8*n+1)-1)/2),
  *            k = n - r*(r+1)/2 (T(r,k) = sum_{i=1}^{r} min(k,i-1) for 0≤k≤r)
- * Range:     u8 n <= 298, u16 n <= 7380, u32 n <= 7380, u64 n <= 7380,
+ * Range:     u8 n <= 165, u16 n <= 7380, u32 n <= 7380, u64 n <= 7380,
  *            u128 n <= 7380, big any n
- * Validated: standard, pass, 96 terms through n = 6958 (2026-11-01)
+ * Validated: full, pass, 7381 terms through n = 7380 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            of every consecutive pair {p_k , p_{k+1}} of integers that are
  *            not divisible by 2 or 3, where both p_k and p_{k+1} are
  *            squarefree. a(1)=1 (pair {1,5}). Implementation keeps a st...
- * Range:     u8 n <= 16, u16 n <= 3812, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 4530, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9309 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

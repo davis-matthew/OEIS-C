@@ -9,7 +9,7 @@
  *            every two consecutive values in every row and column
  * Range:     u8 none, u16 n <= 3, u32 n <= 14, u64 n <= 91, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 200 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

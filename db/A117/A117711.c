@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = the nth pentagonal number P(k)=k(3k-1)/2 such that the
  *            digit sum and the digit product of P(k) are also pentagonal
- * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 1796, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 1707, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 53 terms through n = 9576 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_product, digit_sum, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

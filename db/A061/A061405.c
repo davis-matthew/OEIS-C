@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2^(2*n+6) * n! * (n+6)!
  * Range:     u8 none, u16 n <= 0, u32 n <= 2, u64 n <= 6, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 208 (2026-11-03)
+ * Validated: full, pass, 221 terms through n = 220 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

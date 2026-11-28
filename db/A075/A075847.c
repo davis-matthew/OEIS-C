@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = n^2 − ⌊∛(n^2)⌋^3 (difference between n^2 and the largest
  *            cube ≤ n^2)
- * Range:     u8 n <= 15, u16 n <= 449, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 78 terms through n = 1999 (2026-11-01)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   icbrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

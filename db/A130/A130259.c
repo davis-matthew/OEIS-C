@@ -9,9 +9,9 @@
  *            Implemented by iteratively computing Fibonacci numbers until the
  *            first value exceeding n is reached and returning the largest
  *            even index divided by 2
- * Range:     u8 n <= 1129, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 232, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 8981 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

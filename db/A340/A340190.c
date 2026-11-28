@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = Sum_{d|n} μ(n/d) * A063994(d) where A063994(x) =
  *            Product_{p|x} gcd(p-1, x-1) and μ is the Möbius function
- * Range:     i8 n <= 129, i16 n <= 8191, i32 n <= 8191, i64 n <= 8191,
+ * Range:     i8 n <= 128, i16 n <= 8191, i32 n <= 8191, i64 n <= 8191,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 103 terms through n = 6273 (2026-11-01)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   build_spf, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

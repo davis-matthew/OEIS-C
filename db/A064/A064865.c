@@ -8,9 +8,9 @@
  * Keywords:  nonn, look, easy
  * Formula:   a(n) = n*(n+1)/2 – max{p(m) | p(m) < n*(n+1)/2}, where p(m) =
  *            m*(m+1)*(2m+1)/6 is the m‑th square‑pyramidal number
- * Range:     u8 n <= 16, u16 n <= 247, u32 n <= 7445, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 114, u32 n <= 2578, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 8346 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

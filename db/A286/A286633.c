@@ -7,9 +7,9 @@
  * Formula:   a(n) = A006047(A254103(n)); A254103: a(0)=0, a(2n)=3*a(n)-1,
  *            a(2n+1)=floor(3*(1+a(n))/2); A006047(m) = 2^(#1s in base 3 of m)
  *            * 3^(#2s)
- * Range:     u8 n <= 63, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 63, u16 n <= 2047, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 112 terms through n = 8117 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

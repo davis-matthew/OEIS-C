@@ -5,9 +5,9 @@
  * Offset:    7    (a(7) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = binomial(2*n-6, 7) for n >= 7, else 0
- * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 44, u64 n <= 200, u128 n <= 200,
+ * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 40, u64 n <= 200, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 182 (2026-11-01)
+ * Validated: full, pass, 194 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

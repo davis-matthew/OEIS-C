@@ -8,7 +8,7 @@
  * Formula:   a(n) = (Sum_{d|n, d odd} mu(d)*(3^(n/d)-1))/(2*n)
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 23, u64 n <= 44, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 179 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

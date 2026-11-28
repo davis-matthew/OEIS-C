@@ -7,7 +7,7 @@
  * Formula:   a(n) = 8424432925592889329288197322308900672459420460792433 +
  *            8936582237915716659950962253358945635793453256935559*(n-1)
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 none, big any n
- * Validated: standard, pass, 20 terms through n = 90 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

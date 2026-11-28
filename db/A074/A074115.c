@@ -8,7 +8,7 @@
  *            n! minus those of Landau's g(n)
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 22, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 430 (2026-11-07)
+ * Validated: full, pass, 459 terms through n = 458 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

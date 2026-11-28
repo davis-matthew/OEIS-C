@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = μ(A055394(n)) (Moebius's mu of the n‑th number * that can
  *            be written as a positive square plus a positive cube)
- * Range:     i8 n <= 35, i16 n <= 2179, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 35, i16 n <= 2367, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 9880 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

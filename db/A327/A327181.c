@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with floor((2k+1)*sqrt(3)) -
  *            floor((k+1)*sqrt(3)) - floor(k*sqrt(3)) = 0; found by a linear
  *            search with incremental floor(j*sqrt(3))
- * Range:     u8 n <= 35, u16 n <= 9628, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 9457, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9774 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

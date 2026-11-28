@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th prime where the sole leader in {1,2,3,4} (mod 5)
  *            changes
- * Range:     u8 n <= 3, u16 n <= 109, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 62 terms through n = 998 (2026-11-03)
+ * Range:     u8 n <= 3, u16 n <= 109, u32 n <= 921, u64 n <= 920,
+ *            u128 n <= 925, big n <= 914
+ * Validated: full, timeout, 914 terms through n = 914 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

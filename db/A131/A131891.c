@@ -13,7 +13,7 @@
  *            in seq_t)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 37, u64 n <= 57, u128 n <= 182,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 779 (2026-11-03)
+ * Validated: full, pass, 782 terms through n = 781 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

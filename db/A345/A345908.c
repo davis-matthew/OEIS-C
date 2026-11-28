@@ -11,8 +11,8 @@
  *            sum of parts at odd positions equals k and the sum of parts at
  *            even positions equals n - k
  * Range:     u8 n <= 11, u16 n <= 20, u32 n <= 36, u64 n <= 68, u128 n <= 133,
- *            big any n
- * Validated: standard, pass, 54 terms through n = 1992 (2026-11-01)
+ *            big n <= 1815
+ * Validated: full, timeout, 1816 terms through n = 1815 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

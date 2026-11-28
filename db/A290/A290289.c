@@ -9,7 +9,7 @@
  * Formula:   a(n) = A001221(n-1) + A008472(n) + 1 for n > 2; a(1) = a(2) = 2
  * Range:     u8 n <= 256, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 80 terms through n = 883 (2026-11-08)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

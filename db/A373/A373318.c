@@ -9,9 +9,9 @@
  *            unitarily divided by n. The density is f(n) = ∏_{p^e‖n} (p-1) /
  *            p^{e+1}, reduced to lowest terms. The function returns the
  *            reduced numerator
- * Range:     u8 n <= 18, u16 n <= 380, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 257, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9928 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

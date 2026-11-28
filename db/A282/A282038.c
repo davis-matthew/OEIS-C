@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = (sum of quadratic nonresidues of prime(n)) * - (sum of
  *            quadratic residues of prime(n))
- * Range:     i8 n <= 14, i16 n <= 172, i32 n <= 5677, i64 n <= 10000,
+ * Range:     i8 n <= 14, i16 n <= 172, i32 n <= 4792, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9220 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

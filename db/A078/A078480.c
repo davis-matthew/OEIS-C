@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -63,6 +63,9 @@ seq_t a(idx_t n)
     if (n == 2) { cache[2] = 1; return 1; }
     if (n == 3) { cache[3] = 2; return 2; }
     if (n == 4) { cache[4] = 5; return 5; }
+
+    /* the initial values, which a first call with n > 4 has not set */
+    cache[0] = 1; cache[1] = 1; cache[2] = 1; cache[3] = 2; cache[4] = 5;
 
     /* Incrementally compute values up to n */
     for (idx_t i = 5; i <= n; ++i) {

@@ -10,7 +10,7 @@
  *            –len(run))
  * Range:     i8 n <= 66430, i16 n <= 66430, i32 n <= 66430, i64 n <= 66430,
  *            i128 n <= 66430, big any n
- * Validated: standard, pass, 116 terms through n = 8532 (2026-11-01)
+ * Validated: full, pass, 66430 terms through n = 66430 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

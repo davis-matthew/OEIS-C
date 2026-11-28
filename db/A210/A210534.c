@@ -12,7 +12,7 @@
  *            primes found so far
  * Range:     u8 none, u16 n <= 22, u32 n <= 1452, u64 n <= 1452,
  *            u128 n <= 1452, big any n
- * Validated: standard, pass, 51 terms through n = 1158 (2026-11-03)
+ * Validated: full, pass, 1452 terms through n = 1452 (2026-11-20)
  * Helpers:   is_prime_u64, mem, num_digits_idx, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

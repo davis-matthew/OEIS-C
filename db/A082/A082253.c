@@ -8,7 +8,7 @@
  * Formula:   a(n) = concat(5n-4,5n-3,5n-2,5n-1,5n) / 5
  * Range:     u8 none, u16 n <= 1, u32 n <= 19, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

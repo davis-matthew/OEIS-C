@@ -13,7 +13,7 @@
  *            a(3)=T(2,2), a(4)=T(3,1), etc
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 21, u64 n <= 36, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 504 (2026-11-01)
+ * Validated: full, pass, 528 terms through n = 528 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

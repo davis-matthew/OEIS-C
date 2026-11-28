@@ -7,8 +7,8 @@
  * Formula:   G.f.: Product_{k>=1} 1/((1-x^(5k-2))*(1-x^(5k-3))), i.e. a(n) =
  *            number of partitions of n into parts congruent to 2 or 3 mod 5
  * Range:     u8 n <= 40, u16 n <= 104, u32 n <= 308, u64 n <= 1010,
- *            u128 n <= 3565, big any n
- * Validated: standard, pass, 80 terms through n = 9670 (2026-11-03)
+ *            u128 n <= 3565, big n <= 7473
+ * Validated: full, timeout, 7474 terms through n = 7473 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

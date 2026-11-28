@@ -10,7 +10,7 @@
  *            the running maximum (m = 1 gives a(1) = 0)
  * Range:     u8 n <= 36, u16 n <= 317, u32 n <= 1782, u64 n <= 1782,
  *            u128 n <= 1782, big any n
- * Validated: standard, pass, 74 terms through n = 1720 (2026-11-10)
+ * Validated: full, pass, 1782 terms through n = 1782 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

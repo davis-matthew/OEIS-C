@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = A000041(n) - A003106(n)
  * Range:     u8 n <= 16, u16 n <= 43, u32 n <= 127, u64 n <= 416,
- *            u128 n <= 1458, big any n
- * Validated: standard, pass, 64 terms through n = 9647 (2026-11-03)
+ *            u128 n <= 1458, big n <= 7899
+ * Validated: full, timeout, 7900 terms through n = 7899 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

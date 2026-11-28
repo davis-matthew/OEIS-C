@@ -13,7 +13,7 @@
  *            (...log(1-3x^d), log(1-x^d)...))
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 24, u64 n <= 45, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 441 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

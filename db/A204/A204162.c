@@ -10,7 +10,7 @@
  *            diagonal; then a(n)=floor((i+1)/2)
  * Range:     u8 n <= 65703, u16 n <= 65703, u32 n <= 65703, u64 n <= 65703,
  *            u128 n <= 65703, big any n
- * Validated: standard, pass, 115 terms through n = 9131 (2026-11-01)
+ * Validated: full, pass, 65703 terms through n = 65703 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

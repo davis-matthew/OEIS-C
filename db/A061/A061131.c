@@ -11,7 +11,7 @@
  *            e[n] = Σ_{L∈{1,2,4,8}, L≤n} P(n−1, L−1) * e[n−L] + Σ_{...
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 14, u64 n <= 22, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 469 (2026-11-03)
+ * Validated: full, pass, 503 terms through n = 502 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

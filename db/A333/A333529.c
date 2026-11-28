@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of triples [n,k,m] with n <= k <= m such that T_n
  *            + T_k = T_m, where T_i = i*(i+1)/2. Computation is via divisor
  *            enumeration of n(n+1)
- * Range:     u8 n <= 15, u16 n <= 289, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9473 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

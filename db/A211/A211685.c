@@ -12,7 +12,7 @@
  *            search up to the known last term (349199) and caches the results
  * Range:     u8 none, u16 n <= 61, u32 n <= 63, u64 n <= 63, u128 n <= 63,
  *            big any n
- * Validated: full, pass, 63 terms through n = 63 (2026-11-02)
+ * Validated: full, pass, 63 terms through n = 63 (2026-11-20)
  * Helpers:   num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

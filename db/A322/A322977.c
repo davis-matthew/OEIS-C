@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Number of even divisors d of n such that d-1 is prime
- * Range:     u8 n <= 617, u16 n <= 15120, u32 n <= 15120, u64 n <= 15120,
+ * Range:     u8 n <= 257, u16 n <= 15120, u32 n <= 15120, u64 n <= 15120,
  *            u128 n <= 15120, big any n
- * Validated: standard, pass, 121 terms through n = 9828 (2026-11-01)
+ * Validated: full, pass, 15120 terms through n = 15120 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

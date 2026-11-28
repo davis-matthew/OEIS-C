@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(0) = 1; For n>0 even: a(n) = (5*n^3 + 8*n^2 + 6*n - 6)/2 For
  *            n>0 odd : a(n) = (5*n^3 + 7*n^2 + 5*n + 1)/2
- * Range:     u8 n <= 4, u16 n <= 29, u32 n <= 999, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 29, u32 n <= 950, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 57 terms through n = 933 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            33*a(n-2) + 16*a(n-3) for n>8)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 38 (2026-11-01)
+ * Validated: full, pass, 38 terms through n = 38 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

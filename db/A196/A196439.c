@@ -12,7 +12,7 @@
  *            each k the least common multiple (LCM) of all integers <=...
  * Range:     u8 n <= 65537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9849 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-22)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -52,7 +52,10 @@ static void _ensure_up_to(idx_t n)
         memcpy(new_L, _L, (_max_k + 1) * sizeof(uint64_t));
         free(_L);
     }
-    const uint64_t CAP = 10001;
+    /* the lcm only has to be compared with n, so it saturates near 2^63
+       (the old cap of 10001 marked every k with a larger lcm unusable, wrong
+       for n > 10001: a(10002) = 10) */
+    const uint64_t CAP = (uint64_t)1 << 62;
     for (size_t k = _max_k + 1; k <= new_max; ++k) {
         uint64_t l = 1;
         for (size_t q = 1; q <= k; ++q) {

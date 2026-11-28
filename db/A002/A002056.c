@@ -8,7 +8,7 @@
  *            ((n-3)*(n-4)/2) * binomial(2n-7, n-6) / 3
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 18, u64 n <= 33, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 100 (2026-11-01)
+ * Validated: full, pass, 95 terms through n = 100 (2026-11-20)
  * Helpers:   binomial, gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

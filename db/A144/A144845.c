@@ -12,7 +12,7 @@
  *            test "C(n,k) not divisible by p" is performed usin...
  * Range:     u8 n <= 11, u16 n <= 35, u32 n <= 111, u64 n <= 419,
  *            u128 n <= 1259, big any n
- * Validated: standard, pass, 68 terms through n = 9545 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

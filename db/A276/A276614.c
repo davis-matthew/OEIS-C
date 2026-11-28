@@ -11,7 +11,7 @@
  *            number of cubes in the greedy cube representation of x)
  * Range:     u8 n <= 33, u16 n <= 7745, u32 n <= 10236, u64 n <= 10236,
  *            u128 n <= 10236, big any n
- * Validated: standard, pass, 86 terms through n = 8435 (2026-11-08)
+ * Validated: full, pass, 10237 terms through n = 10236 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

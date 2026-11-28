@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = greatest divisor d of n such that sigma(d) < 2*d <
  *            A003961(d), or 1 if no such divisor exists
- * Range:     u8 n <= 62, u16 n <= 5315, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 62, u16 n <= 1541, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 108 terms through n = 8424 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

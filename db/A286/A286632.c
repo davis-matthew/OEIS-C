@@ -7,9 +7,9 @@
  * Formula:   a(n) = A053735(A254103(n)); A254103(0)=0,
  *            A254103(2n)=3*A254103(n)-1,
  *            A254103(2n+1)=floor(3*(1+A254103(n))/2)
- * Range:     u8 n <= 63, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 63, u16 n <= 2047, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 137 terms through n = 8172 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

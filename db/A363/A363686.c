@@ -11,7 +11,7 @@
  *            {0,1,2} making a(n) an integer
  * Range:     u8 n <= 12, u16 n <= 127, u32 n <= 127, u64 n <= 127,
  *            u128 n <= 127, big any n
- * Validated: standard, pass, 79 terms through n = 125 (2026-11-10)
+ * Validated: full, pass, 127 terms through n = 127 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

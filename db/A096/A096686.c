@@ -5,120 +5,51 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn, look
- * Formula:   a(n) = least k such that decimal representation of k*n *
- *            consists only of the digits 0 and 7. * Computed via
- *            breadth‑first search over the remainders modulo n
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 17, u64 n <= 998,
+ * Formula:   a(n) = M/n, M the least positive multiple of n with only digits 0 and 7
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 71, u64 n <= 998,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9416 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-#include <assert.h>
+#include "../utils/bignum.h"
 
-/* ------------------------------------------------------------------
- *  Find the smallest positive integer k for which k*n is a decimal
- *  string consisting solely of the digits 0 and 7.
- * ------------------------------------------------------------------ */
+/* BFS over remainders mod n of numbers written with digits 0 and 7, starting
+   from 7 and appending 0 before 7: the queue holds them in increasing order,
+   so the first to reach remainder 0 is the least such multiple M (one exists:
+   it is 7 times a 0/1-multiple of n).  a(n) = M/n, formed exactly. */
 seq_t a(idx_t n)
 {
-    /* n must be positive.  The function is never called with n == 0. */
-    if (n == 0) {
-        return (seq_t)0;
-    }
-
-    /* Special case: for n == 1 the minimal number is 7 itself. */
-    if (n == 1) {
-        return (seq_t)7;
-    }
-
-    /* Number of possible remainders modulo n. */
-    idx_t N = n;
-
-    /* Allocate state arrays.  All structures are indexed by
-     * remainders modulo n (0 … n-1). */
-    bool  *visited = (bool  *)malloc((size_t)N * sizeof(bool));
-    idx_t *parent  = (idx_t *)malloc((size_t)N * sizeof(idx_t));
-    char  *digit   = (char  *)malloc((size_t)N * sizeof(char));
-    idx_t *queue   = (idx_t *)malloc((size_t)N * sizeof(idx_t));
-    if (!visited || !parent || !digit || !queue) {
-        free(visited); free(parent); free(digit); free(queue);
-        return (seq_t)0; /* fallback on allocation failure */
-    }
-
-    /* Initialise the graph. */
-    for (size_t i = 0; i < (size_t)N; ++i) {
-        visited[i] = false;
-        parent[i]  = (idx_t)-1;
-    }
-
-    /* Start BFS from the number "7". */
-    idx_t start = 7 % n;
-    visited[start] = true;
-    parent[start] = N;           /* sentinel marking the root */
-    digit[start]  = '7';
-
-    idx_t head = 0, tail = 0;
-    queue[tail++] = start;
-
-    bool found = (start == 0);
-
-    /* BFS over the remainder graph. */
-    while (head < tail && !found) {
-        idx_t r = queue[head++];
-        for (int d = 0; d < 2; ++d) {          /* try digit 0 then 7 */
-            int dig = (d == 0) ? 0 : 7;
-            idx_t nr = (r * 10 + dig) % n;
-            if (!visited[nr]) {
-                visited[nr] = true;
-                parent[nr]  = r;
-                digit[nr]   = (char)('0' + dig);
-                queue[tail++] = nr;
-                if (nr == 0) {                 /* divisible by n */
-                    found = true;
-                    break;
-                }
-            }
+    const unsigned D = 7;
+    uint64_t N = (uint64_t)n;
+    int64_t *par = (int64_t *)malloc(N * sizeof(int64_t));
+    unsigned char *dig = (unsigned char *)malloc(N), *vis = (unsigned char *)calloc(N, 1);
+    uint64_t *q = (uint64_t *)malloc(N * sizeof(uint64_t)), qh = 0, qt = 0;
+    uint64_t r0 = D % N;
+    vis[r0] = 1; par[r0] = -1; dig[r0] = (unsigned char)D; q[qt++] = r0;
+    while (!vis[0]) {
+        uint64_t r = q[qh++];
+        for (unsigned t = 0; t < 2 && !vis[0]; t++) {
+            unsigned d = t ? D : 0;
+            uint64_t s = (r * 10 + d) % N;
+            if (vis[s]) continue;
+            vis[s] = 1; par[s] = (int64_t)r; dig[s] = (unsigned char)d; q[qt++] = s;
         }
     }
-
-    /* Reconstruct the minimal number m consisting of digits 0 and 7. */
-    seq_t m = (seq_t)0;
-    if (found) {
-        /* Collect digits in reverse order (from last to first). */
-        char *rev_digits = (char *)malloc((size_t)N * sizeof(char));
-        if (!rev_digits) { /* allocation failure */
-            free(visited); free(parent); free(digit); free(queue);
-            return (seq_t)0;
-        }
-
-        idx_t r = 0;
-        size_t rev_len = 0;
-        while (parent[r] != N) {
-            rev_digits[rev_len++] = digit[r];
-            r = parent[r];
-        }
-        rev_digits[rev_len++] = digit[r];  /* the first (most significant) digit */
-
-        /* Build m from the collected digits. */
-        for (size_t i = rev_len; i-- > 0; ) {
-            m = m * (seq_t)10 + (seq_t)(rev_digits[i] - '0');
-        }
-
-        free(rev_digits);
-    } else {
-        /* This situation should not occur for n >= 1. */
-        free(visited); free(parent); free(digit); free(queue);
-        return (seq_t)0;
-    }
-
-    seq_t k = m / (seq_t)n;  /* m is a multiple of n by construction */
-
-    free(visited); free(parent); free(digit); free(queue);
-    return k;
+    unsigned char *s = (unsigned char *)malloc(N + 1);
+    uint64_t len = 0;
+    for (int64_t r = 0; r >= 0; r = par[r]) s[len++] = dig[r];
+    bn M = {0}, Dn = {0}, Q = {0};
+    bn_set_u64(&M, 0);
+    for (uint64_t i = len; i-- > 0;) { bn_mul_u32(&M, 10); bn_add_u64(&M, s[i]); }
+    bn_set_u64(&Dn, N);
+    bn_divmod(&Q, NULL, &M, &Dn);
+    seq_t v = bn_to_seq(&Q);
+    free(par); free(dig); free(vis); free(q); free(s);
+    bn_free(&M); bn_free(&Dn); bn_free(&Q);
+    return v;
 }

@@ -10,7 +10,7 @@
  *            entries row by row (row 0 has length 1, row 1 length 2, …)
  * Range:     u8 n <= 16, u16 n <= 37, u32 n <= 70, u64 n <= 177,
  *            u128 n <= 475, big any n
- * Validated: standard, pass, 71 terms through n = 745 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            U(1) = -1, U(2) = 0, U(3) = 1, U(m) = ((m^2-2m)*U(m-1) + m*U...
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 14, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 242 (2026-11-01)
+ * Validated: full, pass, 252 terms through n = 254 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

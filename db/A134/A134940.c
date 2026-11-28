@@ -9,7 +9,7 @@
  * Formula:   a(n) = (6*3^n-1)*(5^n-3^n)/2
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 15, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 848 (2026-11-01)
+ * Validated: full, pass, 850 terms through n = 849 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

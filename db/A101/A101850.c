@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n+3) = (4*(4*n+9)*a(n+2) - (31*n+45)*a(n+1) - 2*(2*n+3)*a(n))
  *            / (2*(n+3)) initial values: a(0)=1, a(1)=2, a(2)=7
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 16, u64 n <= 32, u128 n <= 62,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 16, u64 n <= 32, u128 n <= 60,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 957 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            consists of a run of 1's, then a run of 2's, then a run of 0's
  * Range:     u8 n <= 10, u16 n <= 120, u32 n <= 680, u64 n <= 680,
  *            u128 n <= 680, big any n
- * Validated: standard, pass, 63 terms through n = 676 (2026-11-03)
+ * Validated: full, pass, 680 terms through n = 680 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

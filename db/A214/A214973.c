@@ -9,9 +9,9 @@
  *            Fibonacci and Lucas numbers. This implementation builds the set
  *            of Fibonacci and Lucas numbers <= n, removes duplicates, sorts
  *            the set, and then performs the greedy subtraction
- * Range:     u8 n <= 263, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 207, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 8738 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

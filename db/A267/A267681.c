@@ -9,7 +9,7 @@
  * Formula:   a(n) = 2*4^n - (n%2*2 + 5)*2^(n-1) - 1, with [n] = 1 iff n>0
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

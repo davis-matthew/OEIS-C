@@ -8,9 +8,9 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} (-1)^k * (6*k+1) *
  *            binomial(4*n-2*k, n-2*k) / (3*n+1) (Equivalent to the formula in
  *            the OEIS entry)
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 42,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

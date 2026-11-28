@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = second smallest positive solution of 2*x^2 + 2*x + 1 ≡ 0
  *            (mod p) where p is the nth prime ≡ 1 (mod 4)
- * Range:     u8 n <= 24, u16 n <= 3315, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 24, u16 n <= 3257, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9540 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

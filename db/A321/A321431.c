@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of ∏_{i>0,j>0} 1/(1-x^(i^2+j^2))
  * Range:     u8 n <= 34, u16 n <= 84, u32 n <= 229, u64 n <= 696,
- *            u128 n <= 2297, big any n
- * Validated: standard, pass, 76 terms through n = 9938 (2026-11-03)
+ *            u128 n <= 2297, big n <= 5947
+ * Validated: full, timeout, 5948 terms through n = 5947 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac, easy
  * Formula:   a(n) = denominator of sum_{k=1..n} d(k+1)/d(k)
- * Range:     u8 n <= 8, u16 n <= 37, u32 n <= 1449, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 37, u32 n <= 1025, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9766 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

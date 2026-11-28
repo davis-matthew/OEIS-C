@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = |{ 0 < k < sqrt(prime(n)) : k^2 + 1 is a quadratic
  *            residue modulo prime(n) }|
- * Range:     u8 n <= 18, u16 n <= 1685, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 1900, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9499 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

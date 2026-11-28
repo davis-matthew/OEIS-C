@@ -8,9 +8,9 @@
  * Formula:   a(n) = floor( r * n(n+1)/2 ) - Σ_{k=1..n} floor( r*k ), where r
  *            = (1+sqrt(2))/2 and floor is the integer part. This is
  *            equivalent to a(n) = floor( Σ_{k=1..n} frac(r*k) )
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 73, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 214, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9377 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 19^(3*n+2)
  * Range:     u8 none, u16 n <= 0, u32 n <= 1, u64 n <= 4, u128 n <= 9,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 88 (2026-11-01)
+ * Validated: full, pass, 91 terms through n = 90 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

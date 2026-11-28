@@ -7,9 +7,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(0)=0, a(1)=5, a(n) = a(n-1)+2*(a(n-1)^2+3) mod 7^n for n>1
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 23, u128 n <= 45,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 11, u64 n <= 23, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 1135 (2026-11-03)
+ * Validated: full, pass, 1184 terms through n = 1183 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -48,7 +48,7 @@ seq_t a(idx_t n)
         cache_len = 2;
         next_index = 2;
         /* mod128 and mod_big are already initialised to 7 = 7^(next_index-1) */
-        return (n <= 1) ? cache[n] : 0;
+        if (n <= 1) return cache[n];
     }
 
     if (n < cache_len) {

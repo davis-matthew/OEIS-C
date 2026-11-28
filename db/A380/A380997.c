@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, look
  * Formula:   a(n) is the least multiple of n that has exactly two distinct
  *            decimal digits
- * Range:     u8 n <= 32, u16 n <= 169, u32 n <= 809, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9539 (2026-11-01)
+ * Range:     u8 n <= 32, u16 n <= 169, u32 n <= 809, u64 n <= 8909,
+ *            u128 n <= 6769, big n <= 3139
+ * Validated: full, timeout, 3139 terms through n = 3139 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

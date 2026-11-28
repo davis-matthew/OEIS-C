@@ -10,9 +10,9 @@
  *            find the n‑th squarefree number, take its largest prime factor
  *            p, and return the position of p in the ordered list of primes
  *            (index starting at 1)
- * Range:     u8 n <= 638, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9843 (2026-11-01)
+ * Range:     u8 n <= 157, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8857
+ * Validated: full, timeout, 8857 terms through n = 8857 (2026-11-20)
  * Helpers:   build_primes_upto, is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

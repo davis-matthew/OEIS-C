@@ -8,7 +8,7 @@
  *            x^i; a(n) = T(r,c) read by rows (0<=c<=r)
  * Range:     u8 n <= 21, u16 n <= 45, u32 n <= 120, u64 n <= 378,
  *            u128 n <= 1225, big any n
- * Validated: standard, pass, 82 terms through n = 9107 (2026-11-07)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

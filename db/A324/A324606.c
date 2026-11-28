@@ -11,7 +11,7 @@
  *            moving to the lowest available unvisited square
  * Range:     i8 n <= 36, i16 n <= 2016, i32 n <= 2016, i64 n <= 2016,
  *            i128 n <= 2016, big any n
- * Validated: full, pass, 2016 terms through n = 2016 (2026-11-03)
+ * Validated: full, pass, 2016 terms through n = 2016 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

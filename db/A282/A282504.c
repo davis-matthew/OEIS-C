@@ -7,7 +7,7 @@
  * Formula:   a(0)=1; a(n)=∑_{k≥0, 2k(k+1)+1≤n} a(n-(2k(k+1)+1))
  * Range:     u8 n <= 21, u16 n <= 40, u32 n <= 78, u64 n <= 154,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 70 terms through n = 192 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = the nth positive integer that is coprime to 10 and not a
  *            perfect square. That is, odd numbers not divisible by 5 and not
  *            equal to a square
- * Range:     u8 n <= 23, u16 n <= 6043, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 23, u16 n <= 6503, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9905 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

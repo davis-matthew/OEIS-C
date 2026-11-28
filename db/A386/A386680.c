@@ -10,7 +10,7 @@
  *            implementation searches linearly using modular arithmetic
  * Range:     i8 n <= 33, i16 n <= 2241, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 92 terms through n = 4723 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

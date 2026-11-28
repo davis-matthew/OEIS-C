@@ -4,23 +4,35 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(0)=1; for n>0, a(n) = (a(n-1) even ? a(n-1)/2 : 43*a(n-1)+1)
+ * Formula:   a(0) = 1; a(i+1) = f(a(i)), f the x -> 43x+1 if x odd, x/2 if even
  * Range:     u8 n <= 3, u16 n <= 21, u32 n <= 47, u64 n <= 69, u128 n <= 119,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 908 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
+
+/* The trajectory is followed exactly in multi-limb arithmetic (terms can
+   exceed 128 bits and come back down) and each term is folded into seq_t
+   (exact in the big build, mod 2^w where it does not fit). */
+static void step(bn *x)
+{
+    if (bn_is_odd(x)) { bn_mul_u32(x, 43); bn_add_u64(x, 1); }
+    else bn_divmod_u32(x, 2);
+}
+
 seq_t a(idx_t n)
 {
-    seq_t v = 1;
-    for (idx_t i = 0; i < n; ++i) {
-        if ((v % 2) == 0)
-            v = v / 2;
-        else
-            v = v * 43 + 1;
-    }
-    return v;
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    uint64_t N = (uint64_t)n;
+    if (!started || N < at) { bn_set_u64(&x, 1); at = 0; started = 1; }
+    while (at < N) { step(&x); at++; }
+    return bn_to_seq(&x);
 }

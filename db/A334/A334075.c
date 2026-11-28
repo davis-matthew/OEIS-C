@@ -9,7 +9,7 @@
  *            that do NOT divide C(2n,n)
  * Range:     u8 n <= 12, u16 n <= 22, u32 n <= 40, u64 n <= 86, u128 n <= 158,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 3302 (2026-11-01)
+ * Validated: full, pass, 3844 terms through n = 3844 (2026-11-20)
  * Helpers:   build_primes_upto, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            = n - m*(m+1)/2
  * Range:     u8 n <= 18, u16 n <= 50, u32 n <= 147, u64 n <= 488,
  *            u128 n <= 1756, big any n
- * Validated: standard, pass, 71 terms through n = 7643 (2026-11-01)
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

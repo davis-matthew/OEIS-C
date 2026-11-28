@@ -8,7 +8,7 @@
  *            replace all 1's by 0's and evaluate)
  * Range:     u8 n <= 485, u16 n <= 59048, u32 n <= 59048, u64 n <= 59048,
  *            u128 n <= 59048, big any n
- * Validated: standard, pass, 109 terms through n = 9856 (2026-11-01)
+ * Validated: full, pass, 59049 terms through n = 59048 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

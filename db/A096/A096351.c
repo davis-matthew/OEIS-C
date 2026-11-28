@@ -10,7 +10,7 @@
  *            a((n-1)/2)) if n odd > 1
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 16, u64 n <= 23, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 376 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

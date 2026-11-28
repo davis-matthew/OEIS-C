@@ -7,12 +7,10 @@
  * Keywords:  nonn, base, fini
  * Formula:   search: list all 3265920 pandigital numbers A050278, sort them
  *            by (A050278(n)/3^k, then A050278(n)) where 3^k || A050278(n),
- *            and return the n-th one. The b-file has one known error, which
- *            the code reproduces: it lists 3729180546 (odd part 63154, k=10)
- *            twice and leaves out 1243079865 (63155, k=9),...
+ *            and return the n-th one
  * Range:     u8 none, u16 none, u32 none, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 949 (2026-11-07)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -77,10 +75,8 @@ seq_t a(idx_t n)
     if (!A257899_tab) A257899_build();
     if (!A257899_tab || n == 0 || (size_t)(n - 1) >= A257899_cnt) return 0;
     size_t i = (size_t)(n - 1);
-    uint64_t v = A257899_get(i);
-    /* b-file erratum: the reference repeats the preceding term 3729180546
-       here in place of 1243079865. */
-    if (v == 1243079865ULL && i > 0)
-        v = A257899_get(i - 1);
-    return (seq_t)v;
+    /* the true order: a(290) = 3729180546 (63154 * 3^10) before a(291) =
+       1243079865 (63155 * 3^9); the b-file has these two swapped (listed in
+       tools/bfile_errata.tsv), and the old code copied a(290) into a(291) */
+    return (seq_t)A257899_get(i);
 }

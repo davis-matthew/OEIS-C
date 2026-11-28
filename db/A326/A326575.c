@@ -9,9 +9,9 @@
  *            Computed multiplicatively using * a(p^e) = p^e if p < 5 * a(p^e)
  *            = (p^(e+1) – (−1)^(e+1))/(p+1) if p ≡ 5 (mod 6) * a(p^e) =
  *            (p^(e+1) – 1)/(p–1) if p ≡ 1 (mod 6)
- * Range:     u8 n <= 16, u16 n <= 640, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9176 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

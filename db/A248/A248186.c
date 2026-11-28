@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = minimal k ≥ 1 such that 3·(k+1)(k+2)(k+3) > n^3 (i.e.
  *            1/18 - Σ_{h=1..k} 1/(h(h+1)(h+2)(h+3)) < 1/n^3)
- * Range:     u8 n <= 5, u16 n <= 37, u32 n <= 1452, u64 n <= 2000,
+ * Range:     u8 n <= 5, u16 n <= 37, u32 n <= 1479, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 84 terms through n = 1756 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

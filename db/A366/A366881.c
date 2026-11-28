@@ -10,9 +10,9 @@
  *            [A206787(A163511(n)), A336651(A163511(n))]; computed by scanning
  *            k = 0, odd k <= odd part of n (a(n) = a(2n) = a(A000265(n))) and
  *            numbering distinct pairs by first appearance, starting at 1
- * Range:     u8 n <= 525, u16 n <= 6172, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 105 terms through n = 8955 (2026-11-10)
+ * Range:     u8 n <= 116, u16 n <= 3948, u32 n <= 24686, u64 n <= 24928,
+ *            u128 n <= 23292, big n <= 11934
+ * Validated: full, timeout, 11935 terms through n = 11934 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

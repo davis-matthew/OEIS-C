@@ -11,7 +11,7 @@
  *            T(i,k)=T(i-1,k-1)+T(i-1,k) for 2 ≤ k ≤ i-2 and i ≥ 4
  * Range:     u8 n <= 58, u16 n <= 178, u32 n <= 644, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1299 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -61,7 +61,8 @@ static void ensure_rows(idx_t needed)
         /* Compute row 0. */
         compute_row(0);
         max_computed_row = 0;
-    } else if (needed > max_computed_row) {
+    }
+    if (needed > max_computed_row) {
         /* Grow the row array if necessary. */
         seq_t **tmp = (seq_t **)realloc(triangle_rows,
                                         (size_t)(needed + 1) * sizeof(seq_t *));

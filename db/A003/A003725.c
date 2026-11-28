@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-k)^(n-k)*binomial(n, k)
  * Range:     i8 n <= 6, i16 n <= 9, i32 n <= 15, i64 n <= 25, i128 n <= 41,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 556 (2026-11-01)
+ * Validated: full, pass, 558 terms through n = 557 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n+3,5) + 2*binomial(n+3,4)
  * Range:     u8 n <= 5, u16 n <= 21, u32 n <= 172, u64 n <= 172,
  *            u128 n <= 172, big any n
- * Validated: standard, pass, 56 terms through n = 165 (2026-11-01)
+ * Validated: full, pass, 172 terms through n = 172 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

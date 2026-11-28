@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 12, u16 n <= 112, u32 n <= 696, u64 n <= 724,
- *            u128 n <= 724, big any n
- * Validated: standard, pass, 69 terms through n = 715 (2026-11-01)
+ * Range:     u8 n <= 12, u16 n <= 112, u32 n <= 696, u64 n <= 696,
+ *            u128 n <= 696, big n <= 696
+ * Validated: full, timeout, 696 terms through n = 696 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -61,9 +61,31 @@ static void ensure_sieve(size_t need)
 /* Compute the sum-of-divisors function σ(n) using the precomputed SPF table.
    It works for n that fits in a 64‑bit unsigned integer and is (assumed)
    less than spf_len.  The result is returned as seq_t. */
+static seq_t sigma_trial(uint64_t n)
+{
+    seq_t sum = 1;
+    uint64_t p;
+    for (p = 2; p * p <= n; p++) {
+        if (n % p) continue;
+        unsigned __int128 t = 1, q = 1;
+        while (n % p == 0) { n /= p; q *= p; t += q; }
+        sum *= (seq_t)t;
+    }
+    if (n > 1) sum *= (seq_t)(n + 1);
+    return sum;
+}
+
+static int composite_trial(uint64_t n)
+{
+    uint64_t p;
+    for (p = 2; p * p <= n; p++) if (n % p == 0) return 1;
+    return 0;
+}
+
 static seq_t sigma_from_spf(uint64_t n)
 {
     seq_t sum = 1;
+    if (n >= spf_len) return sigma_trial(n);
     while (n > 1) {
         uint32_t p = spf[(size_t)n];         /* least prime divisor */
         uint64_t power = 1;
@@ -100,15 +122,17 @@ seq_t a(idx_t n)
     for (uint64_t k = 1; ; ++k) {
         uint64_t y = target + k;                 /* candidate y */
 
-        /* Grow the sieve if necessary to cover this number. */
-        if ((size_t)y >= spf_len)
+        /* Grow the sieve up to 2^26; past it use trial division (the old code
+           asked for a 9e9-entry sieve for a(697) = 4501196432 and failed) */
+        if ((size_t)y >= spf_len && y * 2 + 1000 <= ((uint64_t)1 << 26))
             ensure_sieve(y * 2 + 1000);
 
         seq_t sigma_k = sigma_from_spf(k);
         seq_t sigma_y = sigma_from_spf(y);
 
         /* Check the main condition and that y is composite. */
-        if (sigma_y - sigma_k == target && y > 1 && spf[(size_t)y] != (uint32_t)y)
+        if (sigma_y - sigma_k == target && y > 1 &&
+            (y < spf_len ? spf[(size_t)y] != (uint32_t)y : composite_trial(y)))
             return (seq_t)y;
 
         /* The loop is guaranteed to terminate because the OEIS

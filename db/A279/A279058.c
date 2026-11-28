@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = least k = concat(x,y) such that k = n * (x + y) – x * y ;
  *            -1 if none
- * Range:     u8 n <= 10, u16 n <= 25, u32 n <= 257, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 66 terms through n = 965 (2026-11-01)
+ * Range:     u8 n <= 10, u16 n <= 25, u32 n <= 257, u64 n <= 257,
+ *            u128 n <= 257, big n <= 257
+ * Validated: full, timeout, 255 terms through n = 257 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

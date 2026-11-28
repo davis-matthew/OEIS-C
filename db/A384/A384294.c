@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2*Lucas(n) - 2 + 2*n*[Mod(n,3)==2]
  * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 44, u64 n <= 90, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 98 (2026-11-03)
+ * Validated: full, pass, 98 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

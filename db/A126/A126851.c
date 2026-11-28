@@ -10,9 +10,9 @@
  *            factorisation. This implements the multiplicative definition of
  *            OEIS A126851. The function relies on the helper pow_uint from
  *            the utils library for integer exponentiation
- * Range:     u8 n <= 16, u16 n <= 2809, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9669 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

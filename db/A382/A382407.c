@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of unordered integer triples (x,y,z) with * x ≤ y
  *            ≤ z, x + y + z = n, and x*y + y*z + x*z is a perfect square
- * Range:     u8 n <= 1539, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 7333 (2026-11-01)
+ * Range:     u8 n <= 1539, u16 n <= 5460, u32 n <= 5524, u64 n <= 5733,
+ *            u128 n <= 5543, big n <= 5457
+ * Validated: full, timeout, 5457 terms through n = 5457 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

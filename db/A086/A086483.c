@@ -9,9 +9,9 @@
  *            significant 1‑bit in the binary expansion of n; a(0) = 0. The
  *            bit is obtained by shifting n right by (position_of_lsb(n) + 2)
  *            and masking with 1
- * Range:     u8 n <= 2495, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 319, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 121 terms through n = 7812 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

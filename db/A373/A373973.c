@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 1 if n has a divisor that is a sum of two distinct
  *            positive cubes, 0 otherwise
- * Range:     u8 n <= 1613, u16 n <= 100080, u32 n <= 100080, u64 n <= 100080,
+ * Range:     u8 n <= 216, u16 n <= 64000, u32 n <= 100080, u64 n <= 100080,
  *            u128 n <= 100080, big any n
- * Validated: standard, pass, 142 terms through n = 9242 (2026-11-01)
+ * Validated: full, pass, 100080 terms through n = 100080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

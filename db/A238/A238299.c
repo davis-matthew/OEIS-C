@@ -7,9 +7,9 @@
  * Formula:   (n+2)*(2*n-1)*a(n) = 4*(5*n^2-2)*a(n-1) - (n-2)*(2*n+1)*a(n-2)
  *            with initial values a(0)=1, a(1)=4. The function caches
  *            previously computed terms so that calls in any order are fast
- * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 11, u64 n <= 21, u128 n <= 39,
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 11, u64 n <= 21, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 992 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            T(3,0),T(3,1),T(3,2); … * This generates the sequen...
  * Range:     u8 n <= 25, u16 n <= 84, u32 n <= 266, u64 n <= 931,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 82 terms through n = 1093 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

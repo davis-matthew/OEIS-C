@@ -8,7 +8,7 @@
  * Formula:   a(n) = n + 1 + 2 * Σ_{d=1}^{⌊√n⌋} φ(d) * ⌊ n / d² ⌋
  * Range:     u8 n <= 53, u16 n <= 8575, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9715 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

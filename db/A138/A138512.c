@@ -9,9 +9,9 @@
  *            a(2^e) = -(2^(e+1) - (-1)^(e+1)) / 3 a(5^e) = 5^e if p ≡ 1 or 4
  *            (mod 5): a(p^e) = (p^(e+1) - 1) / (p - 1) if p ≡ 2 or 3 (mod 5):
  *            a(p^e) = (p^(e+1) + (-1)^e) / (p + 1)
- * Range:     i8 n <= 12, i16 n <= 250, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = n - A000040(A067004(n))
  * Range:     i8 n <= 143, i16 n <= 10201, i32 n <= 10201, i64 n <= 10201,
  *            i128 n <= 10201, big any n
- * Validated: standard, pass, 106 terms through n = 8506 (2026-11-03)
+ * Validated: full, pass, 10201 terms through n = 10201 (2026-11-20)
  * Helpers:   mem, prime_nth
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

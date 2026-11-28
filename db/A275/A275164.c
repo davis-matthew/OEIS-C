@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 72, u16 n <= 155, u32 n <= 167, u64 n <= 167,
  *            u128 n <= 167, big any n
- * Validated: full, pass, 167 terms through n = 167 (2026-11-02)
+ * Validated: full, pass, 167 terms through n = 167 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

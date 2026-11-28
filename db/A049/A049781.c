@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (b(n) + 1)/2, where b(n) is the nth lucky number
  *            (A000959)
- * Range:     u8 n <= 48, u16 n <= 6158, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9612 (2026-11-01)
+ * Range:     u8 n <= 48, u16 n <= 5983, u32 n <= 8582, u64 n <= 8674,
+ *            u128 n <= 8699, big n <= 8727
+ * Validated: full, timeout, 8727 terms through n = 8727 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

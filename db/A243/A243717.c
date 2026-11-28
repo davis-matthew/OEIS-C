@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^4 - 2*n^2 + 20*n - 16 + IF(MOD(n, 2) = 1)*(2*n^2 - 4*n
  *            - 1))/16
- * Range:     u8 n <= 3, u16 n <= 16, u32 n <= 353, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 16, u32 n <= 256, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 57 terms through n = 794 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

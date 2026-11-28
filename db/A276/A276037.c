@@ -8,7 +8,7 @@
  *            10*a(n) + 5 (valid for n ≥ 1, with n=0 treated as 0)
  * Range:     u8 n <= 10, u16 n <= 62, u32 n <= 1534, u64 n <= 8190,
  *            u128 n <= 8190, big any n
- * Validated: standard, pass, 60 terms through n = 7345 (2026-11-01)
+ * Validated: full, pass, 8190 terms through n = 8190 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

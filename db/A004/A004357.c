@@ -8,7 +8,7 @@
  *            (6n-j)/(j+1) with gcd reduction
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 10, u64 n <= 18, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 850 (2026-11-01)
+ * Validated: full, pass, 869 terms through n = 870 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

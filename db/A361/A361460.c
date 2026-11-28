@@ -8,9 +8,9 @@
  *            A135504(k) = A135504(k-1)*(1 + k/gcd(A135504(k-1),k)). Computed
  *            by tracking the prime-exponent vector of A135504 (all primes <=
  *            n+1)
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 136 terms through n = 9340 (2026-11-10)
+ * Range:     u8 n <= 76222, u16 n <= 75055, u32 n <= 75075, u64 n <= 76096,
+ *            u128 n <= 77184, big n <= 76183
+ * Validated: full, timeout, 76183 terms through n = 76183 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

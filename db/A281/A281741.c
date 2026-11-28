@@ -12,7 +12,7 @@
  *            1,0,5,0,21,0,85,8,321,28,1365,128,5141,448,21845,2176,81941,8128,348245,34560,1316181,115328,5591317,558144
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 126 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

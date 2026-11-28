@@ -7,7 +7,7 @@
  * Formula:   compute the numerators of the convergents to sqrt(857)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 20, u64 n <= 43, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 192 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

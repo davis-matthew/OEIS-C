@@ -7,9 +7,9 @@
  * Formula:   a(n) = T(r,c) where r = smallest integer with r(r+1)/2 >= n and
  *            c = n - r(r-1)/2. Here T(n,k) = floor((n+(-1)^{n-k})^2/4) -
  *            (-1)^{n-k}*floor((n-k)/2)
- * Range:     u8 n <= 215, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 105, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 92 terms through n = 4512 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

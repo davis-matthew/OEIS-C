@@ -5,9 +5,9 @@
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 5, u16 n <= 15, u32 n <= 31, u64 n <= 35, u128 n <= 35,
+ * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 32, u64 n <= 64, u128 n <= 128,
  *            big any n
- * Validated: partial, pass, 33 terms through n = 35 (2026-11-01)
+ * Validated: full, pass, 3303 terms through n = 3305 (2026-11-26)
  * Helpers:   bit_length, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -31,6 +31,31 @@
 #include "../utils/bit_length.h"
 #include "../utils/ipow_idx.h"
 
+#ifndef __cplusplus
+/* fixed widths: for n <= 128 everything fits 128 bits (the answer is
+   < 2^n); for n > 128 the answer is >= 2^(n-1) and fits no fixed width */
+static int A357752_le(unsigned __int128 b, idx_t e, unsigned __int128 lim)   /* b^e <= lim */
+{
+    unsigned __int128 r = 1;
+    for (idx_t i = 0; i < e; i++) { if (b && r > lim / b) return 0; r *= b; }
+    return r <= lim;
+}
+
+seq_t a(idx_t n)
+{
+    if (n < 3 || n > 128) return (seq_t)0;
+    unsigned __int128 lim = (n == 128) ? ~(unsigned __int128)0 : (((unsigned __int128)1 << n) - 1), best = 0;
+    for (idx_t e = 2; e < n; e++) {
+        unsigned __int128 lo = 1, hi = (unsigned __int128)1 << (n / e + 1);
+        while (lo < hi) { unsigned __int128 mid = lo + (hi - lo + 1) / 2; if (A357752_le(mid, e, lim)) lo = mid; else hi = mid - 1; }
+        if (lo < 2) continue;
+        unsigned __int128 v = 1;
+        for (idx_t i = 0; i < e; i++) v *= lo;
+        if (v > best) best = v;
+    }
+    return (seq_t)best;
+}
+#else
 seq_t a(idx_t n)
 {
     if (n < 3) {                       /* undefined for n < 3 */
@@ -78,3 +103,4 @@ seq_t a(idx_t n)
 
     return best;
 }
+#endif

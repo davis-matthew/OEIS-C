@@ -9,7 +9,7 @@
  *            s(r)=1+s(r-A000120(r))); computed directly
  * Range:     u8 n <= 30, u16 n <= 714, u32 n <= 720, u64 n <= 720,
  *            u128 n <= 720, big any n
- * Validated: standard, pass, 77 terms through n = 684 (2026-11-07)
+ * Validated: full, pass, 721 terms through n = 720 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

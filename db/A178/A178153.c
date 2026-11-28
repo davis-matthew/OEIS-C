@@ -10,7 +10,7 @@
  *            sum equals 2*#residues - (p-1)/2
  * Range:     u8 n <= 2066, u16 n <= 2066, u32 n <= 2066, u64 n <= 2066,
  *            u128 n <= 2066, big any n
- * Validated: standard, pass, 112 terms through n = 2003 (2026-11-03)
+ * Validated: full, pass, 2065 terms through n = 2066 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

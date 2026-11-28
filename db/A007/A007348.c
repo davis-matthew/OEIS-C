@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   search for primes p where -10 is a primitive root modulo p
- * Range:     u8 n <= 23, u16 n <= 2475, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 8737 (2026-11-03)
+ * Range:     u8 n <= 23, u16 n <= 2475, u32 n <= 9168, u64 n <= 9087,
+ *            u128 n <= 9230, big n <= 9166
+ * Validated: full, timeout, 9166 terms through n = 9166 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

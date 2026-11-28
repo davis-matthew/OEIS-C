@@ -11,9 +11,9 @@
  *            result is obtained by repeatedly applying the rule: if k % 3 ==
  *            2 -> k = (2*k - 1) / 3 (odd predecessor) else -> k = 2*k (even
  *            predecessor) The count increases for every s...
- * Range:     u8 n <= 13, u16 n <= 4999, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 13, u16 n <= 1093, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 106 terms through n = 4842 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            g(p(k)): g(p(k)) = 2^k-1 * when 2^k-1 is a (Mersenne) prime,
  *            otherwise the primes p(k) for the remaining * k are sent, in
  *            increasing order, onto the non-Mersenne primes in increas...
- * Range:     u8 n <= 34, u16 n <= 1594, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 34, u16 n <= 142, u32 n <= 1134, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 106 terms through n = 8120 (2026-11-10)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

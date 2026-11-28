@@ -11,7 +11,7 @@
  *            first add part 1, then each prime p
  * Range:     u8 n <= 22, u16 n <= 72, u32 n <= 267, u64 n <= 1103,
  *            u128 n <= 4850, big any n
- * Validated: standard, pass, 68 terms through n = 8973 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            a(n) = A(nRow,kCol)
  * Range:     u8 n <= 24, u16 n <= 58, u32 n <= 125, u64 n <= 242,
  *            u128 n <= 479, big any n
- * Validated: standard, pass, 71 terms through n = 8751 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

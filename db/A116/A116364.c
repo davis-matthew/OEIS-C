@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (C(2*n-k+1,n-k)*(k+1)/(2*n-k+1))^2
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 10, u64 n <= 19, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 823 (2026-11-01)
+ * Validated: full, pass, 831 terms through n = 830 (2026-11-20)
  * Helpers:   catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

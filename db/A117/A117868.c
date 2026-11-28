@@ -8,7 +8,7 @@
  *            even Initial values: a(1)=8, a(2)=16 (and so on)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 19, u64 n <= 39, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

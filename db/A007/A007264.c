@@ -10,7 +10,7 @@
  *            Jacobi (E^3) recurrences in sign-magnitude form
  * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 28, u64 n <= 105, u128 n <= 392,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 8418 (2026-11-03)
+ * Validated: full, pass, 10002 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

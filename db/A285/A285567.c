@@ -8,7 +8,7 @@
  *            0->01100110, 1->110110011011 (square of morphism 0->11, 1->0110)
  * Range:     u8 n <= 158, u16 n <= 6178, u32 n <= 6178, u64 n <= 6178,
  *            u128 n <= 6178, big any n
- * Validated: standard, pass, 81 terms through n = 6088 (2026-11-08)
+ * Validated: full, pass, 6178 terms through n = 6178 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

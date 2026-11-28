@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, look
  * Formula:   a(n) = n^2*(n^2+1)/2 - floor_sqrt(n^2*(n^2+1)/2)^2
- * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 594, u64 n <= 9998,
+ * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 215, u64 n <= 9998,
  *            u128 n <= 9998, big any n
- * Validated: standard, pass, 71 terms through n = 9567 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 9998 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

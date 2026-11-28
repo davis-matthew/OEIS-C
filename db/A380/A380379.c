@@ -9,9 +9,9 @@
  * Formula:   a(n) = least k with A380377(k) = n; found by a search upward
  *            from about 4n - 12*sqrt(n), using A380377(k) = min_{1<=d<=k}
  *            (cost of winning floor(d/2)+1 balanced districts)
- * Range:     u8 n <= 70, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9581 (2026-11-10)
+ * Range:     u8 n <= 70, u16 n <= 7422, u32 n <= 7427, u64 n <= 7510,
+ *            u128 n <= 7440, big n <= 7435
+ * Validated: full, timeout, 7435 terms through n = 7435 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

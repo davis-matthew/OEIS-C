@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 11, u64 n <= 20, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 515 (2026-11-01)
+ * Validated: full, pass, 525 terms through n = 524 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -63,7 +63,7 @@ static void ensure_capacity(idx_t max_n)
     A_cap = need;
 
     /* Initialise the base case if this is the first allocation.   */
-    if (A_cap == 1)
+    if (A_computed == 0)
         A[0] = (seq_t)1;
 }
 

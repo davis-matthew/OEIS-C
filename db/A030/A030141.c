@@ -10,8 +10,8 @@
  *            value by * brute‑force search, which is fast enough for n up to
  *            about 10 000
  * Range:     u8 n <= 93, u16 n <= 4855, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9223 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7818
+ * Validated: full, timeout, 7818 terms through n = 7818 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

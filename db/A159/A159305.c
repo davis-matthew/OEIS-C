@@ -10,7 +10,7 @@
  *            intersection of A000073 and A007770. Offset: 1 (i.e. a(1) = 1)
  * Range:     u8 n <= 4, u16 n <= 4, u32 n <= 5, u64 n <= 7, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 532 (2026-11-03)
+ * Validated: full, pass, 550 terms through n = 550 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of integer triangles with perimeter n that are
  *            scalene, obtuse and have relatively prime side lengths (i.e.
  *            gcd(a,b,c)=1)
- * Range:     u8 n <= 136, u16 n <= 2152, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9368 (2026-11-01)
+ * Range:     u8 n <= 136, u16 n <= 2152, u32 n <= 9262, u64 n <= 9303,
+ *            u128 n <= 9231, big n <= 7682
+ * Validated: full, timeout, 7682 terms through n = 7682 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

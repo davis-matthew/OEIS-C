@@ -7,7 +7,7 @@
  * Formula:   a(n) = (2*n) XOR (2*n-1) (numerator of sigma(2*n)/sigma(n))
  * Range:     u8 n <= 127, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 109 terms through n = 8714 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

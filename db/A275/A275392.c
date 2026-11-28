@@ -7,9 +7,9 @@
  * Formula:   a(n) = smallest term in the tribonacci Zeckendorf representation
  *            of n (computed by greedy selection of the largest tribonacci
  *            number not exceeding the current remainder)
- * Range:     u8 n <= 272, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 148, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 120 terms through n = 9514 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

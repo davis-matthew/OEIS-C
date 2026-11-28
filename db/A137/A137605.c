@@ -10,9 +10,9 @@
  *            b(0) = n; for k ≥ 1, if b(k−1) is even then b(k) = b(k−1) / 2 if
  *            b(k−1) is odd then b(k) = n − (b(k−1) + 1) / 2. a(n) is that
  *            minimal m. (Offset = 1)
- * Range:     u8 n <= 260, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 8277 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

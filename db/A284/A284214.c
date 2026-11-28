@@ -7,9 +7,9 @@
  * Formula:   a(n) = (Sum_{k=0..n-1} A006949(k)) mod n, where A006949(n) =
  *            A006949(n-1-A006949(n-1)) + A006949(n-2-A006949(n-2)),
  *            A006949(0)=A006949(1)=A006949(2)=1
- * Range:     u8 n <= 263, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 255, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 96 terms through n = 9601 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

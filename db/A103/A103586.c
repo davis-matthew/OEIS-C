@@ -7,9 +7,9 @@
  * Formula:   a(0)=1; for n>0, a(n)=r+1 where r is the smallest integer with n
  *            <= 2^(r+1)-2-r (that is, n lies in the r-th run of length 2^r-1
  *            with value r+1)
- * Range:     u8 n <= 1983, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 247, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9592 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

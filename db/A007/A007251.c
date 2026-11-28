@@ -10,8 +10,8 @@
  *            q^(m(m+1)/2)), a(n) = [q^(n+1)] R^2 + 125 * [q^(n-1)] P3^2 for n
  *            >= 1
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 20, u64 n <= 74, u128 n <= 277,
- *            big any n
- * Validated: standard, pass, 40 terms through n = 8888 (2026-11-03)
+ *            big n <= 7158
+ * Validated: full, timeout, 7160 terms through n = 7158 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

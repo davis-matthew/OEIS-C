@@ -7,8 +7,8 @@
  * Formula:   a(n) = Σ_{k=0}^{⌊√n⌋} coeff of x^{n−k²} in * ∏_{i=1}^{k}
  *            (1+x^i)/(1−x^i)
  * Range:     u8 n <= 23, u16 n <= 65, u32 n <= 199, u64 n <= 668,
- *            u128 n <= 2389, big any n
- * Validated: standard, pass, 72 terms through n = 9468 (2026-11-03)
+ *            u128 n <= 2389, big n <= 6980
+ * Validated: full, timeout, 6981 terms through n = 6980 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

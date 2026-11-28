@@ -9,7 +9,7 @@
  *            a(2) = 4, a(3) = 15
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 33, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 963 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,6 +41,11 @@ seq_t a(idx_t n)
     if (n == 1) { cache[1] = 1; return 1; }
     if (n == 2) { cache[2] = 4; return 4; }
     if (n == 3) { cache[3] = 15; return 15; }
+
+    /* the initial values, which a first call with n > 3 has not set */
+    cache[1] = 1;
+    cache[2] = 4;
+    cache[3] = 15;
 
     /* fill missing lower terms if any */
     for (idx_t i = 4; i <= n; ++i) {

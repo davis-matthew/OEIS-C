@@ -11,9 +11,9 @@
  *            larger same‑digital‑root prime) the * value is 0. This function
  *            uses the utility get_prime(k) to obtain the k‑th prime * and
  *            is_prime_big(v) to test primality of 64‑bit candid...
- * Range:     u8 n <= 45, u16 n <= 6915, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 45, u16 n <= 6534, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9961 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

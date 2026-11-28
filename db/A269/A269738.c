@@ -10,7 +10,7 @@
  *            a(n) is the first k at which the score equals -n
  * Range:     u8 n <= 0, u16 n <= 15, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 55 terms through n = 8812 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

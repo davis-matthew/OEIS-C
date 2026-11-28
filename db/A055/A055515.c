@@ -5,41 +5,34 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
- * Formula:   a(n) = (2^n - 1) / ∏_{p|n} (2^p - 1) where the product is over
- *            all distinct primes p dividing n
- * Range:     u8 n <= 8, u16 n <= 17, u32 n <= 32, u64 n <= 71, u128 n <= 142,
+ * Formula:   a(n) = (2^n - 1) / Prod_{p | n} (2^p - 1) (exact)
+ * Range:     u8 n <= 15, u16 n <= 23, u32 n <= 39, u64 n <= 71, u128 n <= 143,
  *            big any n
- * Validated: standard, pass, 59 terms through n = 1000 (2026-11-01)
- * Helpers:   factor_u64, pow2
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
-#include <stdbool.h>
 #include <stdlib.h>
-#include "../utils/factor_u64.h"
-#include "../utils/pow2.h"
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    if (n == (idx_t)0) return (seq_t)0;   /* safety for non‑offset calls */
-
-    /* numerator (2^n - 1) */
-    seq_t num = pow2(n) - (seq_t)1;
-
-    /* denominator product over distinct prime factors of n */
-    seq_t den = (seq_t)1;
-    uint64_t primes[64];
-    uint64_t exps[64];
-    size_t cnt = 0;
-    factor_u64(n, primes, exps, &cnt);
-
-    for (size_t i = 0; i < cnt; ++i) {
-        seq_t tmp = pow2(primes[i]) - (seq_t)1;
-        den = den * tmp;   /* exact product in seq_t */
+    uint64_t m = (uint64_t)n;
+    bn num = {0}, den = {0}, t = {0}, q = {0};
+    bn_pow_u64(&num, 2, m); bn_sub_u64(&num, 1);
+    bn_set_u64(&den, 1);
+    for (uint64_t p = 2; m > 1; p++) {
+        if (p * p > m) p = m;
+        if (m % p) continue;
+        while (m % p == 0) m /= p;
+        bn_pow_u64(&t, 2, p); bn_sub_u64(&t, 1);
+        bn_mul(&den, &den, &t);
     }
-
-    return num / den;   /* denominator divides numerator exactly */
+    bn_divmod(&q, NULL, &num, &den);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&num); bn_free(&den); bn_free(&t); bn_free(&q);
+    return v;
 }

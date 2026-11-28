@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base, tabf, look
  * Formula:   not stated
- * Range:     u8 n <= 1138, u16 n <= 5315, u32 n <= 5315, u64 n <= 5315,
+ * Range:     u8 n <= 1134, u16 n <= 5315, u32 n <= 5315, u64 n <= 5315,
  *            u128 n <= 5315, big any n
- * Validated: standard, pass, 94 terms through n = 5150 (2026-11-03)
+ * Validated: full, pass, 5316 terms through n = 5315 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

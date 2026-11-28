@@ -13,7 +13,7 @@
  *            For an index n >= 1 we first determine the row r and col...
  * Range:     u8 n <= 23, u16 n <= 48, u32 n <= 111, u64 n <= 264,
  *            u128 n <= 496, big any n
- * Validated: standard, pass, 71 terms through n = 475 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 496 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

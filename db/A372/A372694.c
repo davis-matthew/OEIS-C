@@ -11,7 +11,7 @@
  *            | k+2 from one group, so k is found by CR...
  * Range:     u8 none, u16 none, u32 n <= 238, u64 n <= 1200, u128 n <= 1200,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1076 (2026-11-10)
+ * Validated: full, pass, 1200 terms through n = 1200 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

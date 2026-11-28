@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = #{(i,j) | i>=0, j>=0, i(i+1)/2 + j(j+1)/2 == n} (ordered
  *            ways to express n as the sum of two triangular numbers)
- * Range:     u8 n <= 7, u16 n <= 1614, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9294 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

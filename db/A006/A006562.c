@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy, nice
  * Formula:   Balanced primes: primes p where 2*p = p_prev + p_next
- * Range:     u8 n <= 5, u16 n <= 308, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9873 (2026-11-03)
+ * Range:     u8 n <= 5, u16 n <= 308, u32 n <= 3055, u64 n <= 3085,
+ *            u128 n <= 3043, big n <= 2981
+ * Validated: full, timeout, 2981 terms through n = 2981 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            representation of n (from the right), 0 if none
  * Range:     u8 n <= 10080, u16 n <= 10080, u32 n <= 10080, u64 n <= 10080,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 136 terms through n = 8312 (2026-11-01)
+ * Validated: full, pass, 10080 terms through n = 10080 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

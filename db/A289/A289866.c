@@ -8,7 +8,7 @@
  *            prime p and the result is also prime
  * Range:     u8 n <= 9, u16 n <= 231, u32 n <= 2170, u64 n <= 2170,
  *            u128 n <= 2170, big any n
- * Validated: standard, pass, 60 terms through n = 1882 (2026-11-03)
+ * Validated: full, pass, 2170 terms through n = 2170 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

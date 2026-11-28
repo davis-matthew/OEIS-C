@@ -13,7 +13,7 @@
  *            decreasing exponents. Offsets start at 0
  * Range:     i8 n <= 145, i16 n <= 423, i32 n <= 1409, i64 n <= 5007,
  *            i128 n <= 11475, big any n
- * Validated: standard, pass, 107 terms through n = 9489 (2026-11-03)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

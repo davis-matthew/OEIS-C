@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of transient terms before hitting 0 or a cycle
  *            when iterating f(x) = A034460(x) (sum of proper unitary
  *            divisors). Computed by iterative evaluation with cycle detection
- * Range:     u8 n <= 288, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 209, u16 n <= 1397, u32 n <= 19865, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9641 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

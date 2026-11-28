@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = greatest_prime_factor(A051037(n))
- * Range:     u8 n <= 50, u16 n <= 607, u32 n <= 2783, u64 n <= 10000,
+ * Range:     u8 n <= 50, u16 n <= 283, u32 n <= 1849, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9523 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -22,11 +22,7 @@
 /* helper to allocate an array of seq_t that works in both C and C++ */
 static inline seq_t *seq_malloc(idx_t n)
 {
-#ifdef __cplusplus
     return mem_new(seq_t, n);
-#else
-    return (seq_t *)malloc(n * sizeof(seq_t));
-#endif
 }
 
 /* Helper: safe multiplication using 128‑bit intermediate when
@@ -39,26 +35,6 @@ static inline seq_t mul128(seq_t a, seq_t b)
 #else
     return a * b;
 #endif
-}
-
-/* Greatest prime factor of an unsigned integer */
-static seq_t greatest_prime_factor(seq_t value)
-{
-    seq_t max_factor = 1;
-    seq_t n = value;
-
-    for (seq_t d = 2; d <= n / d; ++d) {
-        if (n % d == 0) {
-            max_factor = d;
-            while (n % d == 0) {
-                n /= d;
-            }
-        }
-    }
-    if (n > 1) {
-        max_factor = n;
-    }
-    return max_factor;
 }
 
 seq_t a(idx_t n)
@@ -85,5 +61,10 @@ seq_t a(idx_t n)
         if (v5 == next) ++i5;
     }
 
-    return greatest_prime_factor(H[n - 1]);
+    /* a 5-smooth number's greatest prime factor is 5, 3, 2 or 1 (the old
+       code also leaked H on every call: out of memory at n = 9436) */
+    seq_t h = H[n - 1], r = 1;
+    if (h % 5 == 0) r = 5; else if (h % 3 == 0) r = 3; else if (h % 2 == 0) r = 2;
+    mem_free(H);
+    return r;
 }

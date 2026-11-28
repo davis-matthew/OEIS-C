@@ -9,7 +9,7 @@
  *            (-1)^floor((k+2)/4) where k satisfies n = k*(k+1)/2
  * Range:     i8 n <= 7, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 121 terms through n = 880 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

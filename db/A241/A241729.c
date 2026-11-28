@@ -10,7 +10,7 @@
  *            Eulerian number for k parts with exactly 10 descents
  * Range:     u8 n <= 77, u16 n <= 85, u32 n <= 112, u64 n <= 203,
  *            u128 n <= 551, big any n
- * Validated: standard, pass, 54 terms through n = 958 (2026-11-03)
+ * Validated: full, pass, 935 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

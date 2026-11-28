@@ -11,7 +11,7 @@
  *            s(k)*t(m-k+1), s(k) = Sum_{d|k} d*t(d). G.f.: B(x)^4
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 24, u64 n <= 45, u128 n <= 87,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 497 (2026-11-03)
+ * Validated: full, pass, 497 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

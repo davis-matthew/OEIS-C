@@ -10,7 +10,7 @@
  *            from the rational generating function (1‑x)(1‑x⁴)/(1+2x+2x²+2x³)
  * Range:     i8 n <= 10, i16 n <= 23, i32 n <= 49, i64 n <= 100,
  *            i128 n <= 202, big any n
- * Validated: standard, pass, 55 terms through n = 991 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

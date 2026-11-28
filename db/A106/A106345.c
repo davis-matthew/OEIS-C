@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/2)} (binomial(k, n-2k) mod 2)
  * Range:     u8 n <= 16381, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 119 terms through n = 9886 (2026-11-01)
+ * Validated: full, pass, 25001 terms through n = 25000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

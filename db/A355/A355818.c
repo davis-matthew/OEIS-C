@@ -8,9 +8,9 @@
  * Formula:   a(n) = gcd(n, sigma(n), A276086(n)); computed as prod over
  *            primes p_k of p_k^min(v_p(gcd(n,sigma(n))), d_k), where d_k are
  *            the primorial-base digits of n
- * Range:     u8 n <= 4094, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 125, u16 n <= 18719, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9770 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

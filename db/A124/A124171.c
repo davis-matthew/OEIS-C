@@ -9,9 +9,9 @@
  *            integers. The cumulative total of elements up to row r is the
  *            tetrahedral number Tetra(r) = r(r+1)(r+2)/6. To find a(n) we
  *            locate the row r with Tetra(r-1) < n ≤ Tetra(r)...
- * Range:     u8 n <= 164, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 120, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 103 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

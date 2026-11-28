@@ -7,9 +7,9 @@
  * Formula:   a(n) = floor(2*r² / k), where r is the row number such that
  *            S(r‑1) < n ≤ S(r) and S(m) = m(m+1)(2m+1)/3, while k = n –
  *            S(r‑1) is the column index within that row
- * Range:     u8 n <= 826, u16 n <= 11050, u32 n <= 11050, u64 n <= 11050,
+ * Range:     u8 n <= 152, u16 n <= 11050, u32 n <= 11050, u64 n <= 11050,
  *            u128 n <= 11050, big any n
- * Validated: standard, pass, 115 terms through n = 9171 (2026-11-01)
+ * Validated: full, pass, 11050 terms through n = 11050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

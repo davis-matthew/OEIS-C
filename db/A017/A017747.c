@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial coefficient C(n,83) for n ≥ 83
  * Range:     u8 n <= 84, u16 n <= 85, u32 n <= 89, u64 n <= 100,
  *            u128 n <= 136, big any n
- * Validated: standard, pass, 32 terms through n = 9651 (2026-11-01)
+ * Validated: full, pass, 9918 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

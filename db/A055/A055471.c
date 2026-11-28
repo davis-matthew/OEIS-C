@@ -8,7 +8,7 @@
  *            of its non‑zero decimal digits
  * Range:     u8 n <= 49, u16 n <= 1073, u32 n <= 11442, u64 n <= 11442,
  *            u128 n <= 11442, big any n
- * Validated: standard, pass, 75 terms through n = 8220 (2026-11-03)
+ * Validated: full, pass, 11442 terms through n = 11442 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

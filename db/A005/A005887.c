@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   Coefficient of q^(2n+1) in (phi^3(q) - phi^3(-q))/2 where phi(q)
  *            = sum_{k=-infty}^{infty} q^(k^2)
- * Range:     u8 n <= 133, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
- *            u128 n <= 9999, big any n
- * Validated: standard, pass, 91 terms through n = 9539 (2026-11-01)
+ * Range:     u8 n <= 133, u16 n <= 5238, u32 n <= 5226, u64 n <= 5206,
+ *            u128 n <= 5193, big n <= 5202
+ * Validated: full, timeout, 5203 terms through n = 5202 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

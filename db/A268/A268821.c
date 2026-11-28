@@ -9,7 +9,7 @@
  *            A268717(m) = A003188(1 + A006068(m-1))
  * Range:     u8 n <= 129, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 100 terms through n = 8186 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            distinct values in order of first appearance
  * Range:     u8 n <= 65535, u16 n <= 65535, u32 n <= 65535, u64 n <= 65535,
  *            u128 n <= 65535, big any n
- * Validated: standard, pass, 122 terms through n = 8395 (2026-11-08)
+ * Validated: full, pass, 65536 terms through n = 65535 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

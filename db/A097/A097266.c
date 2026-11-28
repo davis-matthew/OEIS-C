@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 702, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9898 (2026-11-01)
+ * Range:     u8 n <= 702, u16 n <= 6178, u32 n <= 6181, u64 n <= 6219,
+ *            u128 n <= 6208, big n <= 5613
+ * Validated: full, timeout, 5614 terms through n = 5613 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

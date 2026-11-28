@@ -7,7 +7,7 @@
  * Formula:   a(n) = (prime(n) - 1)*(prime(n) - 3)*(prime(n) - 5)/48
  * Range:     u8 n <= 9, u16 n <= 35, u32 n <= 777, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 58 terms through n = 871 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

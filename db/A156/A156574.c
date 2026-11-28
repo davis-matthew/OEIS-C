@@ -7,7 +7,7 @@
  * Formula:   a(n) = 34*a(n-1) - a(n-2) - 4232 for n>2; a(1)=1369, a(2)=42025
  * Range:     u8 none, u16 n <= 2, u32 n <= 5, u64 n <= 11, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 600 (2026-11-03)
+ * Validated: full, pass, 600 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

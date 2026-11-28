@@ -9,7 +9,7 @@
  *            - x^{1+2^j}))
  * Range:     i8 n <= 23, i16 n <= 51, i32 n <= 109, i64 n <= 226,
  *            i128 n <= 459, big any n
- * Validated: standard, pass, 68 terms through n = 4648 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

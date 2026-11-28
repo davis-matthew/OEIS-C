@@ -10,7 +10,7 @@
  *            6395 n^2 + 11100 n + 7875)/256 for n odd }
  * Range:     u8 n <= 1, u16 n <= 11, u32 n <= 96, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 204 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest integer k such that Σ_{i=n}^{k} 1/i < 2 (i.e. the
  *            harmonic series tail from n to k stays below 2)
- * Range:     u8 n <= 35, u16 n <= 55, u32 n <= 55, u64 n <= 55, u128 n <= 55,
- *            big any n
- * Validated: partial, pass, 55 terms through n = 55 (2026-11-01)
+ * Range:     u8 n <= 35, u16 n <= 8869, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

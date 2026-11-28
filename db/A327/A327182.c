@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with A327180(k) = 1, where A327180(k) =
  *            floor((2k+1)*sqrt(3)) - floor((k+1)*sqrt(3)) - floor(k*sqrt(3));
  *            found by a linear scan
- * Range:     u8 n <= 3, u16 n <= 38, u32 n <= 4244, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 9462 (2026-11-08)
+ * Range:     u8 n <= 3, u16 n <= 38, u32 n <= 4730, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 3889
+ * Validated: full, timeout, 3889 terms through n = 3889 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

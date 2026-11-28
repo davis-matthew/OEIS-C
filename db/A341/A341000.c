@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of partitions of n into 9 distinct nonzero squares
  * Range:     u8 none, u16 n <= 3428, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 116 terms through n = 3993 (2026-11-03)
+ * Validated: full, pass, 4716 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

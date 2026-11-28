@@ -12,7 +12,7 @@
  *            sequentially and caches them for subsequent calls
  * Range:     i8 n <= 66, i16 n <= 2020, i32 n <= 2020, i64 n <= 2020,
  *            i128 n <= 2020, big any n
- * Validated: full, pass, 2020 terms through n = 2020 (2026-11-03)
+ * Validated: full, pass, 2020 terms through n = 2020 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

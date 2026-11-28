@@ -9,7 +9,7 @@
  *            A065642(a(n))
  * Range:     u8 n <= 21, u16 n <= 43, u32 n <= 87, u64 n <= 127,
  *            u128 n <= 175, big any n
- * Validated: standard, pass, 87 terms through n = 684 (2026-11-08)
+ * Validated: full, pass, 704 terms through n = 703 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

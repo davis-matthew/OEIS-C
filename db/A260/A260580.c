@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabf
  * Formula:   not stated
- * Range:     u8 n <= 245, u16 n <= 7895, u32 n <= 7895, u64 n <= 7895,
- *            u128 n <= 7895, big any n
- * Validated: standard, pass, 82 terms through n = 7649 (2026-11-03)
+ * Range:     u8 n <= 242, u16 n <= 7895, u32 n <= 7895, u64 n <= 7895,
+ *            u128 n <= 7895, big n <= 7362
+ * Validated: full, timeout, 7362 terms through n = 7362 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

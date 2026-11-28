@@ -5,42 +5,36 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = A046222(n-1) for n > 5 with A046222 defined by A046222(1)
- *            = 1, A046222(3) = 1, A046222(2m) = 1 for m ≥ 3, A046222(2m+1) =
- *            Catalan(m) * (5*m + 1) / 2 for m ≥ 1 where Catalan(m) =
- *            binomial(2m, m) / (m + 1)
- * Range:     u8 n <= 11, u16 n <= 21, u32 n <= 37, u64 n <= 71, u128 n <= 135,
+ * Formula:   a(1..5) = 1, 1, 2, 1, 1; odd n: 1; even n = 2m+4: Catalan(m)*(5m+1)/2 (exact)
+ * Range:     u8 n <= 13, u16 n <= 21, u32 n <= 37, u64 n <= 71, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 2840 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/binomial.h"
+#include "../utils/bignum.h"
 
-seq_t a(idx_t n) {
-    /* trivial initial terms */
-    if (n == 1) return (seq_t)1;
-    if (n == 2) return (seq_t)1;
-    if (n == 3) return (seq_t)2;
-    if (n == 4) return (seq_t)1;
-    if (n == 5) return (seq_t)1;
-
-    /* odd n > 5 always produce 1 */
-    if ((n & 1) != 0) /* n is odd */
-        return (seq_t)1;
-
-    /* n is even and >= 6 */
-    idx_t m = (n - 4) / 2; /* m ≥ 1 */
-
-    /* Catalan(m) = binomial(2m, m) / (m + 1) */
-    seq_t binom_val = binomial(2 * m, m);
-    seq_t catalan = binom_val / (m + 1);
-
-    seq_t mult = catalan * ( (seq_t)5 * m + 1 );
-    seq_t result = mult / 2;
-
-    return result;
+seq_t a(idx_t n)
+{
+    static const int small[6] = {0, 1, 1, 2, 1, 1};
+    if (n <= 5) return (seq_t)small[n];
+    if (n & 1) return 1;
+    uint64_t m = ((uint64_t)n - 4) / 2;
+    bn c = {0}, d = {0}, q = {0};
+    bn_set_u64(&c, 1);
+    for (uint64_t k = 1; k <= m; k++) {         /* Catalan(k) = Catalan(k-1)*(4k-2)/(k+1) */
+        bn_mul_u64(&c, 4 * k - 2);
+        bn_set_u64(&d, k + 1);
+        bn_divmod(&q, NULL, &c, &d);
+        bn_copy(&c, &q);
+    }
+    bn_mul_u64(&c, 5 * m + 1);
+    bn_divmod_u32(&c, 2);
+    seq_t v = bn_to_seq(&c);
+    bn_free(&c); bn_free(&d); bn_free(&q);
+    return v;
 }

@@ -8,7 +8,7 @@
  *            binomial(n - k*s - 1, k-2)
  * Range:     u8 n <= 11, u16 n <= 22, u32 n <= 44, u64 n <= 89, u128 n <= 179,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 1965 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

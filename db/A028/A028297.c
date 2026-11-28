@@ -13,7 +13,7 @@
  *            * of x, with length ⌊m/2⌋+1. The sequence a(n) i...
  * Range:     i8 n <= 19, i16 n <= 57, i32 n <= 198, i64 n <= 734,
  *            i128 n <= 2718, big any n
- * Validated: standard, pass, 69 terms through n = 9938 (2026-11-03)
+ * Validated: full, pass, 10201 terms through n = 10200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

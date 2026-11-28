@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, frac, easy
  * Formula:   a(n) = numerator of sigma(2*n)/(2*n)
- * Range:     u8 n <= 53, u16 n <= 11249, u32 n <= 32769, u64 n <= 32769,
+ * Range:     u8 n <= 53, u16 n <= 8819, u32 n <= 32769, u64 n <= 32769,
  *            u128 n <= 32769, big any n
- * Validated: standard, pass, 95 terms through n = 8976 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

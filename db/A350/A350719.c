@@ -8,7 +8,7 @@
  *            refers to the signed Stirling numbers of the first kind)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 6, u64 n <= 10, u128 n <= 16,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 217 (2026-11-01)
+ * Validated: full, pass, 222 terms through n = 221 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -70,7 +70,7 @@ static seq_t seq_pow_k_idx(idx_t base, idx_t exp)
 seq_t a(idx_t n)
 {
     /* Base case a(0) = 1, initialise all caches if necessary */
-    if (n == 0) {
+    if (n == 0 || max_cached == (idx_t)-1) {
         if (max_cached == (idx_t)-1) {
             ensure_cap(1, &cap_s,     &s_cache);
             ensure_cap(1, &cap_fact,  &fact_cache);
@@ -85,7 +85,7 @@ seq_t a(idx_t n)
             a_cache[0]     = (seq_t)1;   /* a(0) = 1 */
             max_cached     = 0;
         }
-        return a_cache[0];
+        if (n == 0) return a_cache[0];
     }
 
     /* Return cached value if already computed */

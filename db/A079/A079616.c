@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A077462(n) - 1 (rank of the prime‑factorisation template
  *            of n minus 1)
- * Range:     u8 n <= 19999, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 255, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 8929 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

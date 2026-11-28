@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A003592(n+1) – A003592(n) where A003592 lists the numbers
  *            of the form 2^i * 5^j in increasing order
- * Range:     u8 n <= 31, u16 n <= 88, u32 n <= 290, u64 n <= 1087,
+ * Range:     u8 n <= 31, u16 n <= 86, u32 n <= 290, u64 n <= 1087,
  *            u128 n <= 3943, big any n
- * Validated: standard, pass, 74 terms through n = 9759 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

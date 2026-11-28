@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   Dirichlet inverse g of b(n)=A341530(n)=gcd(n*sigma(A003961(n)),
  *            sigma(n)*A003961(n)): g(1)=1, g(n) = -Sum_{d|n, d>1} b(d)*g(n/d)
- * Range:     i8 n <= 5, i16 n <= 47, i32 n <= 9999, i64 n <= 10000,
+ * Range:     i8 n <= 5, i16 n <= 47, i32 n <= 3071, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9794 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

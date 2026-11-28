@@ -7,7 +7,7 @@
  * Formula:   a(n) = a(n-1) + floor(a(n-2)/3), a(0)=2, a(1)=3
  * Range:     u8 n <= 21, u16 n <= 45, u32 n <= 92, u64 n <= 187,
  *            u128 n <= 377, big any n
- * Validated: standard, pass, 67 terms through n = 976 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of partitions of n into parts having an even
  *            number of distinct prime divisors
  * Range:     u8 n <= 44, u16 n <= 109, u32 n <= 297, u64 n <= 895,
- *            u128 n <= 2937, big any n
- * Validated: standard, pass, 87 terms through n = 9731 (2026-11-03)
+ *            u128 n <= 2937, big n <= 6691
+ * Validated: full, timeout, 6692 terms through n = 6691 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

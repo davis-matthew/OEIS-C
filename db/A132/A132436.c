@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; for n>1, a(n) = Σ_{k=1}^{n-1} (binom(n,k) – 1) * a(k)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 388 (2026-11-03)
+ * Validated: full, pass, 400 terms through n = 400 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

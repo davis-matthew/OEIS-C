@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (1/8)*(2*n^3 - 6*n^2 + 17*n - 7 - (n+1)*(-1)^n)
- * Range:     u8 n <= 5, u16 n <= 32, u32 n <= 1374, u64 n <= 5000,
+ * Range:     u8 n <= 5, u16 n <= 32, u32 n <= 1291, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 70 terms through n = 4647 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Sum_{k=2..n} (-1)^k * k * a(floor(n/k))
  * Range:     i8 n <= 25, i16 n <= 415, i32 n <= 8191, i64 n <= 8191,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 74 terms through n = 7850 (2026-11-03)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

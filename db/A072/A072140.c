@@ -10,9 +10,9 @@
  *            The trajectory is * defined by repeatedly replacing x by |x -
  *            reverse(x)|, where reverse is * the decimal digit reversal. A
  *            number is accepted if during this process a * non‑ze...
- * Range:     u8 none, u16 n <= 660, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 none, u16 n <= 637, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 8767 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

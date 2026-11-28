@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if the arithmetic derivative d(n) is a multiple of 4,
  *            otherwise 0. d(n) is computed via the prime‐factorisation
  *            formula d(n) = Σ e_i * n / p_i, where n = Π p_i^e_i
- * Range:     u8 n <= 450, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 263, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 122 terms through n = 8963 (2026-11-02)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

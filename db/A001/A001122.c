@@ -7,9 +7,9 @@
  * Formula:   search over primes p (odd p only), keeping p when 2 has
  *            multiplicative order p-1 mod p, i.e. 2^((p-1)/q) != 1 (mod p)
  *            for every prime q | p-1
- * Range:     u8 n <= 24, u16 n <= 2443, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9943 (2026-11-03)
+ * Range:     u8 n <= 24, u16 n <= 2443, u32 n <= 9222, u64 n <= 9337,
+ *            u128 n <= 9184, big n <= 8851
+ * Validated: full, timeout, 8851 terms through n = 8851 (2026-11-20)
  * Helpers:   is_prime_u64, mulmod, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

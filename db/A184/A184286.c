@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/(3n)) * Σ_{d|n} φ(n/d) * (5^{3d} + 2·5^{d·gcd(n/d,3)})
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 9, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

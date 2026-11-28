@@ -12,7 +12,7 @@
  *            sequence starting from the integer i, i.e. T(i,j) wher...
  * Range:     u8 n <= 28, u16 n <= 91, u32 n <= 302, u64 n <= 1035,
  *            u128 n <= 4007, big any n
- * Validated: standard, pass, 82 terms through n = 9391 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

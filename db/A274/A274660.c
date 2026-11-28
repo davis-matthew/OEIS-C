@@ -10,9 +10,9 @@
  *            of m (divisors in increasing order). Then a(n) = (-1)^(r +
  *            (d_k-1)/2) * d_k, where k is the position of n inside row r. Row
  *            r contains τ(2*r+1) entries (τ = number of d...
- * Range:     i8 n <= 205, i16 n <= 12574, i32 n <= 12574, i64 n <= 12574,
+ * Range:     i8 n <= 203, i16 n <= 12574, i32 n <= 12574, i64 n <= 12574,
  *            i128 n <= 12574, big any n
- * Validated: standard, pass, 102 terms through n = 8731 (2026-11-01)
+ * Validated: full, pass, 12575 terms through n = 12574 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

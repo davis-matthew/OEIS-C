@@ -12,7 +12,7 @@
  *            discordant permutations (fixed-width: DP, wide: recurrence)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 11, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 370 (2026-11-08)
+ * Validated: full, pass, 449 terms through n = 448 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

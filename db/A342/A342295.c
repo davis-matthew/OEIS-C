@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} binomial(n,k)^12
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 256 (2026-11-01)
+ * Validated: full, pass, 282 terms through n = 281 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

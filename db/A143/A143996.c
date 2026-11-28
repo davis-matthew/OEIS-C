@@ -11,9 +11,9 @@
  * Formula:   a(n) = floor( m(n) * k(n) / 4 ) where m(n) and k(n) are derived
  *            from n by antidiagonal enumeration: let s be the minimal integer
  *            with s*(s-1)/2 >= n then m = n - (s-2)*(s-1)/2, k = s - m
- * Range:     u8 n <= 933, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 480, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 114 terms through n = 1270 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

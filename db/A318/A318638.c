@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} 3^(d - n/d) * binomial(d, n/d)
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 18, u64 n <= 38, u128 n <= 77,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 971 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   binomial, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

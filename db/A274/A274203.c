@@ -10,7 +10,7 @@
  *            implementation memoizes results and grows the cache as needed
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 20, u64 n <= 39, u128 n <= 78,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 1963 (2026-11-03)
+ * Validated: full, pass, 1995 terms through n = 1994 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

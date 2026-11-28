@@ -10,7 +10,7 @@
  *            49, 109, 209, 436, 828, 1744, 3344, 7005, 13424
  * Range:     u8 n <= 4, u16 n <= 12, u32 n <= 28, u64 n <= 60, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

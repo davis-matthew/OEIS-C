@@ -11,7 +11,7 @@
  *            A193231(k)*A193231(a(n-1)); computed by greedy search
  * Range:     u8 n <= 17, u16 n <= 33, u32 n <= 183, u64 n <= 183,
  *            u128 n <= 183, big any n
- * Validated: standard, pass, 91 terms through n = 175 (2026-11-07)
+ * Validated: full, pass, 183 terms through n = 183 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

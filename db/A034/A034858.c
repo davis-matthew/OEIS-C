@@ -7,7 +7,7 @@
  * Formula:   a(n) = C(n+3,4) + 3*C(n+1,3) + 5*C(n-1,2) + 7*n - 15
  * Range:     u8 n <= 5, u16 n <= 31, u32 n <= 562, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 48 terms through n = 986 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

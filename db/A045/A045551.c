@@ -9,8 +9,8 @@
  *            mod 100 = 4, i.e. m! has the two digits * immediately preceding
  *            its trailing zeros equal to 04
  * Range:     u8 none, u16 n <= 1, u32 n <= 2, u64 n <= 10000, u128 n <= 10000,
- *            big any n
- * Validated: standard, pass, 66 terms through n = 8955 (2026-11-01)
+ *            big n <= 9041
+ * Validated: full, timeout, 9041 terms through n = 9041 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

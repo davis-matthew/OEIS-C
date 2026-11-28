@@ -8,9 +8,9 @@
  *            multiplicative with a(2^e) = 2^(e+1) - 1 and a(p^e) = p^e - 1
  *            for odd p, and A011772(n) is the least m >= 1 with n | m(m+1)/2
  *            (found by search)
- * Range:     u8 n <= 177, u16 n <= 11264, u32 n <= 11264, u64 n <= 11264,
+ * Range:     u8 n <= 151, u16 n <= 11264, u32 n <= 11264, u64 n <= 11264,
  *            u128 n <= 11264, big any n
- * Validated: standard, pass, 115 terms through n = 9870 (2026-11-10)
+ * Validated: full, pass, 11264 terms through n = 11264 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

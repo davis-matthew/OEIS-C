@@ -8,7 +8,7 @@
  * Formula:   a(n) = -n^3 + 9*n^2 - 3*n + 3
  * Range:     i8 n <= 10, i16 n <= 35, i32 n <= 1293, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 56 terms through n = 8044 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

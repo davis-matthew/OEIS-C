@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) is the n-th integer k such that φ(k)·φ(k+1) is divisible by
  *            φ(k)+φ(k+1)
- * Range:     u8 n <= 4, u16 n <= 39, u32 n <= 1891, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 39, u32 n <= 1615, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9816 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

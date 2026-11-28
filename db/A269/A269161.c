@@ -8,7 +8,7 @@
  * Formula:   a(n) = 4n XOR (2n OR n)
  * Range:     u8 n <= 63, u16 n <= 16383, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 84 terms through n = 9890 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

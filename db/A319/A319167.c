@@ -8,7 +8,7 @@
  *            floor(j*sqrt(10)) is prime
  * Range:     u8 n <= 3, u16 n <= 309, u32 n <= 435, u64 n <= 435,
  *            u128 n <= 435, big any n
- * Validated: standard, pass, 59 terms through n = 429 (2026-11-08)
+ * Validated: full, pass, 435 terms through n = 435 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            in the OEIS entry. The function memoizes the list of primes
  *            needed for all n up to the maximum seen. It works for n up to at
  *            least 10 000 within the time limit
- * Range:     u8 n <= 18, u16 n <= 1771, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 1900, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9488 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

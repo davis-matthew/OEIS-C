@@ -11,7 +11,7 @@
  *            branching node: K(x) = x*(MSET(T) - 1 - T...
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 28, u64 n <= 50, u128 n <= 93,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   multichoose, triangular_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

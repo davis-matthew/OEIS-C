@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{j=0..6} (-1)^j * binomial(n+1,j) * (6-j)^n
  * Range:     u8 n <= 7, u16 n <= 8, u32 n <= 13, u64 n <= 24, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 926 (2026-11-01)
+ * Validated: full, pass, 995 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

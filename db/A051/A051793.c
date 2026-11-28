@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{i=n-4}^{n-1} (-1)^i * a(i), a(1)=a(2)=a(3)=a(4)=1
  * Range:     i8 n <= 44, i16 n <= 82, i32 n <= 158, i64 n <= 310,
  *            i128 n <= 620, big any n
- * Validated: standard, pass, 81 terms through n = 9117 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

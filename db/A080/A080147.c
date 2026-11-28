@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = the index k such that the k‑th prime ≡ 1 (mod 4)
- * Range:     u8 n <= 122, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9658 (2026-11-01)
+ * Range:     u8 n <= 122, u16 n <= 9383, u32 n <= 9370, u64 n <= 9357,
+ *            u128 n <= 9284, big n <= 9195
+ * Validated: full, timeout, 9195 terms through n = 9195 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

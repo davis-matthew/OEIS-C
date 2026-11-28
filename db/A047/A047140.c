@@ -15,7 +15,7 @@
  *            = T(0,0) * a(1) = T(0,1) * a(2) = T(1,0) * a(3)...
  * Range:     u8 n <= 71, u16 n <= 219, u32 n <= 720, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 89 terms through n = 1318 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

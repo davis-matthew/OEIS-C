@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, base
  * Formula:   not stated
- * Range:     i8 n <= 8, i16 n <= 32, i32 n <= 260, i64 n <= 2052,
- *            i128 n <= 4112, big any n
- * Validated: standard, pass, 84 terms through n = 8050 (2026-11-01)
+ * Range:     i8 n <= 8, i16 n <= 32, i32 n <= 192, i64 n <= 260,
+ *            i128 n <= 260, big n <= 192
+ * Validated: full, timeout, 192 terms through n = 192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

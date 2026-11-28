@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into distinct parts of the form
  *            8*k-1
  * Range:     u8 n <= 298, u16 n <= 743, u32 n <= 2130, u64 n <= 6800,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 104 terms through n = 9842 (2026-11-03)
+ *            u128 n <= 20000, big n <= 11304
+ * Validated: full, timeout, 11305 terms through n = 11304 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

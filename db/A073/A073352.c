@@ -9,7 +9,7 @@
  *            function (1 - 13*x + 4*x^2)/((1-x)*(1-16*x+x^2))
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 680 (2026-11-03)
+ * Validated: full, pass, 826 terms through n = 825 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

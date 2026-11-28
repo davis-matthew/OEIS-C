@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, easy, nonn, less
  * Formula:   not stated
- * Range:     u8 n <= 48, u16 n <= 979, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 48, u16 n <= 978, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 81 terms through n = 980 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   get_digits, is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            a(0)=1, a(1)=2. The recurrence gives a(n) for any n ≥ 0 in O(n)
  *            time. No dynamic allocation is required, so the code works for
  *            all...
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 48,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 26, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 178 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

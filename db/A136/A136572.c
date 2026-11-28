@@ -7,7 +7,7 @@
  * Formula:   a(n) = r! if n = r(r+3)/2 for some integer r≥0; otherwise a(n)=0
  * Range:     u8 n <= 6, u16 n <= 53, u32 n <= 103, u64 n <= 251,
  *            u128 n <= 664, big any n
- * Validated: standard, pass, 94 terms through n = 5124 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

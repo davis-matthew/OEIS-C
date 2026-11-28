@@ -7,9 +7,9 @@
  * Formula:   a(n) = n - A300234(n) = n - A285721(n, phi(n)), where
  *            A285721(n,k) counts the subtraction steps of Euclid's algorithm
  *            on (n,k) until the two numbers are equal
- * Range:     u8 n <= 262, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 114 terms through n = 9395 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

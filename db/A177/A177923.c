@@ -9,7 +9,7 @@
  *            a(n)=gpf(a(n-1)+a(n-2)+a(n-3)) (gpf = greatest prime factor)
  * Range:     u8 n <= 28, u16 n <= 212, u32 n <= 212, u64 n <= 212,
  *            u128 n <= 212, big any n
- * Validated: standard, pass, 136 terms through n = 212 (2026-11-03)
+ * Validated: full, pass, 212 terms through n = 212 (2026-11-20)
  * Helpers:   largest_prime_factor, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

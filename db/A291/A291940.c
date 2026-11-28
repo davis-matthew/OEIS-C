@@ -10,7 +10,7 @@
  *            triangle read by rows
  * Range:     i8 n <= 26, i16 n <= 79, i32 n <= 213, i64 n <= 602,
  *            i128 n <= 1700, big any n
- * Validated: standard, pass, 81 terms through n = 9098 (2026-11-08)
+ * Validated: full, pass, 9982 terms through n = 9981 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

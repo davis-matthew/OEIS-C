@@ -11,7 +11,7 @@
  *            -1 if n does not occur in that range
  * Range:     u8 n <= 18, u16 n <= 336, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9106 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -20,7 +20,9 @@
 #include <stdint.h>
 #include <stdlib.h>
 
-#define A337064_LIMIT 2000000ULL
+/* terms generated: the b-file needs indices up to 29828272 (the old 2*10^6
+   gave -1 from n = 2069); -1 means "not seen in this range" */
+#define A337064_LIMIT 64000000ULL
 
 static uint64_t *A337064_keys = NULL;
 static uint32_t *A337064_cnt = NULL;

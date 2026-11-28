@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, cons, easy, new
  * Formula:   a(n) = nth decimal digit of (sqrt(33)-3)/8 (0‑based)
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9857 (2026-11-01)
+ * Range:     u8 n <= 6862, u16 n <= 6941, u32 n <= 7196, u64 n <= 7252,
+ *            u128 n <= 7313, big n <= 7088
+ * Validated: full, timeout, 7089 terms through n = 7088 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Keywords:  sign, look
  * Formula:   a(n) = p1(n)*p7(n) - p3(n)*p5(n) * where p_r(n) is the n‑th
  *            prime ≡ r (mod 8) (r = 1,3,5,7)
- * Range:     i8 n <= 1, i16 n <= 16, i32 n <= 9210, i64 n <= 30000,
- *            i128 n <= 30000, big any n
- * Validated: standard, pass, 58 terms through n = 9886 (2026-11-01)
+ * Range:     i8 n <= 1, i16 n <= 16, i32 n <= 9210, i64 n <= 28351,
+ *            i128 n <= 28373, big n <= 28795
+ * Validated: full, timeout, 28795 terms through n = 28795 (2026-11-20)
  * Helpers:   sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

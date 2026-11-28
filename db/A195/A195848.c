@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of partitions of n into parts congruent to 0, 1,
  *            or 5 (mod 6) using dynamic programming
  * Range:     u8 n <= 34, u16 n <= 88, u32 n <= 258, u64 n <= 838,
- *            u128 n <= 2925, big any n
- * Validated: standard, pass, 74 terms through n = 9279 (2026-11-03)
+ *            u128 n <= 2925, big n <= 7019
+ * Validated: full, timeout, 7020 terms through n = 7019 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

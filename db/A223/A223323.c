@@ -11,7 +11,7 @@
  *            a(n)=38*a(n-1)-129*a(n-2) for n>4. (Offset 1)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 6, u64 n <= 12, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 196 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -47,7 +47,7 @@ seq_t a(idx_t n)
         cache_size = 4;
     }
     /* Grow the cache if a larger n is requested. */
-    else if (cache_size < needed)
+    if (cache_size < needed)
     {
         size_t old = (size_t)cache_size;
         seq_t *tmp = mem_resize(seq_t, cache, needed);

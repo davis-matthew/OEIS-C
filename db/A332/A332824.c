@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{d|n} A019565(phi(d))
  * Range:     u8 n <= 11, u16 n <= 27, u32 n <= 71, u64 n <= 251,
  *            u128 n <= 791, big any n
- * Validated: standard, pass, 71 terms through n = 7742 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  *            not multiples of 8. The function computes this using dynamic
  *            programming over the allowed part sizes
  * Range:     u8 n <= 31, u16 n <= 87, u32 n <= 267, u64 n <= 897,
- *            u128 n <= 3210, big any n
- * Validated: standard, pass, 72 terms through n = 9242 (2026-11-03)
+ *            u128 n <= 3210, big n <= 5798
+ * Validated: full, timeout, 5799 terms through n = 5798 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -30,8 +30,7 @@ seq_t a(idx_t n)
         dp = mem_new(seq_t, (size_t)(n + 1));
         if (!dp) return (seq_t)0;      /* allocation failure – unlikely */
         dp[0] = (seq_t)1;              /* empty partition */
-        max_n = n;
-        return dp[n];
+        max_n = 0;                     /* the block below fills the table */
     }
 
     /* If we need values beyond the current maximum, recompute the cache

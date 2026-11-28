@@ -11,7 +11,7 @@
  *            memoization)
  * Range:     u8 n <= 16604, u16 n <= 65539, u32 n <= 65539, u64 n <= 65539,
  *            u128 n <= 65539, big any n
- * Validated: standard, pass, 121 terms through n = 9559 (2026-11-08)
+ * Validated: full, pass, 65539 terms through n = 65539 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

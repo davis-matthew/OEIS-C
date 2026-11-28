@@ -12,7 +12,7 @@
  *            function works for any n ≥ 2 and * uses t...
  * Range:     u8 n <= 18, u16 n <= 50, u32 n <= 198, u64 n <= 719,
  *            u128 n <= 1226, big any n
- * Validated: standard, pass, 71 terms through n = 1162 (2026-11-01)
+ * Validated: full, pass, 1225 terms through n = 1226 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

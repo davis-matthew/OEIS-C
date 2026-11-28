@@ -12,7 +12,7 @@
  *            increase. Its largest prime p_k therefore satisfies...
  * Range:     u8 n <= 29, u16 n <= 121, u32 n <= 544, u64 n <= 1004,
  *            u128 n <= 1004, big any n
- * Validated: standard, pass, 84 terms through n = 1003 (2026-11-08)
+ * Validated: full, pass, 1004 terms through n = 1004 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

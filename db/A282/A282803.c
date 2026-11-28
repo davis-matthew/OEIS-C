@@ -7,27 +7,34 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(0)=1, a(1)=2; for n>1 even: a(n)=2^(n+1)-1; for n>1 odd:
- *            a(n)=(2^n-2)/3
+ * Formula:   a(0) = 1, a(1) = 2; even n: 2^(n+1) - 1; odd n >= 3: (2^n - 2)/3
  * Range:     u8 n <= 7, u16 n <= 15, u32 n <= 31, u64 n <= 63, u128 n <= 126,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 120 (2026-11-01)
- * Helpers:   pow2
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
-#include "../utils/pow2.h"
+#include <stdint.h>
 
-seq_t a(idx_t n) {
-    if (n == 0) return (seq_t)1;
-    if (n == 1) return (seq_t)2;
-    if ((n & 1) == 0) {
-        /* n is even */
-        return pow2(n + 1) - (seq_t)1;
-    } else {
-        /* n is odd */
-        return (pow2(n) - (seq_t)2) / (seq_t)3;
-    }
+/* the division by 3 is exact: in fixed widths a multiplication by 3^-1 mod 2^128 */
+static seq_t div3(seq_t x)
+{
+#ifdef __cplusplus
+    return x / (seq_t)3;
+#else
+    unsigned __int128 inv3 = ((unsigned __int128)0xAAAAAAAAAAAAAAAAull << 64) | 0xAAAAAAAAAAAAAAABull;
+    return (seq_t)((unsigned __int128)x * inv3);
+#endif
+}
+
+seq_t a(idx_t n)
+{
+    uint64_t N = (uint64_t)n;
+    if (N == 0) return 1;
+    if (N == 1) return 2;
+    seq_t p = 1;
+    for (uint64_t i = 0; i < ((N & 1) ? N : N + 1); i++) p *= (seq_t)2;
+    return (N & 1) ? div3(p - (seq_t)2) : p - (seq_t)1;
 }

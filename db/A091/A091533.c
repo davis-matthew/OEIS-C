@@ -12,7 +12,7 @@
  *            entry of this triangle when rows are read le...
  * Range:     u8 n <= 29, u16 n <= 82, u32 n <= 283, u64 n <= 964,
  *            u128 n <= 3605, big any n
- * Validated: standard, pass, 82 terms through n = 9558 (2026-11-03)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   mem, triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = #{(x,y) : 1 ≤ x ≤ y ≤ n and x² + y² ≤ n²}
- * Range:     u8 n <= 8, u16 n <= 54, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 8, u16 n <= 128, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 70 terms through n = 1639 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

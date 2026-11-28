@@ -9,7 +9,7 @@
  *            p(n,k) = number of integer partitions of n into exactly k parts
  * Range:     u8 n <= 7, u16 n <= 16, u32 n <= 43, u64 n <= 147, u128 n <= 235,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 229 (2026-11-03)
+ * Validated: full, pass, 235 terms through n = 235 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

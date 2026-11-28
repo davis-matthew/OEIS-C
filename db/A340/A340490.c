@@ -9,7 +9,7 @@
  * Formula:   A033307(n - 1 + a(n)) = A033307(n - 1)
  * Range:     u8 n <= 31968, u16 n <= 31968, u32 n <= 31968, u64 n <= 31968,
  *            u128 n <= 31968, big any n
- * Validated: standard, pass, 90 terms through n = 9981 (2026-11-01)
+ * Validated: full, pass, 31968 terms through n = 31968 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

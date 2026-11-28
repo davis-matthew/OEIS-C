@@ -8,7 +8,7 @@
  * Formula:   a(n) = 5^n - (n+1)*4^n + C(n+1,2)*3^n - C(n+1,3)*2^n + C(n+1,4)
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 14, u64 n <= 27, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 874 (2026-11-01)
+ * Validated: full, pass, 996 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            a(m) reads rows in order
  * Range:     u8 n <= 31, u16 n <= 55, u32 n <= 138, u64 n <= 350,
  *            u128 n <= 899, big any n
- * Validated: standard, pass, 75 terms through n = 1832 (2026-11-03)
+ * Validated: full, pass, 1875 terms through n = 1875 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

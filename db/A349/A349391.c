@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} A126760(n/d) * A001221(d)
  * Range:     u8 n <= 699, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 108 terms through n = 9444 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

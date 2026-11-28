@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma(n) * 2^(tau(n)-1) (OEIS A229335)
  * Range:     u8 n <= 11, u16 n <= 59, u32 n <= 359, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_divisors, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

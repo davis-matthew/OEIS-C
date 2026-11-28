@@ -10,7 +10,7 @@
  *            0->7 and 1->8 to form the decimal number
  * Range:     u8 n <= 6, u16 n <= 30, u32 n <= 1022, u64 n <= 8190,
  *            u128 n <= 8190, big any n
- * Validated: standard, pass, 60 terms through n = 7829 (2026-11-01)
+ * Validated: full, pass, 8190 terms through n = 8190 (2026-11-20)
  * Helpers:   ilog2_u64_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

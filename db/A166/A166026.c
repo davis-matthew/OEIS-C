@@ -9,7 +9,7 @@
  *            b(0)=1, b(1..9)=2, b(10)=1, else 0 (OEIS A166026)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 465 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

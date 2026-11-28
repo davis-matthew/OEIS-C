@@ -11,7 +11,7 @@
  *            row m consists of φ^k(m) for k = 0, 1, ..., until 1
  * Range:     u8 n <= 1780, u16 n <= 10636, u32 n <= 10636, u64 n <= 10636,
  *            u128 n <= 10636, big any n
- * Validated: standard, pass, 101 terms through n = 9523 (2026-11-01)
+ * Validated: full, pass, 10636 terms through n = 10636 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

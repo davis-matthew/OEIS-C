@@ -7,9 +7,9 @@
  * Formula:   a(n) = v2(T_{n+2}) where * T(1)=0, T(2)=0, T(3)=1 and
  *            T(k)=T(k-1)+T(k-2)+T(k-3). * v2(x) is the exponent of the
  *            highest power of two dividing x
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 238, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 120 terms through n = 9379 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -37,7 +37,8 @@ seq_t a(idx_t n)
         trib[2] = (seq_t)0;
         trib[3] = (seq_t)1;
         max_comp = 3;
-    } else if (need > max_comp) {
+    }
+    if (need > max_comp) {
         size_t sz = (size_t)(need + 1);
         trib = mem_resize(seq_t, trib, sz);
         if (!trib) return 0;                 /* allocation failed – return 0 */

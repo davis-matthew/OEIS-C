@@ -4,43 +4,25 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,k) where r = largest integer with r*(r+1)/2 <= n k =
- *            n - r*(r+1)/2 and T(r,k) = r! * sum_{j=0}^{r-k} r^j / j!
+ * Formula:   T(r,k) = (r!/d!) * s_d, d = r-k, with s_0 = 1, s_j = j*s_(j-1) + r^j (= Sum_{i<=j} (j!/i!) r^i);
+ *            products and sums only (exact mod 2^w)
  * Range:     u8 n <= 9, u16 n <= 20, u32 n <= 54, u64 n <= 135, u128 n <= 377,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 9707 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-26)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+
 seq_t a(idx_t n)
 {
-    /* find row r (0‑based) */
-    idx_t r = 0;
-    while ((r + 1) * (r + 2) / 2 <= n)
-        ++r;
-
-    /* column k and remaining sum length d = r - k */
-    idx_t offset = r * (r + 1) / 2;
-    idx_t k = n - offset;
-    idx_t d = r - k;
-
-    /* factorial of r */
-    seq_t fact = 1;
-    for (idx_t i = 1; i <= r; ++i)
-        fact *= (seq_t)i;
-
-    /* compute T(r,k) using integer recurrence:
-       term_j = (r! / j!) * r^j  (integer)
-       sum over j=0..d */
-    seq_t term = fact;
-    seq_t sum = term;
-    for (idx_t j = 1; j <= d; ++j)
-    {
-        term = (term * (seq_t)r) / (seq_t)j;
-        sum += term;
-    }
-
-    return sum;
+    uint64_t r = 0;
+    while ((r + 1) * (r + 2) / 2 <= (uint64_t)n) r++;
+    uint64_t d = r - ((uint64_t)n - r * (r + 1) / 2);
+    seq_t s = 1, rp = 1;
+    for (uint64_t j = 1; j <= d; j++) { rp *= (seq_t)r; s = (seq_t)j * s + rp; }
+    for (uint64_t i = d + 1; i <= r; i++) s *= (seq_t)i;
+    return s;
 }

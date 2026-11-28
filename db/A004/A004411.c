@@ -10,8 +10,8 @@
  *            nonnegative and <= b(n)). For large n, the code uses the ODE
  *            recurrence n*b(n) = Sum_{k>=1, k^2<=n} 2*(-1)^(k+...
  * Range:     i8 n <= 1, i16 n <= 4, i32 n <= 12, i64 n <= 37, i128 n <= 120,
- *            big any n
- * Validated: standard, pass, 39 terms through n = 9656 (2026-11-03)
+ *            big n <= 6916
+ * Validated: full, timeout, 6917 terms through n = 6916 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

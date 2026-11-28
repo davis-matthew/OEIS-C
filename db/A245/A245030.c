@@ -7,7 +7,7 @@
  * Formula:   a(n) = n-th smallest divisor of 7^24-1
  * Range:     u8 n <= 74, u16 n <= 714, u32 n <= 7061, u64 n <= 16119,
  *            u128 n <= 16128, big any n
- * Validated: full, pass, 16128 terms through n = 16128 (2026-11-03)
+ * Validated: full, pass, 16128 terms through n = 16128 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

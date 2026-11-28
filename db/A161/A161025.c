@@ -9,7 +9,7 @@
  *            a(n) = prod_{p^e||n} p^(13e-13) * (p^14-1)/(p-1)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 29, u128 n <= 839,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 4966 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            ≤ n/d) * contains at least one prime. The function is memoised
  *            with an * incremental sieve so that calls are fast for n up to
  *            ~10000
- * Range:     u8 n <= 500, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 255, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 111 terms through n = 9597 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -64,6 +64,13 @@ static idx_t prime_prefix_cap = 0;       /* capacity of prime_prefix    */
 static void ensure_primes(idx_t limit)
 {
     if (limit < prime_flags_cap) return;
+
+    /* the primes up to sqrt(limit) must be known before the new range can
+     * be sieved with them; a first call with a large limit finds them first */
+    {
+        idx_t r = (idx_t)(sqrt((double)limit));
+        if (r >= prime_flags_cap && r < limit) ensure_primes(r);
+    }
 
     /* grow flags array */
     size_t new_cap = (size_t)limit + 1;

@@ -12,7 +12,7 @@
  *            0,1,1,2,1,2,3,2,2,3,4,3,4,3,4,5,4,6,6,4,5,6,5,8,
  * Range:     u8 n <= 543, u16 n <= 11475, u32 n <= 11475, u64 n <= 11475,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 94 terms through n = 9716 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            then A048675(m) = Sum_{p^e || m} e*2^(PrimePi(p)-1)
  * Range:     u8 n <= 41, u16 n <= 105, u32 n <= 257, u64 n <= 597,
  *            u128 n <= 1389, big any n
- * Validated: standard, pass, 102 terms through n = 8122 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

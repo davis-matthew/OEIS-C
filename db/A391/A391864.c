@@ -10,7 +10,7 @@
  *            found by an spf sieve and scan, cached
  * Range:     u8 n <= 6, u16 n <= 57, u32 n <= 23520, u64 n <= 23520,
  *            u128 n <= 23520, big any n
- * Validated: standard, pass, 65 terms through n = 9352 (2026-11-10)
+ * Validated: full, pass, 23520 terms through n = 23520 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

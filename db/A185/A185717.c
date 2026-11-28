@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = b(2*n + 1) where b is multiplicative. * b(2^e) = 0^e ,
  *            b(3^e) = 3^e , b(p^e) = (p^(e+1)-1)/(p-1) for p>3
- * Range:     u8 n <= 7, u16 n <= 328, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 80 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

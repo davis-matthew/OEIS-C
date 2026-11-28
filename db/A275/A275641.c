@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of q^n in (1-q)^7 / ∏_{j=1..7}(1-q^j)
  * Range:     i8 n <= 30, i16 n <= 614, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 75 terms through n = 4677 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

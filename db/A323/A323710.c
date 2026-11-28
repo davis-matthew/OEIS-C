@@ -13,7 +13,7 @@
  *            involution a(n) = g(r(f(n))) from OEIS A323710
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 18, u64 n <= 18, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 38 (2026-11-03)
+ * Validated: full, pass, 38 terms through n = 38 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

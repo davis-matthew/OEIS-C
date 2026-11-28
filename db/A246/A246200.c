@@ -10,9 +10,9 @@
  *            zeros of x. * 2. Let len = bit-length of x. * 3. Reverse the
  *            len-bit binary representation of x, obtaining rev. * 4. Return
  *            rev << t. * Then a(n) = (A057889(3*n)) / 3. * The...
- * Range:     u8 n <= 171, u16 n <= 10921, u32 n <= 10921, u64 n <= 10921,
+ * Range:     u8 n <= 85, u16 n <= 10921, u32 n <= 10921, u64 n <= 10921,
  *            u128 n <= 10921, big any n
- * Validated: standard, pass, 98 terms through n = 9532 (2026-11-01)
+ * Validated: full, pass, 10922 terms through n = 10921 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = (p_n - 1) / d_n where p_n is the n-th prime and d_n is
  *            the length of the repeating part of 1/p_n in decimal
  *            representation
- * Range:     u8 n <= 54, u16 n <= 7362, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 9820 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

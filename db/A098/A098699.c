@@ -9,7 +9,7 @@
  *            0; a(0)=1, a(1)=2. Computed by sieving A003415 up to x <= n^2/4
  * Range:     u8 n <= 53, u16 n <= 991, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 86 terms through n = 4333 (2026-11-07)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

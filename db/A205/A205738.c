@@ -14,7 +14,7 @@
  *            3945403368, 18476947170 The implementation stores...
  * Range:     u8 none, u16 n <= 4, u32 n <= 12, u64 n <= 26, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 185 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

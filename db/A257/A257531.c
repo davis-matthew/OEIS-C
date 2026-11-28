@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 1 if 2^(n-1) mod n = 1, otherwise 0
- * Range:     u8 n <= 68101, u16 n <= 68100, u32 n <= 68101, u64 n <= 68101,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 68101, u64 n <= 68101,
  *            u128 n <= 68101, big any n
- * Validated: standard, pass, 120 terms through n = 9868 (2026-11-01)
+ * Validated: full, pass, 68101 terms through n = 68101 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

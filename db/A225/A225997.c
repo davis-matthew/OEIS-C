@@ -8,7 +8,7 @@
  *            2^{n+5b}
  * Range:     u8 none, u16 n <= 1, u32 n <= 2, u64 n <= 5, u128 n <= 10,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 66 (2026-11-01)
+ * Validated: full, pass, 67 terms through n = 67 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

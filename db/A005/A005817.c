@@ -9,7 +9,7 @@
  *            numbers A000108 computed by C(0) = 1, C(k+1) = C(k)*(4k+2)/(k+2)
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 21, u64 n <= 38, u128 n <= 71,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

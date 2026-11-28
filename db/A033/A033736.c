@@ -9,8 +9,8 @@
  *            the product, obtained by successive convolution of the series
  *            θ₃(qᵈ)=1+2∑_{k>0} q^{d·k²} for all divisors d of 24
  * Range:     u8 n <= 20, u16 n <= 125, u32 n <= 4991, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 60 terms through n = 9498 (2026-11-03)
+ *            u128 n <= 10000, big n <= 7058
+ * Validated: full, timeout, 7059 terms through n = 7058 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

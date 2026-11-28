@@ -8,7 +8,7 @@
  *            is the number of partitions of m with all parts ≤ n
  * Range:     i8 n <= 6, i16 n <= 14, i32 n <= 29, i64 n <= 61, i128 n <= 121,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 2525 (2026-11-01)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

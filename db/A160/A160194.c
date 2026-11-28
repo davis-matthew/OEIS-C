@@ -10,7 +10,7 @@
  *            H_{n-2}(x) evaluated at x = 9/28
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 6, i64 n <= 12, i128 n <= 21,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 400 (2026-11-03)
+ * Validated: full, pass, 418 terms through n = 417 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -27,7 +27,7 @@ seq_t a(idx_t n)
 {
     /* Initialisation – allocate storage for at least max(n,1) + 1 entries */
     if (!initialized) {
-        idx_t init_size = (n > 1) ? n + 1 : 2;          /* at least two slots */
+        idx_t init_size = 2;                            /* a(0), a(1); extended below */
         cache = mem_new(seq_t, init_size);
         if (!cache) return 0;                          /* allocation failed */
         cache[0] = 1;

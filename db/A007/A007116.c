@@ -11,7 +11,7 @@
  *            m*d(m-1)
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 14, i64 n <= 22, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 448 (2026-11-03)
+ * Validated: full, pass, 452 terms through n = 451 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

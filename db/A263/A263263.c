@@ -9,7 +9,7 @@
  *            bound. a(n) = n-th number whose distance to the trunk is 3
  * Range:     u8 n <= 19, u16 n <= 2047, u32 n <= 2047, u64 n <= 2047,
  *            u128 n <= 2047, big any n
- * Validated: standard, pass, 80 terms through n = 1982 (2026-11-07)
+ * Validated: full, pass, 2047 terms through n = 2047 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

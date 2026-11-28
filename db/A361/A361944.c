@@ -8,9 +8,9 @@
  * Formula:   a(n) is the least k>0 such that the binary expansion of k*n * is
  *            an abelian square (i.e. splits into two halves with the same *
  *            number of ones). The function searches for the first such k
- * Range:     u8 n <= 15, u16 n <= 79, u32 n <= 79, u64 n <= 79, u128 n <= 79,
- *            big any n
- * Validated: partial, pass, 79 terms through n = 79 (2026-11-01)
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bit_length, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

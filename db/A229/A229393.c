@@ -11,7 +11,7 @@
  *            subtree sizes in a balanced 8‑ary tree
  * Range:     u8 n <= 10, u16 n <= 12, u32 n <= 18, u64 n <= 83, u128 n <= 98,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 576 (2026-11-03)
+ * Validated: full, pass, 586 terms through n = 585 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

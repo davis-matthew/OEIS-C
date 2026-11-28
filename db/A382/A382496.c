@@ -6,8 +6,8 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = Sum_{k=0..floor(n/3)} (k+1) * binomial(2*k, 2*n-6*k)
  * Range:     u8 n <= 13, u16 n <= 26, u32 n <= 53, u64 n <= 107,
- *            u128 n <= 216, big any n
- * Validated: standard, pass, 60 terms through n = 4447 (2026-11-01)
+ *            u128 n <= 216, big n <= 4986
+ * Validated: full, timeout, 4987 terms through n = 4986 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

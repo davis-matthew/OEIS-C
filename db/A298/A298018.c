@@ -7,9 +7,9 @@
  * Formula:   * a(n) = a(n-1) + 2*a(n-3) - 2*a(n-4) - a(n-6) + a(n-7) for n >
  *            10 * a(0) = 1, a(1) = 4, a(2) = 10, a(3) = 25, a(4) = 46, * a(5)
  *            = 64, a(6) = 97, a(7) = 145, a(8) = 175, a(9) = 226, a(10) = 298
- * Range:     u8 n <= 9, u16 n <= 53, u32 n <= 53, u64 n <= 53, u128 n <= 53,
- *            big any n
- * Validated: partial, pass, 54 terms through n = 53 (2026-11-03)
+ * Range:     u8 n <= 9, u16 n <= 147, u32 n <= 1000, u64 n <= 1000,
+ *            u128 n <= 1000, big any n
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

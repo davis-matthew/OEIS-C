@@ -6,8 +6,8 @@
  * Keywords:  nonn, nice
  * Formula:   Nonsquares that can be represented as sum of 2 squares
  * Range:     u8 n <= 81, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9021 (2026-11-01)
+ *            u128 n <= 10000, big n <= 4325
+ * Validated: full, timeout, 4325 terms through n = 4325 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

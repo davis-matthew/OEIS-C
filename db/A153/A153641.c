@@ -13,7 +13,7 @@
  *            even, m≥2) * * For odd indices E_m = 0....
  * Range:     i8 n <= 17, i16 n <= 33, i32 n <= 70, i64 n <= 166,
  *            i128 n <= 417, big any n
- * Validated: standard, pass, 66 terms through n = 1453 (2026-11-03)
+ * Validated: full, pass, 1482 terms through n = 1481 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, less
  * Formula:   a(n) = A007953(A002385(n)) – sum of digits of the n‑th
  *            palindromic prime
- * Range:     u8 n <= 10, u16 n <= 587, u32 n <= 5953, u64 n <= 5953,
+ * Range:     u8 n <= 10, u16 n <= 70, u32 n <= 5953, u64 n <= 5953,
  *            u128 n <= 5953, big any n
- * Validated: standard, pass, 85 terms through n = 5920 (2026-11-03)
+ * Validated: full, pass, 5953 terms through n = 5953 (2026-11-20)
  * Helpers:   digit_sum, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

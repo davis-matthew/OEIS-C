@@ -9,7 +9,7 @@
  *            P_k is built from P_{k-1} in O(n), truncated to degree n-(k^2+k)
  * Range:     u8 n <= 12, u16 n <= 33, u32 n <= 102, u64 n <= 343,
  *            u128 n <= 1227, big any n
- * Validated: standard, pass, 58 terms through n = 9901 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

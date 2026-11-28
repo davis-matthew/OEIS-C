@@ -8,9 +8,9 @@
  * Formula:   a(n) = A004001(2*n) - n where A004001(1)=1, A004001(2)=1, and
  *            for k>2: A004001(k) = A004001(A004001(k-1)) + A004001(k -
  *            A004001(k-1))
- * Range:     u8 n <= 1178, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 256, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 144 terms through n = 9814 (2026-11-03)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

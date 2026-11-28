@@ -8,7 +8,7 @@
  *            with a(0) = 0
  * Range:     u8 n <= 17, u16 n <= 41, u32 n <= 117, u64 n <= 344,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 64 terms through n = 497 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

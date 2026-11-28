@@ -9,7 +9,7 @@
  *            by a non‑trivial square
  * Range:     u8 none, u16 n <= 2, u32 n <= 328, u64 n <= 328, u128 n <= 328,
  *            big any n
- * Validated: standard, pass, 72 terms through n = 326 (2026-11-03)
+ * Validated: full, pass, 328 terms through n = 328 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

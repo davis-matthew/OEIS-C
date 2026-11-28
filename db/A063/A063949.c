@@ -12,7 +12,7 @@
  *            Legendre's three‑square theorem. The function b...
  * Range:     u8 n <= 111, u16 n <= 1109, u32 n <= 1109, u64 n <= 1109,
  *            u128 n <= 1109, big any n
- * Validated: standard, pass, 82 terms through n = 1085 (2026-11-03)
+ * Validated: full, pass, 1109 terms through n = 1109 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

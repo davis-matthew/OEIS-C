@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest k*k! <= n (A001563 terms: 0, 1, 4, 18, 96, ...),
  *            found by iterating k with overflow-safe comparisons
- * Range:     u8 n <= 520, u16 n <= 4319, u32 n <= 4319, u64 n <= 4319,
+ * Range:     u8 n <= 255, u16 n <= 4319, u32 n <= 4319, u64 n <= 4319,
  *            u128 n <= 4319, big any n
- * Validated: standard, pass, 86 terms through n = 3602 (2026-11-07)
+ * Validated: full, pass, 4320 terms through n = 4319 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

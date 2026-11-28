@@ -9,9 +9,9 @@
  *            distinct values among A342002(0..m), where m is the first index
  *            with A342002(m) = A342002(n). Computed by direct evaluation plus
  *            sorting
- * Range:     u8 n <= 53, u16 n <= 3066, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 100 terms through n = 9221 (2026-11-10)
+ * Range:     u8 n <= 53, u16 n <= 2602, u32 n <= 65355, u64 n <= 63676,
+ *            u128 n <= 56647, big n <= 19807
+ * Validated: full, timeout, 19808 terms through n = 19807 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

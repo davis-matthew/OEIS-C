@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{j=0..⌊(n-1)/2⌋} (-1)^j * binom(n,2j+1) * n^(n-2j-1)
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 16, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 385 (2026-11-01)
+ * Validated: full, pass, 387 terms through n = 386 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of ordered solutions to w²+x²+y²+z² = n in
  *            positive integers
  * Range:     u8 n <= 209, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9781 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6797
+ * Validated: full, timeout, 6798 terms through n = 6797 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

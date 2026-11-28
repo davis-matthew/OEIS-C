@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = (A002144(n) - A002145(n) - 2)/4
- * Range:     i8 n <= 14, i16 n <= 2000, i32 n <= 2000, i64 n <= 2000,
+ * Range:     i8 n <= 14, i16 n <= 1746, i32 n <= 2000, i64 n <= 2000,
  *            i128 n <= 2000, big any n
- * Validated: standard, pass, 95 terms through n = 1921 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

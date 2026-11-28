@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} d^(d+n+1)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 205 (2026-11-01)
+ * Validated: full, pass, 214 terms through n = 214 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

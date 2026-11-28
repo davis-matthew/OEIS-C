@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the (n‑1)-th element of A001481, with a(1)=1. A001481 =
  *            the sorted even numbers that are representable as a^2+b^2
- * Range:     u8 n <= 16, u16 n <= 2162, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 2280, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 8198 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

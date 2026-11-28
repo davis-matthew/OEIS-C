@@ -9,7 +9,7 @@
  *            m*(m+1)/2 <= n < (m+1)*(m+2)/2 and k = n - m*(m+1)/2
  * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 23, u64 n <= 47, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 474 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 495 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            only ones; row 0 is treated as [1]
  * Range:     u8 n <= 10384, u16 n <= 10384, u32 n <= 10384, u64 n <= 10384,
  *            u128 n <= 10384, big any n
- * Validated: standard, pass, 106 terms through n = 9375 (2026-11-01)
+ * Validated: full, pass, 10385 terms through n = 10384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

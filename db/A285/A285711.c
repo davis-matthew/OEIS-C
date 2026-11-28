@@ -7,9 +7,9 @@
  * Formula:   a(1) = 1; a(n) = gcd(n - phi(n), A079277(n)) for n > 1, where
  *            A079277(n) is the largest k < n with every prime factor of k
  *            dividing n (found by downward search)
- * Range:     u8 n <= 494, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 257, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 131 terms through n = 9999 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

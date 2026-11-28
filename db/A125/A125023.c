@@ -1,0 +1,119 @@
+/*
+ * A125023  Partial sums of A001372.
+ * https://oeis.org/A125023
+ *
+ * Offset:    0    (a(0) is the first term)
+ * Keywords:  easy, nonn
+ * Formula:   a(n) = Sum_{i=0..n} A001372(i), where A001372 = Euler transform
+ *            of rooted trees A000081 (a(0)=1)
+ * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 22, u64 n <= 30, u128 n <= 30,
+ *            big any n
+ * Validated: partial, pass, 31 terms through n = 30 (2026-11-21)
+ * Helpers:   none
+ *
+ * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
+ */
+
+#include <stdlib.h>
+#include <stdbool.h>
+
+static int a1372_is_fixed(void) {
+  seq_t x = 1;
+  for (int i = 0; i < 200; i++) x += x;
+  return x == 0;
+}
+
+#define A1372_LIM 10002
+
+static seq_t a1372_T[A1372_LIM], a1372_Bt[A1372_LIM], a1372_S[A1372_LIM];
+static seq_t a1372_M[A1372_LIM], a1372_Bb[A1372_LIM], a1372_A[A1372_LIM];
+static seq_t a1372_F[A1372_LIM];
+static idx_t a1372_done = 0;
+static int a1372_mode = -1;
+
+static void a1372_extend(idx_t n, int fixed) {
+  for (idx_t i = a1372_done; i <= n; i++) {
+    if (i == 0) {
+      a1372_T[0] = 0; a1372_Bt[0] = 0; a1372_S[0] = 1;
+      a1372_M[0] = 0; a1372_Bb[0] = 0; a1372_A[0] = 1;
+      continue;
+    }
+    if (i == 1) {
+      a1372_T[1] = 1;
+    } else {
+      seq_t s = 0;
+      for (idx_t k = 1; k < i; k++) s += a1372_Bt[k] * a1372_T[i - k];
+      a1372_T[i] = s / (seq_t)(i - 1);
+    }
+    {
+      seq_t s = 0;
+      for (idx_t d = 1; d <= i; d++)
+        if (i % d == 0) s += (seq_t)d * a1372_T[d];
+      a1372_Bt[i] = s;
+    }
+    {
+      seq_t s = 0, m = 0;
+      for (idx_t j = 1; j <= i; j++) {
+        seq_t p = a1372_T[j] * a1372_S[i - j];
+        s += p;
+        m += (seq_t)j * p;
+      }
+      a1372_S[i] = s;
+      a1372_M[i] = m;
+    }
+    if (!fixed) {
+      seq_t s = 0;
+      for (idx_t d = 1; d <= i; d++)
+        if (i % d == 0) s += (seq_t)(i / d) * a1372_M[d];
+      a1372_Bb[i] = s;
+      seq_t r = 0;
+      for (idx_t k = 1; k <= i; k++) r += a1372_Bb[k] * a1372_A[i - k];
+      a1372_A[i] = r / (seq_t)i;
+    }
+  }
+  if (n + 1 > a1372_done) a1372_done = n + 1;
+}
+
+static seq_t A001372_a(idx_t n) {
+  if (a1372_mode < 0) a1372_mode = a1372_is_fixed();
+  int fixed = a1372_mode;
+  if (fixed) {
+    if (n > 400) return 0;
+  } else if (n >= A1372_LIM - 1) {
+    return 0;
+  }
+  if (n >= a1372_done) a1372_extend(n, fixed);
+  if (!fixed) return a1372_A[n];
+
+  idx_t N = n;
+  for (idx_t i = 0; i <= N; i++) a1372_F[i] = a1372_S[i];
+  for (idx_t k = 2; k <= N; k++) {
+    for (idx_t i = N; i >= k; i--) {
+      seq_t s = 0;
+      idx_t j = 1;
+      for (idx_t p = k; p <= i; p += k, j++) s += a1372_S[j] * a1372_F[i - p];
+      a1372_F[i] += s;
+    }
+  }
+  return a1372_F[n];
+}
+
+static seq_t a125023_P[A1372_LIM];
+static idx_t a125023_done = 0;
+
+seq_t a(idx_t n) {
+  if (a1372_mode < 0) a1372_mode = a1372_is_fixed();
+  idx_t m = n;
+  if (a1372_mode) {
+    if (m > 400) m = 400;
+  } else if (m >= A1372_LIM - 1) {
+    return 0;
+  }
+  while (a125023_done <= m) {
+    idx_t i = a125023_done;
+    seq_t t = A001372_a(i);
+    a125023_P[i] = (i == 0) ? t : a125023_P[i - 1] + t;
+    a125023_done++;
+  }
+  return a125023_P[m];
+}

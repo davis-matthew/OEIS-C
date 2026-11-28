@@ -7,7 +7,7 @@
  * Formula:   a(n) = reverse decimal digits of 9ⁿ
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 10, u64 n <= 20, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 1007 (2026-11-01)
+ * Validated: full, pass, 1047 terms through n = 1046 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

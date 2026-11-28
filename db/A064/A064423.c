@@ -7,9 +7,9 @@
  * Formula:   a(n) = (index of the n-th prime among the terms of A064413) - 1,
  *            i.e. its position when A064413 is read starting at 2. Computed
  *            by simulating the EKG sequence with a sieve
- * Range:     u8 n <= 32, u16 n <= 3618, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 72 terms through n = 7981 (2026-11-07)
+ * Range:     u8 n <= 32, u16 n <= 3618, u32 n <= 14653, u64 n <= 14517,
+ *            u128 n <= 14442, big n <= 14425
+ * Validated: full, timeout, 14425 terms through n = 14425 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

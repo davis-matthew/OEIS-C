@@ -10,7 +10,7 @@
  *            = 2*a(k)
  * Range:     u8 n <= 38, u16 n <= 138, u32 n <= 2055, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 91 terms through n = 9391 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

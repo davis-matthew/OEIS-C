@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = smallest k ≥ a(n‑1) such that k*a(n‑1)‑1 is prime. a(1) =
  *            1
- * Range:     u8 n <= 9, u16 n <= 148, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 72, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 999 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 n <= 1649, u32 n <= 5001, u64 n <= 5001,
  *            u128 n <= 5001, big any n
- * Validated: standard, pass, 62 terms through n = 4839 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5001 (2026-11-20)
  * Helpers:   digit_sum, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

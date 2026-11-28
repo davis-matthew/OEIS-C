@@ -11,7 +11,7 @@
  *            by OEIS A378100 returns a(0)=0
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 18, u64 n <= 31, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 717 (2026-11-03)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -46,8 +46,9 @@ seq_t a(idx_t n)
             afull[0] = (seq_t)1;                 /* A000085(0) */
             if (newcap > 1)
                 afull[1] = (seq_t)1;             /* A000085(1) */
-            cap = newcap;
-        } else { /* fill new entries using the recurrence */
+            cap = 2;                             /* the loop below fills the rest */
+        }
+        { /* fill new entries using the recurrence */
             for (idx_t i = cap; i < newcap; ++i) {
                 /* A000085(i) = A000085(i-1) + (i-1)*A000085(i-2) */
                 seq_t prod = (seq_t)(i - 1) * afull[i - 2];

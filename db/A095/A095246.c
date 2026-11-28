@@ -9,7 +9,7 @@
  *            a(1)a(2)…a(n) ≡ n (mod prime(n))
  * Range:     u8 n <= 48, u16 n <= 100, u32 n <= 100, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 84 terms through n = 98 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

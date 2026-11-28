@@ -10,7 +10,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 35, u64 n <= 81, u128 n <= 173,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 967 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -78,8 +78,10 @@ static void ensure_cache(idx_t n)
         ++a_len;
     }
 
-    /* ---- generate b-values up to index n ---- */
-    while (b_len <= n) {
+    /* ---- b-values: b(i) needs the a-values below it, so b is extended
+       here only as far as a is known, and in the loop below one step
+       ahead of a, as calls in order do ---- */
+    while (b_len < a_len && b_len <= n) {
         seq_t next = get_next_b();
         if (b_len == b_cap)
             b_vals = mem_resize(seq_t, b_vals, (b_cap = b_cap ? b_cap * 2U : 4U));
@@ -88,7 +90,13 @@ static void ensure_cache(idx_t n)
 
     /* ---- compute a-values up to index n ---- */
     for (idx_t i = a_len; i <= n; ++i) {
-        /* indices i-2, i-1, i are guaranteed to exist in b_vals */
+        while (b_len <= i) {
+            seq_t next = get_next_b();
+            if (b_len == b_cap)
+                b_vals = mem_resize(seq_t, b_vals, (b_cap = b_cap ? b_cap * 2U : 4U));
+            b_vals[b_len++] = next;
+        }
+        /* indices i-2, i-1, i now exist in b_vals */
         seq_t prod = b_vals[i-2] * b_vals[i-1] * b_vals[i];
         seq_t ai   = a_vals[i-1] + a_vals[i-2] + prod;
         if (a_len == a_cap)

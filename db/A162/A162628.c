@@ -10,7 +10,7 @@
  *            + x + … + x^{3k-1}), i.e. a(n)=0 for n>187
  * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 42, u64 n <= 187, u128 n <= 187,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 185 (2026-11-03)
+ * Validated: full, pass, 188 terms through n = 187 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

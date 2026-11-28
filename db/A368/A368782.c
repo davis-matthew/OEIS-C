@@ -8,9 +8,9 @@
  *            A121805(n+1) - A121805(n) (A366487), and A121805 is the comma
  *            sequence, a(1) = 1, a(n) = a(n-1) + 10*lastdigit(a(n-1)) + y,
  *            with y the least digit equal to the leading digit of a(n)
- * Range:     u8 n <= 6, u16 n <= 1575, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 6, u16 n <= 1292, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 81 terms through n = 9970 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

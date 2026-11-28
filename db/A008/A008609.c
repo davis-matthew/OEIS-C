@@ -7,7 +7,7 @@
  * Formula:   a(0) = 1, a(n) = n + max_{0 <= i < n} ((n-i)*a(i))
  * Range:     u8 n <= 11, u16 n <= 26, u32 n <= 56, u64 n <= 117,
  *            u128 n <= 238, big any n
- * Validated: standard, pass, 54 terms through n = 5650 (2026-11-03)
+ * Validated: full, pass, 6278 terms through n = 6277 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

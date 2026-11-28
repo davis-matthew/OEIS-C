@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (3 - 3*(-1)^n - 2*(17+3*(-1)^n)*n^2 - 12*(1+(-1)^n)*n^3 +
  *            22*n^4)/384
- * Range:     u8 n <= 2, u16 n <= 7, u32 n <= 125, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 7, u32 n <= 118, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 58 terms through n = 863 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{j=1..n} j * B(j-1), where B(k) = Bell(k)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 15, u64 n <= 25, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 554 (2026-11-03)
+ * Validated: full, pass, 576 terms through n = 575 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

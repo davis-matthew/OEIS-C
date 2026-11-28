@@ -10,7 +10,7 @@
  *            range
  * Range:     u8 n <= 25, u16 n <= 202, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 79 terms through n = 8639 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -22,7 +22,9 @@
 #include <stdlib.h>
 #include <string.h>
 
-#define A372052_CAP    12000000ULL          /* max index of A370952 generated */
+/* max index of A370952 generated: the b-file needs 141526286 (the old 1.2e7
+   gave -1 from n = 5379); -1 means "not seen within CAP" */
+#define A372052_CAP    160000000ULL
 #define A372052_BITLIM (1ULL << 28)         /* values below: bitset          */
 #define A372052_POSLIM (1ULL << 21)         /* values below: position stored */
 

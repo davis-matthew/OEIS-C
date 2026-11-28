@@ -9,7 +9,7 @@
  * Formula:   a(n) = 3*(1932 + 127*2^(1+n) + 3^n) (offset 1)
  * Range:     u8 none, u16 n <= 6, u32 n <= 19, u64 n <= 39, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 210 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

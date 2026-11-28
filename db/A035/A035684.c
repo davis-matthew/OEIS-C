@@ -11,7 +11,7 @@
  *            counts use only one of the two residue classes
  * Range:     u8 n <= 62, u16 n <= 159, u32 n <= 478, u64 n <= 1588,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 84 terms through n = 4360 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

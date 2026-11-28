@@ -9,7 +9,7 @@
  *            2 The recurrence is derived from the closed form and is O(n)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 13, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 348 (2026-11-03)
+ * Validated: full, pass, 365 terms through n = 364 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,7 +41,8 @@ seq_t a(idx_t n)
         cache[0] = (seq_t)1;
         if (cap > 1) cache[1] = (seq_t)7;
         len = (cap > 1) ? 2 : 1;
-    } else if ((size_t)n >= cap) {
+    }
+    if ((size_t)n >= cap) {
         /* Grow the cache until it can hold the requested index. */
         size_t new_cap = cap ? cap * 2 : 1;
         while (new_cap <= (size_t)n) new_cap <<= 1;

@@ -9,7 +9,7 @@
  * Formula:   a(n) = 7*a(n-1) - 7*a(n-2) + a(n-3), a(0)=3, a(1)=15, a(2)=83
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 12, u64 n <= 24, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 198 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

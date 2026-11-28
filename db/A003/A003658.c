@@ -8,8 +8,8 @@
  * Formula:   fundamental discriminants — squarefree d with d ≡ 1 (mod 4), or
  *            4*d with d ≡ 2,3 (mod 4) and d squarefree
  * Range:     u8 n <= 78, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9458 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5942
+ * Validated: full, timeout, 5942 terms through n = 5942 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

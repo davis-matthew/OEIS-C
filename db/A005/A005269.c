@@ -13,7 +13,7 @@
  *            C(x,a)*C(x,b) = Sum_m C(m,a)*C(a,m-b)*C(x,m). The state i...
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 13, u64 n <= 17, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 67 (2026-11-03)
+ * Validated: full, pass, 69 terms through n = 70 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

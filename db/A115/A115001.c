@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{k=1..n} J_2(k) / 24 * where J_2(k) is the Jordan
  *            totient function of order 2: * J_2(k) = k^2 * ∏_{p|k} (1 -
  *            1/p^2) (product over distinct primes p dividing k)
- * Range:     u8 n <= 9, u16 n <= 161, u32 n <= 816, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 61, u32 n <= 256, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9592 (2026-11-01)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

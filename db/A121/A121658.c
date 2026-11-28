@@ -6,9 +6,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = nth prime that is NOT of the form n^2+1 or n^2+n+1 (a(n)
  *            = 0 for n <= 0)
- * Range:     u8 n <= 1, u16 n <= 442, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9836 (2026-11-01)
+ * Range:     u8 n <= 1, u16 n <= 528, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7434
+ * Validated: full, timeout, 7434 terms through n = 7434 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

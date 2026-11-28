@@ -11,7 +11,7 @@
  *            subtract the exponents of the superfactorial, then multi...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 10, u64 n <= 14, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 129 (2026-11-07)
+ * Validated: full, pass, 135 terms through n = 135 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

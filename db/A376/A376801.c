@@ -11,7 +11,7 @@
  *            of seq_t (unsigned integer or arbitrary‑precision class)
  * Range:     u8 none, u16 n <= 0, u32 n <= 61, u64 n <= 90, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 2455 (2026-11-03)
+ * Validated: full, pass, 2708 terms through n = 2707 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

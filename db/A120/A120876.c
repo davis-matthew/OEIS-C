@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (p * (p + 2) - 1) / 2 where (p, p+2) is the nth
  *            twin‑prime pair
- * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 988, u64 n <= 5000,
+ * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 860, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 55 terms through n = 4917 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

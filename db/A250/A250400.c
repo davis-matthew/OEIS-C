@@ -9,9 +9,9 @@
  *            H(n) = n / (Σ_{k=1..n} 1/O_k). Let Σ = p/q in lowest terms; then
  *            H(n) = n*q/p, and a(n) is the numerator of this reduced
  *            fraction. The implementation keeps the sum of recipr...
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 21, u128 n <= 38,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 21, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

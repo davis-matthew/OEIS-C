@@ -7,9 +7,9 @@
  * Keywords:  nonn, base, easy
  * Formula:   a(n) is the n-th natural number k such that k³ has an odd number
  *            of decimal digits and its middle digit is 4
- * Range:     u8 none, u16 n <= 1, u32 n <= 1503, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9626 (2026-11-01)
+ * Range:     u8 none, u16 n <= 1, u32 n <= 63, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5066
+ * Validated: full, timeout, 5066 terms through n = 5066 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest positive integer k ≠ n such that * n^k (mod
  *            2k+1) = k^n (mod 2n+1)
- * Range:     u8 n <= 26, u16 n <= 1642, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9733 (2026-11-01)
+ * Range:     u8 n <= 26, u16 n <= 1150, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7528
+ * Validated: full, timeout, 7528 terms through n = 7528 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

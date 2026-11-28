@@ -8,9 +8,9 @@
  * Formula:   a(n) = A246676(2*n)/2, where A246676(m) = A242378(A007814(m),
  *            1+A000265(m)) - 1: write m = 2^k * odd, factor odd+1, replace
  *            each prime by the prime k places later, multiply, subtract 1
- * Range:     u8 n <= 27, u16 n <= 247, u32 n <= 8175, u64 n <= 8192,
+ * Range:     u8 n <= 27, u16 n <= 247, u32 n <= 8159, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 90 terms through n = 7839 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

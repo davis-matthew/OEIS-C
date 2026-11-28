@@ -10,7 +10,7 @@
  *            (sqrt(8n+1)-1)/2 ), c = n - r(r+1)/2
  * Range:     u8 n <= 37, u16 n <= 122, u32 n <= 412, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 82 terms through n = 1154 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

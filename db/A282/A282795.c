@@ -11,7 +11,7 @@
  *            becomes 1 or a prime. The resulting 1 or prime is returned
  * Range:     u8 n <= 65, u16 n <= 6032, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 77 terms through n = 9147 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

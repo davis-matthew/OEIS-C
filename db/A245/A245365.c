@@ -9,9 +9,9 @@
  *            primes (semiprime). Primes up to sqrt(P) are generated on
  *            demand; semiprimality check uses trial division by those primes.
  *            The sequence values are cached so calls for any...
- * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 690, u64 n <= 10400,
+ * Range:     u8 n <= 3, u16 n <= 17, u32 n <= 826, u64 n <= 10400,
  *            u128 n <= 10400, big any n
- * Validated: standard, pass, 55 terms through n = 9258 (2026-11-03)
+ * Validated: full, pass, 10400 terms through n = 10400 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

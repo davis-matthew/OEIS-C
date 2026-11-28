@@ -10,9 +10,9 @@
  *            for composite n: f(n) = Σ e_i·f(p_i) (sum over prime powers) *
  *            with φ = (1+√5)/2. f(n) = a(n) + φ·b(n). The function returns
  *            a(n)
- * Range:     i8 n <= 74, i16 n <= 74, i32 n <= 74, i64 n <= 74, i128 n <= 74,
- *            big any n
- * Validated: partial, pass, 74 terms through n = 74 (2026-11-01)
+ * Range:     i8 n <= 166, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ *            i128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

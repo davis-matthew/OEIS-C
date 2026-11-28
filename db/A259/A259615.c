@@ -9,7 +9,7 @@
  *            a(n‑k‑(a(n‑k) mod 5))
  * Range:     u8 n <= 17, u16 n <= 30, u32 n <= 60, u64 n <= 98, u128 n <= 164,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 839 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

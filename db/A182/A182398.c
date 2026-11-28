@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = (∑_{k=1}^{2n} k^{2n}) mod 2n
  * Range:     u8 n <= 66, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9232 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7046
+ * Validated: full, timeout, 7046 terms through n = 7046 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

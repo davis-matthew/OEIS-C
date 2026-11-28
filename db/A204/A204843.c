@@ -10,7 +10,7 @@
  *            x^{9k²} * + ∑_{k∈ℤ} (−1)^{k(k−1)/2} x^{1+9k²−6k}
  * Range:     i8 n <= 65537, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9942 (2026-11-03)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,19 +36,24 @@ seq_t a(idx_t n)
     /* Resize and recompute the cache if we need higher indices. */
     if (n >= seq_cap)
     {
+        /* free the old cache and go to at least twice the old size (the old
+           code allocated a fresh one per new n and leaked: SIGSEGV at 16121) */
         size_t new_cap = (size_t)n + 1;
+        if (new_cap < 2 * (size_t)seq_cap) new_cap = 2 * (size_t)seq_cap;
+        idx_t N = (idx_t)new_cap - 1;
+        mem_free(seq);
         seq = alloc_cache((idx_t)new_cap);
         for (idx_t i = 0; i < new_cap; ++i)
             seq[i] = (seq_t)0;
 
         /* Bound for k in the first sum 9k² ≤ n. */
         int64_t bound1 = 0;
-        while (9 * (bound1 + 1) * (bound1 + 1) <= (int64_t)n)
+        while (9 * (bound1 + 1) * (bound1 + 1) <= (int64_t)N)
             ++bound1;
 
         /* Bound for k in the second sum 1+9k²-6k ≤ n. */
         int64_t bound2 = 0;
-        while (1 + 9 * (bound2 + 1) * (bound2 + 1) - 6 * (bound2 + 1) <= (int64_t)n)
+        while (1 + 9 * (bound2 + 1) * (bound2 + 1) - 6 * (bound2 + 1) <= (int64_t)N)
             ++bound2;
 
         int64_t bound = bound1 > bound2 ? bound1 : bound2;
@@ -58,7 +63,7 @@ seq_t a(idx_t n)
         {
             /* First sum: exponent 9k². */
             int64_t e1 = 9 * k * k;
-            if (e1 <= (int64_t)n)
+            if (e1 <= (int64_t)N)
             {
                 int64_t t1 = k * (k + 1) / 2;
                 seq_t s1 = (t1 & 1LL) ? (seq_t)-1 : (seq_t)1;
@@ -67,7 +72,7 @@ seq_t a(idx_t n)
 
             /* Second sum: exponent 1+9k²-6k. */
             int64_t e2 = 1 + 9 * k * k - 6 * k;
-            if (e2 >= 0 && e2 <= (int64_t)n)
+            if (e2 >= 0 && e2 <= (int64_t)N)
             {
                 int64_t t2 = k * (k - 1) / 2;
                 seq_t s2 = (t2 & 1LL) ? (seq_t)-1 : (seq_t)1;

@@ -10,7 +10,7 @@
  *            A122111(d)*A354866(n/d) for n > 1
  * Range:     i8 n <= 20, i16 n <= 81, i32 n <= 217, i64 n <= 565,
  *            i128 n <= 1381, big any n
- * Validated: standard, pass, 93 terms through n = 7790 (2026-11-10)
+ * Validated: full, pass, 12000 terms through n = 12000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, mem, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

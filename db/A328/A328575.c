@@ -9,7 +9,7 @@
  *            here from the exponent vector
  * Range:     u8 n <= 28, u16 n <= 148, u32 n <= 1048, u64 n <= 2310,
  *            u128 n <= 2310, big any n
- * Validated: standard, pass, 107 terms through n = 2276 (2026-11-08)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

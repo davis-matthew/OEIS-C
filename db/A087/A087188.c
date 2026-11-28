@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n into distinct squarefree parts
  * Range:     u8 n <= 43, u16 n <= 121, u32 n <= 377, u64 n <= 1277,
- *            u128 n <= 4592, big any n
- * Validated: standard, pass, 79 terms through n = 9946 (2026-11-01)
+ *            u128 n <= 4592, big n <= 6440
+ * Validated: full, timeout, 6441 terms through n = 6440 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

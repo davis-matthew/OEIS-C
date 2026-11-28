@@ -9,9 +9,9 @@
  * Formula:   a(n) = |{0 < k < n: p = φ(k) + φ(n-k)/3 + 1, q = prime(p) – p +
  *            1, r = prime(q) – q + 1 are all prime}| where φ is Euler's
  *            totient and prime(m) is the m‑th prime
- * Range:     u8 n <= 35, u16 n <= 1741, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 1339, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9938 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

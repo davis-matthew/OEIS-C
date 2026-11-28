@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, base
  * Formula:   a(n) = number of anagrams of n that are divisible by exactly
  *            three primes (counted with multiplicity)
- * Range:     u8 n <= 1696, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 104, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9973 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

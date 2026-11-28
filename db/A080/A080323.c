@@ -7,7 +7,7 @@
  * Formula:   a(n) = mu(n)^n
  * Range:     i8 n <= 16385, i16 n <= 16385, i32 n <= 16385, i64 n <= 16385,
  *            i128 n <= 16385, big any n
- * Validated: standard, pass, 116 terms through n = 9945 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   mobius
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

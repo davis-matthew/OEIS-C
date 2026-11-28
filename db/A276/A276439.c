@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(0)=0, a(n) = A276438(n) + a(n-1), where A276438(n) =
  *            (A274647(n)-A274647(n-1))/n is found by a greedy search
- * Range:     u8 n <= 46, u16 n <= 9360, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 46, u16 n <= 8918, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9847 (2026-11-08)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

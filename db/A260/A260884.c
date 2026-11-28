@@ -11,7 +11,7 @@
  *            binom(2n-1, 2j-1)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 10, i64 n <= 15, i128 n <= 25,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 292 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

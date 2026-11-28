@@ -8,8 +8,8 @@
  * Formula:   a(n) = sum_{k=1}^{n} k * sum_{m=1}^{⌊n/k⌋} m * P_{k-1}(n - m*k),
  *            where P_{j}(s) is the number of partitions of s with parts ≤ j
  * Range:     u8 n <= 10, u16 n <= 30, u32 n <= 99, u64 n <= 353,
- *            u128 n <= 1317, big any n
- * Validated: standard, pass, 59 terms through n = 9552 (2026-11-03)
+ *            u128 n <= 1317, big n <= 5250
+ * Validated: full, timeout, 5251 terms through n = 5250 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

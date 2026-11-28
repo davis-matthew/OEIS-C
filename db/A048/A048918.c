@@ -8,7 +8,7 @@
  *            the first four terms are: 1, 325, 5330229625, 1353857339341)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 2, u64 n <= 4, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 202 (2026-11-01)
+ * Validated: full, pass, 208 terms through n = 208 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

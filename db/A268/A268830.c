@@ -10,7 +10,7 @@
  *            descending antidiagonals: n=d(d+1)/2+k -> r=k, c=d-k
  * Range:     u8 n <= 15769, u16 n <= 32895, u32 n <= 32895, u64 n <= 32895,
  *            u128 n <= 32895, big any n
- * Validated: standard, pass, 136 terms through n = 9094 (2026-11-07)
+ * Validated: full, pass, 32896 terms through n = 32895 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            divide n
  * Range:     u8 n <= 11, u16 n <= 27, u32 n <= 47, u64 n <= 87, u128 n <= 179,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

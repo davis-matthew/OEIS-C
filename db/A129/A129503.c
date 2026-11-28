@@ -9,9 +9,9 @@
  *            * where * r = row index (0‑based) of the n‑th element in the
  *            triangle, * e = integer such that column index j = 2^e, * j =
  *            offset within the row + 1 (1‑based column numbe...
- * Range:     u8 n <= 160, u16 n <= 1096, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 112, u16 n <= 756, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 107 terms through n = 1189 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

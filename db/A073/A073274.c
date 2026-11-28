@@ -7,9 +7,9 @@
  * Formula:   a(n) = prime(n+1) - ⌊√(prime(n)·prime(n+2))⌋ The function uses a
  *            cached list of primes, building it up to the required index on
  *            the first call
- * Range:     i8 n <= 3, i16 n <= 30, i32 n <= 5212, i64 n <= 10000,
+ * Range:     i8 n <= 3, i16 n <= 30, i32 n <= 3512, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 8534 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = sum_{i=0}^{min(13,2n)} binom(13,i)*binom(12+2n-i, 2n-i)
  * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 7, u64 n <= 50, u128 n <= 2028,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 8298 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

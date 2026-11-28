@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 3, u16 n <= 13, u32 n <= 230, u64 n <= 230,
  *            u128 n <= 230, big any n
- * Validated: standard, pass, 51 terms through n = 205 (2026-11-03)
+ * Validated: full, pass, 230 terms through n = 230 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32, is_prime_seq, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

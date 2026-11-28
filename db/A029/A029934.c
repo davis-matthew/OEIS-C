@@ -7,7 +7,7 @@
  * Formula:   a(n) = denominator of n*∏_{d|n}(1+1/d)
  * Range:     u8 n <= 29, u16 n <= 71, u32 n <= 143, u64 n <= 359,
  *            u128 n <= 1439, big any n
- * Validated: standard, pass, 74 terms through n = 9955 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

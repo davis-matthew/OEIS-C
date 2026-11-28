@@ -9,7 +9,7 @@
  *            k ≥ 1: a(4k-3) = U_{2k} - 2, a(4k-1) = U_{2k+1}/2 – 2
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 30, u64 n <= 64, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 2994 (2026-11-03)
+ * Validated: full, pass, 3001 terms through n = 3000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

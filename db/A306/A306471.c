@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of quadruples (w,x,y,z) of non‑negative integers
  *            satisfying n = C(2w+1,2) + C(x+2,3) + C(y+3,4) + C(z+4,5). This
  *            implementation counts all solutions by brute‑force search
- * Range:     u8 n <= 80, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9641 (2026-11-01)
+ * Range:     u8 n <= 219, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 5686
+ * Validated: full, timeout, 5687 terms through n = 5686 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

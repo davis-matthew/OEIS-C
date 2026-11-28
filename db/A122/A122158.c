@@ -9,7 +9,7 @@
  *            shuffle on n(n+1)/2 cards
  * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 30, u64 n <= 109, u128 n <= 454,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 469 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

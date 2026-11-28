@@ -9,7 +9,7 @@
  *            = p(r) * Product_{i=1..r} p(i)^(b_i - b_{i-1} - 1), b_0 = 0
  * Range:     i8 n <= 32, i16 n <= 258, i32 n <= 4110, i64 n <= 12288,
  *            i128 n <= 12288, big any n
- * Validated: standard, pass, 91 terms through n = 9019 (2026-11-10)
+ * Validated: full, pass, 12289 terms through n = 12288 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

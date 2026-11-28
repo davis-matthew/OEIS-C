@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = T( A002113(n) ) where T(m) = m*(m+1)/2 computed by first
  *            determining the nth base‑10 palindrome
- * Range:     u8 n <= 12, u16 n <= 45, u32 n <= 866, u64 n <= 1000,
+ * Range:     u8 n <= 12, u16 n <= 45, u32 n <= 754, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   reverse_digits_idx_to_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            for 64‑bit builds
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 40, u64 n <= 1623,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 46 terms through n = 8843 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -24,6 +24,14 @@
 
 /* power of an unsigned 64‑bit integer base raised to an
    integer exponent, computed in 128‑bit to avoid overflow. */
+static seq_t pow_u64_seq(uint64_t base, int exp)
+{
+    seq_t r = 1;
+    int i;
+    for (i = 0; i < exp; ++i) r *= (seq_t)base;
+    return r;
+}
+
 static seq_t pow_u64(uint64_t base, int exp)
 {
     unsigned __int128 res = 1;
@@ -32,36 +40,17 @@ static seq_t pow_u64(uint64_t base, int exp)
     return (seq_t)res;
 }
 
-/* evaluate the prime‑power term a(p^e) using 128‑bit intermediates */
+/* a(p^e) = sum over d^2 | p^e of (p^e / d)^6 = sum_{j=0..e/2} p^(6(e-j)), in
+   seq_t: no division, so it is exact under big and right mod 2^w at a fixed
+   width (the old closed form multiplied p^6 (p^(6e) - p^(6k)) in 128 bits,
+   which overflows from p = 1627) */
 static seq_t a_prime_power(uint64_t p, int e)
 {
-    /* p^6 */
-    unsigned __int128 p6 = 1;
-    for (int i = 0; i < 6; ++i)
-        p6 *= (unsigned __int128)p;
-
-    /* p^(6*e) */
-    unsigned __int128 pow_e = 1;
-    int exp_e = 6 * e;
-    for (int i = 0; i < exp_e; ++i)
-        pow_e *= (unsigned __int128)p;
-
-    /* k = floor((e-1)/2),  p^(6*k) */
-    int k = (e - 1) / 2;
-    unsigned __int128 pow_k = 1;
-    int exp_k = 6 * k;
-    for (int i = 0; i < exp_k; ++i)
-        pow_k *= (unsigned __int128)p;
-
-    /* numerator = p^6 * (p^(6e) - p^(6k)) */
-    unsigned __int128 numer = p6 * (pow_e - pow_k);
-
-    /* denominator = p^6 - 1 */
-    unsigned __int128 denom = p6 - 1;
-
-    /* integer division */
-    unsigned __int128 res = numer / denom;
-    return (seq_t)res;
+    seq_t s = 0;
+    int j;
+    for (j = 0; 2 * j <= e; ++j)
+        s += pow_u64_seq(p, 6 * (e - j));
+    return s;
 }
 
 /* Public sequence function */

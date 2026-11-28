@@ -9,7 +9,7 @@
  *            (mod 232)
  * Range:     u8 n <= 9, u16 n <= 1627, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9200 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -107,7 +107,7 @@ seq_t a(idx_t n)
     if (n < 1) return 0;  /* undefined for offset 0; safety */
     while (cache_size < (size_t)n) {
         /* Generate next candidate prime */
-        seq_t p = (n == 1) ? 3 : cache[cache_size - 1] + 2;
+        seq_t p = (cache_size == 0) ? 3 : cache[cache_size - 1] + 2;
         while (true) {
             if (matches_residue(p) && is_prime_big(p)) {
                 ensure_cap(cache_size + 1);

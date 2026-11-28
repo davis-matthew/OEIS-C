@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} (k!)^5
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 7, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 114 (2026-11-01)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

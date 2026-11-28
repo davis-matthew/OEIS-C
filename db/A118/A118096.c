@@ -8,8 +8,8 @@
  * Formula:   a(n) = Σ_{k≥1} p_k(n‑3k), where p_k(m) counts partitions of m
  *            whose parts lie in [k,2k]
  * Range:     u8 n <= 50, u16 n <= 157, u32 n <= 521, u64 n <= 1828,
- *            u128 n <= 6727, big any n
- * Validated: standard, pass, 80 terms through n = 8814 (2026-11-03)
+ *            u128 n <= 6727, big n <= 5002
+ * Validated: full, timeout, 5002 terms through n = 5002 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

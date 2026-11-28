@@ -4,61 +4,36 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(0) = 14; for n > 0, * a(n) = f(a(n‑1)), where * f(x) = x - x/3
- *            if x % 3 == 0 * f(x) = x + (x + 1)/3 otherwise * (All arithmetic
- *            is on seq_t, see build configuration.) * This implements the
- *            recurrence from OEIS A028396, which * iterates the map in
- *            A006369 starting at 14
+ * Formula:   a(0) = 14; a(i+1) = f(a(i)), f the A006369 map: 2x/3 if 3 | x, (4x-1)/3 if x == 1, (4x+1)/3 if x == 2 (mod 3)
  * Range:     u8 n <= 24, u16 n <= 89, u32 n <= 202, u64 n <= 793,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 882 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
 
-static seq_t *cache = NULL;      /* cached sequence values */
-static size_t cache_len = 0;     /* number of values stored */
-static size_t cache_cap = 0;     /* allocated capacity of cache */
+/* The trajectory is followed exactly in multi-limb arithmetic (terms can
+   exceed 128 bits and come back down) and each term is folded into seq_t
+   (exact in the big build, mod 2^w where it does not fit). */
+static void step(bn *x)
+{
+    uint32_t r = bn_mod_u32(x, 3);
+    if (r == 0) { bn_mul_u32(x, 2); bn_divmod_u32(x, 3); }
+    else { bn_mul_u32(x, 4); if (r == 1) bn_sub_u64(x, 1); else bn_add_u64(x, 1); bn_divmod_u32(x, 3); }
+}
 
 seq_t a(idx_t n)
 {
-    size_t idx = (size_t)n;          /* n is non‑negative, fits in size_t */
-
-    /* Initialise cache on first call. */
-    if (cache_len == 0) {
-        cache_cap = 1;
-        cache = mem_new(seq_t, cache_cap);
-        cache[0] = (seq_t)14;        /* a(0) = 14 */
-        cache_len = 1;
-    }
-
-    /* Extend cache if n is beyond current length. */
-    if (idx >= cache_len) {
-        /* Grow the storage if necessary. */
-        if (idx + 1 > cache_cap) {
-            size_t new_cap = cache_cap ? cache_cap * 2 : 1;
-            while (new_cap <= idx)
-                new_cap *= 2;
-            cache = mem_resize(seq_t, cache, new_cap);
-            cache_cap = new_cap;
-        }
-
-        /* Compute missing terms using the recurrence. */
-        for (size_t i = cache_len; i <= idx; ++i) {
-            seq_t prev = cache[i - 1];
-            seq_t next;
-            if (prev % 3 == 0)
-                next = prev - prev / 3;
-            else
-                next = prev + (prev + 1) / 3;
-            cache[i] = next;
-        }
-        cache_len = idx + 1;
-    }
-
-    return cache[idx];
+    static bn x = {0};
+    static uint64_t at = 0;
+    static int started = 0;
+    uint64_t N = (uint64_t)n;
+    if (!started || N < at) { bn_set_u64(&x, 14); at = 0; started = 1; }
+    while (at < N) { step(&x); at++; }
+    return bn_to_seq(&x);
 }

@@ -9,7 +9,7 @@
  *            4*(n‑3)*(n‑2)*(n‑1)*a(n‑4)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 491 (2026-11-03)
+ * Validated: full, pass, 502 terms through n = 501 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

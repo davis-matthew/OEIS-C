@@ -10,7 +10,7 @@
  *            and A006068 is the inverse Gray code
  * Range:     u8 n <= 12, u16 n <= 36, u32 n <= 100, u64 n <= 256,
  *            u128 n <= 630, big any n
- * Validated: standard, pass, 82 terms through n = 4083 (2026-11-08)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

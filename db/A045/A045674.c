@@ -8,7 +8,7 @@
  * Formula:   a(0)=1; a(2n)=a(n)+2^(n-1) for n>0; a(2n+1)=2^n
  * Range:     u8 n <= 16, u16 n <= 32, u32 n <= 64, u64 n <= 128,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 59 terms through n = 196 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

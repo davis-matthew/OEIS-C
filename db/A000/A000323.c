@@ -12,7 +12,7 @@
  *            A(m) is the next term. Pi*m is compared in 64.64 fixed point
  * Range:     u8 n <= 9, u16 n <= 40, u32 n <= 200, u64 n <= 200,
  *            u128 n <= 200, big any n
- * Validated: standard, pass, 59 terms through n = 196 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

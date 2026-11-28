@@ -8,7 +8,7 @@
  * Formula:   a(n) = (n % 6) * 6^(number_of_base6_digits(n)-1) + floor(n / 6)
  * Range:     u8 n <= 217, u16 n <= 46656, u32 n <= 46656, u64 n <= 46656,
  *            u128 n <= 46656, big any n
- * Validated: standard, pass, 83 terms through n = 9504 (2026-11-01)
+ * Validated: full, pass, 46657 terms through n = 46656 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

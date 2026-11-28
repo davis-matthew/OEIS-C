@@ -7,9 +7,9 @@
  * Formula:   a(n) = length of the n-th run of equal terms in A303579;
  *            computed by generating A303579 (lengths of nondecreasing runs of
  *            phi(k)) and grouping equal terms
- * Range:     u8 n <= 7, u16 n <= 2610, u32 n <= 26224, u64 n <= 26224,
+ * Range:     u8 n <= 7, u16 n <= 1775, u32 n <= 26224, u64 n <= 26224,
  *            u128 n <= 26224, big any n
- * Validated: standard, pass, 94 terms through n = 9904 (2026-11-08)
+ * Validated: full, pass, 26224 terms through n = 26224 (2026-11-20)
  * Helpers:   mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

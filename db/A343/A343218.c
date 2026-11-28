@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th k >= 1 such that A003415(sigma(k)) > k; found by
  *            direct search over k
- * Range:     u8 n <= 28, u16 n <= 5830, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9911 (2026-11-10)
+ * Range:     u8 n <= 28, u16 n <= 5162, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8741
+ * Validated: full, timeout, 8741 terms through n = 8741 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

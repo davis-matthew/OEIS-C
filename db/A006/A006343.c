@@ -11,7 +11,7 @@
  *            (n+3)*(n-1)*a(n) = (11*n^2-2*n-45)*a(n-1) - (37*n+29...
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 19, u64 n <= 35, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 835 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

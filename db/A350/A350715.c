@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ceil((5 + sqrt(8*n-7))/2) for n > 11. Small initial
  *            values (n = 4..11) are handled by a lookup table
- * Range:     u8 n <= 11, u16 n <= 2032, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 2048, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9743 (2026-11-01)
+ * Validated: full, pass, 9997 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            a(n‑1) / g; otherwise a(n) = concatenate decimal(a(n‑1), n)
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 11, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 371 (2026-11-03)
+ * Validated: full, pass, 394 terms through n = 394 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

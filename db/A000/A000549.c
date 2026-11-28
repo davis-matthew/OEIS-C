@@ -12,7 +12,7 @@
  *            4^k*m values
  * Range:     u8 n <= 25, u16 n <= 65, u32 n <= 113, u64 n <= 113,
  *            u128 n <= 113, big any n
- * Validated: standard, pass, 69 terms through n = 102 (2026-11-01)
+ * Validated: full, pass, 113 terms through n = 113 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

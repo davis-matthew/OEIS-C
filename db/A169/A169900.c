@@ -9,7 +9,7 @@
  *            of n as described in the OEIS entry
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 19, u64 n <= 43, u128 n <= 83,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 2234 (2026-11-01)
+ * Validated: full, pass, 2293 terms through n = 2293 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

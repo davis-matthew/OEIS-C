@@ -7,7 +7,7 @@
  * Formula:   a(n) = 0, if n = 0; a(n) = (3*n)^(n-1) for n > 0
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 13, u128 n <= 22,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 324 (2026-11-01)
+ * Validated: full, pass, 331 terms through n = 330 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

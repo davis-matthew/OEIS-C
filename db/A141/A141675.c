@@ -7,9 +7,9 @@
  * Keywords:  nonn, tabl
  * Formula:   T(n,k) = n*(n-k+1)/(k+1) if n mod (k+1) == 0 n-k+1 otherwise The
  *            sequence a(n) is the triangle read by rows, starting with a(1)=1
- * Range:     u8 n <= 276, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 120, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 107 terms through n = 4921 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = [product of exponents in prime factorization > 3]
  * Range:     u8 n <= 100001, u16 n <= 100001, u32 n <= 100001,
  *            u64 n <= 100001, u128 n <= 100001, big any n
- * Validated: standard, pass, 144 terms through n = 9963 (2026-11-01)
+ * Validated: full, pass, 100001 terms through n = 100001 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

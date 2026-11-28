@@ -11,7 +11,7 @@
  *            seq_t maximum instead of overflowing)
  * Range:     u8 n <= 1, u16 n <= 18, u32 n <= 274, u64 n <= 9459,
  *            u128 n <= 18030, big any n
- * Validated: standard, pass, 53 terms through n = 9840 (2026-11-10)
+ * Validated: full, pass, 18030 terms through n = 18030 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

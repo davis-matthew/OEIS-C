@@ -10,7 +10,7 @@
  *            C(2e+7, e+7) · C((n‑(3e+7))/2 + (2e+7) – 1, (2e+7) – 1)
  * Range:     u8 n <= 13, u16 n <= 20, u32 n <= 36, u64 n <= 69, u128 n <= 135,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 978 (2026-11-01)
+ * Validated: full, pass, 994 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

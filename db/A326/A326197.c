@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of divisors of n that are NOT reachable from n via
  *            the transitions x → gcd(x,σ(x)) or x → gcd(x,φ(x))
- * Range:     u8 n <= 725, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 125, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9391 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, num_divisors, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            Equivalent recurrence: a(n)=10*a(n-2) for n>3
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 21, u64 n <= 40, u128 n <= 61,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 61 (2026-11-01)
+ * Validated: full, pass, 61 terms through n = 61 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

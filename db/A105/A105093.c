@@ -9,9 +9,9 @@
  *            consecutive pairs of primes with equal gaps: prime(k) +
  *            prime(k+3) = prime(k+1) + prime(k+2) for some integer k. The
  *            sequence starts: 18, 24, 30, 36, 60, …
- * Range:     u8 n <= 12, u16 n <= 462, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9565 (2026-11-01)
+ * Range:     u8 n <= 12, u16 n <= 462, u32 n <= 8810, u64 n <= 8639,
+ *            u128 n <= 8682, big n <= 8642
+ * Validated: full, timeout, 8642 terms through n = 8642 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

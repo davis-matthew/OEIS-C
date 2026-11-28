@@ -9,9 +9,9 @@
  *            n, else -1; computed by direct iteration, returning -1 when two
  *            consecutive non-multiples of 3 occur (te Riele: then it grows
  *            forever)
- * Range:     i8 n <= 6, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 6, i16 n <= 145, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9782 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

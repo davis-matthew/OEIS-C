@@ -7,9 +7,9 @@
  * Keywords:  base, nonn
  * Formula:   a(n) = nth integer n such that for each decimal digit d of n, *
  *            d^2 as a string occurs as a contiguous substring of n³
- * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 134, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 92, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 944 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

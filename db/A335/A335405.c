@@ -11,7 +11,7 @@
  *            the number of ordered compositions following that fact...
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 95, u64 n <= 767,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 70 terms through n = 9087 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=1..n+1} prime(i) * Sum_{j=0..i-1} binomial(n,j)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 22, u64 n <= 51, u128 n <= 113,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 3172 (2026-11-01)
+ * Validated: full, pass, 3294 terms through n = 3293 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

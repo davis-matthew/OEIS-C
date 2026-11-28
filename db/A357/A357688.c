@@ -9,8 +9,8 @@
  *            numbers (with a single type of 1) that sum to n. Equivalent to
  *            the coefficient of x^n in (∑_{k≥2} x^{Fib(k)})^4
  * Range:     u8 none, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9804 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8961
+ * Validated: full, timeout, 8958 terms through n = 8961 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

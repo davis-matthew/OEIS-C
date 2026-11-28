@@ -10,7 +10,7 @@
  *            value for each n ≥ 3, caching results for efficiency
  * Range:     u8 n <= 156, u16 n <= 618, u32 n <= 618, u64 n <= 618,
  *            u128 n <= 618, big any n
- * Validated: standard, pass, 79 terms through n = 618 (2026-11-03)
+ * Validated: full, pass, 616 terms through n = 618 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

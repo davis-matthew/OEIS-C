@@ -9,7 +9,7 @@
  *            x^4*(2-12*x+24*x^2-8*x^3-41*x^4+57*x^5-16*x^6)/((1-x)*(1-3*x+x^2)*(1-2*x)^6)
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 21, u64 n <= 44, u128 n <= 91,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 993 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

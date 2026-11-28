@@ -8,9 +8,9 @@
  * Formula:   a(n) = A075443(n) mod A000010(n), where A075443(n) =
  *            (1/2)*Sum_{h<n, gcd(h,n)=1} |h - h^(-1) mod n| and A000010 is
  *            Euler's phi
- * Range:     u8 n <= 30, u16 n <= 795, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 30, u16 n <= 420, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9217 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

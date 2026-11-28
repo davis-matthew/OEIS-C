@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   by definition * a(n) = Sum_{d|n, d>1, gcd(n, d')=1} d', * where
  *            d' = d * SUM_{p|d} (exp_p(d)/p)
- * Range:     u8 n <= 209, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 161, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 107 terms through n = 9355 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

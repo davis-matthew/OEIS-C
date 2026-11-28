@@ -6,8 +6,8 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = smallest seventh power that begins with n (OEIS A018875)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 84, u128 n <= 10000,
- *            big any n
- * Validated: standard, pass, 39 terms through n = 9630 (2026-11-03)
+ *            big n <= 9459
+ * Validated: full, timeout, 9460 terms through n = 9459 (2026-11-20)
  * Helpers:   ipow, mem, num_digits, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

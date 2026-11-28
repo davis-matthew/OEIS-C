@@ -10,7 +10,7 @@
  *            T(2,1), a(3) = T(2,2), a(4) = T(3,1), …
  * Range:     i8 n <= 10, i16 n <= 21, i32 n <= 36, i64 n <= 66, i128 n <= 136,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 208 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

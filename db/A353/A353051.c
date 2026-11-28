@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = apply x -> x - sopfr(x) until x == 0, 1, or prime (OEIS
  *            A353051)
- * Range:     u8 n <= 73, u16 n <= 73, u32 n <= 73, u64 n <= 73, u128 n <= 73,
- *            big any n
- * Validated: partial, pass, 73 terms through n = 73 (2026-11-01)
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

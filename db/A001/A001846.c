@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (2*n^4 + 4*n^3 + 10*n^2 + 8*n + 3) / 3
- * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 279, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 12, u32 n <= 214, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 54 terms through n = 975 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

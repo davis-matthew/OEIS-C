@@ -11,9 +11,9 @@
  *            n>=2, 1<=k<n. * a(n) is taken as an element of this triangle: *
  *            For n>=6, let r be the unique integer such that * start(r) <= n
  *            <= end(r) * with start(r) = (r^2-3r+8)/2, end(r) = (r^2-...
- * Range:     u8 n <= 14, u16 n <= 33, u32 n <= 85, u64 n <= 221,
- *            u128 n <= 580, big any n
- * Validated: standard, pass, 71 terms through n = 4926 (2026-11-03)
+ * Range:     u8 n <= 18, u16 n <= 40, u32 n <= 85, u64 n <= 221,
+ *            u128 n <= 581, big any n
+ * Validated: full, pass, 4950 terms through n = 4951 (2026-11-25)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -63,13 +63,14 @@ seq_t a(idx_t n) {
         seq_t *prev = mem_new(seq_t, r_max + 1);
         seq_t *curr = mem_new(seq_t, r_max + 1);
 
-        /* n = 2 */
-        prev[1] = 2;
-        T[2][1] = 1;  /* 2 / 2 */
+        /* The recurrence is linear and homogeneous, so it is run on T = P/2
+           directly (T(n,1) = 1); no halving of a possibly wrapped P is needed. */
+        prev[1] = 1;
+        T[2][1] = 1;
 
         /* Compute rows 3..r_max */
         for (int n = 3; n <= r_max; ++n) {
-            curr[1] = 2;
+            curr[1] = 1;
             T[n][1] = 1;
 
             for (int k = 2; k <= n - 1; ++k) {
@@ -77,7 +78,7 @@ seq_t a(idx_t n) {
                 seq_t part2 = prev[k - 1] * (seq_t)2;
                 seq_t part3 = prev[k - 2] * (seq_t)(n - k);
                 curr[k] = part1 + part2 + part3;
-                T[n][k] = curr[k] / 2;   /* P / 2 */
+                T[n][k] = curr[k];       /* = P / 2 */
             }
             /* Advance */
             for (int i = 1; i <= n; ++i) prev[i] = curr[i];

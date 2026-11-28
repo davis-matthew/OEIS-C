@@ -14,7 +14,7 @@
  *            interval for which floor(√(gpf(c))) = j. - If j ≥ i: m[i,j] i...
  * Range:     u8 n <= 3486, u16 n <= 10011, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 100 terms through n = 9800 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

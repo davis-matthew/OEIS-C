@@ -8,7 +8,7 @@
  * Formula:   a(1)=1, a(2k)=5^k (k≥1), a(2k−1)=12·5^(k−2) (k≥2)
  * Range:     u8 n <= 6, u16 n <= 13, u32 n <= 27, u64 n <= 55, u128 n <= 110,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 2793 (2026-11-01)
+ * Validated: full, pass, 2858 terms through n = 2858 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

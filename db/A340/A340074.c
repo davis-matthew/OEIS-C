@@ -7,9 +7,9 @@
  * Formula:   a(n) = gcd(A003961(n)-1, A339904(n)); A003961 completely
  *            multiplicative with prime(k)->prime(k+1); A339904 multiplicative
  *            with p^e -> oddpart(q-1)*q^(e-1), q=nextprime(p)
- * Range:     u8 n <= 55, u16 n <= 7343, u32 n <= 8191, u64 n <= 8191,
+ * Range:     u8 n <= 55, u16 n <= 1791, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 121 terms through n = 7571 (2026-11-10)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            elementary symmetric sums of 7,…,14, and initial values a(0)=...
  * Range:     u8 n <= 8, u16 n <= 9, u32 n <= 13, u64 n <= 20, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 269 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k ≤ n, k not prime} C(n‑1, k‑1) * a(n‑k)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 18, u64 n <= 29, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 587 (2026-11-03)
+ * Validated: full, pass, 593 terms through n = 592 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

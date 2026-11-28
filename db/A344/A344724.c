@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} (-1)^(k+1) * floor(n/k)^n
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 16, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 360 (2026-11-03)
+ * Validated: full, pass, 386 terms through n = 386 (2026-11-20)
  * Helpers:   ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

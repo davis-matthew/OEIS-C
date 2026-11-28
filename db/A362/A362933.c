@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, look
  * Formula:   a(n) = (A132188(n) - A362931(n)) / 2
- * Range:     i8 n <= 48, i16 n <= 6458, i32 n <= 65536, i64 n <= 65536,
- *            i128 n <= 65536, big any n
- * Validated: standard, pass, 96 terms through n = 9988 (2026-11-01)
+ * Range:     i8 n <= 48, i16 n <= 6049, i32 n <= 30263, i64 n <= 30516,
+ *            i128 n <= 30231, big n <= 24599
+ * Validated: full, timeout, 24599 terms through n = 24599 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

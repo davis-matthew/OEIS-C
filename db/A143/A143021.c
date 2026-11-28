@@ -10,9 +10,9 @@
  *            +24*(153*n^2-1071*n+1810)*a(n-3)
  *            -2688*(3*n-14)*(3*n-16)*a(n-4)=0 Initial values: a(2)=2, a(3)=6,
  *            a(4)=36, a(5)=270
- * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 40,
+ * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 22, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 195 (2026-11-03)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

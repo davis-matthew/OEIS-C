@@ -8,9 +8,9 @@
  *            / 3 a(4k+2) = (4k³ + 21k² + 59k + 12) / 3 a(4k+3) = (4k³ + 24k²
  *            + 68k + 30) / 3 (valid for n ≥ 5; for n < 5 the values are
  *            1,2,4,8,14)
- * Range:     u8 n <= 17, u16 n <= 141, u32 n <= 4152, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 141, u32 n <= 4090, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 67 terms through n = 9675 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

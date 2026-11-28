@@ -5,27 +5,23 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
- * Formula:   a(n) = round(n^2 * sqrt(3))
- * Range:     u8 none, u16 n <= 0, u32 n <= 1, u64 n <= 10000, u128 n <= 10000,
- *            big any n
- * Validated: standard, pass, 65 terms through n = 9515 (2026-11-01)
- * Helpers:   none
+ * Formula:   a(n) = round(n^2 sqrt(3)) = floor(2m sqrt3) - floor(m sqrt3), m =
+ *            n^2 (floor(x+1/2) = floor(2x) - floor(x)); each floor exact from a
+ *            convergent, so exact while n^2 < 2^64
+ * Range:     u8 n <= 12, u16 n <= 194, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Approximation of sqrt(3) as a rational fraction P/Q.
-   Here P/Q ≈ 1.732050808, with an absolute error < 1e-9, good enough
-   for n ≤ 10,000 (since n^2 ≤ 1e8, the rounding error must be < 5e-9). */
-#define SQRT3_NUM 1732050808ULL   /* numerator */
-#define SQRT3_DEN 1000000000ULL   /* denominator (even) */
+#include <stdint.h>
+#include "../utils/beatty_u64.h"
 
 seq_t a(idx_t n)
 {
-    /* Compute n^2 * P + Q/2, then divide by Q.
-       All arithmetic is done with seq_t; intermediate fits
-       within seq_t for all supported builds. */
-    seq_t nn = (seq_t)n * (seq_t)n;              /* n^2 */
-    seq_t numer = nn * (seq_t)SQRT3_NUM + (SQRT3_DEN >> 1); /* n^2*P + Q/2 */
-    return numer / (seq_t)SQRT3_DEN;             /* floor division gives round */
+    uint64_t m = (uint64_t)n * (uint64_t)n;
+    /* floor(2m sqrt3) = 3m + B(frac 2sqrt3), floor(m sqrt3) = m + B(frac sqrt3) */
+    return (seq_t)2 * (seq_t)m + (seq_t)beatty_u64(m, 1871582937629476513ULL, 4032700763331654178ULL, 0) - (seq_t)beatty_u64(m, 5904283700961130691ULL, 8065401526663308356ULL, 0);
 }

@@ -8,7 +8,7 @@
  *            (sqrt(13)-3)/2 (the morphic Sturmian sequence 0→001, 1→0010)
  * Range:     u8 n <= 12969, u16 n <= 12969, u32 n <= 12969, u64 n <= 12969,
  *            u128 n <= 12969, big any n
- * Validated: standard, pass, 123 terms through n = 9587 (2026-11-03)
+ * Validated: full, pass, 12970 terms through n = 12969 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = the prime p that minimizes p^(1+nu_p(n)) over all primes,
  *            where nu_p(n) is the p-adic order of n. The function returns
  *            a(idx_t n) and uses helper routines from the utils directory
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 126, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 100 terms through n = 7609 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_u64_idx, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

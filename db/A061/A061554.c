@@ -11,7 +11,7 @@
  *            floor(k/2)), and on diagonal d we have n+k = d
  * Range:     u8 n <= 65, u16 n <= 189, u32 n <= 629, u64 n <= 1274,
  *            u128 n <= 1274, big any n
- * Validated: standard, pass, 94 terms through n = 1223 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

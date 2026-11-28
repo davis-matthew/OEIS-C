@@ -8,9 +8,9 @@
  * Formula:   a(n) = nth integer k such that Tr(T_k)^Tr(T_{k+1}) mod T_{k+2}
  *            is a triangular number, where Tr(m)=m(m+1)/2. The sequence
  *            enumerates all such k in increasing order
- * Range:     u8 n <= 1, u16 n <= 34, u32 n <= 2466, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 34, u32 n <= 2860, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 8270 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, mem, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

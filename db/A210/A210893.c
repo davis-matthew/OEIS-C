@@ -11,7 +11,7 @@
  *            dates and checking the palindrome condition
  * Range:     u8 none, u16 none, u32 n <= 331, u64 n <= 331, u128 n <= 331,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 314 (2026-11-03)
+ * Validated: full, pass, 331 terms through n = 331 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            f_{i+1}(h) = f_i(h-1) + (h+1)*f_i(h) + f_i(h+1), a(n) = f_n(0)
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 17, u64 n <= 29, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 631 (2026-11-03)
+ * Validated: full, pass, 641 terms through n = 640 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

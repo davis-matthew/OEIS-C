@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of Collatz (3x+1) steps required to reach the
  *            first occurrence of the maximum value in the trajectory starting
  *            from n
- * Range:     u8 n <= 26, u16 n <= 1790, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9964 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

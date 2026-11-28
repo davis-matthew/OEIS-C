@@ -10,9 +10,9 @@
  *            Each such integer is of the form p^(1+4k)·r² with p≡1 (mod 4),
  *            k≥0, r>1 odd and gcd(p,r)=1. For that number n, a(n)=p^(4k)·r²,
  *            which equals n/p
- * Range:     u8 none, u16 n <= 3, u32 n <= 19999, u64 n <= 20000,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 13559, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 102 terms through n = 8810 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

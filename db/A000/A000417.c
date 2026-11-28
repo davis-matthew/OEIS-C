@@ -9,7 +9,7 @@
  *            = Sum_{k=1..n} c(k)*a(n-k), c(k) = Sum_{d|k} d*C(d+4,5)
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 19, u64 n <= 42, u128 n <= 95,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 958 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

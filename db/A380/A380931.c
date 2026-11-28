@@ -12,7 +12,7 @@
  *            reachable) lists the...
  * Range:     u8 none, u16 none, u32 n <= 307, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 998 (2026-11-10)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, popcount
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

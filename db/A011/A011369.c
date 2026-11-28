@@ -10,7 +10,7 @@
  *            n ≡ 1 (mod 3) where F(0)=0, F(1)=1, F(2)=1, …
  * Range:     u8 n <= 14, u16 n <= 24, u32 n <= 48, u64 n <= 93, u128 n <= 186,
  *            big any n
- * Validated: standard, pass, 63 terms through n = 3572 (2026-11-01)
+ * Validated: full, pass, 4001 terms through n = 4000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

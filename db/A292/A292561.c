@@ -9,8 +9,8 @@
  *            * = signed number of partitions of n into distinct square‑free
  *            parts * (+ for even number of parts, – for odd)
  * Range:     i8 n <= 75, i16 n <= 229, i32 n <= 738, i64 n <= 2504,
- *            i128 n <= 9080, big any n
- * Validated: standard, pass, 92 terms through n = 9272 (2026-11-03)
+ *            i128 n <= 9080, big n <= 5850
+ * Validated: full, timeout, 5851 terms through n = 5850 (2026-11-20)
  * Helpers:   is_squarefree, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

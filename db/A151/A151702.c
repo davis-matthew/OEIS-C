@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=0; a(2^i + j)=a(j)+a(j+1) for 0<=j<2^i
  * Range:     u8 n <= 2039, u16 n <= 8191, u32 n <= 8191, u64 n <= 8191,
  *            u128 n <= 8191, big any n
- * Validated: standard, pass, 119 terms through n = 7990 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            = binomial(r,k-1) + [k==r+1] for 1 ≤ k ≤ r+1
  * Range:     u8 n <= 6, u16 n <= 197, u32 n <= 646, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 93 terms through n = 1236 (2026-11-01)
+ * Validated: full, pass, 1325 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

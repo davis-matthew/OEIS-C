@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (n*(n+1)*A130233(n) - (Fib(A130233(n)) -
  *            1)*(Fib(A130233(n) + 1) - 1))/2
- * Range:     u8 n <= 7, u16 n <= 112, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 7, u16 n <= 83, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 63 terms through n = 4794 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

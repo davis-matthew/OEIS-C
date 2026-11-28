@@ -8,7 +8,7 @@
  *            8*binomial(2n+1,n-3)/(n+5))
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 34, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 492 (2026-11-01)
+ * Validated: full, pass, 498 terms through n = 500 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

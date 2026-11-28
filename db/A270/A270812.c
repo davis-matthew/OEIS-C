@@ -7,9 +7,9 @@
  * Formula:   a(n) = position of the n-th (strict) left-to-right maximum of
  *            A266569, where A266569(1) = 1, A266569(2k) = 4k + A266569(k),
  *            A266569(2k+1) = k + A266569(4k+4)
- * Range:     u8 n <= 7, u16 n <= 99, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 7, u16 n <= 161, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 80 terms through n = 861 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

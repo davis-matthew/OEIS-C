@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = largest prime factor of (p_n + 1), where p_n is the
  *            smaller member of the nth twin prime pair
- * Range:     u8 n <= 53, u16 n <= 3787, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 89 terms through n = 9911 (2026-11-01)
+ * Range:     u8 n <= 53, u16 n <= 3787, u32 n <= 7041, u64 n <= 7105,
+ *            u128 n <= 7181, big n <= 7123
+ * Validated: full, timeout, 7123 terms through n = 7123 (2026-11-20)
  * Helpers:   is_prime, largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

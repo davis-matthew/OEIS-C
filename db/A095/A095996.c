@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! / ∏_{p | n} p^{∑_{k≥1} ⌊n/p^k⌋}
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 16, u64 n <= 22, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 188 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   build_primes_upto, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

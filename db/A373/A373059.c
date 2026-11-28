@@ -6,9 +6,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(p^e) = (p^(2*e)*((e+1)*p^2 + 2*p-e) + 1)/(p+1)^2,
  *            multiplicative over prime powers
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 268, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 222, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 65 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

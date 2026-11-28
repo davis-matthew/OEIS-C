@@ -5,53 +5,41 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn
- * Formula:   a(n) = reverse(reverse(a(n-1)) + reverse(a(n-2))) for n > 2,
- *            with a(1) = a(2) = 1
+ * Formula:   a(1) = a(2) = 1, a(n) = R(R(a(n-1)) + R(a(n-2))), R = decimal reversal (exact)
  * Range:     u8 n <= 11, u16 n <= 25, u32 n <= 48, u64 n <= 95, u128 n <= 185,
  *            big any n
- * Validated: standard, pass, 57 terms through n = 984 (2026-11-03)
- * Helpers:   mem, reverse_digits
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
 #include <stdlib.h>
-#include <stddef.h>
-#include "../utils/reverse_digits.h"
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
+
+static void rev(bn *y, const bn *x)
+{
+    unsigned char *d;
+    int k = bn_decimal(x, &d);
+    bn_set_u64(y, 0);
+    for (int i = 0; i < k; i++) { bn_mul_u32(y, 10); bn_add_u64(y, d[i]); }
+    free(d);
+}
 
 seq_t a(idx_t n)
 {
-    /* Static cache of computed values (1‑based index).  */
-    static seq_t *cache = NULL;
-    static idx_t cache_len = 0;   /* largest n already computed */
-
-    /* Grow cache if needed. */
-    if (n > cache_len) {
-        seq_t *newcache;
-        newcache = mem_resize(seq_t, cache, (size_t)n);
-        if (!newcache) {
-            /* Out of memory – fall back to recomputing all values */
-            cache = NULL;
-            cache_len = 0;
-            newcache = mem_new(seq_t, (size_t)n);
-            if (!newcache) return (seq_t)0; /* cannot allocate */
-        }
-        cache = newcache;
-
-        /* Compute missing terms */
-        for (idx_t i = cache_len + 1; i <= n; ++i) {
-            if (i == 1 || i == 2) {
-                cache[i - 1] = (seq_t)1;
-            } else {
-                seq_t rev_prev    = reverse_digits(cache[i - 2]); /* a(i-1) */
-                seq_t rev_prev2   = reverse_digits(cache[i - 3]); /* a(i-2) */
-                seq_t sum         = rev_prev + rev_prev2;
-                cache[i - 1]      = reverse_digits(sum);
-            }
-        }
-        cache_len = n;
+    static bn x = {0}, y = {0};             /* a(at), a(at+1) */
+    static uint64_t at = 0;
+    if (!at || (uint64_t)n < at) { bn_set_u64(&x, 1); bn_set_u64(&y, 1); at = 1; }
+    while (at < (uint64_t)n) {
+        bn r1 = {0}, r2 = {0}, s = {0};
+        rev(&r1, &y); rev(&r2, &x);
+        bn_add(&s, &r1, &r2);
+        bn_copy(&x, &y);
+        rev(&y, &s);
+        bn_free(&r1); bn_free(&r2); bn_free(&s);
+        at++;
     }
-
-    return cache[n - 1];
+    return bn_to_seq(&x);
 }

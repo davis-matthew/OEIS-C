@@ -7,8 +7,8 @@
  * Formula:   a(n) is the coefficient of x^n in Π_{k≥1} (1 + x^k)^(k mod 3)
  *            (mod 0→0, 1→1, 2→2)
  * Range:     u8 n <= 27, u16 n <= 75, u32 n <= 233, u64 n <= 784,
- *            u128 n <= 2807, big any n
- * Validated: standard, pass, 71 terms through n = 8238 (2026-11-03)
+ *            u128 n <= 2807, big n <= 5496
+ * Validated: full, timeout, 5497 terms through n = 5496 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

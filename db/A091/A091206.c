@@ -12,7 +12,7 @@
  *            repeated calls
  * Range:     u8 n <= 27, u16 n <= 1156, u32 n <= 10226, u64 n <= 10226,
  *            u128 n <= 10226, big any n
- * Validated: standard, pass, 71 terms through n = 9043 (2026-11-03)
+ * Validated: full, pass, 10226 terms through n = 10226 (2026-11-20)
  * Helpers:   bit_length, is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

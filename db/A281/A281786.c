@@ -8,9 +8,9 @@
  * Formula:   a(n) = 3*b(n) for n > 0, a(0)=2. b is multiplicative with b(2^e)
  *            = 1, b(3^e) = -8 (e > 0), b(p^e) = (p^(e+1)-1)/(p-1) for primes
  *            p > 3
- * Range:     i8 n <= 12, i16 n <= 541, i32 n <= 5000, i64 n <= 5000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 74 terms through n = 4981 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

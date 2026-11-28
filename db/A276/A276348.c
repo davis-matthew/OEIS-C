@@ -5,78 +5,36 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
- * Formula:   a(n) = A052983(n)/n
+ * Formula:   n = 2^b 5^c m, gcd(m,10) = 1, q = least with 9m | 10^q - 1, d = max(b,c) or 1 if b = c = 0:
+ *            a(n) = (10^q - 1)/9 * 10^d / n (exact)
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 16, u64 n <= 22, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1003 (2026-11-01)
- * Helpers:   pow2
+ * Validated: full, pass, 1016 terms through n = 1016 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Computes a(n) = smallest k such that k·n is a number made of a string of 1's followed by a string of 0's. */
-
-#include <stdbool.h>
 #include <stdint.h>
-#include "../utils/pow2.h"
-
-/* Compute 10^e for a non‑negative integer exponent e */
-static seq_t pow10(idx_t e) {
-    seq_t res = 1;
-    while (e) {
-        res *= 10;
-        e--;
-    }
-    return res;
-}
-
-static inline seq_t power5(idx_t exp)
-{
-    seq_t result = 1;
-    seq_t base   = 5;
-    while (exp)
-    {
-        if (exp & 1)
-            result *= base;
-        base *= base;
-        exp >>= 1;
-    }
-    return result;
-}
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    if (n == 0) return 0;          /* undefined, but safe */
-
-    /* factor out powers of 2 and 5 */
-    idx_t temp = n;
-    idx_t a2 = 0;              /* exponent of 2 */
-    idx_t b5 = 0;              /* exponent of 5 */
-
-    while ((temp & 1ULL) == 0) { temp >>= 1; ++a2; }
-    while (temp % 5ULL == 0) { temp /= 5; ++b5; }
-
-    idx_t m = temp;            /* the remaining factor, coprime with 10 */
-
-    /* compute d = max(a2, b5) (or 1 if both are zero) */
-    idx_t d = (a2 == 0 && b5 == 0) ? 1 : (a2 > b5 ? a2 : b5);
-
-    /* find minimal q such that 9*m | 10^q - 1 */
-    seq_t mod = (seq_t)9 * (seq_t)m;
-    seq_t pow = (seq_t)10 % mod;
-    idx_t q = 1;
-    while (pow != 1) {
-        pow = (pow * (seq_t)10) % mod;
-        ++q;
-    }
-
-    /* compute repunit (10^q - 1) / 9 and divide by m */
-    seq_t repunit = (pow10(q) - (seq_t)1) / 9;
-    seq_t k = repunit / (seq_t)m;     /* this is the part (10^q - 1)/(9*m) */
-
-    /* multiply by remaining powers of 2 and 5 */
-    k *= pow2(d - a2);
-    k *= power5(d - b5);
-
-    return k;
+    uint64_t m = (uint64_t)n, b = 0, c = 0;
+    while (m % 2 == 0) { m /= 2; b++; }
+    while (m % 5 == 0) { m /= 5; c++; }
+    uint64_t M9 = 9 * m, r = 10 % M9, q = 1;
+    while (r != 1 % M9) { r = (unsigned __int128)r * 10 % M9; q++; }
+    uint64_t d = (b > c ? b : c);
+    if (d == 0) d = 1;
+    bn v = {0}, D = {0}, Q = {0};
+    bn_set_u64(&v, 0);
+    for (uint64_t i = 0; i < q; i++) { bn_mul_u32(&v, 10); bn_add_u64(&v, 1); }
+    for (uint64_t i = 0; i < d; i++) bn_mul_u32(&v, 10);
+    bn_set_u64(&D, (uint64_t)n);
+    bn_divmod(&Q, NULL, &v, &D);
+    seq_t s = bn_to_seq(&Q);
+    bn_free(&v); bn_free(&D); bn_free(&Q);
+    return s;
 }

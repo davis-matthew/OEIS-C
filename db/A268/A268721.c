@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..n+1} A006068(k) * A006068(1+n-k)
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 0, u64 n <= 1023, u128 n <= 1023,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 961 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1023 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

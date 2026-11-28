@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^3 + 3*n^2 + 8*n + r(n)) / 24 * where r(n) = 3*n + 9 if
  *            n is odd, and r(n) = 3*n^2 if n is even
- * Range:     u8 n <= 4, u16 n <= 39, u32 n <= 1782, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 39, u32 n <= 1623, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9723 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

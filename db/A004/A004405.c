@@ -9,7 +9,7 @@
  *            (1/theta^2); a(n) = Sum_{i=0..n} c(i)*c(n-i) (1/theta^4)
  * Range:     i8 n <= 2, i16 n <= 7, i32 n <= 23, i64 n <= 76, i128 n <= 259,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 9907 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

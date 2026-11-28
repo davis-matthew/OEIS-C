@@ -9,7 +9,7 @@
  *            base * expansion of n, or 0 if there is no such digit
  * Range:     u8 n <= 60060, u16 n <= 60060, u32 n <= 60060, u64 n <= 60060,
  *            u128 n <= 60060, big any n
- * Validated: standard, pass, 122 terms through n = 9757 (2026-11-01)
+ * Validated: full, pass, 60061 terms through n = 60060 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            first term at n=2
  * Range:     u8 n <= 6003, u16 n <= 65221, u32 n <= 65221, u64 n <= 65221,
  *            u128 n <= 65221, big any n
- * Validated: standard, pass, 98 terms through n = 9338 (2026-11-01)
+ * Validated: full, pass, 65220 terms through n = 65221 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

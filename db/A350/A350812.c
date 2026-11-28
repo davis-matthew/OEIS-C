@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base, easy
  * Formula:   a(n) = ceiling((n - R(ceil(sqrt(n))))^2 / (n + R(ceil(sqrt(n))))
- * Range:     u8 n <= 20, u16 n <= 544, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 20, u16 n <= 346, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 931 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   isqrt, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

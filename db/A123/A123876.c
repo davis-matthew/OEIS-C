@@ -10,7 +10,7 @@
  *            triangle T(n,k) is defined by the given Riordan array
  * Range:     i8 n <= 15, i16 n <= 56, i32 n <= 193, i64 n <= 675,
  *            i128 n <= 2574, big any n
- * Validated: standard, pass, 71 terms through n = 5106 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

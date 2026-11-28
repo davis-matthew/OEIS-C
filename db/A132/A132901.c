@@ -7,7 +7,7 @@
  * Formula:   a(n) = concat(p_{n}, p_{n+1}, …, p_{n+10})
  * Range:     u8 none, u16 none, u32 none, u64 n <= 2, u128 n <= 163,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 8458 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            using Legendre's formula for factorial valuations
  * Range:     u8 n <= 17, u16 n <= 33, u32 n <= 74, u64 n <= 185,
  *            u128 n <= 462, big any n
- * Validated: standard, pass, 71 terms through n = 1277 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

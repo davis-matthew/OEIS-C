@@ -12,7 +12,7 @@
  *            in O(exp) steps. This * method is fast enoug...
  * Range:     u8 n <= 14, u16 n <= 29, u32 n <= 59, u64 n <= 122,
  *            u128 n <= 242, big any n
- * Validated: standard, pass, 61 terms through n = 6131 (2026-11-01)
+ * Validated: full, pass, 6287 terms through n = 6287 (2026-11-20)
  * Helpers:   radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

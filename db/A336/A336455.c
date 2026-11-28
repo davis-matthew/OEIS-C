@@ -10,9 +10,9 @@
  *            multiplicative with A335915(2)=1 and A335915(p)=odd_part(p^2-1)
  *            for odd primes p. Thus for σ(n)=∏q^e we have a(n)=∏
  *            odd_part(q^2-1)^e (q=2 contributes 1)
- * Range:     u8 n <= 15, u16 n <= 292, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 8677 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

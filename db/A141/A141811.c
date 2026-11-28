@@ -12,7 +12,7 @@
  *            catalan(k) and binom(a,b)
  * Range:     u8 n <= 15, u16 n <= 45, u32 n <= 153, u64 n <= 595,
  *            u128 n <= 2211, big any n
- * Validated: standard, pass, 71 terms through n = 8057 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   binomial, catalan
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

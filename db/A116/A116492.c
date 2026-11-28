@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into distinct odious numbers *
  *            (odious numbers = integers with an odd number of 1‑bits)
  * Range:     u8 n <= 60, u16 n <= 160, u32 n <= 481, u64 n <= 1594,
- *            u128 n <= 5663, big any n
- * Validated: standard, pass, 85 terms through n = 9919 (2026-11-03)
+ *            u128 n <= 5663, big n <= 7028
+ * Validated: full, timeout, 7029 terms through n = 7028 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

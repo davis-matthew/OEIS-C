@@ -11,7 +11,7 @@
  *            so a(n) is twice the number obtained by * treati...
  * Range:     u8 n <= 24, u16 n <= 1203, u32 n <= 9072, u64 n <= 9072,
  *            u128 n <= 9072, big any n
- * Validated: standard, pass, 84 terms through n = 8987 (2026-11-01)
+ * Validated: full, pass, 9072 terms through n = 9072 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

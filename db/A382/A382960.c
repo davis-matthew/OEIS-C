@@ -10,7 +10,7 @@
  *            (OEIS A382960)
  * Range:     u8 none, u16 n <= 610, u32 n <= 626, u64 n <= 626, u128 n <= 626,
  *            big any n
- * Validated: full, pass, 626 terms through n = 626 (2026-11-03)
+ * Validated: full, pass, 626 terms through n = 626 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

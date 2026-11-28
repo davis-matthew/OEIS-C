@@ -9,9 +9,9 @@
  *            0 if none. Algorithm: For each n, compute k^n mod n for all k,
  *            check whether the residue is prime using a simple sieve memoized
  *            up to the current maximum n; return the smallest such prime
- * Range:     u8 n <= 461, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
- *            u128 n <= 16384, big any n
- * Validated: standard, pass, 100 terms through n = 8287 (2026-11-01)
+ * Range:     u8 n <= 255, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ *            u128 n <= 16384, big n <= 11645
+ * Validated: full, timeout, 11645 terms through n = 11645 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{k=0}^{n-1} C(n-1,k) * nonprime(2k+1) (nonprime(1)=1)
  * Range:     u8 n <= 5, u16 n <= 12, u32 n <= 27, u64 n <= 58, u128 n <= 121,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 3063 (2026-11-03)
+ * Validated: full, pass, 3311 terms through n = 3311 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

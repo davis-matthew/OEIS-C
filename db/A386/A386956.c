@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (k+1) * 8^k * binomial(2*n+1, n-k)
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 991 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

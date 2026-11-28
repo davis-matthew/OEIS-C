@@ -11,7 +11,7 @@
  *            strictly below that of every smaller number
  * Range:     u8 n <= 14, u16 n <= 44, u32 n <= 116, u64 n <= 116,
  *            u128 n <= 116, big any n
- * Validated: standard, pass, 56 terms through n = 112 (2026-11-08)
+ * Validated: full, pass, 116 terms through n = 116 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

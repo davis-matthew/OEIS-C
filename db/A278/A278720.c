@@ -9,9 +9,9 @@
  * Formula:   A278720 – a(n) = 0 if the n‑th prime p ≡ 2 or 3 (mod 4);
  *            otherwise let p = a^2 + 4·b^2 with a odd. Then a(n) =
  *            (-1)^{(a−1)/2 + b} · 2·a
- * Range:     i8 n <= 20, i16 n <= 4599, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 20, i16 n <= 1901, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9418 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

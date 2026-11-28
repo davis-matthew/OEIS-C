@@ -9,7 +9,7 @@
  *            = 1, c(1) = 1/2, c(n) = (c(n-2) - (4*n-6)*c(n-1))/4 (n ≥ 2)
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 11, i64 n <= 18, i128 n <= 29,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 403 (2026-11-03)
+ * Validated: full, pass, 405 terms through n = 404 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(2*p-1, p-1) modulo p^5, where p = prime(n)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 23, u64 n <= 935, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -135,7 +135,15 @@ seq_t a(idx_t n)
     if (inv == -1)
         return 0;                    /* should not happen for prime p */
 
-    __int128 result = (num * inv) % mod;
-
-    return (seq_t)result;            /* cast to the sequence type */
+    /* num, inv < p^5, which passes 2^64 from p = 7243 on, so num * inv can
+       pass 2^127 (the old signed 128-bit product overflowed: a(896) came out
+       negative); multiply mod p^5 by doubling instead (p^5 < 2^126) */
+    unsigned __int128 m = (unsigned __int128)mod, x = (unsigned __int128)num % m,
+                      y = (unsigned __int128)inv % m, r = 0;
+    while (y) {
+        if (y & 1) { r += x; if (r >= m) r -= m; }
+        x += x; if (x >= m) x -= m;
+        y >>= 1;
+    }
+    return (seq_t)r;
 }

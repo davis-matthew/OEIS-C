@@ -10,7 +10,7 @@
  *            for all 0 ≤ k ≤ 10000, so round(k*Pi) = floor((k*355 + 56)/113)
  * Range:     i8 none, i16 n <= 18, i32 n <= 35, i64 n <= 70, i128 n <= 135,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

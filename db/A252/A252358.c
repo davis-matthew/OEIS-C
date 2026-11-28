@@ -8,7 +8,7 @@
  * Formula:   a(n) = smallest prime p such that (2^n)^(p-1) ≡ 1 (mod p^2)
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 8829 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            with b(m) < m, found by generating the EKG sequence
  * Range:     u8 n <= 44, u16 n <= 699, u32 n <= 699, u64 n <= 699,
  *            u128 n <= 699, big any n
- * Validated: standard, pass, 89 terms through n = 677 (2026-11-10)
+ * Validated: full, pass, 699 terms through n = 699 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=1..n} sigma((n/ gcd(k,n))^4)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 83, u64 n <= 7087,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 49 terms through n = 9906 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

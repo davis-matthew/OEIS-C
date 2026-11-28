@@ -7,7 +7,7 @@
  * Formula:   a(n) = n!*(4*n^3 - 30*n^2 + 40*n + 3)/24 (OEIS A034863)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 10, i64 n <= 18, i128 n <= 31,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 389 (2026-11-01)
+ * Validated: full, pass, 442 terms through n = 445 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

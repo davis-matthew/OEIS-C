@@ -8,9 +8,9 @@
  *            divisors function. Computation is done by factorising n,
  *            deriving sigma(n) and sigma(3*n) from the prime factors, and
  *            applying the multiplicative formula for sigma
- * Range:     u8 n <= 16, u16 n <= 1696, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9975 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

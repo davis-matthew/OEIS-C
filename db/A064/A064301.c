@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = exponent of the highest power of 2 dividing the n-th term
  *            of the EKG sequence
- * Range:     u8 n <= 268, u16 n <= 65538, u32 n <= 65539, u64 n <= 65539,
+ * Range:     u8 n <= 168, u16 n <= 42345, u32 n <= 65539, u64 n <= 65539,
  *            u128 n <= 65539, big any n
- * Validated: standard, pass, 121 terms through n = 9137 (2026-11-03)
+ * Validated: full, pass, 65539 terms through n = 65539 (2026-11-20)
  * Helpers:   ctz_seq, gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

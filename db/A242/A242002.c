@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{k=1..n} (-1)^{isprime(k)} * 2^k
  * Range:     i8 n <= 7, i16 n <= 14, i32 n <= 31, i64 n <= 62, i128 n <= 127,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 996 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime, mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

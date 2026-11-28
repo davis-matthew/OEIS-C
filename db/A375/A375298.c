@@ -7,9 +7,9 @@
  * Formula:   * For n >= 10: * if n ≡ 3 (mod 8) a(n) = (2*n² - n - 3) / 4 *
  *            else a(n) = (2*n² - n + 1) / 4 * For 1 ≤ n < 10 the terms are
  *            given in the OEIS table
- * Range:     u8 n <= 11, u16 n <= 361, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 181, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9808 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

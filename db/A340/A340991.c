@@ -11,7 +11,7 @@
  *            prime(j)·T(r-j,k-1) (k>0)
  * Range:     u8 n <= 23, u16 n <= 70, u32 n <= 219, u64 n <= 759,
  *            u128 n <= 2739, big any n
- * Validated: standard, pass, 82 terms through n = 9925 (2026-11-03)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,37 +28,36 @@
 /*  chosen to contain at least 200 primes (more than enough for */
 /*  the required rows).                                         */
 /* ----------------------------------------------------------- */
-#define PRIME_SIEVE_LIMIT 2000          /* > 200th prime (1223)   */
-#define MAX_PRIMES 350                  /* number of primes below the limit */
-
-static uint32_t prime_list[MAX_PRIMES];
+/* the first primes, extended as rows need them (row r uses the first r);
+   a fixed 350 primes and 200 rows ran out at row 200, n = 20100 */
+static uint32_t *prime_list = NULL;
 static size_t   prime_cnt = 0;
+static size_t   prime_cap = 0;
 
-static void init_primes(void)
+static void init_primes(size_t count)
 {
-    if (prime_cnt > 0) return;           /* already done */
-
-    bool sieve[PRIME_SIEVE_LIMIT + 1];
-    for (size_t i = 0; i <= PRIME_SIEVE_LIMIT; ++i) sieve[i] = true;
-    sieve[0] = sieve[1] = false;
-    for (size_t p = 2; p * p <= PRIME_SIEVE_LIMIT; ++p) {
-        if (sieve[p]) {
-            for (size_t m = p * p; m <= PRIME_SIEVE_LIMIT; m += p)
-                sieve[m] = false;
+    uint32_t c = prime_cnt ? prime_list[prime_cnt - 1] + 1 : 2;
+    while (prime_cnt < count) {
+        bool is_p = true;
+        for (size_t i = 0; i < prime_cnt && (uint64_t)prime_list[i] * prime_list[i] <= c; ++i)
+            if (c % prime_list[i] == 0) { is_p = false; break; }
+        if (is_p) {
+            if (prime_cnt == prime_cap) {
+                prime_cap = prime_cap ? prime_cap * 2 : 64;
+                prime_list = (uint32_t *)realloc(prime_list, prime_cap * sizeof(uint32_t));
+                if (!prime_list) abort();
+            }
+            prime_list[prime_cnt++] = c;
         }
+        ++c;
     }
-
-    for (size_t i = 2; i <= PRIME_SIEVE_LIMIT && prime_cnt < MAX_PRIMES; ++i)
-        if (sieve[i]) prime_list[prime_cnt++] = (uint32_t)i;
 }
 
 /* ----------------------------------------------------------- */
 /*  Triangle storage.  triangle[r][k] == T(r,k).  The maximum   */
 /*  row needed for n ≤ 10 000 is < 150, so we allow up to 200. */
 /* ----------------------------------------------------------- */
-#define MAX_ROWS 200
-
-static seq_t *triangle[MAX_ROWS];   /* pointers to allocated rows   */
+static seq_t **triangle = NULL;     /* pointers to allocated rows   */
 static size_t triangle_rows_done = 0;
 
 /* ----------------------------------------------------------- */
@@ -66,10 +65,10 @@ static size_t triangle_rows_done = 0;
 /* ----------------------------------------------------------- */
 static void compute_triangle_up_to(size_t rows_needed)
 {
-    init_primes();
-
     if (rows_needed <= triangle_rows_done) return;
-    if (rows_needed > MAX_ROWS) rows_needed = MAX_ROWS;    /* safety */
+    init_primes(rows_needed);
+    triangle = (seq_t **)realloc(triangle, rows_needed * sizeof(seq_t *));
+    if (!triangle) abort();
 
     for (size_t r = triangle_rows_done; r < rows_needed; ++r) {
         /* allocate the current row */

@@ -11,7 +11,7 @@
  *            in OEIS A317673
  * Range:     i8 n <= 1024, i16 n <= 1024, i32 n <= 1024, i64 n <= 1024,
  *            i128 n <= 1024, big any n
- * Validated: standard, pass, 89 terms through n = 979 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

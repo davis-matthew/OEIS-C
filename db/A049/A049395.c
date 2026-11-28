@@ -7,7 +7,7 @@
  * Formula:   a(n) = (5^n/n!) * ∏_{k=0}^{n-1} (5*k+7)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 13, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 556 (2026-11-01)
+ * Validated: full, pass, 714 terms through n = 713 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

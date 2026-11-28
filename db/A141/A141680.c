@@ -9,7 +9,7 @@
  *            the linearization of the triangle by rows (n = row, m = column)
  * Range:     u8 n <= 49, u16 n <= 161, u32 n <= 577, u64 n <= 2311,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 71 terms through n = 5025 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

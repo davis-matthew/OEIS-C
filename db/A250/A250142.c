@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (13*n^5 + 90*n^4 + 220*n^3 + 240*n^2 + 127*n + 30) / 30
  *            (Valid for all n ≥ 1; a(0) = 0)
- * Range:     u8 none, u16 n <= 4, u32 n <= 71, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 4, u32 n <= 49, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 187 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

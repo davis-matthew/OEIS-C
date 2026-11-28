@@ -8,10 +8,10 @@
  * Keywords:  sign, look
  * Formula:   a(n) = (A003961(n)+1)/2 - n, where A003961 shifts each * prime
  *            factor of n to the next prime
- * Range:     i8 n <= 23, i16 n <= 1535, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 23, i16 n <= 767, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 95 terms through n = 9655 (2026-11-01)
- * Helpers:   build_primes_upto
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-22)
+ * Helpers:   build_primes_upto, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
@@ -21,6 +21,7 @@
 #include <stdbool.h>
 #include <stdlib.h>
 #include "../utils/build_primes_upto.h"
+#include "../utils/next_prime.h"
 
 static uint64_t *prime_list = NULL;
 static size_t prime_cnt   = 0;
@@ -63,7 +64,7 @@ seq_t a(idx_t n) {
             }
             /* Next prime after p is stored at i+1. Since primes were built
              * to a large limit, the next prime surely exists. */
-            uint64_t next = prime_list[i + 1];
+            uint64_t next = next_prime(p);
             /* Multiply prod by next^exp */
             for (int j = 0; j < exp; ++j) {
                 prod *= (seq_t)next;
@@ -73,9 +74,8 @@ seq_t a(idx_t n) {
 
     /* If a factor larger than sqrt(n) remains, it is a prime. */
     if (rem > 1) {
-        size_t idx = prime_index(rem);
-        uint64_t next = prime_list[idx + 1];  /* guaranteed to exist */
-        prod *= (seq_t)next;
+        /* the next prime, which can be past the table (19997 -> 20011) */
+        prod *= (seq_t)next_prime((uint64_t)rem);
     }
 
     /* Now prod = A003961(n). Compute a(n). */

@@ -10,7 +10,7 @@
  *            Indexing starts at 1
  * Range:     u8 none, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 375 (2026-11-03)
+ * Validated: full, pass, 394 terms through n = 394 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(2k) = 2*k*(3*k-1), a(2k+1) = (2*k+1)*(6*k+1) for k >= 0
  * Range:     u8 n <= 10, u16 n <= 148, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 66 terms through n = 986 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

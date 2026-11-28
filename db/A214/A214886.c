@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth prime of the form k^3-2*k^2-1 (k>0)
  * Range:     u8 n <= 1, u16 n <= 8, u32 n <= 179, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 48 terms through n = 893 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

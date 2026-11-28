@@ -8,7 +8,7 @@
  *            a(3)=2, a(4)=8, a(5)=20. Index offset is 2
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 23, u64 n <= 44, u128 n <= 86,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 176 (2026-11-03)
+ * Validated: full, pass, 199 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

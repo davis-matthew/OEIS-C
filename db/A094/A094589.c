@@ -8,7 +8,7 @@
  *            A094589)
  * Range:     u8 n <= 24, u16 n <= 370, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9382 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -68,7 +68,7 @@ seq_t a(idx_t n)
     for (idx_t m = max_computed + 1; m <= n; ++m) {
         seq_t threshold = (seq_t)(m - 1);     /* we need largest a(k) <= m-1           */
         /* advance kptr while the next stored term is still <= threshold */
-        while ((size_t)(kptr + 1) <= (size_t)max_computed &&
+        while ((size_t)(kptr + 1) < (size_t)m &&   /* every term found so far */
                seq[(size_t)(kptr + 1)] <= threshold)
             ++kptr;
 

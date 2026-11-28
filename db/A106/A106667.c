@@ -7,9 +7,9 @@
  * Keywords:  easy, sign, less
  * Formula:   a(n) = 1 if prime(n)+2 is prime, * -1 if prime(n)+2 is
  *            semiprime, * 0 otherwise * (OEIS A106667)
- * Range:     i8 n <= 30, i16 n <= 3529, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 30, i16 n <= 3512, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 9711 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_trial, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

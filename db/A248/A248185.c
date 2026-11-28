@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = ceil(sqrt(2*t*(t+1))) - 1 with t = n+1 (smallest m with
  *            A248183(m+1) >= n+1), found by integer binary search
- * Range:     u8 n <= 9, u16 n <= 205, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 179, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 82 terms through n = 910 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

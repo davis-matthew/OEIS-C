@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} ( C(n,k) / (n‑k+1) ) * C(n+4k‑1 , n‑k)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 24, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 933 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

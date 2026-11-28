@@ -9,9 +9,9 @@
  *            (n*(n‑7)) This recurrence is exact and is used for both 64‑bit
  *            and arbitrary‑precision builds. For 64‑bit seq_t the
  *            intermediate calculations are performed with signed __int1...
- * Range:     i8 n <= 9, i16 n <= 13, i32 n <= 22, i64 n <= 38, i128 n <= 70,
+ * Range:     i8 n <= 9, i16 n <= 13, i32 n <= 22, i64 n <= 38, i128 n <= 65,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1592 (2026-11-01)
+ * Validated: full, pass, 1671 terms through n = 1670 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            a(10)=8 a(11)=4 a(12)=5 a(13)=1 a(14)=1 a(15)=5 a(16)=8 a(17)=8
  * Range:     u8 n <= 1000, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 144 terms through n = 917 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

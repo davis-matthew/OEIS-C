@@ -7,8 +7,8 @@
  * Keywords:  nonn, tabf
  * Formula:   not stated
  * Range:     u8 n <= 19, u16 n <= 51, u32 n <= 153, u64 n <= 529,
- *            u128 n <= 2184, big any n
- * Validated: standard, pass, 71 terms through n = 9835 (2026-11-03)
+ *            u128 n <= 2184, big n <= 14741
+ * Validated: full, timeout, 14742 terms through n = 14741 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

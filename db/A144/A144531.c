@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 169, u16 n <= 4951, u32 n <= 4951, u64 n <= 4951,
  *            u128 n <= 4951, big any n
- * Validated: standard, pass, 96 terms through n = 4715 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4951 (2026-11-22)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -76,12 +76,12 @@ seq_t a(idx_t n) {
     unsigned long long c = pos + 2;          /* column (>=2) */
 
     /* compute the triangle entry */
+    /* the least number with a prime of m and a prime of c: a common prime,
+       or the smallest prime of each multiplied, whichever is smaller (the
+       old code took the common prime whenever there was one: 7 where 2*3
+       = 6 is smaller) */
     uint64_t g = gcd_u64(m, c);
-    if (g > 1) {
-        return (seq_t)spf_uint64(g);
-    } else {
-        seq_t spf_m = (seq_t)spf_uint64(m);
-        seq_t spf_c = (seq_t)spf_uint64(c);
-        return spf_m * spf_c;
-    }
+    uint64_t best = spf_uint64(m) * spf_uint64(c);
+    if (g > 1 && spf_uint64(g) < best) best = spf_uint64(g);
+    return (seq_t)best;
 }

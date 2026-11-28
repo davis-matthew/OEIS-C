@@ -7,9 +7,9 @@
  * Formula:   a(n) = #{k : 1 <= k <= n, A091732(k) = A091732(n)}, where
  *            A091732(n) = Product_{p^e||n} Product_{bits 2^j of e} (p^(2^j) -
  *            1)
- * Range:     u8 n <= 312, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9234 (2026-11-10)
+ * Range:     u8 n <= 262, u16 n <= 51708, u32 n <= 52142, u64 n <= 52125,
+ *            u128 n <= 51783, big n <= 34138
+ * Validated: full, timeout, 34138 terms through n = 34138 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

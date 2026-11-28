@@ -8,7 +8,7 @@
  *            inverse of A122111)
  * Range:     i8 n <= 18, i16 n <= 52, i32 n <= 130, i64 n <= 310,
  *            i128 n <= 718, big any n
- * Validated: standard, pass, 77 terms through n = 9428 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, mem, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

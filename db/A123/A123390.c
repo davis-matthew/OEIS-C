@@ -12,7 +12,7 @@
  *            the row r such that the cumulative number of terms up...
  * Range:     u8 n <= 502, u16 n <= 19995, u32 n <= 19995, u64 n <= 19995,
  *            u128 n <= 19995, big any n
- * Validated: standard, pass, 97 terms through n = 9973 (2026-11-01)
+ * Validated: full, pass, 19995 terms through n = 19995 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

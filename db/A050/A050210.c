@@ -6,65 +6,41 @@
  *
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, tabl, easy, changed
- * Formula:   not stated
- * Range:     u8 n <= 50, u16 n <= 124, u32 n <= 440, u64 n <= 1370,
+ * Formula:   greedy Egyptian fraction of k/r (row r, k = 1..r-1); a = its last
+ *            (largest) denominator, computed exactly
+ * Range:     u8 n <= 53, u16 n <= 124, u32 n <= 440, u64 n <= 1370,
  *            u128 n <= 1370, big any n
- * Validated: standard, pass, 94 terms through n = 9646 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 10011 terms through n = 10012 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Computes a(n): largest denominator that occurs in the greedy Egyptian
-   fraction representation of the n‑th entry of the triangle
-   1/2, 1/3, 2/3, 1/4, 2/4, 3/4, … .
-   Indexing starts at n=2 for the first entry (1/2). */
-
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static inline seq_t egyptian_largest_denom(seq_t num, seq_t den) {
-    seq_t largest = 0;
-    /* work with a/ b  (a,b > 0) */
-    seq_t a = num;
-    seq_t b = den;
-    while (a != 0) {
-        /* d = ceil(b / a) */
-        seq_t d = (b + a - 1) / a;
-        if (d > largest) largest = d;
-
-        /* remainder: a' = a*d - b ;  b' = b*d */
-        seq_t new_a = a * d - b;
-        seq_t new_b = b * d;
-        if (new_a == 0) break;          /* exact match, done */
-
-        /* reduce the fraction */
-        seq_t g = gcd(new_a, new_b);
-        new_a /= g;
-        new_b /= g;
-
-        a = new_a;
-        b = new_b;
+seq_t a(idx_t n)
+{
+    uint64_t m = (uint64_t)n - 2, r = 2;
+    while (r * (r - 1) / 2 <= m) r++;
+    uint64_t k = (uint64_t)n - 1 - (r - 1) * (r - 2) / 2;
+    bn A = {0}, B = {0}, d = {0}, t = {0}, g = {0}, q = {0};
+    bn_set_u64(&A, k); bn_set_u64(&B, r);
+    bn_gcd(&g, &A, &B);
+    bn_divmod(&q, NULL, &A, &g); bn_copy(&A, &q);
+    bn_divmod(&q, NULL, &B, &g); bn_copy(&B, &q);
+    for (;;) {
+        bn_add(&t, &B, &A); bn_sub_u64(&t, 1);
+        bn_divmod(&d, NULL, &t, &A);            /* d = ceil(B/A) */
+        bn_mul(&t, &A, &d); bn_sub(&t, &t, &B); /* A' = A d - B */
+        if (bn_is_zero(&t)) break;
+        bn_mul(&B, &B, &d);                     /* B' = B d */
+        bn_gcd(&g, &t, &B);
+        bn_divmod(&A, NULL, &t, &g);
+        bn_divmod(&q, NULL, &B, &g); bn_copy(&B, &q);
     }
-    return largest;
-}
-
-seq_t a(idx_t n) {
-    if (n < 2) return 0;           /* indices below the offset are irrelevant */
-
-    /* Find the row r such that T_{r-1} <= n-2 < T_r, where
-       T_k = k*(k-1)/2 is the triangular number. */
-    idx_t m = n - 2;               /* shift so that row 2 begins at 1 */
-    idx_t r = 2;
-    while ((unsigned __int128)r * (r - 1) / 2 <= m) r++;
-    /* r is now the row number (>=2) */
-
-    /* Number of entries before this row */
-    idx_t prev = (unsigned __int128)(r - 1) * (r - 2) / 2;
-    /* Position k within the row (1-based) */
-    idx_t k = n - 1 - prev;        /* 1 <= k < r */
-
-    /* The fraction is k / r.  Compute the largest denominator. */
-    return egyptian_largest_denom((seq_t)k, (seq_t)r);
+    seq_t v = bn_to_seq(&d);
+    bn_free(&A); bn_free(&B); bn_free(&d); bn_free(&t); bn_free(&g); bn_free(&q);
+    return v;
 }

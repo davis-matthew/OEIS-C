@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of q^n in ( Σ_{k≥1} k·q^{k²} )⁴ where the sum
  *            is over positive integers k
  * Range:     u8 n <= 27, u16 n <= 149, u32 n <= 5669, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 8501 (2026-11-03)
+ *            u128 n <= 10000, big n <= 9914
+ * Validated: full, timeout, 9915 terms through n = 9914 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 2*b(n) if n is even, 1 + 2*b(n) if n is odd, where b(n) =
  *            floor(n/2) - floor((n+1)/6)
- * Range:     u8 n <= 257, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 84 terms through n = 996 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

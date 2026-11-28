@@ -8,7 +8,7 @@
  * Formula:   a(0)=a(1)=1; a(2n)=a(2n-1)+1; a(2n+1)=a(2n)+a(2n-2)
  * Range:     u8 n <= 20, u16 n <= 42, u32 n <= 88, u64 n <= 180,
  *            u128 n <= 366, big any n
- * Validated: standard, pass, 65 terms through n = 9438 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

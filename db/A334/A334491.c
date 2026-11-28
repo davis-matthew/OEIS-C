@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{d|n} gcd(d, sigma(d))
  * Range:     u8 n <= 23, u16 n <= 83, u32 n <= 239, u64 n <= 839,
  *            u128 n <= 2519, big any n
- * Validated: standard, pass, 94 terms through n = 9338 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

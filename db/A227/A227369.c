@@ -10,7 +10,7 @@
  *            the run-length definition of A227183
  * Range:     u8 n <= 20, u16 n <= 72, u32 n <= 132, u64 n <= 132,
  *            u128 n <= 132, big any n
- * Validated: standard, pass, 69 terms through n = 127 (2026-11-07)
+ * Validated: full, pass, 133 terms through n = 132 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy, nice
  * Formula:   a(n) = d(n) for odd n, a(n) = [3*d(n)+sigma(n/2)-d(n/2)]/2 for
  *            even n
- * Range:     u8 n <= 335, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 167, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 103 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

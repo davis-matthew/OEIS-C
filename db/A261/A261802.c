@@ -9,7 +9,7 @@
  * Formula:   a(n) = Sum_{k>=0} (1/2)^(k+1) * binomial(n-1+10*k, n)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 8, u64 n <= 16, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 847 (2026-11-03)
+ * Validated: full, pass, 851 terms through n = 850 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   U(n) = A240830(n - A240830(n-1)), where A240830(n)=1 for n<=7
  *            and A240830(n) = Sum_{i=0..6} A240830(n-i-A240830(n-i-1))
  *            otherwise
- * Range:     u8 n <= 921, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 292, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 115 terms through n = 9555 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

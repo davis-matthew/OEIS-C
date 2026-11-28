@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of solutions (a,b,c) with a,b≥0, c∈ℤ such that *
  *            T_a + b(b+1) + 2c² = n, where T_a = a(a+1)/2. * Solutions with
  *            c≠0 are counted twice (for ±c)
- * Range:     u8 n <= 379, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
+ * Range:     u8 n <= 224, u16 n <= 2500, u32 n <= 2500, u64 n <= 2500,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 92 terms through n = 2455 (2026-11-03)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (64*n^4 - 320*n^3 + 716*n^2 - 1060*n + 1107) / 3 for n >
  *            2, with a(2) = 37. (Offset 2)
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 94, u64 n <= 99, u128 n <= 99,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 91, u64 n <= 99, u128 n <= 99,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 99 (2026-11-01)
+ * Validated: full, pass, 98 terms through n = 99 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

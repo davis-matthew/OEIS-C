@@ -8,9 +8,9 @@
  * Formula:   a(n) = A326127(n) / gcd(A326128(n), |A326127(n)|), where
  *            A326128(n) = n - A007913(n), A326127(n) = sigma(n) - A007913(n)
  *            - n; a(6) = 0
- * Range:     i8 n <= 107, i16 n <= 14399, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 89, i16 n <= 12599, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 100 terms through n = 7588 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

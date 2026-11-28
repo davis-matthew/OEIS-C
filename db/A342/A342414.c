@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = A003415(n) / gcd(phi(n), A003415(n))
- * Range:     u8 n <= 95, u16 n <= 12500, u32 n <= 12500, u64 n <= 12500,
+ * Range:     u8 n <= 95, u16 n <= 12287, u32 n <= 12500, u64 n <= 12500,
  *            u128 n <= 12500, big any n
- * Validated: standard, pass, 112 terms through n = 9286 (2026-11-01)
+ * Validated: full, pass, 12500 terms through n = 12500 (2026-11-20)
  * Helpers:   factor_u64, gcd, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

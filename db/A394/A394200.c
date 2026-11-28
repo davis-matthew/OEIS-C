@@ -7,8 +7,8 @@
  * Formula:   computed by dynamic programming for the expansion of ∏_{k≥1} (1
  *            + x^{k(k+2)}) / (1 - x^{k(k+2)})
  * Range:     u8 n <= 76, u16 n <= 234, u32 n <= 878, u64 n <= 4033,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9076 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5245
+ * Validated: full, timeout, 5246 terms through n = 5245 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

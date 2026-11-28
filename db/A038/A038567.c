@@ -9,9 +9,9 @@
  *            where φ is Euler's totient function. This is the denominator of
  *            the n‑th fraction (0‑based) in the canonical bijection between
  *            ℕ⁺ and reduced rationals ≤1
- * Range:     u8 n <= 688, u16 n <= 99999, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 241, u16 n <= 65405, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 94 terms through n = 9835 (2026-11-03)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   mem, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

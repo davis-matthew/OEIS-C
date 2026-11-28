@@ -7,7 +7,7 @@
  * Formula:   a(n) = (3^n - n)*(n-1) - 2^n*(n-2) (OEIS A189826)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 17, u64 n <= 37, u128 n <= 76,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 887 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

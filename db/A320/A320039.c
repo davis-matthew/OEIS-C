@@ -10,7 +10,7 @@
  *            run of identical bits. Example: n = 6 (110₂) → 11101₂ = 29
  * Range:     u8 n <= 17, u16 n <= 297, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 9399 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ilog2_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

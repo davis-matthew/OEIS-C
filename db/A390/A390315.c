@@ -10,7 +10,7 @@
  *            E_{m+k}(3/4)^k < 0, where E = 3*(f(k+1)-4f(k)/3) in {-1,0,1}
  * Range:     u8 n <= 104, u16 n <= 10120, u32 n <= 10120, u64 n <= 10120,
  *            u128 n <= 10120, big any n
- * Validated: standard, pass, 92 terms through n = 7808 (2026-11-10)
+ * Validated: full, pass, 10120 terms through n = 10120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

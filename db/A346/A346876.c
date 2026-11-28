@@ -11,7 +11,7 @@
  *            m of this triangle has length 2^p-1
  * Range:     u8 n <= 10, u16 n <= 168, u32 n <= 8359, u64 n <= 8359,
  *            u128 n <= 8359, big any n
- * Validated: standard, pass, 91 terms through n = 7823 (2026-11-10)
+ * Validated: full, pass, 8359 terms through n = 8359 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

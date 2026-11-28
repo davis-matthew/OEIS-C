@@ -12,7 +12,7 @@
  *            recurrence, a(1)=1, a(2)=132, …, a(9)=1562998915785444034816)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 8, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 95 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

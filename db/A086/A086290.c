@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = minimal positive exponent in the prime factorization * of
  *            the n-th 7‑smooth number (with a(1)=0 for the number 1)
- * Range:     u8 n <= 76, u16 n <= 806, u32 n <= 9465, u64 n <= 10000,
+ * Range:     u8 n <= 76, u16 n <= 612, u32 n <= 7877, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9466 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

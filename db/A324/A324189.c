@@ -7,9 +7,9 @@
  * Formula:   a(n) = A324122(A163511(n)), where A324122(m) = sigma(m) -
  *            gcd(m*d(m), sigma(m)); a(0)=0. A163511(n) is built already
  *            factored, so sigma and d come from its prime exponents
- * Range:     u8 n <= 17, u16 n <= 257, u32 n <= 8205, u64 n <= 16383,
+ * Range:     u8 n <= 17, u16 n <= 132, u32 n <= 4110, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 93 terms through n = 9636 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16383 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

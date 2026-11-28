@@ -9,7 +9,7 @@
  * Formula:   a(n) = denominator(1 - Product_{k=2..n} k/(Fib(k+2)-1))
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 12, u64 n <= 17, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

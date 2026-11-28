@@ -8,7 +8,7 @@
  *            as p + q where p is prime and q is a 4‑almost prime (Ω(q)=4)
  * Range:     u8 n <= 65, u16 n <= 196, u32 n <= 196, u64 n <= 196,
  *            u128 n <= 196, big any n
- * Validated: standard, pass, 81 terms through n = 190 (2026-11-03)
+ * Validated: full, pass, 195 terms through n = 196 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

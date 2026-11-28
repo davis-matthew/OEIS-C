@@ -12,7 +12,7 @@
  *            * by rows. Special cases: T(0,0)=1 and T(n,n)=n^n
  * Range:     u8 n <= 13, u16 n <= 27, u32 n <= 64, u64 n <= 151,
  *            u128 n <= 404, big any n
- * Validated: standard, pass, 61 terms through n = 1238 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

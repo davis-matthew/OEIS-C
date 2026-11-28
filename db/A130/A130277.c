@@ -8,9 +8,9 @@
  * Formula:   a(n) = A000005(row) if (row % column == 0) else 0, where
  *            (row,column) are the coordinates of n in the triangle read by
  *            rows
- * Range:     u8 n <= 191, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 136, u16 n <= 1275, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 121 terms through n = 941 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

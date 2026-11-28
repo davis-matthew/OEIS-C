@@ -11,7 +11,7 @@
  *            Sum_{k=1..t-1} c_h(k)*R_{h+1}(t-k), R_{h+1}(1)...
  * Range:     u8 n <= 13, u16 n <= 18, u32 n <= 33, u64 n <= 67, u128 n <= 139,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 4403 (2026-11-03)
+ * Validated: full, pass, 4434 terms through n = 4442 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

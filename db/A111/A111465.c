@@ -6,97 +6,48 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
- * Formula:   a(1) = 1; a(n+1) = a(n)/T(n+1) if T(n+1) divides a(n), a(n+1) =
- *            a(n)*T(n+1) otherwise; T(k) = k*(k+1)/2
- * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 15, u64 n <= 41, u128 n <= 64,
+ * Formula:   a(1) = 1; a(n+1) = a(n)/T(n+1) if T(n+1) | a(n), else a(n) T(n+1), T(m) = m(m+1)/2
+ *            (kept as prime exponents)
+ * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 15, u64 n <= 41, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 954 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-25)
+ * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdlib.h>
 #include <stdint.h>
-#include <stdalign.h>
-#include "../utils/mem.h"
+#include <stdlib.h>
 
-/* helper to allocate an array of seq_t that works in both C and C++ */
-static inline seq_t *seq_malloc(idx_t n)
+static uint32_t *E = NULL;
+static uint64_t ecap = 0, done = 1;
+
+static void need(uint64_t m)
 {
-#ifdef __cplusplus
-    return mem_new(seq_t, n);
-#else
-    return (seq_t *)malloc(n * sizeof(seq_t));
-#endif
+    if (m < ecap) return;
+    uint64_t nc = ecap ? ecap : 1024;
+    while (nc <= m) nc *= 2;
+    E = (uint32_t *)realloc(E, nc * sizeof(uint32_t));
+    for (uint64_t i = ecap; i < nc; i++) E[i] = 0;
+    ecap = nc;
 }
 
-static inline seq_t *seq_realloc(seq_t *p, idx_t n)
-{
-#ifdef __cplusplus
-    return mem_resize(seq_t, p, n);
-#else
-    return (seq_t *)realloc(p, n * sizeof(seq_t));
-#endif
-}
-
-/* Helper: safe multiplication using 128‑bit intermediate when
-   available and seq_t is a built‑in integer.  For arbitrary‑precision
-   types the plain * operator is used. */
-static inline seq_t mul128(seq_t a, seq_t b)
-{
-#if defined(__SIZEOF_INT128__) && !defined(__cplusplus)
-    return (seq_t)((unsigned __int128)(unsigned long long)a * b);
-#else
-    return a * b;
-#endif
-}
-
+/* products only: exact mod 2^w in fixed widths */
 seq_t a(idx_t n)
 {
-    /* Memoised table: cache[0] = a(1) */
-    static seq_t *cache = NULL;
-    static idx_t cache_size = 0; /* number of terms stored (a(1)..a(cache_size)) */
-    static size_t cache_cap  = 0; /* allocated capacity in seq_t elements */
-
-    if (n == 0)            /* undefined, return 0 for safety */
-        return (seq_t)0;
-
-    /* first call: initialise cache with a(1) */
-    if (cache == NULL) {
-        cache_cap  = (size_t)(n > 4 ? n : 4);
-        cache      = seq_malloc(cache_cap);
-        if (cache == NULL)
-            exit(EXIT_FAILURE);
-        cache[0] = (seq_t)1;   /* a(1) */
-        cache_size = 1;
+    uint64_t N = (uint64_t)n;
+    if (N < done) { for (uint64_t i = 0; i < ecap; i++) E[i] = 0; done = 1; }
+    need(N + 2);
+    for (; done < N; done++) {
+        uint64_t m = (done + 1) * (done + 2) / 2, pr[64], ex[64];
+        int c = 0, divides = 1;
+        for (uint64_t p = 2; p * p <= m; p++)
+            if (m % p == 0) { pr[c] = p; ex[c] = 0; while (m % p == 0) { m /= p; ex[c]++; } c++; }
+        if (m > 1) { pr[c] = m; ex[c] = 1; c++; }
+        for (int k = 0; k < c; k++) if (E[pr[k]] < ex[k]) divides = 0;
+        for (int k = 0; k < c; k++) E[pr[k]] = divides ? E[pr[k]] - (uint32_t)ex[k] : E[pr[k]] + (uint32_t)ex[k];
     }
-
-    /* grow capacity if necessary */
-    if (n > (idx_t)cache_cap) {
-        size_t new_cap = cache_cap ? cache_cap * 2 : 4;
-        if (new_cap < (size_t)n) new_cap = (size_t)n;
-        seq_t *tmp = seq_realloc(cache, new_cap);
-        if (tmp == NULL)
-            exit(EXIT_FAILURE);
-        cache = tmp;
-        cache_cap = new_cap;
-    }
-
-    /* compute missing terms up to n */
-    if (n > cache_size) {
-        for (idx_t k = cache_size + 1; k <= n; ++k) {
-            seq_t prev = cache[k - 2];                     /* a(k-1)   */
-            idx_t tri_idx = k * (k + 1) / 2;               /* T(k)     */
-            seq_t tri = (seq_t)tri_idx;                    /* cast to seq_t */
-
-            if ((prev % tri) == 0)
-                cache[k - 1] = prev / tri;                 /* a(k) = a(k-1)/T(k) */
-            else
-                cache[k - 1] = mul128(prev, tri);         /* a(k) = a(k-1)*T(k) */
-        }
-        cache_size = n;
-    }
-
-    return cache[n - 1];
+    seq_t v = 1;
+    for (uint64_t p = 2; p < ecap; p++) for (uint32_t j = 0; j < E[p]; j++) v *= (seq_t)p;
+    return v;
 }

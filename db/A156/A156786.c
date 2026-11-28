@@ -13,7 +13,7 @@
  *            L(r,0)=L(r,r)=(-1)^r
  * Range:     i8 n <= 15, i16 n <= 36, i32 n <= 79, i64 n <= 211,
  *            i128 n <= 563, big any n
- * Validated: standard, pass, 64 terms through n = 4773 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

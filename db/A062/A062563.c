@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=1..n} d(k) * mu(k) (OEIS A062563)
  * Range:     i8 n <= 1105, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 9156 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

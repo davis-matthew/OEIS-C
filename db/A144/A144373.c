@@ -7,7 +7,7 @@
  * Formula:   a(1..9)=1; for n>=10, a(n)=∑_{d|(n-9)} a(d)*a((n-9)/d)
  * Range:     u8 n <= 59, u16 n <= 128, u32 n <= 272, u64 n <= 560,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 87 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

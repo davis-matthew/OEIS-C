@@ -6,9 +6,9 @@
  * Keywords:  sign, easy
  * Formula:   a(0)=1; for n>0, a(n)=-(10/n) * Σ_{k=1..n} sigma(k) * a(n‑k)
  *            where sigma(k) is the sum of divisors function
- * Range:     i8 n <= 4, i16 n <= 34, i32 n <= 1653, i64 n <= 10000,
+ * Range:     i8 n <= 4, i16 n <= 34, i32 n <= 584, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 7575 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = exponent of 4 in the n-th smallest integer of the form
  *            4^i * 6^j (i,j ≥ 0). The sequence starts
  *            0,1,0,2,1,0,3,2,1,0,4,3,2,1,5,0,4,3,2,6,1,5,0,4,
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9126 (2026-11-01)
+ * Range:     u8 n <= 9033, u16 n <= 9023, u32 n <= 9001, u64 n <= 9066,
+ *            u128 n <= 9045, big n <= 9013
+ * Validated: full, timeout, 9013 terms through n = 9013 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

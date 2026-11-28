@@ -8,7 +8,7 @@
  *            mod 4 != 0] and A353627(n) = [odd part of n is squarefree]
  * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
  *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 141 terms through n = 9132 (2026-11-10)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

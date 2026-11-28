@@ -8,7 +8,7 @@
  *            appears m⁴ times in the sequence)
  * Range:     u8 n <= 15333, u16 n <= 15333, u32 n <= 15333, u64 n <= 15333,
  *            u128 n <= 15333, big any n
- * Validated: standard, pass, 103 terms through n = 9785 (2026-11-01)
+ * Validated: full, pass, 15333 terms through n = 15333 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

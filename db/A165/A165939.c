@@ -11,7 +11,7 @@
  *            – 231⋅a(n-10), with an additional +1 for n==10 because N​(10)=1
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 14, u128 n <= 28,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 483 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

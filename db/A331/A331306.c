@@ -10,7 +10,7 @@
  *            value A285732(i)); computed by hashing
  * Range:     u8 n <= 376, u16 n <= 25425, u32 n <= 25425, u64 n <= 25425,
  *            u128 n <= 25425, big any n
- * Validated: standard, pass, 116 terms through n = 9974 (2026-11-08)
+ * Validated: full, pass, 25425 terms through n = 25425 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = floor(n*(n+5)*(n^2 + 9*n + 22) / (2*(3*n^2 + 29*n + 72)))
- * Range:     u8 n <= 1, u16 n <= 12, u32 n <= 476, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 12, u32 n <= 252, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9877 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

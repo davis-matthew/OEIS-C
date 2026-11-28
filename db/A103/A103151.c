@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of representations 2n+1 = 2p + q where p and q are
  *            odd primes (OEIS A103151)
- * Range:     u8 n <= 440, u16 n <= 10777, u32 n <= 10777, u64 n <= 10777,
+ * Range:     u8 n <= 130, u16 n <= 10777, u32 n <= 10777, u64 n <= 10777,
  *            u128 n <= 10777, big any n
- * Validated: standard, pass, 111 terms through n = 9378 (2026-11-03)
+ * Validated: full, pass, 10777 terms through n = 10777 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

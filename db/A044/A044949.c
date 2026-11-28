@@ -7,7 +7,7 @@
  * Formula:   Number of runs of odd length in the base‑9 representation of n
  * Range:     u8 n <= 66430, u16 n <= 66430, u32 n <= 66430, u64 n <= 66430,
  *            u128 n <= 66430, big any n
- * Validated: standard, pass, 121 terms through n = 9026 (2026-11-01)
+ * Validated: full, pass, 66430 terms through n = 66430 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(n) = A324213(n) - A034444(n), where A324213(n) =
  *            #{0<=k<=sigma(n): gcd(n-k, 2n-sigma(n)) = 1} (computed as
  *            gcd(|n-i|, |sigma(n)-i-n|) over i) and A034444(n) = 2^omega(n)
- * Range:     i8 n <= 59, i16 n <= 14399, i32 n <= 20000, i64 n <= 20000,
- *            i128 n <= 20000, big any n
- * Validated: standard, pass, 105 terms through n = 9945 (2026-11-08)
+ * Range:     i8 n <= 59, i16 n <= 9239, i32 n <= 20000, i64 n <= 20000,
+ *            i128 n <= 20000, big n <= 18051
+ * Validated: full, timeout, 18051 terms through n = 18051 (2026-11-20)
  * Helpers:   gcd, omega
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

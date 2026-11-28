@@ -7,9 +7,9 @@
  * Formula:   a(n) = position of the n-th 0 in A289025, the fixed point of
  *            00->0010, 01->010, 10->001 starting with 00 (computed by
  *            iterating the substitution and listing the zero positions)
- * Range:     u8 n <= 181, u16 n <= 24970, u32 n <= 24970, u64 n <= 24970,
- *            u128 n <= 24970, big any n
- * Validated: standard, pass, 82 terms through n = 9998 (2026-11-08)
+ * Range:     u8 n <= 181, u16 n <= 24409, u32 n <= 24409, u64 n <= 24409,
+ *            u128 n <= 24409, big any n
+ * Validated: full, pass, 24409 terms through n = 24409 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

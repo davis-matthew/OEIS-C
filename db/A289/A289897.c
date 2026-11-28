@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{k=1..n} A000085(k)
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 47 (2026-11-03)
+ * Validated: full, pass, 50 terms through n = 50 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = #{ m ≤ n : L(m) = L(n) }, where L(m) is the largest
  *            prime‑power dividing m (A034699)
- * Range:     u8 n <= 943, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9182 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

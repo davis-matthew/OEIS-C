@@ -7,9 +7,9 @@
  * Formula:   a(n) = A256249(n-1) + A256249(n) for n >= 1, a(0) = 0, where
  *            A256249(n) = n*(n+2) - (2*(4^L-1)/3 + 2^(L+1)*(n-2^L+1)), L =
  *            floor(log2 n)
- * Range:     u8 n <= 15, u16 n <= 359, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9378 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   a(n) = (4*n*(n+1) + c(n)) / 5 where c(n) = 5, if n % 5 == 0 or 4
  *            -3, if n % 5 == 1 or 3 1, if n % 5 == 2 The sequence is: 1, 1,
  *            5, 9, 17, 25,
- * Range:     u8 n <= 7, u16 n <= 192, u32 n <= 1024, u64 n <= 1024,
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 65 terms through n = 1011 (2026-11-01)
+ * Validated: full, pass, 1025 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

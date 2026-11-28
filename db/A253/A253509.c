@@ -9,9 +9,9 @@
  * Formula:   a(n) = (n^5 + 11 n^4 + 97 n^3 + 3661 n^2 - 3002 n - 5880) / 6
  *            (valid for all n ≥ 1; the first 12 terms are hard‑coded because
  *            the polynomial only holds for n > 12)
- * Range:     u8 none, u16 n <= 8, u32 n <= 107, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 8, u32 n <= 82, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 209 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

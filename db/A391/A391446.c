@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with gcd(A381466(k-1),k) > 1, where
  *            A381466(0)=4, A381466(k)=A381466(k-1)+k if gcd(A381466(k-1),k)=1
  *            else k/gcd(A381466(k-1),k); computed by iterating the recurrence
- * Range:     u8 n <= 29, u16 n <= 7247, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 29, u16 n <= 6900, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 75 terms through n = 9420 (2026-11-10)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

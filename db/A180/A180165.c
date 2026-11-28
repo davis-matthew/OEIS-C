@@ -12,7 +12,7 @@
  *            and f_s is the sequence defined by f_s(...
  * Range:     u8 n <= 32, u16 n <= 72, u32 n <= 164, u64 n <= 424,
  *            u128 n <= 1114, big any n
- * Validated: standard, pass, 82 terms through n = 8933 (2026-11-01)
+ * Validated: full, pass, 19900 terms through n = 19900 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

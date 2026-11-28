@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n if n mod 3 = 0, 1 if n mod 3 = 2, floor((n-2)/2)
  *            otherwise (offset = 2)
- * Range:     u8 n <= 257, u16 n <= 5002, u32 n <= 5002, u64 n <= 5002,
+ * Range:     u8 n <= 255, u16 n <= 5002, u32 n <= 5002, u64 n <= 5002,
  *            u128 n <= 5002, big any n
- * Validated: standard, pass, 98 terms through n = 4774 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5002 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

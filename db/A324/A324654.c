@@ -9,7 +9,7 @@
  *            n); sigma is multiplicative so it is built from the same digits
  * Range:     i8 n <= 16, i16 n <= 58, i32 n <= 388, i64 n <= 2302,
  *            i128 n <= 2310, big any n
- * Validated: standard, pass, 85 terms through n = 2225 (2026-11-08)
+ * Validated: full, pass, 2311 terms through n = 2310 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            replaces e_i by h_i. So each phase adds B ste...
  * Range:     u8 n <= 91, u16 n <= 235, u32 n <= 547, u64 n <= 1251,
  *            u128 n <= 2907, big any n
- * Validated: standard, pass, 121 terms through n = 9941 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

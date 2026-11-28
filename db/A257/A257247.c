@@ -11,7 +11,7 @@
  *            + lpf(A256393(2m))
  * Range:     u8 n <= 68, u16 n <= 289, u32 n <= 289, u64 n <= 289,
  *            u128 n <= 289, big any n
- * Validated: standard, pass, 85 terms through n = 284 (2026-11-07)
+ * Validated: full, pass, 289 terms through n = 289 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

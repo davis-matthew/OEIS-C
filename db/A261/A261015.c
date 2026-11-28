@@ -12,7 +12,7 @@
  *            2ⁿ, so a is produced row‑by‑row
  * Range:     u8 n <= 1027, u16 n <= 65534, u32 n <= 65534, u64 n <= 65534,
  *            u128 n <= 65534, big any n
- * Validated: standard, pass, 101 terms through n = 9676 (2026-11-03)
+ * Validated: full, pass, 65534 terms through n = 65534 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

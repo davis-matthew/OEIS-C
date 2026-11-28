@@ -10,7 +10,7 @@
  *            (Sum_{m>=0} (-1)^m (2m+1) x^(m(m+1)/2))^8
  * Range:     i8 n <= 2, i16 n <= 7, i32 n <= 46, i64 n <= 2562,
  *            i128 n <= 16091, big any n
- * Validated: standard, pass, 46 terms through n = 9968 (2026-11-03)
+ * Validated: full, pass, 16091 terms through n = 16091 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

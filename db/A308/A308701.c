@@ -10,7 +10,7 @@
  *            antidiagonals with n ascending on each diagonal
  * Range:     u8 n <= 17, u16 n <= 24, u32 n <= 40, u64 n <= 60, u128 n <= 111,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 1050 (2026-11-01)
+ * Validated: full, pass, 1431 terms through n = 1431 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

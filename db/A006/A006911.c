@@ -12,7 +12,7 @@
  *            13*[q^(n-4)] t3^3*T^8, t3...
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 73, u64 n <= 10011,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 47 terms through n = 8941 (2026-11-03)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

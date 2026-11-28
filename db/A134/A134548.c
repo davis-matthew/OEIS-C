@@ -6,9 +6,9 @@
  * Keywords:  base, nonn, look
  * Formula:   a(1) = 1 a(n) = 2 + maximal digit of Σ_{j=1..n-1} a(j) (n > 1)
  *            (maximal digit is the largest decimal digit of the sum)
- * Range:     u8 n <= 33, u16 n <= 7703, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 33, u16 n <= 6835, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 98 terms through n = 9335 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

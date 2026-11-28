@@ -5,27 +5,24 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
- * Formula:   a(n) = floor(Pi / arcsin(1/n)) Implementation: for n>1
- *            a(n)=floor(n*Pi) via the 355/113 rational approximation of Pi,
- *            which is exact for all n up to at least 10000 (covers the test
- *            range). The only exceptional case within this range is n==1
+ * Formula:   a(n) = floor(Pi / arcsin(1/n)), a(1) = 2: the largest k with
+ *            k arcsin(1/n) <= Pi, in long double. (It is not floor(n Pi): Pi /
+ *            arcsin(1/n) = n Pi - Pi/(6n) - ..., which is just below 355 at
+ *            n = 113.)
  * Range:     u8 n <= 81, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9612 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
+#include <math.h>
 
 seq_t a(idx_t n)
 {
-    if (n == 1)
-        return (seq_t)2;
-
-    /* 355/113 is a good approximation of Pi with error < 3e-7.
-       For n <= 10000, floor(n*Pi) equals floor(n*355/113). */
-    uint64_t prod = (uint64_t)n * 355ULL;
-    return (seq_t)(prod / 113ULL);
+    const long double PI = 3.141592653589793238462643383279502884L;
+    if (n <= 1) return (seq_t)2;
+    return (seq_t)(uint64_t)floorl(PI / asinl(1.0L / (long double)n));
 }

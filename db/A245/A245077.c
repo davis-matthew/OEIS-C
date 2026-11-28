@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor( log(2*n) / log(L(n)) ) where L(n) = the smallest
  *            prime p with 2*n - p prime
- * Range:     u8 n <= 1702, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 8950 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

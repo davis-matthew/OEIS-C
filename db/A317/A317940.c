@@ -10,9 +10,9 @@
  *            prime power with h(e)=2^e*f(p^e), h(0)=1, h(e) =
  *            (2^e*A046644(p^e) - Sum_{i=1}^{e-1} h(i)*h(e-i))/2,
  *            A046644(p^e)=2^(v_2(e!)+e)
- * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 16383, u64 n <= 65537,
+ * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 4095, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9522 (2026-11-08)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

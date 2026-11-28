@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nice, sign, tabf
  * Formula:   not stated
- * Range:     i8 n <= 42, i16 n <= 305, i32 n <= 1313, i64 n <= 1623,
+ * Range:     i8 n <= 42, i16 n <= 164, i32 n <= 640, i64 n <= 1623,
  *            i128 n <= 1623, big any n
- * Validated: standard, pass, 91 terms through n = 1416 (2026-11-03)
+ * Validated: full, pass, 1623 terms through n = 1623 (2026-11-20)
  * Helpers:   gcd_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

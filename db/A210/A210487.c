@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = minimum_{1 <= k < n} GPF(p_n^2 - p_k^2) Computed as
  *            min_{k} max( GPF(p_n - p_k), GPF(p_n + p_k) )
- * Range:     u8 n <= 55, u16 n <= 9019, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 55, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 9993 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

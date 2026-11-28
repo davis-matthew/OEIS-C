@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of maximal runs of 1-bits (in binary expansion of
  *            n) such that the length of run >= A000040(1 + the total number
  *            of zeros to the right of that run)
- * Range:     u8 n <= 8192, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 478, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 137 terms through n = 8118 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

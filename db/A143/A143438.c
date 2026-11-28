@@ -10,7 +10,7 @@
  *            memoised and can be called in any order
  * Range:     u8 n <= 18, u16 n <= 35, u32 n <= 68, u64 n <= 134,
  *            u128 n <= 265, big any n
- * Validated: standard, pass, 63 terms through n = 945 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

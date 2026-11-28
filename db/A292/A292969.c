@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Sum_{k=0..floor(n/4)} (-k)^(n-4*k)/(k! * (n-4*k)!)
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 12, i64 n <= 20, i128 n <= 33,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 476 (2026-11-03)
+ * Validated: full, pass, 488 terms through n = 487 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

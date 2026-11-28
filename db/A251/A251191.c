@@ -11,7 +11,7 @@
  *            among the * 8 columns
  * Range:     u8 none, u16 none, u32 n <= 5, u64 n <= 24, u128 n <= 136,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 124 (2026-11-01)
+ * Validated: full, pass, 136 terms through n = 136 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = \sum_{k\ge1} \left\lfloor \frac{p_n}{5^k}\right\rfloor
  *            where p_n is the n‑th prime. (v_5((p_n)!))
- * Range:     u8 n <= 54, u16 n <= 6676, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9239 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

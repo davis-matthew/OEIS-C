@@ -7,9 +7,9 @@
  * Formula:   a(n) = A003963(n) / A290103(n) A003963(n): product of the
  *            indices of the prime factors of n (with multiplicity)
  *            A290103(n): lcm of those indices
- * Range:     u8 n <= 3434, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 1618, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 136 terms through n = 9308 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

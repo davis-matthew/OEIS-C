@@ -10,7 +10,7 @@
  *            * 5 and 7, multiplied by 35
  * Range:     u8 n <= 3, u16 n <= 14, u32 n <= 66, u64 n <= 290,
  *            u128 n <= 1206, big any n
- * Validated: standard, pass, 48 terms through n = 9834 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

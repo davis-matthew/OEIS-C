@@ -9,7 +9,7 @@
  *            114, 1452, 4400, 3708, 720 are the second-order Eulerian numbers
  * Range:     u8 n <= 6, u16 n <= 7, u32 n <= 11, u64 n <= 17, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 437 (2026-11-01)
+ * Validated: full, pass, 436 terms through n = 440 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

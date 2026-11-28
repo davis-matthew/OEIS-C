@@ -8,9 +8,9 @@
  * Formula:   a(n) = RGS transform of f(n) = A046523(A276086(A276086(n)));
  *            computed by incremental first-appearance indexing of prime
  *            signatures (primorial-base digits of A276086(n))
- * Range:     u8 n <= 16, u16 n <= 86, u32 n <= 1351, u64 n <= 32589,
+ * Range:     u8 n <= 16, u16 n <= 86, u32 n <= 980, u64 n <= 32589,
  *            u128 n <= 32589, big any n
- * Validated: standard, pass, 118 terms through n = 9903 (2026-11-08)
+ * Validated: full, pass, 32590 terms through n = 32589 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

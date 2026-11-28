@@ -8,9 +8,9 @@
  *            T(n,k) = (n + k + 1) * n*(n+1)*k*(k+1) / 12 (indices n,k start
  *            at 1). The sequence is read by antidiagonals: first the element
  *            (1,1), then (1,2),(2,1), then (1,3),(2,2),(3,1), …
- * Range:     u8 n <= 16, u16 n <= 200, u32 n <= 1275, u64 n <= 1275,
+ * Range:     u8 n <= 16, u16 n <= 197, u32 n <= 1275, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 108 terms through n = 1223 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n-3)*n^2*(n-1)*(n-1+2^(n-2)) (n ≥ 3)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 27, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 180 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

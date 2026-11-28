@@ -11,7 +11,7 @@
  *            (n-2)(n-3)...(n-i), and C(n-i+1,i+1) = 0 for 2i...
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 11, i64 n <= 17, i128 n <= 28,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 197 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

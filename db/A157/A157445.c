@@ -7,7 +7,7 @@
  * Formula:   a(n) = 14641*n^2 - 4598*n + 362
  * Range:     u8 none, u16 n <= 2, u32 n <= 541, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 42 terms through n = 9929 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

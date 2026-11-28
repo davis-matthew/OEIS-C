@@ -5,12 +5,12 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn
- * Formula:   a(n) = number of positions where the binary representation of
- *            the number of divisors of n occurs in the binary representation
- *            of n
+ * Formula:   a(n) = number of non-overlapping occurrences (left to right) of
+ *            the binary representation of the number of divisors of n in the
+ *            binary representation of n
  * Range:     u8 n <= 1000, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 121 terms through n = 996 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-22)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,12 +49,18 @@ seq_t a(idx_t n) {
         mask = ((uint64_t)1 << len_d) - 1;
     }
 
+    /* occurrences counted without overlap, left to right (each match skips
+       its own bits), which is how the b-file counts: 121 = 1111001 with
+       d(121) = 3 = 11 gives 2, not 3 */
     seq_t count = 0;
-    for (int i = 0; i <= len_n - len_d; ++i) {
+    for (int i = 0; i <= len_n - len_d; ) {
         int shift = len_n - (i + len_d);
         uint64_t part = (n64 >> shift) & mask;
         if (part == d64) {
             ++count;
+            i += len_d;
+        } else {
+            ++i;
         }
     }
     return count;

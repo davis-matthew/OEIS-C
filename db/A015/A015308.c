@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{i=1..5} ((-4)^(n-i+1)-1)/((-4)^i-1) (q = -4)
  * Range:     i8 n <= 5, i16 n <= 5, i32 n <= 7, i64 n <= 11, i128 n <= 17,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 187 (2026-11-01)
+ * Validated: full, pass, 196 terms through n = 200 (2026-11-20)
  * Helpers:   gcd, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

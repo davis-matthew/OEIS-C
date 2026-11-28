@@ -12,7 +12,7 @@
  *            closure from 111111 with the inverse rewrites, group...
  * Range:     u8 n <= 1, u16 n <= 38, u32 n <= 20648, u64 n <= 20648,
  *            u128 n <= 20648, big any n
- * Validated: standard, pass, 55 terms through n = 9461 (2026-11-07)
+ * Validated: full, pass, 20649 terms through n = 20648 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

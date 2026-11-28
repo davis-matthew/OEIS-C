@@ -5,57 +5,32 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(0) = 0; thereafter a(n) = a(n-1)/2 + n if a(n-1) is even, a(n)
- *            = a(n-1) + a(n-2) if a(n-1) is odd
+ * Formula:   a(0) = 0; a(n) = a(n-1)/2 + n if a(n-1) is even, else a(n-1) + a(n-2) (exact)
  * Range:     u8 n <= 16, u16 n <= 40, u32 n <= 88, u64 n <= 184,
  *            u128 n <= 376, big any n
- * Validated: standard, pass, 65 terms through n = 989 (2026-11-03)
- * Helpers:   mem
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-26)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stddef.h>
+#include <stdint.h>
 #include <stdlib.h>
-#include "../utils/mem.h"
+#include "../utils/bignum.h"
 
 seq_t a(idx_t n)
 {
-    /* static cache: cache[i] holds a(i) for 0 <= i <= last */
-    static seq_t *cache = NULL;
-    static size_t cap = 0;
-    static idx_t last = 0;          /* last computed index (initially 0) */
-
-    /* Allocate cache on first call */
-    if (cache == NULL) {
-        cap = 1;                    /* at least entry 0 */
-        cache = mem_new(seq_t, cap);
-        if (cache == NULL)          /* allocation failure: return 0 */
-            return (seq_t)0;
-        cache[0] = (seq_t)0;
+    static bn x = {0}, y = {0};             /* a(at-1), a(at) */
+    static uint64_t at = 0;
+    static int started = 0;
+    if (!started || (uint64_t)n < at) { bn_set_u64(&x, 0); bn_set_u64(&y, 0); at = 0; started = 1; }
+    while (at < (uint64_t)n) {
+        at++;
+        bn z = {0};
+        if (!bn_is_odd(&y)) { bn_copy(&z, &y); bn_shr(&z, 1); bn_add_u64(&z, at); }
+        else bn_add(&z, &y, &x);
+        bn_copy(&x, &y); bn_copy(&y, &z);
+        bn_free(&z);
     }
-
-    /* Increase capacity if needed */
-    if ((size_t)n >= cap) {
-        size_t newcap = cap;
-        while ((size_t)n >= newcap)
-            newcap = (newcap ? newcap * 2 : 4);
-        seq_t *tmp = mem_resize(seq_t, cache, newcap);
-        if (tmp == NULL)           /* allocation failure: return 0 */
-            return (seq_t)0;
-        cache = tmp;
-        cap = newcap;
-    }
-
-    /* Compute terms up to n */
-    for (idx_t i = last + 1; i <= n; ++i) {
-        const seq_t prev = cache[i - 1];
-        if ((prev & (seq_t)1) == 0)               /* a(i-1) even */
-            cache[i] = (prev >> 1) + (seq_t)i;
-        else                                     /* a(i-1) odd  */
-            cache[i] = prev + cache[i - 2];
-    }
-    last = n;
-
-    return cache[n];
+    return bn_to_seq(&y);
 }

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (σ(n) − 1) mod n where σ(n) is the sum of all divisors of
  *            n. This is equivalent to the Chowla function of n read modulo n
- * Range:     u8 n <= 294, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 107, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 99 terms through n = 9032 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   sigma
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 2664, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 255, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9627 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -133,8 +133,10 @@ seq_t a(idx_t n)
     size_t ek = 0;
     uint64_t tmp = (uint64_t)m;    /* safe: m ≤ n+1 ≤ 10 001 */
 
-    for (size_t i = 0; i < prime_count && (uint64_t)prime_list[i] * (uint64_t)prime_list[i] <= tmp; ++i) {
-        uint64_t p = (uint64_t)prime_list[i];
+    /* trial division by every candidate up to sqrt(tmp) (the old loop used
+       the primes below 200 only, so 211^2 = 44521 = 1 + phi(45047) was taken
+       for a prime) */
+    for (uint64_t p = 2; p * p <= tmp; p += (p == 2 ? 1 : 2)) {
         unsigned int e = 0;
         while (tmp % p == 0) {
             tmp /= p;

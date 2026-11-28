@@ -8,7 +8,7 @@
  *            (Partial sums of A173862)
  * Range:     u8 n <= 19, u16 n <= 43, u32 n <= 91, u64 n <= 187,
  *            u128 n <= 379, big any n
- * Validated: standard, pass, 64 terms through n = 874 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

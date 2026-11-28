@@ -10,7 +10,7 @@
  *            only where the expansions of A/D and B/D agree
  * Range:     u8 n <= 69, u16 n <= 19999, u32 n <= 19999, u64 n <= 19999,
  *            u128 n <= 19999, big any n
- * Validated: standard, pass, 114 terms through n = 9998 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 19999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

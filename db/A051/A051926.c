@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=7, a(2)=35, a(n)=5*a(n-1)+a(n-2)-a(n-3) for n>2
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 26, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 831 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -28,7 +28,7 @@ seq_t a(idx_t n) {
         if (cache == NULL) {
             cache = mem_new(seq_t, new_len);
             if (!cache) return (seq_t)0; /* allocation failure, unlikely in tests */
-            cache_len = new_len;
+            cache_len = 3;                 /* the loop below computes the rest */
             cache[0] = (seq_t)1;
             cache[1] = (seq_t)7;
             cache[2] = (seq_t)35;

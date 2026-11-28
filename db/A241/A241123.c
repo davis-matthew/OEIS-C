@@ -9,7 +9,7 @@
  *            v_p(k!) odd equals n (search, incremental scan)
  * Range:     u8 n <= 37, u16 n <= 500, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 72 terms through n = 492 (2026-11-07)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

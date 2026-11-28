@@ -9,7 +9,7 @@
  *            with A393562(m) >= 2n+1, then a scan for the first exact hit)
  * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 1200, u64 n <= 1200,
  *            u128 n <= 1200, big any n
- * Validated: standard, pass, 68 terms through n = 1139 (2026-11-10)
+ * Validated: full, pass, 1201 terms through n = 1200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) is the nth integer n such that n, p[n], p[n]+n, p[n]-n and
  *            p[n]*n are all 2‑less (contain no decimal digit 2)
- * Range:     u8 n <= 4, u16 n <= 19, u32 n <= 999, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 19, u32 n <= 777, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 1000 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

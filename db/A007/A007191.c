@@ -12,7 +12,7 @@
  *            Product_{k odd} (1 - x^k), then P^24 = P^16 * P^8 by repeated...
  * Range:     i8 n <= 0, i16 n <= 3, i32 n <= 14, i64 n <= 56, i128 n <= 217,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 4973 (2026-11-03)
+ * Validated: full, pass, 5002 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            5089*n^3 + 1260*n^4 + 280*n^5 + 16*n^7)/630 for n >= 4; a(3) = 1
  * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 15, u64 n <= 41, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

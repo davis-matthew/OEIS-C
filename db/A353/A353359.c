@@ -11,7 +11,7 @@
  *            exponent sum)
  * Range:     u8 n <= 179, u16 n <= 5039, u32 n <= 16415, u64 n <= 16415,
  *            u128 n <= 16415, big any n
- * Validated: standard, pass, 115 terms through n = 9735 (2026-11-10)
+ * Validated: full, pass, 16415 terms through n = 16415 (2026-11-20)
  * Helpers:   mem, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

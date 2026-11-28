@@ -9,7 +9,7 @@
  *            XOR (q>>1)); F(2p+1,q)=F(q mod (2p+1), 2p+1) XOR ((2p+1) AND q)
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 87 terms through n = 8162 (2026-11-07)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

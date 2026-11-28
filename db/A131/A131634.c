@@ -8,7 +8,7 @@
  *            semiprime)
  * Range:     i8 none, i16 none, i32 none, i64 n <= 1000, i128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 88 terms through n = 977 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   build_primes_upto, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

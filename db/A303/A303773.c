@@ -13,7 +13,7 @@
  *            a(n-1) equal to 0, so exactly one bit is swit...
  * Range:     u8 n <= 236, u16 n <= 13232, u32 n <= 13232, u64 n <= 13232,
  *            u128 n <= 13232, big any n
- * Validated: standard, pass, 108 terms through n = 9889 (2026-11-08)
+ * Validated: full, pass, 13233 terms through n = 13232 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

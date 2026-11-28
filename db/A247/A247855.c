@@ -9,7 +9,7 @@
  *            302400*n^2 - 30240
  * Range:     i8 none, i16 n <= 1, i32 n <= 4, i64 n <= 39, i128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1, a(n) = -Σ_{d|n, d<n} A000120(n/d) * a(d)
  * Range:     i8 n <= 692, i16 n <= 65537, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 109 terms through n = 9387 (2026-11-03)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

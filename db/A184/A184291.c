@@ -5,72 +5,49 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) is the n‑th entry of the table T(n,k) read by *
- *            antidiagonals, where * T(n,k) = (1/(n*k)) * Σ_{c|n} Σ_{d|k} φ(c)
- *            φ(d) 6^{n*k / lcm(c,d)}, * with n,k ≥ 1. The mapping from the
- *            sequence index n to (n,k) is * let s be the smallest integer
- *            with s(s+1)/2 ≥ n; * let prev = (s-1)s/2, * offset = n -...
- * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 23, u64 n <= 48, u128 n <= 95,
+ * Formula:   T(n,k) = (1/(nk)) Sum_{c|n} Sum_{d|k} phi(c) phi(d) 6^(nk/lcm(c,d)); antidiagonal s lists
+ *            T(s-k+1, k), k = 1..s (exact)
+ * Range:     u8 n <= 4, u16 n <= 11, u32 n <= 23, u64 n <= 48, u128 n <= 96,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 1192 (2026-11-01)
- * Helpers:   ipow, totient
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/ipow.h"
-#include "../utils/totient.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static inline idx_t gcd_idx_t(idx_t a, idx_t b)
+static uint64_t phi(uint64_t m)
 {
-    while (b != 0) {
-        idx_t t = a % b;
-        a = b;
-        b = t;
-    }
-    return a;
+    uint64_t r = m;
+    for (uint64_t p = 2; p * p <= m; p++) if (m % p == 0) { while (m % p == 0) m /= p; r -= r / p; }
+    if (m > 1) r -= r / m;
+    return r;
 }
+static uint64_t g64(uint64_t x, uint64_t y) { while (y) { uint64_t t = x % y; x = y; y = t; } return x; }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    if (n == 0) return 0;          /* out of range guard */
-
-    /* Find the antidiagonal s containing the n‑th term */
-    idx_t s = 1;
-    idx_t tri = 1;                 /* s*(s+1)/2 */
-    while (tri < n) {
-        ++s;
-        tri = s * (s + 1) / 2;
-    }
-
-    idx_t prev   = (s - 1) * s / 2;    /* terms before this diagonal */
-    idx_t offset = n - prev - 1;       /* 0‑based position on diagonal */
-
-    idx_t i = offset + 1;              /* row index n in T(n,k) */
-    idx_t j = s - i + 1;               /* column index k in T(n,k) */
-
-    /* Compute T(i,j) */
-    seq_t sum = 0;
-
-    for (idx_t c = 1; c <= i; ++c) {
-        if (i % c != 0) continue;
-        seq_t phi_c = totient(c);
-
-        for (idx_t d = 1; d <= j; ++d) {
-            if (j % d != 0) continue;
-            seq_t phi_d = totient(d);
-
-            idx_t g   = gcd_idx_t(c, d);
-            idx_t lcm = (c / g) * d;
-            idx_t exp = (i * j) / lcm;    /* exponent for 6 */
-
-            seq_t pow6 = ipow((seq_t)6, (seq_t)exp);
-            sum += phi_c * phi_d * pow6;
+    uint64_t N = (uint64_t)idx, s = 1;
+    while (s * (s + 1) / 2 < N) s++;
+    uint64_t k = N - s * (s - 1) / 2, n = s - k + 1;
+    bn sum = {0}, t = {0}, D = {0}, q = {0};
+    bn_set_u64(&sum, 0);
+    for (uint64_t c = 1; c <= n; c++) {
+        if (n % c) continue;
+        for (uint64_t d = 1; d <= k; d++) {
+            if (k % d) continue;
+            uint64_t l = c / g64(c, d) * d;
+            bn_pow_u64(&t, 6, n * k / l);
+            bn_mul_u64(&t, phi(c) * phi(d));
+            bn_add(&sum, &sum, &t);
         }
     }
-
-    seq_t denom = (seq_t)i * (seq_t)j;
-    return sum / denom;
+    bn_set_u64(&D, n * k);
+    bn_divmod(&q, NULL, &sum, &D);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&sum); bn_free(&t); bn_free(&D); bn_free(&q);
+    return v;
 }

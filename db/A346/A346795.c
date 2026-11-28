@@ -12,7 +12,7 @@
  *            divisor enumeration with cached row offsets
  * Range:     u8 n <= 1801, u16 n <= 9228, u32 n <= 9228, u64 n <= 9228,
  *            u128 n <= 9228, big any n
- * Validated: standard, pass, 97 terms through n = 7563 (2026-11-10)
+ * Validated: full, pass, 9228 terms through n = 9228 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

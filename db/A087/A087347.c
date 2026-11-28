@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th integer k such that k | sum_{j=1..k} Fib(j*k)
  * Range:     u8 n <= 47, u16 n <= 184, u32 n <= 184, u64 n <= 184,
  *            u128 n <= 184, big any n
- * Validated: standard, pass, 74 terms through n = 178 (2026-11-03)
+ * Validated: full, pass, 184 terms through n = 184 (2026-11-20)
  * Helpers:   addmod, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

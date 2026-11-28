@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of non‑negative integer quadruples (x,y,z,w)
  *            satisfying x*(3x+1) + y*(3y-1) + z*(3z+2) + w*(3w-2) = n with
  *            x*y*z = 0
- * Range:     u8 n <= 4, u16 n <= 1267, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 1364, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 117 terms through n = 9152 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

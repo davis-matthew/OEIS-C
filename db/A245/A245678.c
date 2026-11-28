@@ -5,58 +5,36 @@
  *
  * Offset:    3    (a(3) is the first term)
  * Keywords:  nonn, frac
- * Formula:   a(n) = denominator of the reduced sum Σ_{1 ≤ d < n/2,
- *            gcd(d,n)=1} d/(n-d) The sum consists of all reduced fractions
- *            p/q < 1 with p+q = n, i.e. p = d, q = n − d. The fractions are
- *            summed as normal rational numbers; the result is then put in
- *            lowest terms and its denominator is returned. For n < 3 t...
- * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 28, u64 n <= 48, u128 n <= 100,
+ * Formula:   denominator of Sum p/q over reduced fractions p/q < 1 with p + q = n (exact)
+ * Range:     u8 n <= 8, u16 n <= 16, u32 n <= 28, u64 n <= 48, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 950 (2026-11-01)
- * Helpers:   gcd, gcd_i32
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-25)
+ * Helpers:   bigrat
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
 #include <stdlib.h>
-#include <stdbool.h>
-/* gcd for seq_t values */
-#include "../utils/gcd.h"
-#include "../utils/gcd_i32.h"
+#include "../utils/bigrat.h"
+
+static uint64_t g64(uint64_t x, uint64_t y) { while (y) { uint64_t t = x % y; x = y; y = t; } return x; }
+
+/* Sum of p/(n-p) over 0 < p < n - p with gcd(p, n-p) = 1 (exact) */
+static void sumf(br *s, uint64_t n)
+{
+    br t = {{0}, {0}, 0};
+    br_set_i64(s, 0, 1);
+    for (uint64_t p = 1; 2 * p < n; p++)
+        if (g64(p, n - p) == 1) { br_set_i64(&t, (int64_t)p, n - p); br_add(s, s, &t); }
+    br_free(&t);
+}
 
 seq_t a(idx_t n)
 {
-    if (n < 3)     /* value not defined for n < 3 */
-        return 0;
-
-    /* half = floor((n-1)/2) gives the largest d such that d < n/2 */
-    idx_t half = (n - 1) / 2;
-    idx_t d;
-
-    /* First pass: compute the least common multiple L of all denominators q = n-d */
-    seq_t L = 1;
-    for (d = 1; d <= half; ++d) {
-        if (gcd_i32((int)d, (int)n) != 1)
-            continue;
-        idx_t q = n - d;                /* q > n/2 */
-        seq_t qseq = (seq_t)q;
-        seq_t g = gcd(L, qseq);
-        L = (L / g) * qseq;
-    }
-
-    /* Second pass: compute the numerator N of the sum in terms of L */
-    seq_t N = 0;
-    for (d = 1; d <= half; ++d) {
-        if (gcd_i32((int)d, (int)n) != 1)
-            continue;
-        idx_t q = n - d;
-        seq_t factor = L / (seq_t)q;    /* exact division: q | L */
-        N += (seq_t)d * factor;
-    }
-
-    /* Reduce the fraction N/L and return the denominator */
-    seq_t g = gcd(N, L);
-    seq_t denom = L / g;
-    return denom;
+    br s = {{0}, {0}, 0};
+    sumf(&s, (uint64_t)n);
+    seq_t v = br_den_seq(&s);
+    br_free(&s);
+    return v;
 }

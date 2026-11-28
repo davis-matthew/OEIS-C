@@ -10,7 +10,7 @@
  *            #{k<=n+1 : spf(k)=p}
  * Range:     u8 n <= 21, u16 n <= 57, u32 n <= 135, u64 n <= 311,
  *            u128 n <= 725, big any n
- * Validated: standard, pass, 100 terms through n = 803 (2026-11-07)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

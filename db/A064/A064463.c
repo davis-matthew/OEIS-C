@@ -12,7 +12,7 @@
  *            4(s-4) have the form p*q with p, q prime and p+...
  * Range:     u8 n <= 7, u16 n <= 44, u32 n <= 600, u64 n <= 600,
  *            u128 n <= 600, big any n
- * Validated: standard, pass, 57 terms through n = 587 (2026-11-07)
+ * Validated: full, pass, 600 terms through n = 600 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

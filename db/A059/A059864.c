@@ -9,7 +9,7 @@
  *            0‑based indexing: prime(4)=7, prime(5)=11, etc
  * Range:     u8 n <= 6, u16 n <= 8, u32 n <= 11, u64 n <= 17, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 310 (2026-11-03)
+ * Validated: full, pass, 350 terms through n = 350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

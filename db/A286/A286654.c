@@ -9,9 +9,9 @@
  *            = 1 if floor((n+1)/sqrt(7)) > floor(n/sqrt(7)), else 0
  *            Computation uses integer arithmetic only: floor(n/sqrt(7)) =
  *            floor_sqrt( (n*n)/7 )
- * Range:     u8 n <= 20, u16 n <= 313, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 20, u16 n <= 337, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 102 terms through n = 8911 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

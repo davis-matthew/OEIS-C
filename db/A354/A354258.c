@@ -7,9 +7,9 @@
  * Formula:   a(n) = n * rad(n) if n is odd or n ≡ 6 (mod 12); a(n) = (3/4) *
  *            n * rad(n) if n ≡ 2 or 10 (mod 12); a(n) = 2 * n * rad(n) if n ≡
  *            0 (mod 4)
- * Range:     u8 n <= 9, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 153, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9776 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

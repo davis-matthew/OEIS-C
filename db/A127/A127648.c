@@ -7,9 +7,9 @@
  * Formula:   a(n) = ((s-1)/2) if (n+1)+8*(n+1) is a perfect square s² with s
  *            odd, else 0. In other words, a(n) is the row number + 1 if n+1
  *            is a triangular number; otherwise 0
- * Range:     u8 n <= 6, u16 n <= 637, u32 n <= 65340, u64 n <= 65340,
+ * Range:     u8 n <= 6, u16 n <= 2046, u32 n <= 65340, u64 n <= 65340,
  *            u128 n <= 65340, big any n
- * Validated: standard, pass, 136 terms through n = 9476 (2026-11-01)
+ * Validated: full, pass, 65341 terms through n = 65340 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

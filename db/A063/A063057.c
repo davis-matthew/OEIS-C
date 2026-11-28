@@ -7,7 +7,7 @@
  * Formula:   a(0) = 7059, a(n) = a(n-1) + reverse(a(n-1)) for n ≥ 1
  * Range:     u8 none, u16 n <= 1, u32 n <= 12, u64 n <= 34, u128 n <= 78,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 2348 (2026-11-03)
+ * Validated: full, pass, 2433 terms through n = 2432 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

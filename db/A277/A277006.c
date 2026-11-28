@@ -8,7 +8,7 @@
  *            sequence and A003714 gives the fibbinary numbers
  * Range:     u8 n <= 31, u16 n <= 230, u32 n <= 6759, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 93 terms through n = 9971 (2026-11-08)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

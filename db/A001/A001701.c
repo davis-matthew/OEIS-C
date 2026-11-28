@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*(n-1)*(3n^2 + 17n + 26)/24, n > 1; a(1) = 1
- * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 241, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 230, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 55 terms through n = 915 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

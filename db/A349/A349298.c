@@ -10,7 +10,7 @@
  *            there is no such k. Computed by scanning rows
  * Range:     u8 n <= 1968, u16 n <= 10635, u32 n <= 10635, u64 n <= 10635,
  *            u128 n <= 10635, big any n
- * Validated: standard, pass, 92 terms through n = 9220 (2026-11-10)
+ * Validated: full, pass, 10635 terms through n = 10635 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

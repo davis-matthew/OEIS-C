@@ -7,9 +7,9 @@
  * Formula:   a(n) = ((x + y)² + x + 3·y) / 2 where n = Σ d_k·3^k (base‑3
  *            digits d_k), and x = Σ_{k odd} d_k·3^{(k-1)/2}, y = Σ_{k even}
  *            d_k·3^{k/2}
- * Range:     u8 n <= 132, u16 n <= 6560, u32 n <= 6560, u64 n <= 6560,
+ * Range:     u8 n <= 76, u16 n <= 6560, u32 n <= 6560, u64 n <= 6560,
  *            u128 n <= 6560, big any n
- * Validated: standard, pass, 88 terms through n = 6303 (2026-11-01)
+ * Validated: full, pass, 6561 terms through n = 6560 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            the k-th Bell number (Bell(0)=1)
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 16, u64 n <= 26, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 552 (2026-11-03)
+ * Validated: full, pass, 575 terms through n = 577 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 27^A001222(n) = 27^bigomega(n)
  * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 127, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 8054 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

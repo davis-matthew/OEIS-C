@@ -8,7 +8,7 @@
  * Formula:   a(n) = 2^(n-17)*(n^3+414*n^2+12227*n-30762)/3 (valid for n>12)
  * Range:     u8 n <= 9, u16 n <= 12, u32 n <= 31, u64 n <= 61, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 973 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

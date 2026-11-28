@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = v_3( sopfr(n) ) where sopfr(n) = sum of prime factors of
  *            n with multiplicity
- * Range:     u8 n <= 6825, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 270, u16 n <= 65538, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 9832 (2026-11-01)
+ * Validated: full, pass, 99999 terms through n = 100000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

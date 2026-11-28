@@ -9,7 +9,7 @@
  *            divisors of n (ascending), interpreted as a decimal integer
  * Range:     u8 n <= 3, u16 n <= 3, u32 n <= 11, u64 n <= 23, u128 n <= 59,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 484 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   factor_u64, ilog2, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

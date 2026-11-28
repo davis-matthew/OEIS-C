@@ -10,7 +10,7 @@
  *            after steps 1..n-1 (position n is final by then)
  * Range:     u8 n <= 242, u16 n <= 1227, u32 n <= 1227, u64 n <= 1227,
  *            u128 n <= 1227, big any n
- * Validated: standard, pass, 83 terms through n = 1066 (2026-11-07)
+ * Validated: full, pass, 1227 terms through n = 1227 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

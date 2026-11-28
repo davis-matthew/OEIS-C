@@ -12,7 +12,7 @@
  *            returns 0 once k is far past the last k whose...
  * Range:     u8 n <= 18, u16 n <= 721, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 77 terms through n = 991 (2026-11-10)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

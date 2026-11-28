@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = length of the n-th run of equal terms in A007944;
  *            computed by incrementally sieving sums of pairs of odd primes
- * Range:     u8 n <= 13690, u16 n <= 13690, u32 n <= 13690, u64 n <= 13690,
- *            u128 n <= 13690, big any n
- * Validated: standard, pass, 104 terms through n = 9994 (2026-11-08)
+ * Range:     u8 n <= 4211, u16 n <= 4184, u32 n <= 4163, u64 n <= 4142,
+ *            u128 n <= 4147, big n <= 4159
+ * Validated: full, timeout, 4159 terms through n = 4159 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

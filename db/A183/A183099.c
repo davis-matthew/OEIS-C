@@ -8,7 +8,7 @@
  *            number has each prime factor occurring with exponent ≥ 2)
  * Range:     u8 n <= 143, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 116 terms through n = 8882 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

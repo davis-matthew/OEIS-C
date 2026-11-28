@@ -11,7 +11,7 @@
  *            (r-1)r/2 (1 ≤ k ≤ r). Then a(n) = ∏_{i=0}^{k-1} prime(r-i)
  * Range:     u8 n <= 12, u16 n <= 25, u32 n <= 54, u64 n <= 135,
  *            u128 n <= 374, big any n
- * Validated: standard, pass, 61 terms through n = 7858 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

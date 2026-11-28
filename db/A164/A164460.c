@@ -12,7 +12,7 @@
  *            performing a linear DP over the length
  * Range:     u8 n <= 10, u16 n <= 24, u32 n <= 51, u64 n <= 106,
  *            u128 n <= 215, big any n
- * Validated: standard, pass, 52 terms through n = 498 (2026-11-01)
+ * Validated: full, pass, 497 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            is the sum of squares of the divisors of n). If n and σ₂(n) are
  *            coprime the value is 1. The implementation uses the provided
  *            functions `sigma_k`, `gcd` and `floor_sqrt`
- * Range:     u8 n <= 14, u16 n <= 1994, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 14, u16 n <= 242, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9279 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

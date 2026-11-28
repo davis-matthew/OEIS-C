@@ -7,7 +7,7 @@
  * Formula:   a(n) = concatenation of the first n odd primes (n >= 1)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 6, u64 n <= 11, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 284 (2026-11-03)
+ * Validated: full, pass, 298 terms through n = 298 (2026-11-20)
  * Helpers:   mem, num_digits_u64_to_u32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

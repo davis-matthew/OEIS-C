@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of pentagonal numbers needed to represent n * by
  *            the greedy algorithm (largest possible pentagonal subtracted
  *            first)
- * Range:     u8 n <= 2, u16 n <= 671, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 682, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9624 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

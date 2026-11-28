@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*(n-1)^3/2
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 301, u64 n <= 680,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 256, u64 n <= 680,
  *            u128 n <= 680, big any n
- * Validated: standard, pass, 54 terms through n = 679 (2026-11-01)
+ * Validated: full, pass, 681 terms through n = 680 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

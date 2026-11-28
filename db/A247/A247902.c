@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A247683(n+1) - A247683(n), where A247683 lists the odd
  *            composites congruent to 7 mod 9 (found by a search over 18k+7)
- * Range:     u8 n <= 5, u16 n <= 6725, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 2554, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9866 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

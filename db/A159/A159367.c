@@ -8,7 +8,7 @@
  *            n^2*(n-1)*(n+1)*(n^2-2)*(n^2-3)*(n^6-15*n^4+74*n^2+720)/5040
  * Range:     u8 none, u16 n <= 4, u32 n <= 9, u64 n <= 43, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 94 (2026-11-01)
+ * Validated: full, pass, 99 terms through n = 100 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

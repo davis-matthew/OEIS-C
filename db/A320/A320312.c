@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of 4‑tuples (a,b,c,d) of positive integers with
  *            a+b+c+d = n, b != d, and a/b – c/d = (a – c)/(b – d)
- * Range:     u8 n <= 17, u16 n <= 91, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 17, u16 n <= 87, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 96 terms through n = 989 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

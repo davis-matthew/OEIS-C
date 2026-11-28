@@ -8,7 +8,7 @@
  *            (n+1)^6*a(n)
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 6, u64 n <= 9, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 165 (2026-11-03)
+ * Validated: full, pass, 181 terms through n = 181 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

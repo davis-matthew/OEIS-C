@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n-th iterate of the Collatz map applied to n+1 (i.e.
  *            a(n) = f^n(n+1) where f(x) = x/2 if x even, else 3x+1)
- * Range:     u8 n <= 25, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 25, u16 n <= 701, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9020 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

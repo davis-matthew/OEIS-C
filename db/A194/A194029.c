@@ -10,7 +10,7 @@
  *            numbers
  * Range:     u8 n <= 864, u16 n <= 17710, u32 n <= 17710, u64 n <= 17710,
  *            u128 n <= 17710, big any n
- * Validated: standard, pass, 104 terms through n = 9047 (2026-11-01)
+ * Validated: full, pass, 17710 terms through n = 17710 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

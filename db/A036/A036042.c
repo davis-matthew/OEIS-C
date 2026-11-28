@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest k such that Σ_{i=0}^{k} p(i) > n, where p(i) is
  *            the number of integer partitions of i
- * Range:     u8 n <= 97, u16 n <= 9295, u32 n <= 9295, u64 n <= 9295,
+ * Range:     u8 n <= 194, u16 n <= 9295, u32 n <= 9295, u64 n <= 9295,
  *            u128 n <= 9295, big any n
- * Validated: standard, pass, 114 terms through n = 8463 (2026-11-03)
+ * Validated: full, pass, 9296 terms through n = 9295 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = sum_{s >= 1, 4*s^2 <= n} P_{4*s-1}(n - 4*s^2) * where
  *            P_m(t) is the number of partitions of t into at most m parts
  * Range:     u8 n <= 32, u16 n <= 76, u32 n <= 215, u64 n <= 691,
- *            u128 n <= 2409, big any n
- * Validated: standard, pass, 79 terms through n = 8699 (2026-11-03)
+ *            u128 n <= 2409, big n <= 5479
+ * Validated: full, timeout, 5479 terms through n = 5479 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

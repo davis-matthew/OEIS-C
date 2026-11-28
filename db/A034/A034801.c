@@ -4,72 +4,41 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = T(r,k) where T(n,k) = Π_{j=0..k-1} Fib(2*(n-j)) /
- *            Π_{j=1..k} Fib(2*j) (Fib = Fibonacci, 0-indexed). The flat index
- *            n is mapped to row r and column k by traversing the triangular
- *            array. The output is the Fibonomial coefficient at that position
+ * Formula:   T(n,k) = Prod_{j=1..k} F(2(n-j+1)) / Prod_{j=1..k} F(2j) (exact)
  * Range:     u8 n <= 16, u16 n <= 30, u32 n <= 58, u64 n <= 110,
  *            u128 n <= 217, big any n
- * Validated: standard, pass, 71 terms through n = 4725 (2026-11-01)
- * Helpers:   gcd
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-static seq_t fib(idx_t n) {
-    if (n <= 2) return (seq_t)1;
-    seq_t f1 = 1, f2 = 1, f3;
-    for (idx_t i = 3; i <= n; ++i) {
-        f3 = f1 + f2;
-        f1 = f2;
-        f2 = f3;
-    }
-    return f2;
+static void fib(bn *x, uint64_t m)            /* F(m) by additions */
+{
+    bn a0 = {0}, a1 = {0};
+    bn_set_u64(&a0, 0); bn_set_u64(&a1, 1);
+    for (uint64_t i = 0; i < m; i++) { bn_add(&a0, &a0, &a1); bn t = a0; a0 = a1; a1 = t; }
+    bn_copy(x, &a0);
+    bn_free(&a0); bn_free(&a1);
 }
 
 seq_t a(idx_t n)
 {
-    /* Determine row r and column k from flat index n */
-    idx_t r = 0;
-    idx_t cum = 0;
-    while (1) {
-        /* number of entries up to the current row r */
-        cum += r + 1;
-        if (cum > n)
-            break;
-        ++r;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2;
+    bn num = {0}, den = {0}, f = {0}, q = {0};
+    bn_set_u64(&num, 1); bn_set_u64(&den, 1);
+    for (uint64_t j = 1; j <= k; j++) {
+        fib(&f, 2 * (r - j + 1)); bn_mul(&num, &num, &f);
+        fib(&f, 2 * j);           bn_mul(&den, &den, &f);
     }
-    idx_t prev = cum - (r + 1);   /* entries before this row     */
-    idx_t k = n - prev;           /* column within the row       */
-
-    /* Edge cases (the borders of the triangle) */
-    if (k == 0 || k == r)
-        return (seq_t)1;
-
-    /* Compute the Fibonomial coefficient multiplicatively, canceling
-       common factors at each step to keep intermediate values small. */
-    seq_t res = (seq_t)1;
-    for (idx_t j = 1; j <= k; ++j) {
-        seq_t num = fib(2 * (r - j + 1));  /* Fib(2*(n-j))   */
-        seq_t den = fib(2 * j);            /* Fib(2*j)       */
-
-        /* Cancel gcd between current result and denominator */
-        seq_t g = gcd(res, den);
-        res /= g;
-        den /= g;
-
-        /* Cancel remaining gcd between numerator and denominator */
-        g = gcd(num, den);
-        num /= g;
-        den /= g;   /* den should now be 1 */
-
-        /* Multiply the reduced numerator */
-        res *= num;
-    }
-
-    return res;
+    bn_divmod(&q, NULL, &num, &den);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&num); bn_free(&den); bn_free(&f); bn_free(&q);
+    return v;
 }

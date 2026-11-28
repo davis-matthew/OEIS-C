@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth prime congruent to 19 modulo 41 (OEIS A142216)
  * Range:     u8 n <= 2, u16 n <= 161, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 58 terms through n = 876 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

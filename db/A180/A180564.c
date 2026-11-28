@@ -11,7 +11,7 @@
  *            where d(i) = derangement number A000166(i)
  * Range:     u8 n <= 10, u16 n <= 15, u32 n <= 24, u64 n <= 39, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 888 (2026-11-03)
+ * Validated: full, pass, 894 terms through n = 893 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

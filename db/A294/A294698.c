@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (1/720)*(720*(41 - 5*2^(3+n)) + 6*(2812 + 465*2^n)*n +
  *            2*(2627 + 45*2^n)*n^2 + 765*n^3 + 145*n^4 + 3*n^5 + n^6)
- * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 24, u64 n <= 54, u128 n <= 115,
+ * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 24, u64 n <= 54, u128 n <= 107,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 918 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

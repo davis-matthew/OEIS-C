@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n,54) (OEIS A017718)
  * Range:     u8 n <= 55, u16 n <= 57, u32 n <= 62, u64 n <= 76, u128 n <= 136,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 9638 (2026-11-01)
+ * Validated: full, pass, 9947 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

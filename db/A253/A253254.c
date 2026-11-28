@@ -7,7 +7,7 @@
  * Formula:   a(n) = largest_prime_divisor((9*n*n - 7*n)/2)
  * Range:     u8 n <= 29, u16 n <= 7295, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9331 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

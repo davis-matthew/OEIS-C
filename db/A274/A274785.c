@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..⌊n/2⌋} C(n+2k,2k)*C(n,2k)*C(2k,k)^2
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 761 (2026-11-03)
+ * Validated: full, pass, 802 terms through n = 801 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

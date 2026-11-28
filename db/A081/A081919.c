@@ -8,7 +8,7 @@
  *            a(n) = a(n-1) + (n-1)^2 * a(n-2) - (n-1)*(n-2) * a(n-3)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 444 (2026-11-03)
+ * Validated: full, pass, 449 terms through n = 448 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,7 +36,6 @@ static void ensure_cache(idx_t n)
         cache[1] = (seq_t)1;
         cache[2] = (seq_t)2;
         cache_max = 2;
-        return;
     }
 
     if ((size_t)n < cache_cap) {

@@ -11,7 +11,7 @@
  *            sum_{k=0}^{n} T(n, k)
  * Range:     i8 n <= 11, i16 n <= 21, i32 n <= 55, i64 n <= 136,
  *            i128 n <= 351, big any n
- * Validated: standard, pass, 61 terms through n = 1129 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

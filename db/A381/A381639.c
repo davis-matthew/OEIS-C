@@ -9,9 +9,9 @@
  * Formula:   a(n) = denominator of Σ_{i=1}^{ω(n)-1} p_i / p_{i+1} where p_i
  *            are the distinct prime factors of n sorted increasingly. If ω(n)
  *            < 2 (i.e., n = 1 or prime) the sum is empty and a(n) = 1
- * Range:     u8 n <= 513, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 389, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 95 terms through n = 9136 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

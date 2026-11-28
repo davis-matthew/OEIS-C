@@ -12,7 +12,7 @@
  *            factor < p}; computed directly by counting/search
  * Range:     u8 n <= 262, u16 n <= 32769, u32 n <= 32769, u64 n <= 32769,
  *            u128 n <= 32769, big any n
- * Validated: standard, pass, 104 terms through n = 9941 (2026-11-07)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

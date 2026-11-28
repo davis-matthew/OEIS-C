@@ -10,7 +10,7 @@
  *            zero) that share a nontrivial common divisor with n
  * Range:     u8 n <= 104, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9454 (2026-11-01)
+ * Validated: full, pass, 9991 terms through n = 10000 (2026-11-22)
  * Helpers:   gcd, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -39,7 +39,8 @@ seq_t a(idx_t n)
 
     uint64_t d = num_digits0(n);           /* number of decimal digits */
     seq_t count = 0;
-
+    uint64_t seen[20];
+    unsigned ns = 0;
     for (uint64_t k = 1; k < d; ++k) {
         uint64_t low  = n % POW10[k];
         uint64_t high = n / POW10[k];
@@ -53,6 +54,14 @@ seq_t a(idx_t n)
         if (m < POW10[d - 1])      /* exclude rotations with leading zero */
             continue;
 
+        /* each distinct rotation once (1212 has the one rotation 2121, which
+           the old loop counted twice) */
+        {
+            unsigned s;
+            for (s = 0; s < ns && seen[s] != m; s++) ;
+            if (s < ns) continue;
+            seen[ns++] = m;
+        }
         seq_t g = gcd((seq_t)n, (seq_t)m);
         if (g > (seq_t)1)
             count++;

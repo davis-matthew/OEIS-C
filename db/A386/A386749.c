@@ -7,7 +7,7 @@
  * Formula:   a(n) = n * sigma_4(n)
  * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 83, u64 n <= 7031,
  *            u128 n <= 9000, big any n
- * Validated: standard, pass, 50 terms through n = 8941 (2026-11-01)
+ * Validated: full, pass, 9001 terms through n = 9000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

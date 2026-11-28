@@ -9,7 +9,7 @@
  *            the base-(i-1) digit string of m read as a binary number
  * Range:     i8 none, i16 n <= 2, i32 n <= 818, i64 n <= 65535,
  *            i128 n <= 65535, big any n
- * Validated: standard, pass, 64 terms through n = 9924 (2026-11-07)
+ * Validated: full, pass, 65536 terms through n = 65535 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

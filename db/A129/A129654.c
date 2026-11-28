@@ -9,9 +9,9 @@
  *            r*((m-2)*r-(m-4))/2 . Implementation enumerates all r>1 that
  *            divide 2*n, checks whether m computed from the equation is an
  *            integer >1, and counts the number of such pairs
- * Range:     u8 n <= 254, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9190 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

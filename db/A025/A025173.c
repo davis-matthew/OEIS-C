@@ -9,7 +9,7 @@
  *            a(n)=4*a(n-1)-22*a(n-2)+36*a(n-3)-81*a(n-4) for n>=4
  * Range:     i8 n <= 4, i16 n <= 9, i32 n <= 17, i64 n <= 37, i128 n <= 76,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 909 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            search)
  * Range:     u8 n <= 1000, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 88 terms through n = 943 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -72,14 +72,14 @@ static seq_t dfs_helper(int rows, uint8_t *mask,
     return count;
 }
 
-/* Compute a(n) for 0 ≤ n < 420 using exhaustive search. */
+/* Exhaustive search for one n (rows = n, at most 469 here). */
 static seq_t compute_small(idx_t n)
 {
     if (n == 0)
         return 1;
 
     /* Row occupancy masks (7 bits each). */
-    uint8_t row_mask[420] = {0};
+    uint8_t row_mask[470] = {0};
 
     /* Collect all unique tile shapes of area n with width ≤ 7. */
     int sh_h[16], sh_w[16];
@@ -114,17 +114,21 @@ static seq_t compute_small(idx_t n)
     return dfs_helper((int)n, row_mask, sh_cnt, sh_h, sh_w);
 }
 
-/* Memoised periodic table for values 0 … 419. */
-static seq_t period[420];
-static bool period_ready = false;
+/* For n > 49 no tile fits rotated (n/d > 7 for d <= 7), so the tiles are the
+   d x n/d with d <= 7, d | n; scaling the height by 1/n, the count depends
+   only on which d <= 7 divide n, which repeats with period 420. So a(n) =
+   a(r) for the r = n (mod 420) in [50, 469]. (The old code used r = n mod
+   420, i.e. a(420) = a(0) = 1; it is 186.) */
+static seq_t memo[470];
+static bool have[470];
 
-/* Main entry function. */
 seq_t a(idx_t n)
 {
-    if (!period_ready) {
-        for (int i = 0; i < 420; ++i)
-            period[i] = compute_small((idx_t)i);
-        period_ready = true;
+    idx_t r = n;
+    if (r >= 470) {
+        r = n % 420;
+        while (r < 50) r += 420;
     }
-    return period[(int)(n % 420)];
+    if (!have[r]) { memo[r] = compute_small(r); have[r] = true; }
+    return memo[r];
 }

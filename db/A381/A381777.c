@@ -8,8 +8,8 @@
  *            A001190(1)=1, A001190(2k+1) = Sum_{j=1..k} A(j)*A(2k+1-j),
  *            A001190(2k) = Sum_{j=1..k-1} A(j)*A(2k-j) + A(k)*(A(k)+1)/2
  * Range:     u8 n <= 10, u16 n <= 17, u32 n <= 30, u64 n <= 55, u128 n <= 105,
- *            big any n
- * Validated: standard, pass, 53 terms through n = 2464 (2026-11-10)
+ *            big n <= 2341
+ * Validated: full, timeout, 2342 terms through n = 2341 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

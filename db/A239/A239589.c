@@ -7,9 +7,9 @@
  * Formula:   a(n) is the nth integer whose square is a cyclops number (odd
  *            number of decimal digits, exactly one zero at the middle, no
  *            other zeros)
- * Range:     u8 n <= 1, u16 n <= 13, u32 n <= 1144, u64 n <= 4000,
+ * Range:     u8 n <= 1, u16 n <= 13, u32 n <= 1124, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 62 terms through n = 3348 (2026-11-03)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

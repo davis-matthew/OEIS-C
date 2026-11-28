@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^Catalan(n) - 1
  * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 4, u64 n <= 5, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 8 terms through n = 8 (2026-11-01)
+ * Validated: full, pass, 8 terms through n = 8 (2026-11-20)
  * Helpers:   catalan, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

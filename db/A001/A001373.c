@@ -12,7 +12,7 @@
  *            division-free (exact binomials via gcd reduction)
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 23, u64 n <= 44, u128 n <= 85,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 486 (2026-11-03)
+ * Validated: full, pass, 509 terms through n = 508 (2026-11-20)
  * Helpers:   gcd_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            0 otherwise. The derivative D(n) = n * Σ_{p|n} (e_p / p), where
  *            e_p is the exponent of prime p in the factorisation of n. D(n)
  *            can also be computed as Σ_{p^e‖n} e * n / p
- * Range:     u8 n <= 31, u16 n <= 8798, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 31, u16 n <= 3071, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 122 terms through n = 9296 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

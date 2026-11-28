@@ -11,7 +11,7 @@
  *            computed with a divisor sieve
  * Range:     i8 n <= 8, i16 n <= 26, i32 n <= 171, i64 n <= 1677,
  *            i128 n <= 11550, big any n
- * Validated: standard, pass, 64 terms through n = 9845 (2026-11-10)
+ * Validated: full, pass, 11550 terms through n = 11550 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

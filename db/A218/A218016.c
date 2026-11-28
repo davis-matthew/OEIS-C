@@ -9,7 +9,7 @@
  *            and k = n - r*(r+1)/2 (0 ≤ k ≤ r)
  * Range:     u8 n <= 7, u16 n <= 27, u32 n <= 81, u64 n <= 221, u128 n <= 617,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 5113 (2026-11-01)
+ * Validated: full, pass, 5151 terms through n = 5150 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

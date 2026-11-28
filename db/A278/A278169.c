@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(1) = 1; for n > 1, a(n) = A100617(n) - A100617(n-1)
- * Range:     u8 n <= 9888, u16 n <= 9889, u32 n <= 9889, u64 n <= 9889,
+ * Range:     u8 n <= 255, u16 n <= 9889, u32 n <= 9889, u64 n <= 9889,
  *            u128 n <= 9889, big any n
- * Validated: standard, pass, 125 terms through n = 9324 (2026-11-08)
+ * Validated: full, pass, 9889 terms through n = 9889 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   numbers k such that exactly one of k^2 + k - 1 and k^2 + k + 1
  *            is prime
- * Range:     u8 n <= 9, u16 n <= 407, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 105, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 8393 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

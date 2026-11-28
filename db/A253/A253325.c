@@ -13,7 +13,7 @@
  *            a(n−10) * +16 a(n−11)+20 a(n−12)−8 a(n−13)
  * Range:     u8 none, u16 n <= 2, u32 n <= 19, u64 n <= 51, u128 n <= 115,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 195 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

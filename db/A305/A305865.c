@@ -9,7 +9,7 @@
  *            -5 * a(n/3) * else: a(n) = n - a(n-1)
  * Range:     i8 n <= 27, i16 n <= 984, i32 n <= 19682, i64 n <= 19682,
  *            i128 n <= 19682, big any n
- * Validated: standard, pass, 85 terms through n = 9418 (2026-11-03)
+ * Validated: full, pass, 19682 terms through n = 19682 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            a(n-a(n-2)), with a(n) = 0 for n <= 0
  * Range:     u8 n <= 98, u16 n <= 19797, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 91 terms through n = 9504 (2026-11-03)
+ * Validated: full, pass, 50000 terms through n = 50000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -79,5 +79,9 @@ static seq_t rec(idx_t n)
 /* Public entry point required by the build. */
 seq_t a(idx_t n)
 {
+    /* fill the memo table bottom-up first: a cold rec(n) would recurse
+       about n levels deep and overflow the stack (near n = 40000) */
+    for (idx_t i = 3; i < n; ++i)
+        rec(i);
     return rec(n);
 }

@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the number of zero digits in the decimal representation
  *            of 2^n
- * Range:     u8 n <= 7359, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9912 (2026-11-01)
+ * Range:     u8 n <= 7359, u16 n <= 13155, u32 n <= 13104, u64 n <= 13152,
+ *            u128 n <= 13097, big n <= 13059
+ * Validated: full, timeout, 13060 terms through n = 13059 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

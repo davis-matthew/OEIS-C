@@ -7,8 +7,8 @@
  * Formula:   a(n) = Sum_{j=1..floor(n/3)} Sum_{i=j..floor((n-j)/2)} (i *
  *            mu(i)^2 + j * mu(j)^2 + (n-i-j) * mu(n-i-j)^2)
  * Range:     u8 n <= 16, u16 n <= 108, u32 n <= 4392, u64 n <= 9999,
- *            u128 n <= 9999, big any n
- * Validated: standard, pass, 66 terms through n = 9511 (2026-11-01)
+ *            u128 n <= 9999, big n <= 5761
+ * Validated: full, timeout, 5762 terms through n = 5761 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

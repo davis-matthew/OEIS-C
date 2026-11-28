@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1)^n * floor((n+1)/2)
  * Range:     i8 n <= 255, i16 n <= 5000, i32 n <= 5000, i64 n <= 5000,
  *            i128 n <= 5000, big any n
- * Validated: standard, pass, 81 terms through n = 4985 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

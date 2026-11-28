@@ -10,7 +10,7 @@
  *            a(n)=24*a(n-1)-69*a(n-2)-71*a(n-3)+2*a(n-4)
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 7, u64 n <= 15, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 184 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -42,7 +42,8 @@ static void ensure_cache(idx_t n)
         if (need > 3) cache[3] = (seq_t)63676;
         if (need > 4) cache[4] = (seq_t)1302720;
         cache_len = (idx_t)need;
-    } else if (cache_len < n) {
+    }
+    if (cache_len < n) {
         /* Extend the cache to size n */
         cache = mem_resize(seq_t, cache, (size_t) n);
     }

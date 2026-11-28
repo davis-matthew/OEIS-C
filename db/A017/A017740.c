@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(n,76) for n >= 76 (0 otherwise)
  * Range:     u8 n <= 77, u16 n <= 78, u32 n <= 83, u64 n <= 94, u128 n <= 133,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 9016 (2026-11-01)
+ * Validated: full, pass, 9925 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

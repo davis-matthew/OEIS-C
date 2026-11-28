@@ -7,7 +7,7 @@
  * Formula:   a(n) = p(2*n + 1), where p(m) is the partition function
  * Range:     u8 n <= 7, u16 n <= 21, u32 n <= 63, u64 n <= 207, u128 n <= 728,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 7997 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

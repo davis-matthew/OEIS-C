@@ -9,7 +9,7 @@
  *            index) and T(r,k) = (r+1)*(2*(r+1)-1) – k*(2*k-1)
  * Range:     u8 n <= 65, u16 n <= 11475, u32 n <= 11475, u64 n <= 11475,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 82 terms through n = 9804 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

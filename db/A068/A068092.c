@@ -7,9 +7,9 @@
  * Formula:   a(n) = index of smallest triangular number with n digits * a(n)
  *            = floor_sqrt(2*10^(n-1)) rounded up, * i.e. b =
  *            floor(sqrt(2*10^(n-1))) and if b(b+1)/2 < 10^(n-1) then b++
- * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 39, u128 n <= 48,
+ * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 39, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 292 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,42 +4,36 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = Gaussian binomial coefficient [r,k] (q = 14) where r =
- *            floor((sqrt(8*n+1)-1)/2) and k = n - r*(r+1)/2. The triangle is
- *            read row‑wise, left to right, top to bottom
- * Range:     u8 n <= 6, u16 n <= 15, u32 n <= 22, u64 n <= 47, u128 n <= 81,
+ * Formula:   [n,k]_q = [n-1,k-1]_q + q^k [n-1,k]_q, [n,0] = [n,n] = 1; row n, k = 0..n
+ * Range:     u8 n <= 10, u16 n <= 16, u32 n <= 23, u64 n <= 47, u128 n <= 82,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 1278 (2026-11-01)
- * Helpers:   ipow_idx
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include "../utils/ipow_idx.h"
+#include <stdint.h>
+#include "../utils/mem.h"
 
+/* Row r of the q-Pascal triangle from [i,k] = [i-1,k-1] + q^k [i-1,k]
+   (additions and multiplications only: exact mod 2^w in fixed widths, exact
+   in the big build). */
 seq_t a(idx_t n)
 {
-    /* Find the row r that contains the n‑th element of the triangle. */
-    idx_t r = 0;
-    while ((r + 1) * (r + 2) / 2 <= n)
-        ++r;
-
-    /* Column index k within that row. */
-    idx_t start = r * (r + 1) / 2;
-    idx_t k = n - start;          /* 0 ≤ k ≤ r */
-
-    /* Gaussian binomial coefficient [r,k] with q = 14. */
-    if (k == 0 || k == r)
-        return (seq_t)1;
-
-    /* Use symmetry [r,k] == [r,r‑k] to reduce the number of terms. */
-    idx_t kk = (k <= r - k) ? k : r - k;
-
-    seq_t res = (seq_t)1;
-    for (idx_t i = (idx_t)1; i <= kk; ++i) {
-        seq_t num = ipow_idx((seq_t)14, r + 1 - i) - (seq_t)1;
-        seq_t den = ipow_idx((seq_t)14, i) - (seq_t)1;
-        res = res * num / den;
+    const int64_t Q = 14;
+    uint64_t N = (uint64_t)n, r = 0;
+    while ((r + 1) * (r + 2) / 2 <= N) r++;
+    uint64_t k = N - r * (r + 1) / 2;
+    seq_t *T = mem_new(seq_t, r + 1), *qp = mem_new(seq_t, r + 1);
+    qp[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) qp[i] = qp[i - 1] * (seq_t)Q;
+    T[0] = 1;
+    for (uint64_t i = 1; i <= r; i++) {
+        T[i] = 1;
+        for (uint64_t j = i - 1; j >= 1; j--) T[j] = T[j - 1] + qp[j] * T[j];
     }
-    return res;
+    seq_t v = T[k];
+    mem_free(T); mem_free(qp);
+    return v;
 }

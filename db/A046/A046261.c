@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, base
  * Formula:   not stated
- * Range:     u8 n <= 7, u16 n <= 18, u32 n <= 450, u64 n <= 500,
+ * Range:     u8 n <= 7, u16 n <= 18, u32 n <= 451, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 69 terms through n = 494 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -65,6 +65,9 @@ seq_t a(idx_t n)
         /* odd length */
         while (l >= 0 && r < (int)len && msd[l] == msd[r]) {
             size_t new_len = (size_t)(r - l + 1);
+            /* a palindrome with a leading zero is not a number of its own
+               (3^55 has "071170"; the answer is 70507) */
+            if (msd[l] == 0 && new_len > 1) { --l; ++r; continue; }
             if (new_len > best_len) {
                 best_len = new_len;
                 best_start = (size_t)l;
@@ -84,6 +87,9 @@ seq_t a(idx_t n)
         r = center + 1;
         while (l >= 0 && r < (int)len && msd[l] == msd[r]) {
             size_t new_len = (size_t)(r - l + 1);
+            /* a palindrome with a leading zero is not a number of its own
+               (3^55 has "071170"; the answer is 70507) */
+            if (msd[l] == 0 && new_len > 1) { --l; ++r; continue; }
             if (new_len > best_len) {
                 best_len = new_len;
                 best_start = (size_t)l;

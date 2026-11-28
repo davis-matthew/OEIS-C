@@ -7,8 +7,8 @@
  * Formula:   a(n) = the n-th square‑free integer that has exactly one prime
  *            gap between consecutive primes in its factorisation
  * Range:     u8 n <= 86, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9979 (2026-11-01)
+ *            u128 n <= 10000, big n <= 6009
+ * Validated: full, timeout, 6009 terms through n = 6009 (2026-11-20)
  * Helpers:   factor_u64, is_squarefree, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

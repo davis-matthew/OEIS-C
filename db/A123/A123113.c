@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + \sum_{k=1}^{n} n^{p_k} , where p_k is the k-th prime
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 5, u64 n <= 8, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 70 (2026-11-01)
+ * Validated: full, pass, 75 terms through n = 75 (2026-11-20)
  * Helpers:   ipow, sieve_first_n_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

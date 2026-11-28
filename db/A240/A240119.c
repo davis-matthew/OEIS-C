@@ -5,9 +5,9 @@
  * Offset:    6    (a(6) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = ceil( n/6 * ceil( (n-1)/5 * ceil( (n-2)/4 ) ) )
- * Range:     u8 n <= 18, u16 n <= 115, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 18, u16 n <= 110, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 907 (2026-11-01)
+ * Validated: full, pass, 995 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

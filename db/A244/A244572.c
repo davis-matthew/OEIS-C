@@ -10,7 +10,7 @@
  *            prime. Computed by direct search
  * Range:     u8 n <= 29, u16 n <= 6494, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9423 (2026-11-07)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime, nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

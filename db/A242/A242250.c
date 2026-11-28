@@ -11,9 +11,9 @@
  *            such g exists. The function computes this by iterating g from 1
  *            up to prime(n)-1, testing the primitive‑root condition for the
  *            three values. Primitive root test uses the fa...
- * Range:     u8 n <= 54, u16 n <= 7218, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 54, u16 n <= 6542, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9890 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = binomial(2*n,n)^4 (OEIS A186420)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 9, u128 n <= 17,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 410 (2026-11-01)
+ * Validated: full, pass, 418 terms through n = 417 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

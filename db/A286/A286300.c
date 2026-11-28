@@ -8,9 +8,9 @@
  * Formula:   a(n) = smallest k such that k² is the smallest square that
  *            contains all decimal digits of n (with multiplicity). For n
  *            itself a perfect square, a(n) = √n
- * Range:     u8 n <= 6, u16 n <= 1716, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 176, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9848 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -59,7 +59,9 @@ seq_t a(idx_t n)
         return fsqrt;                       /* a(n) = k0 */
     }
 
-    idx_t k = k0 + 1;                       /* start searching */
+    /* the entry's program searches k from floor(sqrt(n)) up, so k^2 may be
+       just below n (225 = 15^2 for 252); the old code started one higher */
+    idx_t k = k0;
 
     for (;;) {
         seq_t sq = (seq_t)k * (seq_t)k;

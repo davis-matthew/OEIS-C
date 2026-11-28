@@ -8,7 +8,7 @@
  *            A212306(i), i<m, i+A212306(i) >= m (found by incremental scan)
  * Range:     u8 n <= 14, u16 n <= 485, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 953 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

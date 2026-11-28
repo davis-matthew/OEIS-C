@@ -11,7 +11,7 @@
  *            (x,y,z), none of x+y==2*z, x+z==2*y, or y+z==2*x hold.)
  * Range:     u8 none, u16 n <= 3, u32 n <= 9, u64 n <= 20, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 202 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

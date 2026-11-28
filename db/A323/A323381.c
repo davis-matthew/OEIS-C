@@ -7,9 +7,9 @@
  * Formula:   a(n) = number of integer solutions (x,y,z) to n = x^2 + 2*y^2 +
  *            5*z^2 + x*z. This is a brute‑force search over feasible z and y,
  *            solving the quadratic in x
- * Range:     u8 n <= 15, u16 n <= 3821, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 15, u16 n <= 4095, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 92 terms through n = 9849 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

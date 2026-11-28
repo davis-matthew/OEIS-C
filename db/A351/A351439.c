@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of prime factors p of n such that
  *            p^(1+valuation(n,p)) divides sigma(n)
- * Range:     u8 n <= 22, u16 n <= 9653, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 22, u16 n <= 525, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 124 terms through n = 9653 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

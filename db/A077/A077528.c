@@ -6,8 +6,8 @@
  * Keywords:  base, nonn, look
  * Formula:   a(n) = smallest palindrome > 1 such that a(n) ≡ 1 (mod n)
  * Range:     u8 n <= 22, u16 n <= 90, u32 n <= 1088, u64 n <= 9800,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9763 (2026-11-01)
+ *            u128 n <= 9800, big n <= 3266
+ * Validated: full, timeout, 3265 terms through n = 3266 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

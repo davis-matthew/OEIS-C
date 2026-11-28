@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{k=0..n} ((5*k+1)*(5*k+5))^(n-k)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 4, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 25 (2026-11-03)
+ * Validated: full, pass, 26 terms through n = 25 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

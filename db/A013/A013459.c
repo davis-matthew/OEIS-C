@@ -8,7 +8,7 @@
  *            values: a(0)=1, a(1)=0, a(2)=1, a(3)=-4
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 12, i64 n <= 20, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 448 (2026-11-03)
+ * Validated: full, pass, 450 terms through n = 449 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,7 +35,8 @@ seq_t a(idx_t n)
         cache[2] = 1;
         cache[3] = -4;
         computed = 3;
-    } else if ((size_t)n + 4 > cache_cap) {
+    }
+    if ((size_t)n + 4 > cache_cap) {
         size_t new_cap = (size_t)n + 4;
         seq_t *tmp = mem_resize(seq_t, cache, new_cap);
         if (!tmp) abort();

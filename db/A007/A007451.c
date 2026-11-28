@@ -10,9 +10,9 @@
  *            (j+1)*H(j) = (j+1)*Q - Sum_{i>=1}
  *            (-1)^i*binomial(j+1,2i+1)*H(j-2i), H(0) = Q. Then a(n) =
  *            (n+1)!*Q / gcd(H(n+1), (n+1)...
- * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 10, u64 n <= 21, u128 n <= 27,
+ * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 10, u64 n <= 21, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 70 (2026-11-03)
+ * Validated: full, pass, 71 terms through n = 70 (2026-11-20)
  * Helpers:   is_prime, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

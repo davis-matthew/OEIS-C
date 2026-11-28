@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = |Σ_{i=0}^{k-1} (-1)^i * d_i^3| where n has decimal digits
  *            d_0d_1...d_{k-1}
- * Range:     u8 n <= 6, u16 n <= 64, u32 n <= 64, u64 n <= 64, u128 n <= 64,
- *            big any n
- * Validated: partial, pass, 65 terms through n = 64 (2026-11-01)
+ * Range:     u8 n <= 6, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

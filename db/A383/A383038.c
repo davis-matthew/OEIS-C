@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 40, u16 n <= 60, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 40, u16 n <= 483, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 8423 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -53,8 +53,10 @@ static void ensure_terms(idx_t n)
     idx_t limit = 1000;
     while (true) {
         /* Allocate enough space for generated values (rough estimate). */
-        if (cache_cap < (size_t)limit + 1024) {
-            size_t new_cap = (size_t)limit + 1024;
+        /* the terms up to limit number about n, far fewer than limit itself
+           (which passes 6*10^7 near n = 10^4): start small, grow as found */
+        if (cache_cap < 1024) {
+            size_t new_cap = 1024;
             seq_t *tmp = mem_resize(seq_t, cache, new_cap);
             if (!tmp) abort();
             cache = tmp;

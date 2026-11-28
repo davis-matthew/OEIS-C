@@ -10,9 +10,9 @@
  *            f(p,e)=∑_{k=0}^{e} P(k)·P(e−k) • If (37|p)=−1 (p inert) and e
  *            even f(p,e)=P(e/2) • Otherwise f(p,e)=0 (no module of that size)
  *            P(k) denotes the integer partition function
- * Range:     u8 n <= 6702, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 131 terms through n = 9083 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

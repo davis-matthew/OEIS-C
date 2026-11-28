@@ -11,8 +11,8 @@
  *            coins * and the number of parts is limited to 8. For each n the
  *            DP * computes the number of ways to reach n usi...
  * Range:     u8 n <= 27, u16 n <= 409, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9773 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8504
+ * Validated: full, timeout, 8505 terms through n = 8504 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

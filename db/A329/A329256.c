@@ -10,7 +10,7 @@
  *            exp( Σ_{t≥1} x^(t^2)/(t^2)! )
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 19, u64 n <= 30, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 608 (2026-11-03)
+ * Validated: full, pass, 612 terms through n = 611 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

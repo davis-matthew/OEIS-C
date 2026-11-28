@@ -9,9 +9,9 @@
  * Formula:   a(n) = T(i,k) where T(i,k) = ((i + k - 1)*(i + k - 2) - (-1 +
  *            (-1)^floor((i + k)/2))*i + (1 + (-1)^floor((i + k)/2))*k)/2. The
  *            sequence is read by antidiagonals from top to bottom
- * Range:     u8 n <= 252, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
+ * Range:     u8 n <= 120, u16 n <= 9870, u32 n <= 9870, u64 n <= 9870,
  *            u128 n <= 9870, big any n
- * Validated: standard, pass, 83 terms through n = 8097 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

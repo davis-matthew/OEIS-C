@@ -8,7 +8,7 @@
  *            periodic Pascal array T(i,j)=C(i, j mod (i+1))
  * Range:     u8 n <= 123, u16 n <= 384, u32 n <= 1338, u64 n <= 4875,
  *            u128 n <= 9869, big any n
- * Validated: standard, pass, 94 terms through n = 9588 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,86 +5,124 @@
  *
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = Sum_{d|m, d odd} μ(d) * (q^(m/d) - (q mod 2)) / (2*m)
- *            where (q,m) is obtained from the index n by antidiagonal
- *            enumeration of all pairs (q≥2, m≥1) with q+m = constant,
- *            enumerated with q descending
+ * Formula:   T(q,m) = (1/(2m)) Sum_{d | m, d odd} mu(d) (q^(m/d) - (q mod 2)),
+ *            read by antidiagonals q + m = 3, 4, ...; exact multi-limb arithmetic
  * Range:     u8 n <= 33, u16 n <= 74, u32 n <= 182, u64 n <= 427,
- *            u128 n <= 1160, big any n
- * Validated: standard, pass, 79 terms through n = 1204 (2026-11-01)
+ *            u128 n <= 1161, big any n
+ * Validated: full, pass, 1275 terms through n = 1276 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stdbool.h>
+#include <stdlib.h>
 
-/* Möbius function for an odd integer d (d ≥ 1). */
-static int mobius_odd(idx_t d)
+/* minimal unsigned bignum: little-endian 32-bit limbs, growable */
+typedef struct { uint32_t *d; int n, cap; } bn;
+
+static void bn_reserve(bn *x, int c)
 {
-    int mu = 1;
-    idx_t n = d;
-    for (idx_t p = 3; p * p <= n; p += 2) {        /* d is odd, no factor 2 */
-        if (n % p == 0) {
-            int cnt = 0;
-            while (n % p == 0) {
-                n /= p;
-                if (++cnt > 1) return 0;           /* squared prime factor -> μ = 0 */
-            }
-            mu = -mu;
-        }
+    if (c <= x->cap) return;
+    int nc = x->cap ? x->cap : 8;
+    while (nc < c) nc *= 2;
+    x->d = (uint32_t *)realloc(x->d, (size_t)nc * sizeof(uint32_t));
+    x->cap = nc;
+}
+static void bn_free(bn *x) { free(x->d); x->d = NULL; x->n = x->cap = 0; }
+static void bn_set(bn *x, uint64_t v)
+{
+    bn_reserve(x, 2);
+    x->n = 0;
+    while (v) { x->d[x->n++] = (uint32_t)v; v >>= 32; }
+}
+static void bn_copy(bn *x, const bn *y)
+{
+    bn_reserve(x, y->n);
+    for (int i = 0; i < y->n; i++) x->d[i] = y->d[i];
+    x->n = y->n;
+}
+static void bn_mulsmall(bn *x, uint32_t m)
+{
+    uint64_t c = 0;
+    if (m == 0) { x->n = 0; return; }
+    for (int i = 0; i < x->n; i++) { c += (uint64_t)x->d[i] * m; x->d[i] = (uint32_t)c; c >>= 32; }
+    if (c) { bn_reserve(x, x->n + 1); x->d[x->n++] = (uint32_t)c; }
+}
+static void bn_add(bn *x, const bn *y)
+{
+    uint64_t c = 0;
+    int n = x->n > y->n ? x->n : y->n;
+    bn_reserve(x, n + 1);
+    for (int i = 0; i < n; i++) {
+        c += (uint64_t)(i < x->n ? x->d[i] : 0) + (i < y->n ? y->d[i] : 0);
+        x->d[i] = (uint32_t)c; c >>= 32;
     }
-    if (n > 1) mu = -mu;                            /* remaining odd prime factor */
-    return mu;
+    x->n = n;
+    if (c) x->d[x->n++] = (uint32_t)c;
+}
+static void bn_sub(bn *x, const bn *y)   /* x -= y, requires x >= y */
+{
+    int64_t b = 0;
+    for (int i = 0; i < x->n; i++) {
+        int64_t t = (int64_t)x->d[i] - (i < y->n ? (int64_t)y->d[i] : 0) - b;
+        b = t < 0;
+        if (t < 0) t += (int64_t)1 << 32;
+        x->d[i] = (uint32_t)t;
+    }
+    while (x->n && !x->d[x->n - 1]) x->n--;
+}
+static uint32_t bn_divsmall(bn *x, uint32_t m)  /* x /= m, returns remainder */
+{
+    uint64_t r = 0;
+    for (int i = x->n - 1; i >= 0; i--) { r = (r << 32) | x->d[i]; x->d[i] = (uint32_t)(r / m); r %= m; }
+    while (x->n && !x->d[x->n - 1]) x->n--;
+    return (uint32_t)r;
+}
+static seq_t bn_to_seq(const bn *x)   /* exact in the big build, mod 2^w otherwise */
+{
+#ifdef __cplusplus
+    seq_t v = 0;
+    for (int i = x->n - 1; i >= 0; i--) v = (v << 32) + (seq_t)x->d[i];
+    return v;
+#else
+    unsigned __int128 v = 0;
+    for (int i = x->n - 1; i >= 0; i--) v = (v << 32) | x->d[i];
+    return (seq_t)v;
+#endif
 }
 
-/* Compute base^exp as unsigned __int128.  base is assumed to be < 2^64. */
-static unsigned __int128 pow128_uint128(uint64_t base, idx_t exp)
+static int mobius_odd(uint64_t d)
 {
-    unsigned __int128 result = 1;
-    unsigned __int128 b = base;
-    while (exp) {
-        if (exp & 1) result *= b;
-        b *= b;
-        exp >>= 1;
-    }
-    return result;
+    int mu = 1;
+    for (uint64_t p = 3; p * p <= d; p += 2)
+        if (d % p == 0) {
+            d /= p;
+            if (d % p == 0) return 0;
+            mu = -mu;
+        }
+    return d > 1 ? -mu : mu;
 }
 
 seq_t a(idx_t n)
 {
-    if (n < 2) return 0;                  /* index below offset */
-
-    /* ---------- Recover (q, m) from the index ---------- */
-    idx_t z = n - 2;                      /* zero‑based position in the sequence */
-    idx_t S = 3;                          /* current diagonal sum (q + m) */
-    while (((unsigned __int128)(S - 2) * (S - 1)) / 2 <= z) ++S;
-    idx_t prev = ((unsigned __int128)(S - 3) * (S - 2)) / 2;
-    idx_t k = z - prev;                   /* offset within this diagonal (0‑based) */
-    idx_t m = k + 1;                      /* m runs from 1 upwards */
-    idx_t q = S - m;                      /* q = S - m, ranges from 2 to S-1 */
-
-    /* ---------- Compute T(q, m) ---------- */
-    signed __int128 total = 0;             /* running sum of μ(d)*(q^(m/d)-(q mod 2)) */
-    for (idx_t d = 1; d <= m; d += 2) {    /* only odd divisors of m */
-        if (m % d != 0) continue;
+    uint64_t z = (uint64_t)n - 2, S = 3;
+    while ((S - 2) * (S - 1) / 2 <= z) S++;
+    uint64_t m = z - (S - 3) * (S - 2) / 2 + 1, q = S - m;
+    bn pos = {0}, neg = {0}, t = {0};
+    bn_set(&pos, 0); bn_set(&neg, 0);
+    for (uint64_t d = 1; d <= m; d += 2) {
+        if (m % d) continue;
         int mu = mobius_odd(d);
-        if (mu == 0) continue;
-
-        idx_t exp = m / d;
-        unsigned __int128 pow_val = pow128_uint128((uint64_t)q, exp);
-        unsigned __int128 term_raw = pow_val - (unsigned __int128)(q & 1u);
-
-        signed __int128 term_signed = (mu > 0)
-            ? (signed __int128)term_raw
-            : -(signed __int128)term_raw;
-
-        total += term_signed;
+        if (!mu) continue;
+        bn_set(&t, 1);
+        for (uint64_t i = 0; i < m / d; i++) bn_mulsmall(&t, (uint32_t)q);
+        if (mu > 0) bn_add(&pos, &t); else bn_add(&neg, &t);
+        if (q & 1) { bn_set(&t, 1); if (mu > 0) bn_add(&neg, &t); else bn_add(&pos, &t); }
     }
-
-    signed __int128 denom = (signed __int128)(2 * m);
-    signed __int128 result = total / denom;      /* division is exact */
-
-    return (seq_t)result;
+    bn_sub(&pos, &neg);
+    bn_divsmall(&pos, (uint32_t)(2 * m));
+    seq_t r = bn_to_seq(&pos);
+    bn_free(&pos); bn_free(&neg); bn_free(&t);
+    return r;
 }

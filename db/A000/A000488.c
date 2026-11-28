@@ -11,7 +11,7 @@
  *            16 is the tangent number); for q = 2,3 (mod 4):...
  * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 38, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 41 terms through n = 923 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   jacobi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

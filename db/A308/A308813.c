@@ -10,7 +10,7 @@
  *            moving along the antidiagonals in the square array
  * Range:     u8 n <= 40, u16 n <= 85, u32 n <= 201, u64 n <= 483,
  *            u128 n <= 1208, big any n
- * Validated: standard, pass, 82 terms through n = 9709 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

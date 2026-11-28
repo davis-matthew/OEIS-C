@@ -12,7 +12,7 @@
  *            T(r‑3,k‑1) for r≥4 and all k, * * initial rows are * T(1...
  * Range:     u8 n <= 72, u16 n <= 222, u32 n <= 803, u64 n <= 2971,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 94 terms through n = 8787 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

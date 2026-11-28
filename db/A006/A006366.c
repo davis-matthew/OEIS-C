@@ -12,7 +12,7 @@
  *            with a smallest-prime-factor sieve, then multiplying
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 9, u64 n <= 12, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 90 (2026-11-01)
+ * Validated: full, pass, 91 terms through n = 90 (2026-11-20)
  * Helpers:   ipow_i64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

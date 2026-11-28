@@ -10,8 +10,8 @@
  *            Implementation: brute‑force enumeration of all triples with sum
  *            <= n, counting those whose coordinates are coprime
  * Range:     u8 n <= 61, u16 n <= 2770, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9085 (2026-11-01)
+ *            u128 n <= 10000, big n <= 5146
+ * Validated: full, timeout, 5147 terms through n = 5146 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

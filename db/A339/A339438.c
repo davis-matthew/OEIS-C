@@ -9,9 +9,9 @@
  *            If k has prime factorization p1 <= p2 <= ... <= pm
  *            (multiplicities included) then A339436(k) = p1 + p1*p2 + ... +
  *            p1*...*pm + p2*...*pm + ... + pm The sequence contains all c...
- * Range:     u8 n <= 43, u16 n <= 5066, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 43, u16 n <= 4723, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 7572 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime, is_prime_u64, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

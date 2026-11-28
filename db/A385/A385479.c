@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = |⋃_{k=1..n} divisors(σ(k))| (σ = sum‑of‑divisors)
- * Range:     u8 n <= 29, u16 n <= 5004, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 7900 (2026-11-03)
+ * Range:     u8 n <= 29, u16 n <= 5039, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7137
+ * Validated: full, timeout, 7137 terms through n = 7137 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            digits
  * Range:     u8 n <= 12, u16 n <= 106, u32 n <= 566, u64 n <= 611,
  *            u128 n <= 611, big any n
- * Validated: full, pass, 611 terms through n = 611 (2026-11-03)
+ * Validated: full, pass, 611 terms through n = 611 (2026-11-20)
  * Helpers:   digit_counts, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

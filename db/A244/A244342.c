@@ -7,9 +7,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = Sum_{k=1..n, gcd(k,n)=1} gcd(k^2-1, n) (OEIS A244342)
  *            Implementation uses a direct summation over reduced residues
- * Range:     u8 n <= 17, u16 n <= 435, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 17, u16 n <= 257, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9320 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

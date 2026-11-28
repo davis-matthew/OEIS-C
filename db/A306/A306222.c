@@ -9,7 +9,7 @@
  *            the current sequence; search by generation and scan)
  * Range:     u8 n <= 23, u16 n <= 1481, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 69 terms through n = 8327 (2026-11-10)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = floor(n^(3/2)) - floor(n^(1/2))
- * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 345, u64 n <= 5000,
+ * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 1023, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 96 terms through n = 4968 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

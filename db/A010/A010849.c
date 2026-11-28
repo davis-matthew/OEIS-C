@@ -9,9 +9,9 @@
  * Formula:   a(0)=1, a(1)=4, a(2)=18 For n>=3: n*(n+4)*a[n] =
  *            (7*n^2+16*n-3)*a[n-1] - (7*n^2-2*n-12)*a[n-2] +
  *            (n-3)*(n+1)*a[n-3]
- * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 26, u128 n <= 50,
+ * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 26, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 173 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

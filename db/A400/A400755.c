@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy, frac, look, tabl, new
  * Formula:   a(n) = (r + k) / gcd(r, k) where r = ceil( ( sqrt(1+8*n) - 1 ) /
  *            2 ), k = n - r*(r-1)/2
- * Range:     u8 n <= 8382, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
+ * Range:     u8 n <= 8255, u16 n <= 11325, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 94 terms through n = 9985 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

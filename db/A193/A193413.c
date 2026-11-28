@@ -8,7 +8,7 @@
  *            with a small cache
  * Range:     u8 n <= 23, u16 n <= 989, u32 n <= 13170, u64 n <= 13170,
  *            u128 n <= 13170, big any n
- * Validated: standard, pass, 94 terms through n = 9159 (2026-11-03)
+ * Validated: full, pass, 13170 terms through n = 13170 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

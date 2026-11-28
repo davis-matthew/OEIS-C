@@ -12,7 +12,7 @@
  *            5*S_5(floor(n/256)))
  * Range:     i8 n <= 2559, i16 n <= 2559, i32 n <= 2559, i64 n <= 2559,
  *            i128 n <= 2559, big any n
- * Validated: standard, pass, 97 terms through n = 2529 (2026-11-01)
+ * Validated: full, pass, 2560 terms through n = 2559 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

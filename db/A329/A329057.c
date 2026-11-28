@@ -13,7 +13,7 @@
  *            (r+1)^(i-1) * binomial(2r - i, r - i)
  * Range:     u8 n <= 16, u16 n <= 32, u32 n <= 73, u64 n <= 166,
  *            u128 n <= 430, big any n
- * Validated: standard, pass, 71 terms through n = 9058 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   binomial, catalan, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

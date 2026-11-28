@@ -13,7 +13,7 @@
  *            position
  * Range:     i8 n <= 171, i16 n <= 10922, i32 n <= 10922, i64 n <= 10922,
  *            i128 n <= 10922, big any n
- * Validated: standard, pass, 73 terms through n = 9804 (2026-11-03)
+ * Validated: full, pass, 10923 terms through n = 10922 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

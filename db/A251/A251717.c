@@ -10,7 +10,7 @@
  *            prime(k)*m has at most two prime factors
  * Range:     u8 n <= 2518, u16 n <= 2518, u32 n <= 2518, u64 n <= 2518,
  *            u128 n <= 2518, big any n
- * Validated: standard, pass, 136 terms through n = 2516 (2026-11-07)
+ * Validated: full, pass, 2518 terms through n = 2518 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

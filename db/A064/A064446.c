@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{prime p | n} p^floor(log_p(n))
  * Range:     u8 n <= 22, u16 n <= 69, u32 n <= 545, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 8906 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

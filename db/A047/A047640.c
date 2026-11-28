@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of x^n in (∏_{j≥1} (1-(-x)^j) - 1)^15.
  *            Computation via repeated convolution with the sparse base series
  * Range:     i8 n <= 17, i16 n <= 24, i32 n <= 251, i64 n <= 10000,
- *            i128 n <= 10000, big any n
- * Validated: standard, pass, 47 terms through n = 9438 (2026-11-03)
+ *            i128 n <= 10000, big n <= 5439
+ * Validated: full, timeout, 5425 terms through n = 5439 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

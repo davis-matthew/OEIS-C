@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{d|n} gcd(d, τ(d))
  * Range:     u8 n <= 23, u16 n <= 71, u32 n <= 359, u64 n <= 1439,
  *            u128 n <= 5039, big any n
- * Validated: standard, pass, 93 terms through n = 8897 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

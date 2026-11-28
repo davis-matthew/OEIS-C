@@ -10,7 +10,7 @@
  *            row such that Σ_{i=0}^{r} (⌊i/3⌋+1) > n
  * Range:     u8 n <= 28, u16 n <= 88, u32 n <= 281, u64 n <= 991,
  *            u128 n <= 2500, big any n
- * Validated: standard, pass, 86 terms through n = 2480 (2026-11-01)
+ * Validated: full, pass, 2501 terms through n = 2500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

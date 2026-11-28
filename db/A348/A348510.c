@@ -8,9 +8,9 @@
  * Formula:   a(n) = numerator of τ(n) / σ_{-1}(n) - n, where τ(n) is the
  *            number of divisors of n and σ_{-1}(n) = Σ_{d|n} 1/d. The
  *            numerator is taken in lowest terms
- * Range:     i8 n <= 9, i16 n <= 256, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 9, i16 n <= 104, i32 n <= 15014, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 100 terms through n = 9482 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd, ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

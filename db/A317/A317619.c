@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 12, u16 n <= 2015, u32 n <= 2015, u64 n <= 2015,
  *            u128 n <= 2015, big any n
- * Validated: full, pass, 2016 terms through n = 2015 (2026-11-03)
+ * Validated: full, pass, 2016 terms through n = 2015 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

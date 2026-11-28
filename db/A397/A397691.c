@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 51 terms through n = 953 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -64,8 +64,7 @@ seq_t a(idx_t n)
         cache[6] = (seq_t)31;
         cache[7] = (seq_t)51;
 
-        last_computed = (n >= 7) ? 7 : n;
-        return cache[n];
+        last_computed = 7;             /* the loop below computes the rest */
     }
 
     /* If cache too small, grow it */

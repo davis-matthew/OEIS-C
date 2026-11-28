@@ -9,9 +9,9 @@
  *            a(3^e) = 1 a(p^e) = ((p^2 * kr)^ (e+1) - 1) / (p^2 * kr - 1) for
  *            odd p>3 with kr = Kronecker(-3,p) = 1 if p≡1 (mod 3), -1 if p≡2
  *            (mod 3)
- * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 3500, i64 n <= 10000,
+ * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 222, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 8782 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

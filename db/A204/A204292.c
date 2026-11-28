@@ -7,8 +7,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = binomial(n, d(n)) where d(n) = divisor_count_u64(n)
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 47, u64 n <= 119,
- *            u128 n <= 419, big any n
- * Validated: standard, pass, 61 terms through n = 978 (2026-11-01)
+ *            u128 n <= 359, big any n
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-22)
  * Helpers:   num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -42,8 +42,13 @@ seq_t a(idx_t n)
         /* temp holds result * (n - k + i) before the division.
            The product fits into 128 bits for all inputs that are
            relevant for this sequence. */
+#ifdef __cplusplus
+        /* (under big the old 128-bit intermediates cut values past 2^128) */
+        result = result * (seq_t)(n - k + i) / (seq_t)i;
+#else
         __int128 temp = (__int128)result * ( (__int128)n - k + i );
         result = (seq_t)(temp / i);
+#endif
     }
 
     return result;

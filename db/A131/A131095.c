@@ -13,7 +13,7 @@
  *            The terms are listed row by row, starting with a(1)=2
  * Range:     u8 n <= 21, u16 n <= 105, u32 n <= 465, u64 n <= 1953,
  *            u128 n <= 7875, big any n
- * Validated: standard, pass, 69 terms through n = 7760 (2026-11-03)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

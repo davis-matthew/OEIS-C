@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/4)*(7*n + 17)*(5*n + 6)*Pochhammer(n, 6) / 6!
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 25, u64 n <= 441, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 925 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

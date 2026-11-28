@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of subsets of proper divisors of n that sum to n
  * Range:     u8 n <= 119, u16 n <= 719, u32 n <= 2519, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 8201 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

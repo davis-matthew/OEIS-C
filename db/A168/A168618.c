@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = the n-th integer n for which 17*n‑1 and 17*n+1 are prime
  *            (twin primes)
- * Range:     u8 n <= 1, u16 n <= 55, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 n <= 1, u16 n <= 54, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 62 terms through n = 1603 (2026-11-03)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

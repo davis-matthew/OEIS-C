@@ -9,9 +9,9 @@
  *            integer i occurs lcm(1..i) times. The code computes the
  *            cumulative sum of LCMs incrementally until it exceeds n, then
  *            returns the current index i
- * Range:     u8 n <= 86, u16 n <= 6441, u32 n <= 6441, u64 n <= 6441,
+ * Range:     u8 n <= 141, u16 n <= 6441, u32 n <= 6441, u64 n <= 6441,
  *            u128 n <= 6441, big any n
- * Validated: standard, pass, 103 terms through n = 6292 (2026-11-01)
+ * Validated: full, pass, 6442 terms through n = 6441 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

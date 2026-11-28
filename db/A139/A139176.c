@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n! - 6)/6 for n >= 3
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 292 (2026-11-01)
+ * Validated: full, pass, 298 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

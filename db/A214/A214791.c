@@ -8,7 +8,7 @@
  *            least m>=1 with F(m) == -8 (mod k) is m = k+7 (Fibonacci mod k)
  * Range:     u8 n <= 15, u16 n <= 1285, u32 n <= 4000, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 55 terms through n = 3851 (2026-11-07)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            3⇒(A=2,B=2), etc
  * Range:     i8 n <= 2273, i16 n <= 10011, i32 n <= 10011, i64 n <= 10011,
  *            i128 n <= 10011, big any n
- * Validated: standard, pass, 94 terms through n = 9647 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

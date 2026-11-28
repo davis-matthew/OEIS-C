@@ -7,9 +7,9 @@
  * Keywords:  easy, base, nonn
  * Formula:   a(1)=a(2)=a(3)=1, a(n)=R(a(n-1))+R(a(n-2))+R(a(n-3)) for n≥4,
  *            where R(x) is the decimal reverse of x
- * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 28, u64 n <= 61, u128 n <= 95,
+ * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 28, u64 n <= 61, u128 n <= 115,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 974 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -50,10 +50,12 @@ seq_t a(idx_t n)
             return 0;
         }
         cache = new_cache;
-        cache_size = new_size;
         /* Initialise newly added entries to 0. */
-        for (idx_t i = cache_size / 2; i < cache_size; ++i) cache[i] = 0;
+        for (idx_t i = cache_size; i < new_size; ++i) cache[i] = 0;
+        cache_size = new_size;
     }
+
+    cache[1] = cache[2] = cache[3] = 1;   /* also for a first call with n > 3 */
 
     /* Base cases. */
     if (n == 1 || n == 2 || n == 3) {

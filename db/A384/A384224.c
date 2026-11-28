@@ -14,7 +14,7 @@
  *            following even * divisors are appended to it unt...
  * Range:     u8 n <= 13282, u16 n <= 13282, u32 n <= 13282, u64 n <= 13282,
  *            u128 n <= 13282, big any n
- * Validated: standard, pass, 118 terms through n = 9554 (2026-11-01)
+ * Validated: full, pass, 13282 terms through n = 13282 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

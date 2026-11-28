@@ -7,7 +7,7 @@
  * Formula:   a(n) = n!/(n-2) for n > 2; a(0)=a(1)=a(2)=0
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 13, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 428 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

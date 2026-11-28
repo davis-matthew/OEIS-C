@@ -9,7 +9,7 @@
  * Formula:   a(n) = Sum_{i=0..(4n+2)} J(i,12n+7)
  * Range:     u8 n <= 1641, u16 n <= 21845, u32 n <= 21845, u64 n <= 21845,
  *            u128 n <= 21845, big any n
- * Validated: standard, pass, 97 terms through n = 9818 (2026-11-01)
+ * Validated: full, pass, 21846 terms through n = 21845 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

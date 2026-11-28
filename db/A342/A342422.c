@@ -8,7 +8,7 @@
  *            = Sum_{d|n} φ(d) * d^(n/d)
  * Range:     u8 n <= 11, u16 n <= 29, u32 n <= 59, u64 n <= 119,
  *            u128 n <= 242, big any n
- * Validated: standard, pass, 62 terms through n = 4734 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

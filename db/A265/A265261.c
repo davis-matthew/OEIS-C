@@ -9,7 +9,7 @@
  *            λ(c) is the Carmichael function (exponent of (ℤ/cℤ)×)
  * Range:     u8 none, u16 n <= 4000, u32 n <= 4000, u64 n <= 4000,
  *            u128 n <= 4000, big any n
- * Validated: standard, pass, 81 terms through n = 3828 (2026-11-02)
+ * Validated: full, pass, 4000 terms through n = 4000 (2026-11-20)
  * Helpers:   build_primes_upto, gcd, is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

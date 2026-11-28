@@ -4,22 +4,24 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = floor(n * Pi / 2) (computed via the convergent 355/226)
- * Range:     u8 n <= 0, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Formula:   a(n) = floor(n*Pi/2) = n + floor(n*(Pi/2-1))
+ *            (each floor exact, from a convergent with denominator near 2^64)
+ * Range:     u8 n <= 162, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 9199 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* This convergent is the next rational approximation of Pi after 22/7
-   and satisfies |Pi/2 - 355/226| ≈ 1.33 × 10⁻⁷.  For all n up to at least 10⁶
-   the product n * 355/226 is within 0.5 of the true value n * Pi/2,
-   so integer division produces the correct floor.  The function uses
-   only integer arithmetic; no floating‑point operations are required. */
+#include <stdint.h>
+#include "../utils/beatty_u64.h"
+
+/* The old code used a fixed-precision rational for the constant(s), which
+   drifts by one once n is large enough; beatty_u64 is exact for every
+   64-bit n (see db/utils/beatty_u64.h). */
 seq_t a(idx_t n)
 {
-    /* compute (n * 355) / 226 using integer arithmetic */
-    return ((seq_t)n * (seq_t)355) / (seq_t)226;
+    uint64_t m = (uint64_t)n;
+    return (seq_t)n + (seq_t)beatty_u64(m, 961755950286277931ULL, 1684937174853026414ULL, 1);
 }

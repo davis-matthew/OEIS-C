@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   aliquot sequence steps to 0; sum of proper divisors iteratively
- * Range:     i8 n <= 29, i16 n <= 275, i32 n <= 275, i64 n <= 275,
+ * Range:     i8 n <= 29, i16 n <= 137, i32 n <= 137, i64 n <= 275,
  *            i128 n <= 275, big any n
- * Validated: standard, pass, 114 terms through n = 273 (2026-11-01)
+ * Validated: full, pass, 275 terms through n = 275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

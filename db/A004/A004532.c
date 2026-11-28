@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   Expansion of (theta_2(q)^10 + theta_3(q)^10 + theta_4(q)^10)/2
  *            in powers of q^(1/2)
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 271, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9112 (2026-11-01)
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 271, u64 n <= 6327,
+ *            u128 n <= 6364, big n <= 6364
+ * Validated: full, timeout, 6365 terms through n = 6364 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

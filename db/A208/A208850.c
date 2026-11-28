@@ -12,7 +12,7 @@
  *            satisfies a[n] = A[n] – Σ_{m=1}^{⌊√n⌋} B[m²] · a...
  * Range:     u8 n <= 8, u16 n <= 24, u32 n <= 76, u64 n <= 259, u128 n <= 932,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 951 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

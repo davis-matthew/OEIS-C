@@ -7,7 +7,7 @@
  * Formula:   a(n) = A008472(n)^A001222(n)
  * Range:     u8 n <= 19, u16 n <= 119, u32 n <= 1311, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9840 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_u64, ipow, is_prime_u64, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

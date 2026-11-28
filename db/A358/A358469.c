@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of 2's among the terms appended in step n-1 of the
  *            A030717 construction (step 0 is the initial list [1], so
  *            a(1)=0); computed by direct simulation
- * Range:     u8 n <= 34, u16 n <= 290, u32 n <= 1024, u64 n <= 1024,
+ * Range:     u8 n <= 34, u16 n <= 215, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 111 terms through n = 763 (2026-11-10)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

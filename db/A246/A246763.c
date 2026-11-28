@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Catalan(n)^2 mod prime(n) (prime(n) is the n-th prime)
- * Range:     u8 n <= 54, u16 n <= 5205, u32 n <= 7762, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9354 (2026-11-01)
+ * Range:     u8 n <= 54, u16 n <= 4815, u32 n <= 6561, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8736
+ * Validated: full, timeout, 8736 terms through n = 8736 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

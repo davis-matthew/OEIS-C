@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{d|n, gcd(d,n/d) is a prime power} gcd(d,n/d)
  * Range:     u8 n <= 47, u16 n <= 191, u32 n <= 767, u64 n <= 3839,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 8294 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -57,7 +57,8 @@ static bool is_prime_power(uint64_t x)
  * exps   : exponents of the primes in the factorization of n
  * primes : the distinct primes dividing n
  * n      : the original number
- * prod   : pointer to running product (uint64_t)
+ * prod   : pointer to running product (seq_t: exact in the big build,
+ *          products are exact mod 2^w in fixed widths)
  */
 static void dfs_div(uint64_t d,
                     int idx,
@@ -65,12 +66,12 @@ static void dfs_div(uint64_t d,
                     const int *exps,
                     const uint64_t *primes,
                     uint64_t n,
-                    uint64_t *prod)
+                    seq_t *prod)
 {
     if (idx == tot) {
         uint64_t g = gcd_u64(d, n / d);
         if (is_prime_power(g))
-            *prod *= g;
+            *prod *= (seq_t)g;
         return;
     }
 
@@ -110,8 +111,8 @@ seq_t a(idx_t n)
         ++tot;
     }
 
-    uint64_t product = 1;
+    seq_t product = 1;
     dfs_div(1, 0, tot, exps, primes, (uint64_t)n, &product);
 
-    return (seq_t)product;
+    return product;
 }

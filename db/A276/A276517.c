@@ -9,7 +9,7 @@
  *            (sequence conjectured finite, last term 7169)
  * Range:     u8 n <= 82, u16 n <= 173, u32 n <= 173, u64 n <= 173,
  *            u128 n <= 173, big any n
- * Validated: standard, pass, 78 terms through n = 173 (2026-11-08)
+ * Validated: full, pass, 173 terms through n = 173 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

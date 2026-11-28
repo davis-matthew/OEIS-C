@@ -11,7 +11,7 @@
  *            minimum
  * Range:     u8 n <= 14, u16 n <= 63, u32 n <= 800, u64 n <= 800,
  *            u128 n <= 800, big any n
- * Validated: standard, pass, 60 terms through n = 512 (2026-11-10)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

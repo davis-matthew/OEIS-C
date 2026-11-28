@@ -11,7 +11,7 @@
  *            powers are computed by repeated squaring of serie...
  * Range:     i8 n <= 3, i16 n <= 18, i32 n <= 69, i64 n <= 261, i128 n <= 990,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 906 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

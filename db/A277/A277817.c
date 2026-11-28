@@ -11,7 +11,7 @@
  *            A264977(m+1). Computed by table fill, sort and dedupe
  * Range:     u8 n <= 85, u16 n <= 5619, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9781 (2026-11-08)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

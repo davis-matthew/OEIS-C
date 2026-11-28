@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (72 - 54*n - 25*n^2 + 6*n^3 + n^4)/24 for n > 4, a(4) = 1
  *            (A055821)
- * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 564, u64 n <= 5000,
+ * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 254, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 57 terms through n = 4870 (2026-11-01)
+ * Validated: full, pass, 4997 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

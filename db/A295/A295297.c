@@ -7,9 +7,9 @@
  * Formula:   a(n) = (popcount(n) + sigma(n)) mod 2 where sigma(n) is the sum
  *            of the positive divisors of n (A000203). The parity of sigma(n)
  *            is 1 iff the odd part of n is a perfect square
- * Range:     u8 n <= 64, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 64, u16 n <= 16384, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 9204 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

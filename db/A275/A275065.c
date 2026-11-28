@@ -8,7 +8,7 @@
  * Formula:   a(n) = \prod_{i=0}^{9} \lfloor (n+i)/10 \rfloor !
  * Range:     u8 n <= 17, u16 n <= 23, u32 n <= 33, u64 n <= 47, u128 n <= 71,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 689 (2026-11-01)
+ * Validated: full, pass, 700 terms through n = 699 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

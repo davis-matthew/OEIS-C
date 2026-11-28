@@ -8,7 +8,7 @@
  *            504 Σ_{k≥1} σ_5(k) q^k). Here σ_s(k)=∑_{d|k} d^s
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 3, u64 n <= 6, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 353 (2026-11-03)
+ * Validated: full, pass, 367 terms through n = 366 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

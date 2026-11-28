@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{k=1..n} reverse(k) (Reverse factorial)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 13, u64 n <= 18, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   reverse_digits_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

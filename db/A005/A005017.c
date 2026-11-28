@@ -9,7 +9,7 @@
  *            v_p(binomial(2*n-2,n-1)))
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 15, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 264 (2026-11-01)
+ * Validated: full, pass, 270 terms through n = 270 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

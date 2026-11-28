@@ -8,7 +8,7 @@
  * Formula:   a(0)=2, a(1)=1; a(n)=rev_decimal(a(n-1)+a(n-2)) for n>=2
  * Range:     u8 n <= 11, u16 n <= 15, u32 n <= 32, u64 n <= 66, u128 n <= 125,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 990 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            m+1, ..., m+A217287(m)-1 (found by search)
  * Range:     u8 n <= 1770, u16 n <= 10441, u32 n <= 10441, u64 n <= 10441,
  *            u128 n <= 10441, big any n
- * Validated: standard, pass, 100 terms through n = 9989 (2026-11-07)
+ * Validated: full, pass, 10441 terms through n = 10441 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

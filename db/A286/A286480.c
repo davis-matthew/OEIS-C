@@ -9,9 +9,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (1/2)*(2 + ((A046523(n)+A286479(n))^2) - A046523(n) -
  *            3*A286479(n))
- * Range:     u8 n <= 7, u16 n <= 347, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 197, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 8817 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

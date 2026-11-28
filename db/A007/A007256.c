@@ -13,7 +13,7 @@
  *            6[6|d]. Fixed-width...
  * Range:     i8 n <= 3, i16 n <= 13, i32 n <= 48, i64 n <= 179, i128 n <= 669,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 927 (2026-11-03)
+ * Validated: full, pass, 1002 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

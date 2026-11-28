@@ -9,8 +9,8 @@
  *            a(0)=1, and for n>0 a(n) = (1/n) * Σ_{k=1}^n ( Σ_{d|k} d*c(d) )
  *            * a(n-k) (Euler transform)
  * Range:     i8 n <= 39, i16 n <= 103, i32 n <= 309, i64 n <= 1020,
- *            i128 n <= 3224, big any n
- * Validated: standard, pass, 80 terms through n = 9562 (2026-11-03)
+ *            i128 n <= 3031, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

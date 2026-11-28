@@ -5,9 +5,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = sigma(n^3 − 1) = sum of the divisors of n³ − 1
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 308, u64 n <= 1001,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 265, u64 n <= 1001,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 55 terms through n = 970 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1001 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

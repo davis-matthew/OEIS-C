@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = previousinteger( nextoddprime(n)^2 / n ) where
  *            nextoddprime(n) is the next odd prime strictly greater than n
- * Range:     u8 n <= 12, u16 n <= 298, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 12, u16 n <= 250, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 78 terms through n = 992 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

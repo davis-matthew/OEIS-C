@@ -12,9 +12,9 @@
  *            F(n,k)=∑_{s=0..k} C(n‑1‑s, s) (C = binomial coefficient). * *
  *            This implementation computes the position (i,j) from n and then
  *            * evaluat...
- * Range:     u8 n <= 94, u16 n <= 307, u32 n <= 1049, u64 n <= 1275,
+ * Range:     u8 n <= 82, u16 n <= 282, u32 n <= 1048, u64 n <= 1275,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 94 terms through n = 1127 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

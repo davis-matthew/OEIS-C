@@ -8,7 +8,7 @@
  *            (1+2+...+n)/(1·2·...·n)
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 14, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 449 (2026-11-01)
+ * Validated: full, pass, 451 terms through n = 451 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

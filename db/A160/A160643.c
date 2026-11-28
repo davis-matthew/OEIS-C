@@ -9,7 +9,7 @@
  *            2 such that the largest part occurs at least three times
  * Range:     u8 n <= 19, u16 n <= 40, u32 n <= 100, u64 n <= 281,
  *            u128 n <= 887, big any n
- * Validated: standard, pass, 63 terms through n = 2350 (2026-11-03)
+ * Validated: full, pass, 2500 terms through n = 2500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

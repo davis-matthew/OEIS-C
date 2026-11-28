@@ -8,7 +8,7 @@
  *            Σ_{k=0}^{min(19,2n)} C(19,k) * C(18+2n-k,18)
  * Range:     u8 n <= 0, u16 n <= 1, u32 n <= 5, u64 n <= 21, u128 n <= 251,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 9757 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

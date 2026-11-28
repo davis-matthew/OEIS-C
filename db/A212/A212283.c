@@ -9,8 +9,8 @@
  *            base 2 and in base n. The function is defined for n ≥ 2; for n <
  *            2 it returns 0
  * Range:     u8 n <= 62, u16 n <= 373, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9358 (2026-11-01)
+ *            u128 n <= 10000, big n <= 3472
+ * Validated: full, timeout, 3471 terms through n = 3472 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

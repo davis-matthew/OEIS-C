@@ -8,7 +8,7 @@
  *            (k+1)*2^k if p=2, (2k+1)*3^k if p=3
  * Range:     u8 n <= 23, u16 n <= 1439, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 9812 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

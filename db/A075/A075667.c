@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (21*n^13 + 231*n^11 + 693*n^9 + 549*n^7 - 126*n^5 -
  *            56*n^3 + 32*n)/1344
- * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 7, u64 n <= 41, u128 n <= 760,
+ * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 7, u64 n <= 41, u128 n <= 728,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 953 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

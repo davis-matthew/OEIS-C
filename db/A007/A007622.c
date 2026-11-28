@@ -13,7 +13,7 @@
  *            smallest
  * Range:     u8 n <= 19, u16 n <= 339, u32 n <= 1217, u64 n <= 1217,
  *            u128 n <= 1217, big any n
- * Validated: standard, pass, 66 terms through n = 1203 (2026-11-01)
+ * Validated: full, pass, 1217 terms through n = 1217 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

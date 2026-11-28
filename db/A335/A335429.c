@@ -9,7 +9,7 @@
  *            factor (table DP + sieve)
  * Range:     u8 n <= 104, u16 n <= 10691, u32 n <= 14042, u64 n <= 14042,
  *            u128 n <= 14042, big any n
- * Validated: standard, pass, 92 terms through n = 8522 (2026-11-08)
+ * Validated: full, pass, 14042 terms through n = 14042 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

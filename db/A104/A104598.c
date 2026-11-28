@@ -9,7 +9,7 @@
  *            (1-z-sqrt(1-4z))/(1-4z)^2)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 29, u128 n <= 61,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 185 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

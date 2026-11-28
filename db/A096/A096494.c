@@ -9,9 +9,9 @@
  *            follows from the fact that for a square‑free integer D, the
  *            continued fraction of sqrt(D) has period ending with
  *            2*floor(sqrt(D))
- * Range:     u8 n <= 18, u16 n <= 1897, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 18, u16 n <= 1900, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9793 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

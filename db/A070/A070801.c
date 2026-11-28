@@ -9,7 +9,7 @@
  * Formula:   a(n) = largest prime <= sigma(n)
  * Range:     u8 n <= 107, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 84 terms through n = 9562 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16385 (2026-11-20)
  * Helpers:   is_prime, sigma_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

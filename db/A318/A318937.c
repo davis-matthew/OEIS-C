@@ -7,7 +7,7 @@
  * Formula:   a(n) = 16 * σ₃(2*n + 1) (sum of cubes of divisors of 2*n+1)
  * Range:     u8 n <= 0, u16 n <= 7, u32 n <= 318, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 50 terms through n = 4996 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

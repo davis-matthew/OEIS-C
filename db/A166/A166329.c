@@ -7,7 +7,7 @@
  * Formula:   a(n) = (p_n * p_{n+1})^2 where p_k is the k-th prime
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 54, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 42 terms through n = 4863 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

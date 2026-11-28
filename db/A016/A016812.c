@@ -7,7 +7,7 @@
  * Formula:   a(n) = (4*n)^12
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 1, u64 n <= 10, u128 n <= 406,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 978 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

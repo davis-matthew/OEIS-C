@@ -10,8 +10,8 @@
  *            A000079\{1,2} and A039956\{2}. The implementation simply scans
  *            integers, testing the above conditions
  * Range:     u8 n <= 57, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9393 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7391
+ * Validated: full, timeout, 7391 terms through n = 7391 (2026-11-20)
  * Helpers:   is_pow2, is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

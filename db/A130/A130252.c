@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} ceil(log_2(3*k-1)) (with A130250(0)=0)
  * Range:     u8 n <= 42, u16 n <= 5000, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 74 terms through n = 4844 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

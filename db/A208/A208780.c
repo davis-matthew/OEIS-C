@@ -10,7 +10,7 @@
  *            the antidiagonals of * the table for T(n,k)
  * Range:     u8 n <= 16, u16 n <= 67, u32 n <= 277, u64 n <= 1082,
  *            u128 n <= 4279, big any n
- * Validated: standard, pass, 74 terms through n = 9162 (2026-11-01)
+ * Validated: full, pass, 10018 terms through n = 10018 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

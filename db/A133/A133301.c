@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 4, u64 n <= 7, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 265 (2026-11-03)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -35,11 +35,13 @@ static size_t even_len      = 0, even_cap = 0;
 static void ensure_odd_up_to(size_t k)
 {
     if (k <= odd_len) return;
-    size_t new_cap = odd_cap ? odd_cap * 2 : 4;
-    if (new_cap < k) new_cap = k;
-    seq_t *tmp = mem_resize(seq_t, odd_cache, new_cap);
-    if (!tmp) abort();
-    odd_cache = tmp; odd_cap = new_cap;
+    if (k > odd_cap || odd_cap < 2) {    /* the old code doubled on every call */
+        size_t new_cap = odd_cap ? odd_cap * 2 : 4;
+        if (new_cap < k) new_cap = k;
+        seq_t *tmp = mem_resize(seq_t, odd_cache, new_cap);
+        if (!tmp) abort();
+        odd_cache = tmp; odd_cap = new_cap;
+    }
 
     if (odd_len == 0) {
         odd_cache[0] = (seq_t)1;          /* a(1) */
@@ -61,11 +63,13 @@ static void ensure_odd_up_to(size_t k)
 static void ensure_even_up_to(size_t k)
 {
     if (k <= even_len) return;
-    size_t new_cap = even_cap ? even_cap * 2 : 4;
-    if (new_cap < k) new_cap = k;
-    seq_t *tmp = mem_resize(seq_t, even_cache, new_cap);
-    if (!tmp) abort();
-    even_cache = tmp; even_cap = new_cap;
+    if (k > even_cap || even_cap < 2) {    /* the old code doubled on every call */
+        size_t new_cap = even_cap ? even_cap * 2 : 4;
+        if (new_cap < k) new_cap = k;
+        seq_t *tmp = mem_resize(seq_t, even_cache, new_cap);
+        if (!tmp) abort();
+        even_cache = tmp; even_cap = new_cap;
+    }
 
     if (even_len == 0) {
         even_cache[0] = (seq_t)1926;        /* a(2) */

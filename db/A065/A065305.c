@@ -9,9 +9,9 @@
  *            i*(i+1)/2 and j = (n‑1) – (i‑1)*i/2. p_k is the k‑th odd prime
  *            (p_1 = 3). The primes are generated on demand by a simple
  *            incremental sieve
- * Range:     u8 n <= 1484, u16 n <= 7876, u32 n <= 7876, u64 n <= 7876,
+ * Range:     u8 n <= 1432, u16 n <= 7876, u32 n <= 7876, u64 n <= 7876,
  *            u128 n <= 7876, big any n
- * Validated: standard, pass, 89 terms through n = 7722 (2026-11-01)
+ * Validated: full, pass, 7875 terms through n = 7876 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

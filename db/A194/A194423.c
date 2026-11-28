@@ -12,7 +12,7 @@
  *            of **{k√2}<1/3**, we can compute it using only int...
  * Range:     u8 n <= 55, u16 n <= 2043, u32 n <= 2043, u64 n <= 2043,
  *            u128 n <= 2043, big any n
- * Validated: standard, pass, 73 terms through n = 1558 (2026-11-03)
+ * Validated: full, pass, 2043 terms through n = 2043 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

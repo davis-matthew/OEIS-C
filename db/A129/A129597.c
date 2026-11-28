@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(1) = 1, for n > 1 let g be the largest prime factor of n then
  *            a(n) = 2*n^2 / g (i.e. a(n) = 2*n iff n is prime)
- * Range:     u8 n <= 11, u16 n <= 254, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 181, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9227 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            listed term)
  * Range:     u8 n <= 12003, u16 n <= 12003, u32 n <= 12003, u64 n <= 12003,
  *            u128 n <= 12003, big any n
- * Validated: full, pass, 6002 terms through n = 12003 (2026-11-02)
+ * Validated: full, pass, 6002 terms through n = 12003 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

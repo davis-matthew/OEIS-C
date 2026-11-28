@@ -12,7 +12,7 @@
  *            the column k of * the n‑th term, and returns T(r,k)
  * Range:     u8 n <= 1255, u16 n <= 10075, u32 n <= 10075, u64 n <= 10075,
  *            u128 n <= 10075, big any n
- * Validated: standard, pass, 98 terms through n = 8975 (2026-11-01)
+ * Validated: full, pass, 10075 terms through n = 10075 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

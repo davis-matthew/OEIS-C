@@ -7,9 +7,9 @@
  * Formula:   a(n) = let m = ⌊(√(1+8n) - 1)/2⌋ (row index, 0 for n=0) let k =
  *            n - m(m+1)/2 (offset within the row, 0 … m) if n == 0: return 1
  *            else if k <= 1: return m else: return m - (k-1)
- * Range:     u8 n <= 7, u16 n <= 1596, u32 n <= 5049, u64 n <= 5049,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 5049, u64 n <= 5049,
  *            u128 n <= 5049, big any n
- * Validated: standard, pass, 110 terms through n = 4961 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5049 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

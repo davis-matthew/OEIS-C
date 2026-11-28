@@ -8,7 +8,7 @@
  * Formula:   a(n) = a(n-1)*(2*n - 2^ceil(log_2(n))), a(0)=1
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 15, u64 n <= 25, u128 n <= 42,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 487 (2026-11-01)
+ * Validated: full, pass, 505 terms through n = 504 (2026-11-20)
  * Helpers:   ilog2, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

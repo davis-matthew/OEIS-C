@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = lcm( a(p^e) for each prime power p^e dividing n ), with
  *            a(p^e) = period of the tribonacci sequence modulo p^e
- * Range:     u8 n <= 14, u16 n <= 194, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 68 terms through n = 9579 (2026-11-01)
+ * Range:     u8 n <= 14, u16 n <= 194, u32 n <= 14565, u64 n <= 14587,
+ *            u128 n <= 14632, big n <= 8886
+ * Validated: full, timeout, 8886 terms through n = 8886 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

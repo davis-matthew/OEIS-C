@@ -7,7 +7,7 @@
  * Formula:   a(n) = (15n)! * (n/2)! / ( (15n/2)! * (5n)! * (3n)! )
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 1, u64 n <= 3, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 108 (2026-11-01)
+ * Validated: full, pass, 112 terms through n = 111 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

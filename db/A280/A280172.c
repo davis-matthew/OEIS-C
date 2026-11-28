@@ -8,9 +8,9 @@
  * Formula:   a(n) = ((i-1) XOR (j-1)) + 1, where (i, j) are the coordinates
  *            in the antidiagonal enumeration of the table T(i,j) = ((i-1) XOR
  *            (j-1)) + 1
- * Range:     u8 n <= 3, u16 n <= 63, u32 n <= 32896, u64 n <= 32896,
+ * Range:     u8 n <= 3, u16 n <= 63, u32 n <= 16383, u64 n <= 32896,
  *            u128 n <= 32896, big any n
- * Validated: standard, pass, 107 terms through n = 9763 (2026-11-01)
+ * Validated: full, pass, 32896 terms through n = 32896 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,9 +11,9 @@
  *            For n ≥ 1, * let s be the smallest integer with n ≤ s(s‑1)/2; *
  *            let offset = n – (s‑1)(s‑2)/2 (1 ≤ offset ≤ s‑1); * m = offset;
  *            k = s – m; return τₖ(m) = ∏ₚ C(k+eₚ–1, eₚ) *...
- * Range:     u8 n <= 160, u16 n <= 1151, u32 n <= 10011, u64 n <= 10011,
+ * Range:     u8 n <= 112, u16 n <= 756, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 107 terms through n = 9645 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

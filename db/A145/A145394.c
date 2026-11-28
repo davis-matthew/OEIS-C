@@ -10,9 +10,9 @@
  *            divisors of n, χ(d) = Dirichlet character modulo 3: χ(d)= 0 if
  *            3|d, χ(d)= 1 if d ≡ 1 (mod 3), χ(d)= –1 if d ≡ 2 (mod 3). The
  *            expression is integer for all n ≥ 1
- * Range:     u8 n <= 16, u16 n <= 1164, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 96 terms through n = 7977 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

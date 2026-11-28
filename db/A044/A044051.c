@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = (s(n)+1)/2 where s(n) is the nth base‑2 palindrome
  *            (A006995)
- * Range:     u8 n <= 30, u16 n <= 764, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 30, u16 n <= 510, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9726 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

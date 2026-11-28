@@ -11,7 +11,7 @@
  *            fixed-width builds, it computes the terms modulo four p...
  * Range:     u8 n <= 9, u16 n <= 14, u32 n <= 25, u64 n <= 47, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 893 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   addmod_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

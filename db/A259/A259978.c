@@ -10,7 +10,7 @@
  *            for calls in arbitrary order
  * Range:     u8 n <= 6, u16 n <= 1293, u32 n <= 4332, u64 n <= 4332,
  *            u128 n <= 4332, big any n
- * Validated: standard, pass, 64 terms through n = 4036 (2026-11-03)
+ * Validated: full, pass, 4332 terms through n = 4332 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

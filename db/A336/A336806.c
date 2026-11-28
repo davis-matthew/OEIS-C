@@ -8,9 +8,9 @@
  * Formula:   a(n) = prime(k) where k is the smallest index such that
  *            (Prod_{j=k}^{k+n-1} prime(j)) mod (Sum_{j=k}^{k+n-1} prime(j))
  *            is prime
- * Range:     u8 n <= 8, u16 n <= 168, u32 n <= 1382, u64 n <= 7700,
+ * Range:     u8 n <= 8, u16 n <= 118, u32 n <= 536, u64 n <= 7700,
  *            u128 n <= 7700, big any n
- * Validated: standard, pass, 96 terms through n = 7487 (2026-11-03)
+ * Validated: full, pass, 7699 terms through n = 7700 (2026-11-20)
  * Helpers:   is_prime_u64, mem, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

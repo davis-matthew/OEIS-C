@@ -10,7 +10,7 @@
  *            a(1)=232, a(2)=267920, a(3)=309179640
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 6, u128 n <= 12,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 293 (2026-11-03)
+ * Validated: full, pass, 326 terms through n = 326 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -41,7 +41,7 @@ seq_t a(idx_t n)
         cache[0] = (seq_t)232;        /* a(1) */
         if (init > 1) cache[1] = (seq_t)267920;   /* a(2) */
         if (init > 2) cache[2] = (seq_t)309179640;/* a(3) */
-        cache_sz = init;
+        cache_sz = 3;                 /* the code below computes the rest */
     }
 
     /* If we don't yet have the requested term, grow the cache and compute */

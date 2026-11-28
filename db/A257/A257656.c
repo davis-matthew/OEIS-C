@@ -8,9 +8,9 @@
  * Formula:   a(n) is multiplicative, a(2^e) = -1, a(p^e) =
  *            (((p*Kronecker(12,p))^(e+1)-1)/(p*Kronecker(12,p)-1)) for odd
  *            prime p
- * Range:     i8 n <= 12, i16 n <= 1513, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9204 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

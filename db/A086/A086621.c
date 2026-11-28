@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{j=0..n} binomial(n,j) * binomial(2*n-j,n) *
  *            binomial(2*j,j)/(j+1) (OEIS A086621)
- * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 21, u128 n <= 38,
+ * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 7, u64 n <= 21, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 500 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

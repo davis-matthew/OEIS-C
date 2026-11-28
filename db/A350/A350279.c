@@ -9,7 +9,7 @@
  *            1; a(m) is read off the triangle by rows
  * Range:     u8 n <= 261, u16 n <= 12301, u32 n <= 12301, u64 n <= 12301,
  *            u128 n <= 12301, big any n
- * Validated: standard, pass, 88 terms through n = 9137 (2026-11-10)
+ * Validated: full, pass, 12301 terms through n = 12301 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

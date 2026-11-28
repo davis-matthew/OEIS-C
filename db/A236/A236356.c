@@ -9,9 +9,9 @@
  * Formula:   a(n) = concatenation of all k (2 ≤ k ≤ 9) for which * the base‑k
  *            representation of n, when read as a decimal number, * is prime.
  *            If no such k exists, a(n) = 0
- * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 1032, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 84 terms through n = 4864 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n+2) = 14*a(n+1) - 1922*(n+1)*a(n), a(0) = 1, a(1) = 14
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 5, i64 n <= 9, i128 n <= 18,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 363 (2026-11-03)
+ * Validated: full, pass, 369 terms through n = 368 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -34,7 +34,8 @@ static void ensure_cache(idx_t n)
         cache[0] = (seq_t)1;
         cache[1] = (seq_t)14;
         cache_max = 1;
-    } else if (n >= (idx_t)cache_cap) {
+    }
+    if (n >= (idx_t)cache_cap) {
         /* Grow the array to at least n+1 elements. */
         size_t new_cap = cache_cap;
         while ((idx_t)new_cap <= n) new_cap <<= 1;

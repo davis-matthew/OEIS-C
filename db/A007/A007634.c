@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) finds the n-th positive integer k such that k^2 + k + 41 is
  *            composite
- * Range:     u8 none, u16 n <= 166, u32 n <= 2000, u64 n <= 2000,
+ * Range:     u8 none, u16 n <= 71, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 70 terms through n = 1962 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

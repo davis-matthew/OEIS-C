@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth palindromic prime ≡ 1 (mod 9)
  * Range:     u8 n <= 1, u16 n <= 10, u32 n <= 1005, u64 n <= 1005,
  *            u128 n <= 1005, big any n
- * Validated: standard, pass, 49 terms through n = 943 (2026-11-03)
+ * Validated: full, pass, 1005 terms through n = 1005 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

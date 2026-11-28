@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = n-th k such that A391571(k) > k; found by search (k
  *            restricted to A004780, i.e. binary expansion has adjacent 1's)
- * Range:     u8 n <= 16, u16 n <= 729, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9622 (2026-11-10)
+ * Range:     u8 n <= 16, u16 n <= 622, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6823
+ * Validated: full, timeout, 6823 terms through n = 6823 (2026-11-20)
  * Helpers:   bit_length
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

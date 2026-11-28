@@ -8,8 +8,8 @@
  * Formula:   a(n) = number of integer triples (x,y,z) with * x^2 + y^2 +
  *            z*(3*z-1)/2 = n * and x + 2*y is a perfect square
  * Range:     u8 n <= 63, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9854 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9015
+ * Validated: full, timeout, 9016 terms through n = 9015 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

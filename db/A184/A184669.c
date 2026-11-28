@@ -9,7 +9,7 @@
  *            no 2×2 subblock whose four cells sum to less than 6
  * Range:     u8 none, u16 none, u32 n <= 2, u64 n <= 5, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 164 (2026-11-03)
+ * Validated: full, pass, 165 terms through n = 165 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

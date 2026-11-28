@@ -9,7 +9,7 @@
  *            binomial(a(n/d)+d-1, d)
  * Range:     u8 n <= 31, u16 n <= 63, u32 n <= 143, u64 n <= 287,
  *            u128 n <= 479, big any n
- * Validated: standard, pass, 89 terms through n = 9960 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

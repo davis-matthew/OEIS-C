@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{j=0..n} n^wt(j), wt(j) = A000120(j)
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 60, u64 n <= 254,
  *            u128 n <= 3070, big any n
- * Validated: standard, pass, 52 terms through n = 9986 (2026-11-01)
+ * Validated: full, pass, 16383 terms through n = 16382 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

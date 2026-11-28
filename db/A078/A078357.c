@@ -9,7 +9,7 @@
  *            computed by the continued fraction of (1+sqrt(D))/2 (search)
  * Range:     u8 n <= 12, u16 n <= 24, u32 n <= 46, u64 n <= 120,
  *            u128 n <= 120, big any n
- * Validated: standard, pass, 74 terms through n = 119 (2026-11-07)
+ * Validated: full, pass, 120 terms through n = 120 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = gcd(A001414(n), A276085(n))
- * Range:     u8 n <= 537, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 262, u16 n <= 55828, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9928 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-22)
  * Helpers:   build_primes_upto, factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -62,17 +62,27 @@ seq_t a(idx_t n)
 {
     if (n == 1) return 0;            /* a(1) = 0 */
 
-    /* initialise prime list once */
-    if (!primes_inited) {
-        build_primes_upto(10000, &primes, &primes_cnt);
-        primes_inited = 1;
-    }
-
     seq_t sum = sum_prime_factors((uint64_t)n);   /* A001414(n) */
 
     uint64_t p[64], e[64];
     size_t pcnt = 0;
     factor_u64((uint64_t)n, p, e, &pcnt);
+
+    /* the primorial weights need every prime below the largest factor; the
+       list grows to cover it (the old fixed list stopped at 10000, wrong
+       from n = 30111 = 3*10037) */
+    {
+        static uint64_t limit = 0;
+        uint64_t pmax = 0;
+        for (size_t i = 0; i < pcnt; ++i) if (p[i] > pmax) pmax = p[i];
+        if (!primes_inited || pmax > limit) {
+            if (primes) free(primes);
+            primes = NULL;
+            limit = pmax < 10000 ? 10000 : 2 * pmax;
+            build_primes_upto((idx_t)limit, &primes, &primes_cnt);
+            primes_inited = 1;
+        }
+    }
 
     seq_t tmod = 0;                 /* A276085(n) modulo sum */
     for (size_t i = 0; i < pcnt; ++i) {

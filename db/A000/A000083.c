@@ -12,7 +12,7 @@
  *            L = Sum_{d>=1} (phi(d)/d) * (-log(1 - B(x^d...
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 21, u64 n <= 36, u128 n <= 67,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 475 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   addmod_u64, mem, mulmod, powmod_u64, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

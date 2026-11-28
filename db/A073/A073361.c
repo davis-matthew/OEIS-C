@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = (1/4)*⌊...⌊⌊⌊⌊ n(2/1)⌋(3/2)⌋(4/3)⌋(6/5)⌋...⌋, where k
  *            runs over all positive integers that are not multiples of 4
- * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 453, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 25, u32 n <= 439, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9902 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

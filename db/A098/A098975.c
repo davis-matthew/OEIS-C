@@ -10,7 +10,7 @@
  *            C(i,c)*C(i-c,j-2c), antidiagonal s=i+j, i from ceil(s/3) to s
  * Range:     u8 n <= 54, u16 n <= 173, u32 n <= 583, u64 n <= 883,
  *            u128 n <= 883, big any n
- * Validated: standard, pass, 86 terms through n = 874 (2026-11-07)
+ * Validated: full, pass, 884 terms through n = 883 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

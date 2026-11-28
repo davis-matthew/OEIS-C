@@ -8,9 +8,9 @@
  * Formula:   a(n) = 0 if n % 4 == 0 * a(n) = sigma(n) if n % 2 == 1 * a(n) =
  *            -4 * sigma(n/2) if n % 4 == 2 * * where sigma(m) is the sum of
  *            all positive divisors of m
- * Range:     i8 n <= 12, i16 n <= 672, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 90 terms through n = 952 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

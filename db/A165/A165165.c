@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn, fini
  * Formula:   not stated
- * Range:     u8 none, u16 n <= 194, u32 n <= 673, u64 n <= 673, u128 n <= 673,
+ * Range:     u8 none, u16 n <= 117, u32 n <= 673, u64 n <= 673, u128 n <= 673,
  *            big any n
- * Validated: standard, pass, 81 terms through n = 658 (2026-11-03)
+ * Validated: full, pass, 673 terms through n = 673 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

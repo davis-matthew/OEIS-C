@@ -11,7 +11,7 @@
  *            T(m+1); F = cos(tanh x), G = sin(tanh x): F(0) = 1, G(0) =...
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 6, i64 n <= 11, i128 n <= 18,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 98 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

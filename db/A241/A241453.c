@@ -8,7 +8,7 @@
  * Formula:   a(n) = ∏_{m=3}^{n} ((m-2)*n^2 - (m-4)*n)/2 (a(0)=a(1)=a(2)=1)
  * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 97 (2026-11-01)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

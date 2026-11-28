@@ -12,7 +12,7 @@
  *            O(n^2)
  * Range:     u8 n <= 300, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 96 terms through n = 276 (2026-11-08)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

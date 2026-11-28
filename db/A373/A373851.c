@@ -9,7 +9,7 @@
  * Formula:   a(n) = 1 if A276085(n) is a multiple of bigomega(n), else 0
  * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
  *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 9899 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   bigomega, build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

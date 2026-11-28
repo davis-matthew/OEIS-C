@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..floor(n/2)} tau(k) * p(n-2k)
  * Range:     u8 n <= 13, u16 n <= 35, u32 n <= 108, u64 n <= 368,
  *            u128 n <= 1343, big any n
- * Validated: standard, pass, 61 terms through n = 8722 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

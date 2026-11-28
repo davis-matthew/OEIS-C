@@ -11,7 +11,7 @@
  *            a(n-1); otherwise a(n) = c
  * Range:     i8 n <= 20167, i16 n <= 50000, i32 n <= 50000, i64 n <= 50000,
  *            i128 n <= 50000, big any n
- * Validated: standard, pass, 94 terms through n = 9841 (2026-11-03)
+ * Validated: full, pass, 50001 terms through n = 50000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

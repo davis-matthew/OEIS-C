@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  mult, nonn, easy
  * Formula:   a(n) = n / (2^v2(n) * 3^v3(n) * 5^v5(n))
- * Range:     u8 n <= 222, u16 n <= 1024, u32 n <= 1024, u64 n <= 1024,
+ * Range:     u8 n <= 255, u16 n <= 1024, u32 n <= 1024, u64 n <= 1024,
  *            u128 n <= 1024, big any n
- * Validated: standard, pass, 100 terms through n = 887 (2026-11-01)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

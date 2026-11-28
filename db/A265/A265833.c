@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} 1/(1 - (5k-3)x^{5k-3})
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 61, u64 n <= 125,
- *            u128 n <= 253, big any n
- * Validated: standard, pass, 60 terms through n = 4774 (2026-11-03)
+ *            u128 n <= 253, big n <= 3840
+ * Validated: full, timeout, 3841 terms through n = 3840 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

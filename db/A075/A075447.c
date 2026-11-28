@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = phi(n) / gcd(A075443(n), phi(n)), where A075443(n) =
  *            (1/2)*Sum_{1<=h<n, gcd(h,n)=1} |h - h^(-1) mod n|
- * Range:     u8 n <= 30, u16 n <= 1717, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 30, u16 n <= 420, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 8933 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

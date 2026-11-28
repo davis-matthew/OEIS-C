@@ -8,8 +8,8 @@
  * Formula:   a(n) = the smallest integer > n that is non-coprime to n and has
  *            the same number of 1's in its binary representation as n has
  * Range:     u8 n <= 127, u16 n <= 32767, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 85 terms through n = 9127 (2026-11-01)
+ *            u128 n <= 65536, big n <= 46992
+ * Validated: full, timeout, 46991 terms through n = 46992 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

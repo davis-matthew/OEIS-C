@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = n - phi(sigma(n))
- * Range:     i8 n <= 59, i16 n <= 32399, i32 n <= 32768, i64 n <= 32768,
+ * Range:     i8 n <= 59, i16 n <= 9239, i32 n <= 32768, i64 n <= 32768,
  *            i128 n <= 32768, big any n
- * Validated: standard, pass, 96 terms through n = 8325 (2026-11-01)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

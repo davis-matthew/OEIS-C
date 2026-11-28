@@ -12,7 +12,7 @@
  *            have equal row sums
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 9, u64 n <= 13, u128 n <= 18,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 25 (2026-11-01)
+ * Validated: full, pass, 25 terms through n = 25 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

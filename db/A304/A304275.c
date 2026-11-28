@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (1/3) * Sum_{k=1..4*n-2} (-1)^k * gcd(k, 4*n-2)^2 For odd
  *            n, this equals Sum_{k=1..n} gcd(k,n)/cos(Pi*k/n)^2
- * Range:     u8 n <= 4, u16 n <= 111, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 67, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 59 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

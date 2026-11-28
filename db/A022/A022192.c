@@ -9,7 +9,7 @@
  *            G(n,k)=0 for k>n); a(n)=G(n,9). The sequence is defined for n>=9
  * Range:     u8 n <= 9, u16 n <= 10, u32 n <= 12, u64 n <= 15, u128 n <= 23,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 198 (2026-11-01)
+ * Validated: full, pass, 192 terms through n = 200 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

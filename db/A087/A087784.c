@@ -6,9 +6,9 @@
  * Keywords:  nonn, mult
  * Formula:   a(n) = n^2 * (3/2 if 4|n) * ∏_{p≡1 (mod 4)|n} (1+1/p) * ∏_{p≡3
  *            (mod 4)|n} (1-1/p)
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 4225, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1626, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 66 terms through n = 9664 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

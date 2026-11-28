@@ -7,11 +7,10 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
- * Formula:   a(n) = (10^e - 1) / 9 where e = n + 1 if n is even, e = (n + 1)
- *            / 2 if n is odd
- * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 9, u64 n <= 19, u128 n <= 39,
+ * Formula:   a(n) = repunit(n+1) for even n, repunit((n+1)/2) for odd n
+ * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 19, u128 n <= 39,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 121 (2026-11-01)
+ * Validated: full, pass, 127 terms through n = 126 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -19,24 +18,12 @@
 
 #include <stdint.h>
 
-/* Compute 10^e for a non‑negative integer exponent e */
-static seq_t pow10(idx_t e) {
-    seq_t res = 1;
-    while (e) {
-        res *= 10;
-        e--;
-    }
-    return res;
-}
+/* products and sums only (exact mod 2^w in fixed widths) */
+static seq_t p10(uint64_t e) { seq_t r = 1; for (uint64_t i = 0; i < e; i++) r *= (seq_t)10; return r; }
+static seq_t rep(uint64_t m) { seq_t r = 0; for (uint64_t i = 0; i < m; i++) r = r * (seq_t)10 + (seq_t)1; return r; }  /* m ones */
 
 seq_t a(idx_t n)
 {
-    /* Determine the exponent e according to the parity of n */
-    idx_t e = ((n & 1) == 0) ? (n + 1) : ((n + 1) >> 1);
-
-    /* 10^e as a seq_t (utility provided by the build) */
-    seq_t ten_e = pow10(e);
-
-    /* Return (10^e - 1) / 9 */
-    return (ten_e - 1) / 9;
+    uint64_t N = (uint64_t)n;
+    return rep((N & 1) ? (N + 1) / 2 : N + 1);
 }

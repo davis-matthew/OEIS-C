@@ -11,7 +11,7 @@
  *            uses only * constant extra space
  * Range:     u8 n <= 10946, u16 n <= 10946, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 102 terms through n = 9529 (2026-11-01)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

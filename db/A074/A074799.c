@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, frac, nonn
  * Formula:   a(n) = numerator( (4*n+1)*(binomial(2*n,n)/4^n)^5 )
- * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 7, u128 n <= 14,
+ * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 7, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 308 (2026-11-01)
+ * Validated: full, pass, 336 terms through n = 335 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

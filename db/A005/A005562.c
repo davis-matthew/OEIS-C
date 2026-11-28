@@ -8,7 +8,7 @@
  *            ceiling((k-1)/2))*C(k+4, floor((k-1)/2)), where k = n-4
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 19, u64 n <= 35, u128 n <= 68,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 941 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

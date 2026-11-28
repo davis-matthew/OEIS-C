@@ -8,7 +8,7 @@
  * Formula:   a(n) = A000041(n) * A000079(n) (partition(n) · 2^n)
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 22, u64 n <= 47, u128 n <= 100,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 3004 (2026-11-03)
+ * Validated: full, pass, 3130 terms through n = 3129 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

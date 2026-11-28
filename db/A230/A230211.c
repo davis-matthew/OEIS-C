@@ -12,9 +12,9 @@
  *            flat index into the trapezoid, r is the row number (r≥1, row r
  *            has r+8 terms), and k is 0‑based column index within the row (0
  *            ≤ k ≤ r+7)
- * Range:     i8 n <= 144, i16 n <= 443, i32 n <= 1065, i64 n <= 1675,
+ * Range:     i8 n <= 144, i16 n <= 351, i32 n <= 927, i64 n <= 1675,
  *            i128 n <= 1675, big any n
- * Validated: standard, pass, 82 terms through n = 1569 (2026-11-01)
+ * Validated: full, pass, 1675 terms through n = 1675 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

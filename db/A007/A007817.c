@@ -11,7 +11,7 @@
  *            2*(29*n^3-77*n^2+106*n-88)*binomial(2*n-5,n-1)/((n-3)*(n+1)*(n+2))
  * Range:     u8 n <= 7, u16 n <= 10, u32 n <= 18, u64 n <= 33, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 150 (2026-11-01)
+ * Validated: full, pass, 146 terms through n = 150 (2026-11-20)
  * Helpers:   binomial, gcd_u64, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

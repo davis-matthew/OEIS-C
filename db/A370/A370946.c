@@ -8,7 +8,7 @@
  *            sum to n
  * Range:     u8 n <= 20, u16 n <= 43, u32 n <= 103, u64 n <= 268,
  *            u128 n <= 746, big any n
- * Validated: standard, pass, 65 terms through n = 4718 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (A048701(n) - A048701(n-1)) / 6 for n >= 2, where
  *            A048701(n) = n*2^L + reverse_bits(n), L = bit length of n
- * Range:     u8 n <= 15, u16 n <= 1023, u32 n <= 32767, u64 n <= 32767,
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 32767, u64 n <= 32767,
  *            u128 n <= 32767, big any n
- * Validated: standard, pass, 107 terms through n = 9224 (2026-11-07)
+ * Validated: full, pass, 32766 terms through n = 32767 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

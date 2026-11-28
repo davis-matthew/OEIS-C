@@ -8,7 +8,7 @@
  *            a(n) = 11*a(n-1) - 98*(n-1)*a(n-2) (n ≥ 2)
  * Range:     i8 n <= 2, i16 n <= 4, i32 n <= 7, i64 n <= 14, i128 n <= 25,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 423 (2026-11-03)
+ * Validated: full, pass, 451 terms through n = 450 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

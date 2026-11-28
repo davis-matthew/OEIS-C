@@ -9,7 +9,7 @@
  *            exactly one zero, in the middle
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 35, u64 n <= 1800,
  *            u128 n <= 1800, big any n
- * Validated: standard, pass, 42 terms through n = 1781 (2026-11-07)
+ * Validated: full, pass, 1800 terms through n = 1800 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

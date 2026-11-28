@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = count of Fibonacci numbers k with 0 < k < n/2 * for which
  *            the congruence x^2 ≡ k (mod n) has no integer solution
- * Range:     u8 n <= 356, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 466, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 8752 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

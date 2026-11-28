@@ -7,7 +7,7 @@
  * Formula:   a(n) = 6*a(n-2) - a(n-4) with a(1)=2, a(2)=4, a(3)=8, a(4)=22
  * Range:     u8 n <= 6, u16 n <= 13, u32 n <= 25, u64 n <= 50, u128 n <= 101,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 972 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

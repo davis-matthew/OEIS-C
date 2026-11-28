@@ -6,95 +6,80 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  sign, tabl
- * Formula:   a(n) is the coefficient of x^i in the product ∏_{j≥1}
- *            1/(1+x^j)^(j^k), where i, k are obtained from n by reading the
- *            square array by antidiagonals
+ * Formula:   column k: Prod_{j>=1} (1 + x^j)^(-j^k) = Prod_j Sum_t (-1)^t C(j^k+t-1, t) x^(jt);
+ *            antidiagonal s lists A(i, s-i), i = 0..s (exact columns, cached)
  * Range:     i8 n <= 38, i16 n <= 71, i32 n <= 141, i64 n <= 284,
  *            i128 n <= 542, big any n
- * Validated: standard, pass, 80 terms through n = 8394 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include <stddef.h>
+#include <stdlib.h>
+#include "../utils/bignum.h"
 
-/* ---------- helper for integer square root (portably) ---------- */
-static idx_t isqrt_u64(idx_t x)
+typedef struct { bn m; int neg; } sbn;
+
+static void sacc(sbn *r, const bn *x, int neg)        /* r += (-1)^neg x */
 {
-    idx_t r = 0;
-    for (int shift = 62; shift >= 0; shift -= 2) {
-        idx_t bit = (idx_t)1 << shift;
-        idx_t next = r + bit;
-        if ((__int128)next * next <= x)
-            r = next;
-    }
-    return r;
+    bn t = {0};
+    if (bn_is_zero(x)) return;
+    if (bn_is_zero(&r->m)) { bn_copy(&r->m, x); r->neg = neg; }
+    else if (r->neg == neg) bn_add(&r->m, &r->m, x);
+    else if (bn_cmp(&r->m, x) >= 0) bn_sub(&r->m, &r->m, x);
+    else { bn_sub(&t, x, &r->m); bn_copy(&r->m, &t); r->neg = neg; }
+    if (bn_is_zero(&r->m)) r->neg = 0;
+    bn_free(&t);
 }
 
-/* ---------- binomial coefficient C(N+e-1, e) for small e ---------- */
-static seq_t binom_small(seq_t N, int e)
+static sbn **col = NULL;        /* col[k][0..L] */
+static uint64_t ncol = 0, L = 0;
+
+static void build_col(uint64_t k, sbn *c)
 {
-    if (e == 0) return (seq_t)1;
-    seq_t res = (seq_t)1;
-    for (int m = 0; m < e; ++m) {
-        res = res * (N + (seq_t)m);
-        res = res / (m + 1);   /* exact division */
-    }
-    return res;
-}
-
-/* ---------- main sequence function ---------- */
-seq_t a(idx_t n)
-{
-    /* 1. find s such that s*(s+1)/2 <= n < (s+1)*(s+2)/2 */
-    idx_t t = (idx_t)(((__int128)8 * n) + 1);
-    idx_t sqrt8n1 = isqrt_u64(t);
-    idx_t s = (sqrt8n1 - 1) >> 1;            /* floor((sqrt(8n+1)-1)/2) */
-
-    /* adjust in case of rounding error */
-    while (((idx_t)(s + 1) * (s + 2) / 2) <= n) ++s;
-    while (((idx_t)s * (s + 1) / 2) > n) --s;
-
-    idx_t prev = (idx_t)s * (s + 1) / 2;
-    idx_t i = n - prev;                 /* row index */
-    idx_t k = s - i;                    /* column index */
-
-    /* 2. compute coefficient of x^i in the product */
-    /*  Max i <= s <= ~141 for n <= 10000; use fixed arrays */
-    seq_t dp[202] = {0}, newdp[202] = {0}, coeff[202] = {0};
-    dp[0] = (seq_t)1;
-    for (idx_t t = 1; t <= i; ++t) dp[t] = (seq_t)0;
-
-    for (idx_t j = 1; j <= i; ++j) {
-        int maxe = (int)(i / j);
-
-        /* compute coefficients for this j */
-        coeff[0] = (seq_t)1;
-        seq_t base = (seq_t)j;
-        /* compute j^k (big integer) */
-        seq_t exp_jk = (seq_t)1;
-        for (idx_t c = 0; c < k; ++c) exp_jk *= base;
-
-        for (int e = 1; e <= maxe; ++e) {
-            seq_t val = binom_small(exp_jk, e);
-            if (e & 1) val = -val;
-            coeff[e] = val;
-        }
-
-        /* convolution: newdp = dp * coeff (restricted to degree i) */
-        for (idx_t t = 0; t <= i; ++t) {
-            seq_t sum = (seq_t)0;
-            for (int e = 0; e <= maxe && (idx_t)e * j <= t; ++e) {
-                sum += dp[t - e * j] * coeff[e];
+    for (uint64_t i = 0; i <= L; i++) { bn_set_u64(&c[i].m, 0); c[i].neg = 0; }
+    bn_set_u64(&c[0].m, 1);
+    sbn *nx = (sbn *)calloc(L + 1, sizeof(sbn));
+    bn E = {0}, b = {0}, u = {0}, t = {0};
+    for (uint64_t j = 1; j <= L; j++) {
+        bn_pow_u64(&E, j, k);                              /* exponent j^k */
+        for (uint64_t i = 0; i <= L; i++) { bn_copy(&nx[i].m, &c[i].m); nx[i].neg = c[i].neg; }
+        bn_set_u64(&b, 1);                                 /* b = C(E+t-1, t) */
+        for (uint64_t tt = 1; j * tt <= L; tt++) {
+            bn_copy(&u, &E); bn_add_u64(&u, tt - 1);
+            bn_mul(&b, &b, &u); bn_divmod_u32(&b, (uint32_t)tt);
+            for (uint64_t i = j * tt; i <= L; i++) {
+                const sbn *src = &c[i - j * tt];
+                if (bn_is_zero(&src->m)) continue;
+                bn_mul(&t, &b, &src->m);
+                sacc(&nx[i], &t, src->neg ^ (int)(tt & 1));
             }
-            newdp[t] = sum;
         }
-
-        /* copy back to dp for next iteration */
-        for (idx_t t = 0; t <= i; ++t) dp[t] = newdp[t];
+        for (uint64_t i = 0; i <= L; i++) { bn_copy(&c[i].m, &nx[i].m); c[i].neg = nx[i].neg; }
     }
+    for (uint64_t i = 0; i <= L; i++) bn_free(&nx[i].m);
+    free(nx); bn_free(&E); bn_free(&b); bn_free(&u); bn_free(&t);
+}
 
-    return dp[i];
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, s = 0;
+    while ((s + 1) * (s + 2) / 2 <= N) s++;
+    uint64_t i = N - s * (s + 1) / 2, k = s - i;
+    if (s > L) {                                          /* rebuild all columns for a larger L */
+        for (uint64_t q = 0; q < ncol; q++) if (col[q]) { for (uint64_t r = 0; r <= L; r++) bn_free(&col[q][r].m); free(col[q]); col[q] = NULL; }
+        L = s < 2 * L ? 2 * L : (s < 32 ? 32 : s);
+    }
+    if (k >= ncol) {
+        uint64_t nc = ncol ? 2 * ncol : 32;
+        while (nc <= k) nc *= 2;
+        col = (sbn **)realloc(col, nc * sizeof(sbn *));
+        for (uint64_t q = ncol; q < nc; q++) col[q] = NULL;
+        ncol = nc;
+    }
+    if (!col[k]) { col[k] = (sbn *)calloc(L + 1, sizeof(sbn)); build_col(k, col[k]); }
+    seq_t v = bn_to_seq(&col[k][i].m);
+    return col[k][i].neg ? (seq_t)0 - v : v;
 }

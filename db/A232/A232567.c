@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (n^4 + 2*n^2 - 4*n)/16 if n even; a(n) = (n^4 + 4*n^2 -
  *            8*n + 3)/16 if n odd
- * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 347, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 255, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 57 terms through n = 984 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            A353749(n) = phi(n) * A064989(n) and A064989(n) shifts each
  *            prime factor of n to its immediate lower prime (2 → 1, 3 → 2, 5
  *            → 3, 7 → 5, …)
- * Range:     u8 n <= 17, u16 n <= 1224, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 17, u16 n <= 276, u32 n <= 62000, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 9801 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, is_prime, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

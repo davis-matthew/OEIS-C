@@ -8,7 +8,7 @@
  *            periodic [1, 28, 1, 58] starting at n = 1
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 11, u64 n <= 23, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 189 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            computing reachable single-digit masks incrementally
  * Range:     u8 n <= 1, u16 n <= 1020, u32 n <= 1037, u64 n <= 1037,
  *            u128 n <= 1037, big any n
- * Validated: standard, pass, 86 terms through n = 1036 (2026-11-10)
+ * Validated: full, pass, 1037 terms through n = 1037 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

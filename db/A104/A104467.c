@@ -7,8 +7,8 @@
  * Formula:   product_{k>0} (1 - q^{9k-4})(1 - q^{9k-5}) / ((1 - q^{9k-3})(1 -
  *            q^{9k-6}))
  * Range:     i8 n <= 41, i16 n <= 122, i32 n <= 383, i64 n <= 1301,
- *            i128 n <= 4697, big any n
- * Validated: standard, pass, 83 terms through n = 9242 (2026-11-03)
+ *            i128 n <= 4697, big n <= 7036
+ * Validated: full, timeout, 7037 terms through n = 7036 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

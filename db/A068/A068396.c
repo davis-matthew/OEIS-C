@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(n) – reverse(prime(n)) (OEIS A068396)
  * Range:     i8 n <= 26, i16 n <= 1229, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9714 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

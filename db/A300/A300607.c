@@ -13,7 +13,7 @@
  *            values a(1)=1, a(2)=10, a(3)=53, a(4)=277, a(5)=1432, a(6)=7...
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 14, u64 n <= 27, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 197 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -79,7 +79,9 @@ seq_t a(idx_t n)
         cache_len = 18;
     }
 
-    if ((size_t)n > cache_cap) {
+    /* cache[n] is written, so the capacity must exceed n (the old test let
+       n == cache_cap write one past the end and corrupt the heap) */
+    if ((size_t)n >= cache_cap) {
         /* grow cache to hold indices up to n (plus a dummy 0) */
         ensure_cache((idx_t)(n + 1), &cache, &cache_cap);
     }

@@ -6,9 +6,9 @@
  * Keywords:  nonn, nice
  * Formula:   a(n) = (1/2) * Sum_{d|n} phi(d)*phi(n/d) with a(1) = 1, a(2) =
  *            2, a(4) = 3 (all other n ≥ 5 use the formula)
- * Range:     u8 n <= 151, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 84, u16 n <= 7244, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9713 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

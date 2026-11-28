@@ -11,7 +11,7 @@
  *            reaching each step count. Since A071324(k) >= k/2, o...
  * Range:     u8 n <= 17, u16 n <= 33, u32 n <= 55, u64 n <= 55, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 55 (2026-11-08)
+ * Validated: full, pass, 56 terms through n = 55 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

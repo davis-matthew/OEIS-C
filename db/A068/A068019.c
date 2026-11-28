@@ -8,8 +8,8 @@
  * Formula:   a(n) = the nth composite integer n such that φ(n)-1 and φ(n)+1
  *            are prime
  * Range:     u8 n <= 49, u16 n <= 4190, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9723 (2026-11-01)
+ *            u128 n <= 10000, big n <= 7282
+ * Validated: full, timeout, 7282 terms through n = 7282 (2026-11-20)
  * Helpers:   is_prime, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

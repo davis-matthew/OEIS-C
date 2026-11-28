@@ -10,9 +10,9 @@
  *            (4^(e+1)+9*(-1)^(e+1))/5 (e>0), * a(p^e) =
  *            ((p^2)^(e+1)-1)/(p^2-1) if p≡1 (mod 6), * a(p^e) =
  *            ((p^2)^(e+1)-(-1)^(e+1))/(p^2+1) if p≡5 (mod 6)
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 508, u64 n <= 2000,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 256, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 67 terms through n = 1797 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

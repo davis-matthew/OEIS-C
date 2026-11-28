@@ -8,7 +8,7 @@
  *            Computed using get_prime and factor_u64 utilities
  * Range:     u8 n <= 10, u16 n <= 89, u32 n <= 8964, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 65 terms through n = 9590 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

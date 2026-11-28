@@ -9,7 +9,7 @@
  *            factors)
  * Range:     u8 n <= 42, u16 n <= 2626, u32 n <= 2626, u64 n <= 2626,
  *            u128 n <= 2626, big any n
- * Validated: standard, pass, 72 terms through n = 2539 (2026-11-03)
+ * Validated: full, pass, 2626 terms through n = 2626 (2026-11-20)
  * Helpers:   bigomega_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

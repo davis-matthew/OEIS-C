@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, mult
  * Formula:   a(n) = ∏_{p^e||n} oddpart(pi(p))^e
- * Range:     u8 n <= 1620, u16 n <= 52711, u32 n <= 52711, u64 n <= 52711,
+ * Range:     u8 n <= 1618, u16 n <= 52711, u32 n <= 52711, u64 n <= 52711,
  *            u128 n <= 52711, big any n
- * Validated: standard, pass, 116 terms through n = 9413 (2026-11-01)
+ * Validated: full, pass, 52711 terms through n = 52711 (2026-11-20)
  * Helpers:   factor_u64, odd_part, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

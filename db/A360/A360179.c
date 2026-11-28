@@ -14,7 +14,7 @@
  *            again), a(n) = a(n-1) + d(u)
  * Range:     u8 n <= 5280, u16 n <= 40000, u32 n <= 40000, u64 n <= 40000,
  *            u128 n <= 40000, big any n
- * Validated: standard, pass, 88 terms through n = 9536 (2026-11-01)
+ * Validated: full, pass, 40000 terms through n = 40000 (2026-11-20)
  * Helpers:   num_divisors_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

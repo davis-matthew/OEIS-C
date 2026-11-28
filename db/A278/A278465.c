@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th smallest number of the form t or t+u with t,u in
  *            A035928 (search: generate terms by bit length, form all pair
  *            sums, sort, dedupe)
- * Range:     u8 n <= 19, u16 n <= 3063, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 19, u16 n <= 3775, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9925 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

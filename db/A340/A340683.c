@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = A007949((A003961(A003961(n))+1)/2)
- * Range:     u8 n <= 15, u16 n <= 3179, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 15, u16 n <= 127, u32 n <= 24575, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9221 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

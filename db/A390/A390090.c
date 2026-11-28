@@ -10,9 +10,9 @@
  *            starting from n = 3. The sequence is the triangle read by rows;
  *            rows that contain no differences contribute nothing. The offset
  *            is 3, so a(n) = diffs[n‑3] where diffs is the c...
- * Range:     u8 n <= 88, u16 n <= 88, u32 n <= 88, u64 n <= 88, u128 n <= 88,
- *            big any n
- * Validated: partial, pass, 86 terms through n = 88 (2026-11-01)
+ * Range:     u8 n <= 10221, u16 n <= 10221, u32 n <= 10221, u64 n <= 10221,
+ *            u128 n <= 10221, big any n
+ * Validated: full, pass, 10219 terms through n = 10221 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

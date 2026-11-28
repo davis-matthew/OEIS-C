@@ -8,9 +8,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = number of integers d ≥ 2 such that n^2 + d^2 – d is a
  *            perfect square
- * Range:     u8 n <= 9, u16 n <= 225, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 128, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 100 terms through n = 944 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

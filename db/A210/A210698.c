@@ -8,9 +8,9 @@
  * Formula:   A210698 a(n) = { 11*n^4/27 if n mod 3 == 0, (11*n^4 - 8*n^3 +
  *            6*n^2 + 4*n + 14)/27 if n mod 3 == 1, (11*n^4 - 16*n^3 + 24*n^2
  *            + 32*n + 8)/27 if n mod 3 == 2 } for n >= 1
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 145, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 140, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 51 terms through n = 9730 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

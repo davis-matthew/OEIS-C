@@ -10,7 +10,7 @@
  *            row 0. a(n) gives the flattened sequence (row-major)
  * Range:     u8 n <= 20, u16 n <= 44, u32 n <= 90, u64 n <= 230,
  *            u128 n <= 629, big any n
- * Validated: standard, pass, 71 terms through n = 1319 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

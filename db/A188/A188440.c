@@ -9,7 +9,7 @@
  *            triangle T(n,k) = 2^k * C(floor(n/2),k) flattened row by row
  * Range:     u8 n <= 58, u16 n <= 162, u32 n <= 519, u64 n <= 1916,
  *            u128 n <= 2600, big any n
- * Validated: standard, pass, 84 terms through n = 2469 (2026-11-01)
+ * Validated: full, pass, 2601 terms through n = 2600 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

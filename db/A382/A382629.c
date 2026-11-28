@@ -12,7 +12,7 @@
  *            a(n) is the triangle read by rows
  * Range:     u8 n <= 15, u16 n <= 29, u32 n <= 69, u64 n <= 194,
  *            u128 n <= 506, big any n
- * Validated: standard, pass, 71 terms through n = 9779 (2026-11-10)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

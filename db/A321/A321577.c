@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(2^n mod n) + 1 for n>1, a(1) = 0
  * Range:     u8 n <= 8, u16 n <= 19, u32 n <= 54, u64 n <= 65, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 69 terms through n = 3250 (2026-11-01)
+ * Validated: full, pass, 3344 terms through n = 3344 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

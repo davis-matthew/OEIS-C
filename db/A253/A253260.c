@@ -11,7 +11,7 @@
  *            function * is_brazilian_square for the test logic
  * Range:     u8 n <= 7, u16 n <= 48, u32 n <= 405, u64 n <= 405,
  *            u128 n <= 405, big any n
- * Validated: standard, pass, 68 terms through n = 405 (2026-11-03)
+ * Validated: full, pass, 405 terms through n = 405 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

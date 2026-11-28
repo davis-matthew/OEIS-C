@@ -9,7 +9,7 @@
  *            = A004001 (t(n) = t(t(n-1)) + t(n-t(n-1)), t(1) = t(2) = 1)
  * Range:     u8 n <= 510, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 99 terms through n = 8999 (2026-11-08)
+ * Validated: full, pass, 65536 terms through n = 65536 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

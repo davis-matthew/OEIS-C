@@ -7,7 +7,7 @@
  * Formula:   a(1)=1; for n>1, a(n)=1 - Σ_{2 <= k <= n-1, gcd(k,n)>1} a(k)
  * Range:     i8 n <= 65, i16 n <= 115, i32 n <= 227, i64 n <= 445,
  *            i128 n <= 881, big any n
- * Validated: standard, pass, 102 terms through n = 9985 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

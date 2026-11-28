@@ -7,7 +7,7 @@
  * Formula:   a(n) = Lucas(2*n+3) - (6*n+4)
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 21, u64 n <= 44, u128 n <= 90,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 524 (2026-11-03)
+ * Validated: full, pass, 600 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

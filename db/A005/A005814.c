@@ -12,7 +12,7 @@
  *            c0 = 72m^2+24m+48, c1 = 72m^2-72m+44, c2 = -(36m^2-21...
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 8, u128 n <= 13,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 93 (2026-11-03)
+ * Validated: full, pass, 101 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

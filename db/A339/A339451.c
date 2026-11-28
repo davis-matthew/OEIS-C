@@ -12,8 +12,8 @@
  *            toggle the next least * significant unused bit. * * This
  *            implements the Gray-code-like rule: * “At each st...
  * Range:     u8 n <= 510, u16 n <= 65535, u32 n <= 65535, u64 n <= 65535,
- *            u128 n <= 65535, big any n
- * Validated: standard, pass, 87 terms through n = 9457 (2026-11-01)
+ *            u128 n <= 65535, big n <= 47365
+ * Validated: full, timeout, 47366 terms through n = 47365 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

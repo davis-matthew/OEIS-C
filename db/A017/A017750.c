@@ -8,7 +8,7 @@
  *            sequence is indexed so that a(86)=1, a(87)=87, a(88)=3828, …
  * Range:     u8 n <= 87, u16 n <= 88, u32 n <= 92, u64 n <= 103,
  *            u128 n <= 137, big any n
- * Validated: standard, pass, 32 terms through n = 9557 (2026-11-01)
+ * Validated: full, pass, 9915 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

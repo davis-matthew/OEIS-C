@@ -11,7 +11,7 @@
  *            which * has no other proper divisor that is such a palindrome
  * Range:     u8 none, u16 n <= 46, u32 n <= 212, u64 n <= 212, u128 n <= 212,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 212 (2026-11-03)
+ * Validated: full, pass, 212 terms through n = 212 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

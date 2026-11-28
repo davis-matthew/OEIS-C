@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(1)=1; if x∈a then 3x+2 and 4x∈a – computed by generating the
  *            sequence in ascending order with a min‑heap (priority queue)
- * Range:     u8 n <= 13, u16 n <= 568, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 13, u16 n <= 264, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 84 terms through n = 7638 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

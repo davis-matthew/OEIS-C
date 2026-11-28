@@ -7,7 +7,7 @@
  * Formula:   a(n) = (1/2) * Σ_{k=0}^{n} C(8n, n+7k) * C(n+7k, k) * 2^{n+6k}
  * Range:     u8 none, u16 n <= 1, u32 n <= 2, u64 n <= 4, u128 n <= 8,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 57 (2026-11-01)
+ * Validated: full, pass, 58 terms through n = 58 (2026-11-20)
  * Helpers:   binomial, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

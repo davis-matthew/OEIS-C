@@ -13,7 +13,7 @@
  *            304*T(m-2) - 189*B(m)...
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 24, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 390 (2026-11-01)
+ * Validated: full, pass, 496 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

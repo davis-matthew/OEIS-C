@@ -7,9 +7,9 @@
  * Formula:   a(n) = A048673(floor(A064216(n)/2)); A064216(n) = A064989(2n-1)
  *            replaces each p^e by prevprime(p)^e; A048673(k) =
  *            (A003961(k)+1)/2. a(1)=1 (special case)
- * Range:     u8 n <= 50, u16 n <= 2384, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 50, u16 n <= 1730, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 100 terms through n = 8064 (2026-11-07)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

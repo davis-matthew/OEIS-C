@@ -10,7 +10,7 @@
  *            where C(r, m) is the binomial coefficient
  * Range:     u8 n <= 58, u16 n <= 178, u32 n <= 610, u64 n <= 2307,
  *            u128 n <= 8708, big any n
- * Validated: standard, pass, 94 terms through n = 9259 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

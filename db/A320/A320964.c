@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{j=0..n} Sum_{k=0..j} Stirling2(j - k, k)
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 21, u64 n <= 33, u128 n <= 54,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 633 (2026-11-03)
+ * Validated: full, pass, 666 terms through n = 665 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

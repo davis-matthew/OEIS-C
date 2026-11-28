@@ -10,7 +10,7 @@
  *            digits; (x,y) read by antidiagonals: n = k(k+1)/2 + x, y = k - x
  * Range:     u8 n <= 611, u16 n <= 7079, u32 n <= 7259, u64 n <= 7259,
  *            u128 n <= 7259, big any n
- * Validated: standard, pass, 136 terms through n = 6739 (2026-11-08)
+ * Validated: full, pass, 7260 terms through n = 7259 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

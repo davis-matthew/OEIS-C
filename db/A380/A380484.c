@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1 if n mod 30 is in {0,1,2,3,4,5}; otherwise a(n) = 0
  * Range:     u8 n <= 60060, u16 n <= 60060, u32 n <= 60060, u64 n <= 60060,
  *            u128 n <= 60060, big any n
- * Validated: standard, pass, 137 terms through n = 9293 (2026-11-01)
+ * Validated: full, pass, 60061 terms through n = 60060 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

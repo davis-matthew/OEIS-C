@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) is the n‑th positive integer k such that 2^k ≡ 512 (mod k)
- * Range:     u8 n <= 25, u16 n <= 1064, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9837 (2026-11-01)
+ * Range:     u8 n <= 25, u16 n <= 1064, u32 n <= 6921, u64 n <= 7233,
+ *            u128 n <= 7291, big n <= 6605
+ * Validated: full, timeout, 6605 terms through n = 6605 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

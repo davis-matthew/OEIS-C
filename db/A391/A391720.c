@@ -10,7 +10,7 @@
  *            for each candidate the non-twin divisors are counted exactly
  * Range:     u8 n <= 12, u16 n <= 75, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 64 terms through n = 493 (2026-11-10)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

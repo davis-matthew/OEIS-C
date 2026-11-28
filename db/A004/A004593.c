@@ -10,7 +10,7 @@
  *            1/2,1/3,1/4,...)
  * Range:     u8 n <= 2000, u16 n <= 2000, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 115 terms through n = 1792 (2026-11-01)
+ * Validated: full, pass, 1999 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

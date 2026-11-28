@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Sum_{i=0..n} i * (i+1)^(n-i)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 15, u64 n <= 26, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 296 (2026-11-01)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

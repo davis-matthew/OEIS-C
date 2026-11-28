@@ -10,7 +10,7 @@
  *            entry of rows read in order
  * Range:     i8 n <= 767, i16 n <= 3841, i32 n <= 9981, i64 n <= 9981,
  *            i128 n <= 9981, big any n
- * Validated: standard, pass, 98 terms through n = 9685 (2026-11-08)
+ * Validated: full, pass, 9982 terms through n = 9981 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

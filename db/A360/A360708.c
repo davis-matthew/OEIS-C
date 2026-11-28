@@ -8,7 +8,7 @@
  *            with a(0) = 1
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 19, u64 n <= 30, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 609 (2026-11-01)
+ * Validated: full, pass, 631 terms through n = 630 (2026-11-20)
  * Helpers:   binomial, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

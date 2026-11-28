@@ -8,12 +8,12 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
- * Formula:   a(n) = decimal encoding of the base‑9 exponents of the prime *
+ * Formula:   a(n) = decimal encoding of the A052382 (zeroless) codes of the exponents of the prime *
  *            factorisation of n, with a single decimal 0 inserted between
  *            every * consecutive prime exponent string (including zeros)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 30, u64 n <= 72, u128 n <= 172,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 4462 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,23 +36,24 @@ static seq_t seq_from_str(const char *s)
     return v;
 }
 
+/* A052382(e): the e-th number with no zero digit, i.e. e in bijective base 9
+   with digits 1..9 (the old code wrote e in ordinary base 9, so exponent 9
+   became "10" instead of "9") */
 static void base9_str(uint64_t e, char *out)
 {
-    /* Convert e>0 to base‑9 string (no leading zeros). */
     char tmp[32];
     int idx = 0;
     while (e > 0) {
-        uint64_t d = e % 9;
-        tmp[idx++] = '0' + (char)d;
-        e /= 9;
+        uint64_t d = (e - 1) % 9 + 1;
+        tmp[idx++] = (char)('0' + d);
+        e = (e - d) / 9;
     }
-    /* Reverse the digits */
     for (int i = 0; i < idx / 2; ++i) {
-        char t = tmp[i];
+        char c = tmp[i];
         tmp[i] = tmp[idx - 1 - i];
-        tmp[idx - 1 - i] = t;
+        tmp[idx - 1 - i] = c;
     }
-    memcpy(out, tmp, idx);
+    memcpy(out, tmp, (size_t)idx);
     out[idx] = '\0';
 }
 

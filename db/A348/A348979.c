@@ -6,9 +6,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = sigma(n) / gcd(sigma(n), A332993(n)), where A332993(1) =
  *            1 and A332993(n) = n + A332993(n / spf(n)) for n > 1
- * Range:     u8 n <= 139, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 107, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 104 terms through n = 8978 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

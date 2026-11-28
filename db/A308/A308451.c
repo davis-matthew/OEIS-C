@@ -12,7 +12,7 @@
  *            the bounds a ∈ [max(1, S – c), ⌊S/2⌋] with...
  * Range:     u8 n <= 218, u16 n <= 4846, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 90 terms through n = 9839 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

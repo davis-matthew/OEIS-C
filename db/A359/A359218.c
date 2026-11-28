@@ -14,7 +14,7 @@
  *            values are kept in a hash set of 64-bit fingerprints
  * Range:     u8 n <= 170, u16 n <= 1396, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 86 terms through n = 9858 (2026-11-10)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

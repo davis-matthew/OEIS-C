@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)^20 + n^20
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 2, u64 n <= 8, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 9605 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

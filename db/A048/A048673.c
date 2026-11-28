@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (A003961(n)+1)/2, where A003961 shifts the prime
  *            factorization of n to the next primes
- * Range:     u8 n <= 47, u16 n <= 2047, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9949 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

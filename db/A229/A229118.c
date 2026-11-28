@@ -7,9 +7,9 @@
  * Formula:   a(n) = distance between the nth triangular number T_n =
  *            n*(n+1)/2 * and the nearest perfect square. Concretely * a(n) =
  *            min( |T_n – m²| , |(m+1)² – T_n| ) where m = floor(sqrt(T_n))
- * Range:     u8 n <= 10, u16 n <= 162, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 10, u16 n <= 180, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 106 terms through n = 861 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

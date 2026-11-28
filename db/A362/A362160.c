@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 511, u16 n <= 65534, u32 n <= 65534, u64 n <= 65534,
  *            u128 n <= 65534, big any n
- * Validated: standard, pass, 91 terms through n = 8406 (2026-11-01)
+ * Validated: full, pass, 65535 terms through n = 65534 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

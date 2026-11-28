@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of twin prime pairs (p, p+2) with p ≤ n (OEIS
  *            A071538)
  * Range:     u8 n <= 13756, u16 n <= 99998, u32 n <= 99998, u64 n <= 99998,
- *            u128 n <= 99998, big any n
- * Validated: standard, pass, 112 terms through n = 9308 (2026-11-03)
+ *            u128 n <= 99998, big n <= 79621
+ * Validated: full, timeout, 79621 terms through n = 79621 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

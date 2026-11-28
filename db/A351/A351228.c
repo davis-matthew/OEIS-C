@@ -12,7 +12,7 @@
  *            the bound k*floor(log2 k)/2, which A003415(k) can never pass
  * Range:     u8 n <= 11, u16 n <= 211, u32 n <= 11643, u64 n <= 11643,
  *            u128 n <= 11643, big any n
- * Validated: standard, pass, 72 terms through n = 9305 (2026-11-10)
+ * Validated: full, pass, 11643 terms through n = 11643 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

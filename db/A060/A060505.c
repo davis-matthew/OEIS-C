@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = floor( 2^n / (n^2) ) for n >= 1
- * Range:     u8 n <= 15, u16 n <= 25, u32 n <= 42, u64 n <= 76, u128 n <= 141,
+ * Range:     u8 n <= 15, u16 n <= 25, u32 n <= 42, u64 n <= 76, u128 n <= 127,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 3261 (2026-11-01)
+ * Validated: full, pass, 3345 terms through n = 3345 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

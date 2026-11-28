@@ -9,7 +9,7 @@
  *            (2m-1)^(2m)) / 2 (m is a positive integer)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 27,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 375 (2026-11-01)
+ * Validated: full, pass, 387 terms through n = 387 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            gives f_{i+1}(j) = Sum_{k<j} f_i(k); a descent ste...
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 7, u128 n <= 11,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 131 (2026-11-03)
+ * Validated: full, pass, 133 terms through n = 132 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

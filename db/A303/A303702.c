@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of ways to write 2*n as p + 2^k + 3^m, * where p
  *            is a prime, and k,m are nonnegative integers
- * Range:     u8 n <= 537, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9790 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

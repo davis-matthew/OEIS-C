@@ -5,56 +5,46 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   a(n) = (C(k, (k-m)/2) + (m>0) * C(k, (k+m)/2)) / 2 where k =
- *            max{r | r(r+1)/2 ≤ n}, m = k - (n - k(k+1)/2)
- * Range:     u8 n <= 62, u16 n <= 205, u32 n <= 663, u64 n <= 2407,
+ * Formula:   row k, entry for T_m (m = k, k-1, ..., 0): 0 if k - m odd; C(k, (k-m)/2) for
+ *            m > 0; for m = 0, C(k, k/2)/2 = C(k-1, k/2-1) (k > 0); a(0) = 1
+ * Range:     u8 n <= 73, u16 n <= 205, u32 n <= 663, u64 n <= 2407,
  *            u128 n <= 6104, big any n
- * Validated: standard, pass, 102 terms through n = 5904 (2026-11-01)
- * Helpers:   binomial, isqrt
+ * Validated: full, pass, 6105 terms through n = 6104 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Helper to compute binomial coefficients accurately on 64‑bit builds
-   using 128‑bit arithmetic to avoid overflow. */
 #include <stdint.h>
-#include "../utils/binomial.h"
-#include "../utils/isqrt.h"
+#include "../utils/mem.h"
 
-seq_t a(idx_t n)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(uint64_t n, uint64_t k)
 {
-    /* first term */
-    if (n == 0) return (seq_t)1;
-
-    /* find row k: largest k with k(k+1)/2 ≤ n */
-    idx_t k;
-    {
-        /* k ≈ floor((sqrt(8n+1)-1)/2) */
-        idx_t m = (n << 3) + 1;             /* 8n + 1 */
-        idx_t s = isqrt(m);              /* floor sqrt */
-        k = (s - 1) >> 1;                   /* (s-1)/2 */
-
-        /* correct possible off‑by‑one errors */
-        while (((k + 1) * (k + 2)) / 2 <= n) ++k;
-        while ((k * (k + 1)) / 2 > n) --k;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
+    return k > n ? (seq_t)0 : PC[n * (R + 1) + k];
+}
 
-    idx_t base = (k * (k + 1)) / 2;            /* start index of row k */
-    idx_t offset = n - base;                   /* position inside row k */
-    idx_t m = k - offset;                      /* degree of T in this term */
-
-    /* parity check – coefficient is zero when k and m differ in parity */
-    if (((k - m) & 1ULL) != 0ULL) return (seq_t)0;
-
-    /* binomial indices */
-    idx_t j1 = (k - m) >> 1;
-    idx_t j2 = (k + m) >> 1;
-
-    seq_t c1 = binomial(k, j1);
-    seq_t sum = c1;
-    if (m != 0) {
-        seq_t c2 = binomial(k, j2);
-        sum += c2;
-    }
-    return sum / (seq_t)2;     /* division by 2 is exact */
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, k = 0;
+    while ((k + 1) * (k + 2) / 2 <= N) k++;
+    uint64_t m = k - (N - k * (k + 1) / 2);
+    if (k == 0) return 1;
+    if ((k - m) & 1) return 0;
+    if (m == 0) return C(k - 1, k / 2 - 1);
+    return C(k, (k - m) / 2);
 }

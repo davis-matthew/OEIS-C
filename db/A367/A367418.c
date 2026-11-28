@@ -8,9 +8,9 @@
  * Formula:   a(n) = A268335(n) / A367417(n) (The n-th exponentially odd
  *            number divided by its square‑free kernel. The result is always a
  *            perfect square.)
- * Range:     u8 n <= 365, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 188, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9512 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

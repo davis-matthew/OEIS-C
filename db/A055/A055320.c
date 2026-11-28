@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n!/8!)*Stirling2(n-2,n-8)
  * Range:     u8 n <= 9, u16 n <= 10, u32 n <= 12, u64 n <= 17, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 197 (2026-11-01)
+ * Validated: full, pass, 192 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

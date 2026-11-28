@@ -9,9 +9,9 @@
  * Formula:   a(n) = restricted growth sequence transform of [A206787(n),
  *            A336651(n)], computed by scanning odd m <= odd part of n and
  *            numbering distinct pairs by first appearance
- * Range:     u8 n <= 216, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 8618 (2026-11-10)
+ * Range:     u8 n <= 164, u16 n <= 32052, u32 n <= 32197, u64 n <= 32212,
+ *            u128 n <= 30728, big n <= 15121
+ * Validated: full, timeout, 15121 terms through n = 15121 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

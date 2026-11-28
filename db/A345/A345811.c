@@ -11,7 +11,7 @@
  *            The enumeration stops when the cubes exceed th...
  * Range:     u8 none, u16 n <= 79, u32 n <= 79, u64 n <= 79, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 68 terms through n = 79 (2026-11-03)
+ * Validated: full, pass, 79 terms through n = 79 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            arithmetic is performed with the seq_t type
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 21, u128 n <= 35,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 431 (2026-11-03)
+ * Validated: full, pass, 484 terms through n = 483 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

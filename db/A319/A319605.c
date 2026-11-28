@@ -9,9 +9,9 @@
  *            (a(1) = 1). The algorithm factors n by trial division using a
  *            cache of primes up to ⌊√n⌋. For each prime factor p it builds
  *            the smallest power p^k ≥ n and keeps the minimum among those
- * Range:     u8 n <= 33, u16 n <= 4960, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 33, u16 n <= 513, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9536 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

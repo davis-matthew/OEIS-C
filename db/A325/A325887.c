@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = Sum_{k=1..n, gcd(k,n)=1} (-1)^(k+1)*k
- * Range:     i8 n <= 15, i16 n <= 375, i32 n <= 20000, i64 n <= 20000,
+ * Range:     i8 n <= 15, i16 n <= 255, i32 n <= 20000, i64 n <= 20000,
  *            i128 n <= 20000, big any n
- * Validated: standard, pass, 81 terms through n = 9546 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mobius, radical, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            primes (q,r) with 2*q + r = p and r < 2*q
  * Range:     u8 n <= 6, u16 n <= 238, u32 n <= 808, u64 n <= 808,
  *            u128 n <= 808, big any n
- * Validated: standard, pass, 69 terms through n = 772 (2026-11-03)
+ * Validated: full, pass, 809 terms through n = 808 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -118,8 +118,11 @@ static void rebuild(idx_t qlim)
         mem_set(answer_arr, 0, ans_cap * sizeof(seq_t));
     }
 
-    /* Fill answer array with the smallest prime for each count. */
-    for (size_t i = 3; i <= (size_t)cur_maxp; ++i) {
+    /* Fill answer array with the smallest prime for each count. A pair has
+       p/4 < q < p/2, so the counts are complete only for p <= 2*qlim; larger
+       p are left out (the old code used them up to 4*qlim, with pairs
+       missing: a(61) came out 10357, whose count was incomplete). */
+    for (size_t i = 3; i <= (size_t)(2 * qlim); ++i) {
         if (!is_prime[i]) continue;
         size_t c = cnt[i];
         if (c == 0) continue;

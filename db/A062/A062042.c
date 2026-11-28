@@ -8,7 +8,7 @@
  * Formula:   a(1) = 2, a(n) = min{x > a(n‑1) | a(n‑1)+x is prime} (n ≥ 2)
  * Range:     u8 n <= 65, u16 n <= 7220, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9875 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem, mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

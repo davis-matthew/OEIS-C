@@ -10,7 +10,7 @@
  *            mod (k+1)
  * Range:     u8 n <= 3977, u16 n <= 3977, u32 n <= 3977, u64 n <= 3977,
  *            u128 n <= 3977, big any n
- * Validated: standard, pass, 121 terms through n = 3924 (2026-11-01)
+ * Validated: full, pass, 3978 terms through n = 3977 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

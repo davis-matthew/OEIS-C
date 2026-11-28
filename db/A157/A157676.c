@@ -6,9 +6,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the nth positive integer m such that m + digit_product(m)
  *            is prime
- * Range:     u8 n <= 16, u16 n <= 4699, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 4085, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 70 terms through n = 7493 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_product, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

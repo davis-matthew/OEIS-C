@@ -6,9 +6,9 @@
  * Keywords:  nonn, less
  * Formula:   numbers k such that k^2 + k + 41 is a semiprime (product of two
  *            primes, square allowed)
- * Range:     u8 n <= 19, u16 n <= 1370, u32 n <= 4760, u64 n <= 4760,
+ * Range:     u8 n <= 19, u16 n <= 732, u32 n <= 4760, u64 n <= 4760,
  *            u128 n <= 4760, big any n
- * Validated: standard, pass, 71 terms through n = 4341 (2026-11-03)
+ * Validated: full, pass, 4760 terms through n = 4760 (2026-11-20)
  * Helpers:   is_prime_seq, mem, smallest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

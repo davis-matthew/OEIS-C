@@ -8,7 +8,7 @@
  *            Sum_{k=1..A002024(m)-1} A217916(m-k), A217916(1) = 2
  * Range:     u8 n <= 40, u16 n <= 286, u32 n <= 286, u64 n <= 286,
  *            u128 n <= 286, big any n
- * Validated: standard, pass, 75 terms through n = 275 (2026-11-07)
+ * Validated: full, pass, 286 terms through n = 286 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

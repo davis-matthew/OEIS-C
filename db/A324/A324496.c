@@ -11,9 +11,9 @@
  *            where L = floor(log2(n)) + 1. The expectation starting from
  *            distance k obeys T(0)=0, T(i)=1 + (i/L)T(i‑1) + ((L‑i)/L)T(i+1)
  *            (1 ≤ i < L), T(L)=1 + T(L‑1). Writing D(i)=T(...
- * Range:     u8 n <= 31, u16 n <= 708, u32 n <= 4096, u64 n <= 4096,
+ * Range:     u8 n <= 31, u16 n <= 286, u32 n <= 4096, u64 n <= 4096,
  *            u128 n <= 4096, big any n
- * Validated: standard, pass, 101 terms through n = 3756 (2026-11-01)
+ * Validated: full, pass, 4096 terms through n = 4096 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

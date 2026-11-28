@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=0, a(n+1) = 2*n*(n+1)*a(n)-n^4*a(n-1) for n>0
  * Range:     i8 n <= 3, i16 n <= 5, i32 n <= 8, i64 n <= 12, i128 n <= 20,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 30 (2026-11-03)
+ * Validated: full, pass, 31 terms through n = 30 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

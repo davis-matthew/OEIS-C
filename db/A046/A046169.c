@@ -8,7 +8,7 @@
  *            126*507^n - 126*506^n + 84*505^n - 36*504^n + 9*503^n - 502^n)
  * Range:     u8 n <= 9, u16 n <= 10, u32 n <= 11, u64 n <= 14, u128 n <= 19,
  *            big any n
- * Validated: partial, pass, 20 terms through n = 20 (2026-11-01)
+ * Validated: full, pass, 372 terms through n = 372 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

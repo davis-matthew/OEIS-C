@@ -8,8 +8,8 @@
  * Formula:   a(n) = the nth odd integer k such that (k-1)/2^v₂(k-1) is
  *            square‑free (OEIS A192863)
  * Range:     u8 n <= 105, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9805 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9809
+ * Validated: full, timeout, 9809 terms through n = 9809 (2026-11-20)
  * Helpers:   is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

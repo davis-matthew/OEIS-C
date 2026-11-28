@@ -8,7 +8,7 @@
  *            whose prime factors all divide n
  * Range:     u8 n <= 17, u16 n <= 257, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 75 terms through n = 1842 (2026-11-10)
+ * Validated: full, pass, 1999 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

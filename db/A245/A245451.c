@@ -10,7 +10,7 @@
  *            bit arrays (the +1 and -1 cancel)
  * Range:     u8 n <= 18, u16 n <= 52, u32 n <= 130, u64 n <= 310,
  *            u128 n <= 718, big any n
- * Validated: standard, pass, 80 terms through n = 978 (2026-11-07)
+ * Validated: full, pass, 1024 terms through n = 1024 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -4,33 +4,22 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
- * Formula:   a(n) = floor(n*log(3)/log(3/2)) (n ≥ 1)
+ * Formula:   a(n) = floor(n log(3)/log(3/2)) = 2n + floor(n frac(log 3 /
+ *            log 1.5)), the floor exact from a convergent with denominator
+ *            near 2^64 (the old 15-digit constant drifted at n = 4847)
  * Range:     u8 n <= 94, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9814 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-22)
+ * Helpers:   beatty_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* Implementation uses a high‑precision fixed‑point approximation
-   of the irrational constant α = log(3)/log(3/2) and integer
-   arithmetic only.  The scaling factor S = 10¹⁵ guarantees
-   that the computed floor is exact for all n that fit in the
-   usual test ranges (e.g., n ≤ 10⁹). */
-
 #include <stdint.h>
+#include "../utils/beatty_u64.h"
 
 seq_t a(idx_t n)
 {
-    /* α ≈ 2.7095110188285095  (log(3)/log(3/2)) */
-    /* We store α with 15 decimal places: α ≈ A / 10¹⁵ */
-    const uint64_t A = 2709511018828510ULL;   /* α * 10¹⁵, rounded to nearest integer */
-    const uint64_t S = 1000000000000000ULL;   /* scaling factor 10¹⁵ */
-
-    /* Compute floor( n * A / S ) exactly using 128‑bit product. */
-    unsigned __int128 prod = (unsigned __int128)n * (unsigned __int128)A;
-    uint64_t result = (uint64_t)(prod / S);   /* floor division */
-
-    return (seq_t)result;
+    uint64_t m = (uint64_t)n;
+    return (seq_t)2 * (seq_t)n + (seq_t)beatty_u64(m, 11390344415864370473ULL, 16053788790546801480ULL, 1);
 }

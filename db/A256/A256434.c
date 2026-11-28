@@ -8,7 +8,7 @@
  *            a(n) = 0. * The function iterates m until the value exceeds n
  * Range:     u8 n <= 104160, u16 n <= 104160, u32 n <= 104160,
  *            u64 n <= 104160, u128 n <= 104160, big any n
- * Validated: standard, pass, 141 terms through n = 9778 (2026-11-01)
+ * Validated: full, pass, 104161 terms through n = 104160 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

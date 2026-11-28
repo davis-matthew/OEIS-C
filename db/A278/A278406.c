@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = n*(n-1)*A000041(n) (OEIS A278406)
  * Range:     u8 n <= 5, u16 n <= 16, u32 n <= 61, u64 n <= 252,
- *            u128 n <= 1064, big any n
- * Validated: standard, pass, 52 terms through n = 9447 (2026-11-03)
+ *            u128 n <= 1064, big n <= 5419
+ * Validated: full, timeout, 5420 terms through n = 5419 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

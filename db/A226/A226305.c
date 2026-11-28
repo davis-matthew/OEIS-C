@@ -12,7 +12,7 @@
  *            * primes p with k = ord_p(2)*p^j. Those primes are spl...
  * Range:     u8 n <= 10, u16 n <= 18, u32 n <= 36, u64 n <= 66, u128 n <= 130,
  *            big any n
- * Validated: standard, pass, 68 terms through n = 996 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   largest_prime_factor, mobius_u64, powmod_u64, totient_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

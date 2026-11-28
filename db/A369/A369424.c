@@ -7,8 +7,8 @@
  * Formula:   a(n) = Σ_{m=1}^{⌊√n⌋} Σ_{t=0}^{min(m, n-m²)} binom(m, t) *
  *            binom(m + (n-m²) – t – 1, m‑1)
  * Range:     u8 n <= 16, u16 n <= 37, u32 n <= 96, u64 n <= 262,
- *            u128 n <= 758, big any n
- * Validated: standard, pass, 67 terms through n = 9779 (2026-11-01)
+ *            u128 n <= 758, big n <= 8092
+ * Validated: full, timeout, 8092 terms through n = 8092 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            a(n)=326·a(n‑2)–a(n‑4)
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 6, u64 n <= 14, u128 n <= 29,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 192 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -25,7 +25,7 @@ seq_t a(idx_t n)
 
     /* initialize cache with initial values */
     if (!cache) {
-        cache_len = (n > 3 ? n + 1 : 4);
+        cache_len = 4;
         cache = mem_new(seq_t, cache_len);
         cache[0] = 18;
         cache[1] = 163;

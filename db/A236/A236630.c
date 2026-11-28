@@ -10,7 +10,7 @@
  *            row n has A003056(n) entries
  * Range:     u8 n <= 45, u16 n <= 3608, u32 n <= 10075, u64 n <= 10075,
  *            u128 n <= 10075, big any n
- * Validated: standard, pass, 71 terms through n = 9945 (2026-11-07)
+ * Validated: full, pass, 10075 terms through n = 10075 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

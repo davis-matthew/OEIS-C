@@ -6,9 +6,9 @@
  * Keywords:  nonn, look, base
  * Formula:   a(n) = #{ m in 0..n : A348674(m) = A348674(n) }, computed by
  *            brute force (A348674 via enumerating all digit splits)
- * Range:     u8 n <= 424, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
- *            u128 n <= 65536, big any n
- * Validated: standard, pass, 86 terms through n = 9685 (2026-11-10)
+ * Range:     u8 n <= 424, u16 n <= 37861, u32 n <= 37231, u64 n <= 37029,
+ *            u128 n <= 37476, big n <= 37204
+ * Validated: full, timeout, 37205 terms through n = 37204 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

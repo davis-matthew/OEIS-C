@@ -9,7 +9,7 @@
  *            queens simulated directly)
  * Range:     u8 n <= 19097, u16 n <= 19097, u32 n <= 19097, u64 n <= 19097,
  *            u128 n <= 19097, big any n
- * Validated: standard, pass, 117 terms through n = 9566 (2026-11-08)
+ * Validated: full, pass, 19097 terms through n = 19097 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

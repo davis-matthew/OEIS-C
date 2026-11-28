@@ -10,9 +10,9 @@
  *            Carmichael's function. λ(p^e) = 1 (p = 2, e = 1) λ(p^e) = 2 (p =
  *            2, e = 2) λ(p^e) = 2^(e-2) (p = 2, e ≥ 3) λ(p^e) = p^(e-1)(p-1)
  *            (p odd) λ of a product is the lcm of the λ values
- * Range:     u8 n <= 287, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 107, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 103 terms through n = 9868 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n-th abundant number k (A005101) with A378665(k) >
  *            A378664(k); found by scanning k and enumerating divisors
- * Range:     u8 n <= 6, u16 n <= 1938, u32 n <= 20000, u64 n <= 20000,
- *            u128 n <= 20000, big any n
- * Validated: standard, pass, 74 terms through n = 8602 (2026-11-10)
+ * Range:     u8 n <= 6, u16 n <= 1938, u32 n <= 5969, u64 n <= 6037,
+ *            u128 n <= 6081, big n <= 6065
+ * Validated: full, timeout, 6065 terms through n = 6065 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

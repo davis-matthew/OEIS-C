@@ -13,7 +13,7 @@
  *            piece index within the row (0‑based), c = coeff...
  * Range:     i8 n <= 40, i16 n <= 113, i32 n <= 346, i64 n <= 1416,
  *            i128 n <= 6633, big any n
- * Validated: standard, pass, 67 terms through n = 9986 (2026-11-01)
+ * Validated: full, pass, 11440 terms through n = 11440 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

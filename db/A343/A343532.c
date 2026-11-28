@@ -9,7 +9,7 @@
  *            scanning m upward and testing primality
  * Range:     u8 n <= 4, u16 n <= 23, u32 n <= 1012, u64 n <= 4320,
  *            u128 n <= 4320, big any n
- * Validated: standard, pass, 59 terms through n = 4315 (2026-11-10)
+ * Validated: full, pass, 4320 terms through n = 4320 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

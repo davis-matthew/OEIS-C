@@ -9,8 +9,8 @@
  *            partitions of m with parts <= k. The generating function is g =
  *            Σ_{k>=1} k*x^(k^2)/Π_{i=1..k}(1-x^i)
  * Range:     u8 n <= 27, u16 n <= 76, u32 n <= 249, u64 n <= 879,
- *            u128 n <= 3272, big any n
- * Validated: standard, pass, 71 terms through n = 9255 (2026-11-03)
+ *            u128 n <= 3272, big n <= 8361
+ * Validated: full, timeout, 8361 terms through n = 8361 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

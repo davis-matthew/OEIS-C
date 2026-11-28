@@ -9,9 +9,9 @@
  * Formula:   a(n) = least k such that floor(sqrt(n*k/d(n*k))) -
  *            floor(sqrt(d(n*k))) = 1 where d(m) is the largest divisor of m
  *            which is <= sqrt(m)
- * Range:     u8 n <= 15, u16 n <= 415, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 7831 (2026-11-01)
+ * Range:     u8 n <= 15, u16 n <= 148, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 6966
+ * Validated: full, timeout, 6966 terms through n = 6966 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

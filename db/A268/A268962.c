@@ -8,9 +8,9 @@
  * Formula:   a(1) = 1, a(2) = 2; For n > 2: let v = floor(sqrt(a(n-1))); if v
  *            has NOT appeared earlier in the sequence, a(n)=v; otherwise
  *            a(n)=a(n-1)+a(n-2)
- * Range:     u8 n <= 14, u16 n <= 59, u32 n <= 5361, u64 n <= 20000,
+ * Range:     u8 n <= 14, u16 n <= 132, u32 n <= 7416, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 75 terms through n = 9631 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,84 +6,38 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl
- * Formula:   not stated
- * Range:     u8 n <= 14, u16 n <= 37, u32 n <= 108, u64 n <= 333,
+ * Formula:   T(n,k) = 2 C(2n+1,n) (n-k+1) C(n+1,k)/((k+n+1)(k+n+2)) (exact)
+ * Range:     u8 n <= 15, u16 n <= 37, u32 n <= 108, u64 n <= 333,
  *            u128 n <= 1146, big any n
- * Validated: standard, pass, 61 terms through n = 7363 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 8001 terms through n = 8000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * Formula: a(n) = T(r,k) where 
- *     r = ⌊(√(8n+1) - 1)/2⌋         (row index)
- *     k = n - r(r+1)/2             (column index)
- * and T(r,k) = 2·C(2r+1,r)·(r-k+1)·C(r+1,k) / ((r+k+1)(r+k+2))
- *
- * The function uses only integer arithmetic and the supplied binomial(n,k).
- */
-
 #include <stdint.h>
-#include <stddef.h>
 #include <stdlib.h>
-#include "../utils/binomial.h"
+#include "../utils/bignum.h"
 
-/* Greatest common divisor for seq_t values */
-static seq_t gcd_seq(seq_t a, seq_t b)
+static void binom(bn *x, uint64_t m, uint64_t k)
 {
-    while (b != (seq_t)0) {
-        seq_t t = a % b;
-        a = b;
-        b = t;
-    }
-    return a;
+    if (k > m) { bn_set_u64(x, 0); return; }
+    if (k > m - k) k = m - k;
+    bn_set_u64(x, 1);
+    for (uint64_t i = 1; i <= k; i++) { bn_mul_u64(x, m - k + i); bn_divmod_u32(x, (uint32_t)i); }
 }
 
-seq_t a(idx_t n)
+seq_t a(idx_t idx)
 {
-    /* Find row r and column k from the linear index n */
-    idx_t val = (idx_t)8 * n + (idx_t)1;
-    idx_t s = (idx_t)0;
-    /* Simple integer square‑root loop (n ≤ 10000 ⇒ s ≤ 300) */
-    while ((s + (idx_t)1) * (s + (idx_t)1) <= val) {
-        ++s;
-    }
-    idx_t r = (s - (idx_t)1) / (idx_t)2;
-    idx_t prev_cnt = r * (r + (idx_t)1) / (idx_t)2;
-    idx_t k = n - prev_cnt;
-
-    /* Numerator factors */
-    seq_t num[4];
-    num[0] = (seq_t)2;
-    num[1] = binomial((idx_t)2 * r + (idx_t)1, r);
-    num[2] = (seq_t)(r - k + (idx_t)1);
-    num[3] = binomial(r + (idx_t)1, k);
-
-    /* Denominator factors */
-    seq_t den[2];
-    den[0] = (seq_t)(r + k + (idx_t)1);
-    den[1] = (seq_t)(r + k + (idx_t)2);
-
-    /* Cancel common factors between numerators and denominators */
-    for (idx_t i = 0; i < 4; ++i) {
-        seq_t x = num[i];
-        for (idx_t j = 0; j < 2; ++j) {
-            seq_t g = gcd_seq(x, den[j]);
-            if (g != (seq_t)1) {
-                x /= g;
-                den[j] /= g;
-            }
-        }
-        num[i] = x;
-    }
-
-    /* The denominators should now be 1 (division exact) */
-    /* Multiply the remaining numerators */
-    seq_t result = (seq_t)1;
-    for (idx_t i = 0; i < 4; ++i) {
-        result *= num[i];
-    }
-
-    return result;
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    bn x = {0}, y = {0}, d = {0}, q = {0};
+    binom(&x, 2 * n + 1, n); binom(&y, n + 1, k);
+    bn_mul(&x, &x, &y); bn_mul_u64(&x, 2 * (n - k + 1));
+    bn_set_u64(&d, (k + n + 1) * (k + n + 2));
+    bn_divmod(&q, NULL, &x, &d);
+    seq_t v = bn_to_seq(&q);
+    bn_free(&x); bn_free(&y); bn_free(&d); bn_free(&q);
+    return v;
 }

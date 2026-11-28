@@ -9,7 +9,7 @@
  *            S(0,0)=1, S(0,k)=0 for k>0. a(n) = Sum_{k=1..6} S(n,k); a(0)=1
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 16, u64 n <= 28, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 1276 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

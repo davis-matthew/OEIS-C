@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = Π_{i=1}^{prime(n)-1} i^i mod prime(n)
- * Range:     u8 n <= 54, u16 n <= 5440, u32 n <= 6748, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9838 (2026-11-01)
+ * Range:     u8 n <= 54, u16 n <= 4792, u32 n <= 6542, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 4491
+ * Validated: full, timeout, 4491 terms through n = 4491 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

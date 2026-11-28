@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{j=0}^{n} (-1)^{n-j} * C(n,j) * floor(log(2) * j)
  * Range:     i8 n <= 11, i16 n <= 18, i32 n <= 38, i64 n <= 67, i128 n <= 132,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

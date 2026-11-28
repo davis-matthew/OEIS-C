@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} (-1)^(d + n/d) * d^10
  * Range:     i8 n <= 1, i16 n <= 2, i32 n <= 8, i64 n <= 78, i128 n <= 6653,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 8817 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, look
  * Formula:   a(n) = A000010(n) mod A048865(n), where A048865(n) = pi(n) -
  *            omega(n)
- * Range:     u8 n <= 657, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9715 (2026-11-10)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   omega, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

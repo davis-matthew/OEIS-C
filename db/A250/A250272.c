@@ -13,7 +13,7 @@
  *            784·a(n-14) + 64·a(n-15) * for all n > 18. * Initia...
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 54 (2026-11-03)
+ * Validated: full, pass, 55 terms through n = 55 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

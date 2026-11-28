@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n-th element (in non‑decreasing order, with
  *            duplicates) of the sorted merge of the squares i^2 (i≥1) and the
  *            centered squares 2i^2−2i+1 (i≥1)
- * Range:     u8 n <= 9, u16 n <= 55, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 9, u16 n <= 154, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 8967 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

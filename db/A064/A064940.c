@@ -10,7 +10,7 @@
  *            located prime-gap by prime-gap
  * Range:     u8 n <= 14, u16 n <= 139, u32 n <= 7730, u64 n <= 11631,
  *            u128 n <= 11631, big any n
- * Validated: standard, pass, 64 terms through n = 7662 (2026-11-07)
+ * Validated: full, pass, 11631 terms through n = 11631 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

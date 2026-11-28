@@ -12,8 +12,8 @@
  *            1, T(m,k) = binom(m,k) for k ≥ 3. The row lengths are 3 for m =
  *            0,1,2 and (m+1) otherwise
  * Range:     u8 n <= 72, u16 n <= 200, u32 n <= 649, u64 n <= 2379,
- *            u128 n <= 8843, big any n
- * Validated: standard, pass, 89 terms through n = 9679 (2026-11-01)
+ *            u128 n <= 8064, big any n
+ * Validated: full, pass, 11328 terms through n = 11327 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

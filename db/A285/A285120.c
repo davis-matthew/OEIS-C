@@ -9,9 +9,9 @@
  *            the divisors of n(n+1)/2. This is equivalent to a(n) =
  *            T/best_div - best_div, where T = n(n+1)/2 and best_div is the
  *            largest divisor of T not exceeding sqrt(T)
- * Range:     u8 n <= 10, u16 n <= 72, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 180, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9967 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

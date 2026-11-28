@@ -10,9 +10,9 @@
  *            Zeckendorf decomposition. The routine uses a static table of
  *            Fibonacci numbers (1, 2, 3, 5, 8, …) to speed up repeated
  *            calculations. It never overflows the index counter...
- * Range:     u8 n <= 230, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 198, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9310 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

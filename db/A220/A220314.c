@@ -8,7 +8,7 @@
  * Formula:   a(n) = binomial(2n,n) - (2n)^pi(n)
  * Range:     i8 n <= 4, i16 n <= 6, i32 n <= 16, i64 n <= 30, i128 n <= 65,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 480 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   binomial, ipow, prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

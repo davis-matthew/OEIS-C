@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ( 1/(2*n) ) * ( n * binomial(n-1, floor((n-1)/2)) * +
  *            Sum_{d|n} φ(n/d) * ( 2^(2*d-1) - binomial(2*d-1, d) ) )
- * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 19, u64 n <= 35, u128 n <= 67,
+ * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 19, u64 n <= 35, u128 n <= 64,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 841 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, pow2, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

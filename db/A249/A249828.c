@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 2, u16 n <= 2, u32 n <= 3, u64 n <= 3, u128 n <= 4,
  *            big any n
- * Validated: standard, pass, 7 terms through n = 7 (2026-11-03)
+ * Validated: full, pass, 7 terms through n = 7 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -89,6 +89,7 @@ seq_t a(idx_t n)
         seq_t prefix      = seq_cache[cache_size - (idx_t)1];
         seq_t root_prev   = root_cache[cache_size - (idx_t)1];
         seq_t pow10k      = (seq_t)1;      /* 10^k for current k */
+        idx_t before      = cache_size;
 
         /* Search over increasing k until a suitable cube is found. */
         while (1) {
@@ -114,8 +115,8 @@ seq_t a(idx_t n)
                     break;
                 }
             }
-            if (cache_size >= n)
-                break;   /* desired term has been computed */
+            if (cache_size > before)
+                break;   /* the next term is found; the outer loop goes on from it */
 
             /* Increase k for the next iteration. */
             pow10k *= (seq_t)10;

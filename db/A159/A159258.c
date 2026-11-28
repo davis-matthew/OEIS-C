@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = a(n-1) + floor_sqrt(a(n-1)), a(0) = 155
- * Range:     u8 n <= 0, u16 n <= 49, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 0, u16 n <= 235, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 66 terms through n = 4679 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

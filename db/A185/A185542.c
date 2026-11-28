@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = floor(n^(5/2)) * (floor(n^(5/2)) + 1) / 2
- * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 96, u64 n <= 5000,
+ * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 84, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 53 terms through n = 4533 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   isqrt_u128_to_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

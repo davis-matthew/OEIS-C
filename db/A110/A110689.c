@@ -9,7 +9,7 @@
  *            /((3*x^2+3*x+1)*(2*x^3+2*x^2+4*x+1))
  * Range:     i8 n <= 3, i16 n <= 8, i32 n <= 16, i64 n <= 34, i128 n <= 68,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 910 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            by sieve, bounding gaps by log(q)^2
  * Range:     u8 n <= 82, u16 n <= 2062, u32 n <= 2062, u64 n <= 2062,
  *            u128 n <= 2062, big any n
- * Validated: standard, pass, 95 terms through n = 1991 (2026-11-10)
+ * Validated: full, pass, 2062 terms through n = 2062 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

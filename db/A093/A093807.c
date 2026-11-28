@@ -9,8 +9,8 @@
  *            10, 2) the sum of its decimal digits is a prime, 3) the number
  *            of its prime digits (2,3,5,7) is a prime
  * Range:     u8 n <= 2, u16 n <= 115, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 7991 (2026-11-03)
+ *            u128 n <= 10000, big n <= 4477
+ * Validated: full, timeout, 4477 terms through n = 4477 (2026-11-20)
  * Helpers:   digit_frequencies, digit_sum, is_prime_u128, is_prime_u64, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

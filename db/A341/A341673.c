@@ -9,9 +9,9 @@
  *            irregular triangle are concatenated. A strictly superior divisor
  *            of a number m is a divisor d with d > m/d. The triangle lists
  *            these divisors in increasing order for each row
- * Range:     u8 n <= 72, u16 n <= 72, u32 n <= 72, u64 n <= 72, u128 n <= 72,
- *            big any n
- * Validated: partial, pass, 72 terms through n = 72 (2026-11-01)
+ * Range:     u8 n <= 724, u16 n <= 10001, u32 n <= 10001, u64 n <= 10001,
+ *            u128 n <= 10001, big any n
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

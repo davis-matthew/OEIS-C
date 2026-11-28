@@ -10,7 +10,7 @@
  *            returned for all indices n; for n > φ(341)=300 the value is 0
  * Range:     i8 n <= 300, i16 n <= 300, i32 n <= 300, i64 n <= 300,
  *            i128 n <= 300, big any n
- * Validated: full, pass, 301 terms through n = 300 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

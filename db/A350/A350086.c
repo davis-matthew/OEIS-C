@@ -10,7 +10,7 @@
  *            tested by inverse-phi DFS
  * Range:     u8 n <= 82, u16 n <= 8458, u32 n <= 8458, u64 n <= 8458,
  *            u128 n <= 8458, big any n
- * Validated: standard, pass, 93 terms through n = 7933 (2026-11-10)
+ * Validated: full, pass, 8458 terms through n = 8458 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

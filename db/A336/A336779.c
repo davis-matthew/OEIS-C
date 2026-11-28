@@ -15,7 +15,7 @@
  *            * printing gigantic numbers
  * Range:     i8 none, i16 n <= 2, i32 n <= 2, i64 n <= 5, i128 n <= 23,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 1379 (2026-11-01)
+ * Validated: full, pass, 1597 terms through n = 1600 (2026-11-22)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

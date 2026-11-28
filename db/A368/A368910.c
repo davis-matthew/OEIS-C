@@ -7,9 +7,9 @@
  * Formula:   a(0) = 0, a(n) = a(n-1) + (A003415(sigma(A005940(n+1))) mod 2);
  *            computed by incremental cumulative sum with a parity shortcut
  *            for the arithmetic derivative
- * Range:     u8 n <= 53, u16 n <= 1013, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 53, u16 n <= 827, u32 n <= 16247, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 103 terms through n = 8863 (2026-11-10)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            L = 2^h1 - 1 + left_last and R = n-1 - L. T...
  * Range:     u8 n <= 8, u16 n <= 11, u32 n <= 17, u64 n <= 27, u128 n <= 44,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 479 (2026-11-03)
+ * Validated: full, pass, 531 terms through n = 530 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

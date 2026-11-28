@@ -10,7 +10,7 @@
  *            triangle is read by rows: T(n,k) = 2^n*(2^k-1)*(2^(n-k)-1)+1
  * Range:     u8 n <= 15, u16 n <= 45, u32 n <= 153, u64 n <= 561,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 71 terms through n = 1318 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            row; the n-th element (1‑based) is * returned
  * Range:     u8 n <= 105, u16 n <= 333, u32 n <= 1240, u64 n <= 4521,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9620 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

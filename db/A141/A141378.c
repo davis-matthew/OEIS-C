@@ -9,7 +9,7 @@
  *            a(n) = spf(n) * spf(σ(n))
  * Range:     u8 n <= 130, u16 n <= 1680, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 100 terms through n = 9666 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10001 (2026-11-22)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -61,12 +61,13 @@ seq_t a(idx_t n)
     uint64_t sig = sigma_u64(nn);
     uint64_t g = gcd_u64(nn, sig);
 
-    if (g > 1) {
-        uint64_t spf_g = spf_u64(g);
-        return (seq_t)spf_g;
-    } else {
-        uint64_t spf_n  = spf_u64(nn);
-        uint64_t spf_sig = spf_u64(sig);
-        return (seq_t)(spf_n * spf_sig);
+    /* m needs a prime of n and a prime of sigma(n): either one common
+       prime, or the two smallest primes of each; the least m is the smaller
+       of the two (the old code returned the common prime whenever there
+       was one: a(117) = 2*3 = 6, not 13) */
+    {
+        uint64_t best = spf_u64(nn) * spf_u64(sig);
+        if (g > 1 && spf_u64(g) < best) best = spf_u64(g);
+        return (seq_t)best;
     }
 }

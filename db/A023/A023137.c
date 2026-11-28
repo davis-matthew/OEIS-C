@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{d | m} phi(d) / ord_5(d), where m = n with all
  *            factors of 5 removed. ord_5(d) is the multiplicative order of 5
  *            modulo d
- * Range:     u8 n <= 996, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 112 terms through n = 9959 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

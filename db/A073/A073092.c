@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = number of pairs (x,y) with 0 ≤ x ≤ y and x² + y² ≤ n * =
  *            ∑_{k=0..n} A000161(k)
- * Range:     u8 n <= 469, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 7609 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

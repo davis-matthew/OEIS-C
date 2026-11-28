@@ -8,9 +8,9 @@
  *            sequence is multiplicative. For a prime power p^e: a(2^e) = 2 -
  *            (2^(2e+2) - 1) / 3 a(p^e) = (p^(2e+2) - 1) / (p^2 - 1) for p > 2
  *            The function uses seq_pow from the utils library
- * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 1802, i64 n <= 10000,
+ * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 222, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9780 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

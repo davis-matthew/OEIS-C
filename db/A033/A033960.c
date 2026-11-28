@@ -8,7 +8,7 @@
  * Formula:   a(n) = Fibonacci(n+8) - (18+5*n)
  * Range:     u8 n <= 5, u16 n <= 16, u32 n <= 39, u64 n <= 85, u128 n <= 178,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 841 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

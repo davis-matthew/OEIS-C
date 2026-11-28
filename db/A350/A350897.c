@@ -8,8 +8,8 @@
  * Formula:   a(n) = sum_{s>=1, 5*s^2 <= n} p(n-5*s^2, <= 5*s-1) where p(m, <=
  *            t) is the number of partitions of m into at most t parts
  * Range:     u8 n <= 30, u16 n <= 72, u32 n <= 205, u64 n <= 658,
- *            u128 n <= 2293, big any n
- * Validated: standard, pass, 78 terms through n = 9975 (2026-11-03)
+ *            u128 n <= 2293, big n <= 5584
+ * Validated: full, timeout, 5584 terms through n = 5584 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

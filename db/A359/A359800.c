@@ -10,9 +10,9 @@
  *            m, find the smallest k with k^2 in [n^2·10^d, (n^2+1)·10^d – 1].
  *            The corresponding m = k^2 – n^2·10^d must have exactly d digits.
  *            The minimal such m over all d is returned
- * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 52, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 103, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 8681 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

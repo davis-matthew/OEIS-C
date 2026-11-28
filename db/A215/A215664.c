@@ -7,7 +7,7 @@
  * Formula:   a(n) = 3*a(n-2) - a(n-3), a(0)=3, a(1)=0, a(2)=6
  * Range:     i8 n <= 7, i16 n <= 16, i32 n <= 34, i64 n <= 69, i128 n <= 139,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 3634 (2026-11-03)
+ * Validated: full, pass, 3650 terms through n = 3649 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

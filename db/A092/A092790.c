@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1) * phi(n-1) / 2
  * Range:     u8 n <= 23, u16 n <= 367, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9308 (2026-11-01)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..floor(n/3)} C(n-2*k, k)^3
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 22, u64 n <= 42, u128 n <= 81,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 497 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

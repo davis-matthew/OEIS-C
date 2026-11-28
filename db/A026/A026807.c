@@ -12,7 +12,7 @@
  *            for k>r) * The function below implements this de...
  * Range:     u8 n <= 136, u16 n <= 946, u32 n <= 8128, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 110 terms through n = 8816 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

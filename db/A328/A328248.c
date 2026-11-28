@@ -12,9 +12,9 @@
  *            square‑free number; a(n) = 0 if a square‑free number is never
  *            reached. In particular, if n contains a prime factor p with
  *            exponent e ≥ p, then a(n) = 0 (e.g., a(4*n)=0, a(27*...
- * Range:     u8 n <= 548, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 249, u16 n <= 38249, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 8788 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, is_squarefree
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

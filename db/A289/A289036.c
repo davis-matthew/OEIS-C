@@ -8,9 +8,9 @@
  *            A289037(k) = floor(k*(2+sqrt(2))) - [ {k*sqrt(2)} < sqrt(2)-1 ]
  *            (A289036 is the complement of A289037; found by nested binary
  *            searches)
- * Range:     u8 n <= 21, u16 n <= 748, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 21, u16 n <= 409, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9779 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

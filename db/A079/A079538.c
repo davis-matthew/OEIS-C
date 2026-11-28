@@ -7,9 +7,9 @@
  * Formula:   a(n) = sigma_k(n,2) - phi(n)^2 - d(n)^2 where sigma_k(n,2) is
  *            the sum of squares of the divisors of n, phi(n) is Euler's
  *            totient and d(n) the number of divisors
- * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 2458, i64 n <= 10000,
+ * Range:     i8 n <= 4, i16 n <= 16, i32 n <= 222, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9421 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

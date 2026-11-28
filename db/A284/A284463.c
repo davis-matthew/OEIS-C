@@ -9,7 +9,7 @@
  *            (ordered partitions with parts being prime divisors of n)
  * Range:     u8 n <= 23, u16 n <= 41, u32 n <= 83, u64 n <= 149,
  *            u128 n <= 269, big any n
- * Validated: standard, pass, 92 terms through n = 1957 (2026-11-03)
+ * Validated: full, pass, 2001 terms through n = 2000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

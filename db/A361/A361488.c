@@ -8,7 +8,7 @@
  *            * (OEIS A361488 – diagonal of 1/(1-(x^3+y^3+x^4*y))
  * Range:     u8 n <= 12, u16 n <= 22, u32 n <= 41, u64 n <= 78, u128 n <= 152,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 957 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

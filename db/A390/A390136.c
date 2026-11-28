@@ -6,9 +6,9 @@
  * Keywords:  sign
  * Formula:   a(n) = n! * Sum_{k=0..n} (-1)^{n-k} * (n+1)^{k-1} *
  *            binomial(n-1,n-k) / k! (a(0)=1)
- * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 11, i64 n <= 18, i128 n <= 30,
+ * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 11, i64 n <= 18, i128 n <= 27,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 318 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

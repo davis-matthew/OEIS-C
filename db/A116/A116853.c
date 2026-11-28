@@ -10,7 +10,7 @@
  *            (difference order)
  * Range:     u8 n <= 15, u16 n <= 36, u32 n <= 86, u64 n <= 210,
  *            u128 n <= 595, big any n
- * Validated: standard, pass, 52 terms through n = 7685 (2026-11-03)
+ * Validated: full, pass, 7875 terms through n = 7875 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

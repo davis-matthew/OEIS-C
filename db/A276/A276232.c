@@ -10,7 +10,7 @@
  *            where f(k)=∑_{i=1..k} C(k,i)*i^{i-1}*(k+1-i)^{k-i}/(k+1-i)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 383 (2026-11-03)
+ * Validated: full, pass, 385 terms through n = 384 (2026-11-20)
  * Helpers:   bit_length, ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

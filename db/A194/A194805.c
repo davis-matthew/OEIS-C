@@ -8,7 +8,7 @@
  * Formula:   a(n) = A000041(n) + A000041(n-1) - 1 (for n ≥ 1); a(0) = 0
  * Range:     u8 n <= 14, u16 n <= 39, u32 n <= 121, u64 n <= 405,
  *            u128 n <= 1437, big any n
- * Validated: standard, pass, 61 terms through n = 4905 (2026-11-03)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

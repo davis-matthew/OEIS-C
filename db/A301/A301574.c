@@ -9,9 +9,9 @@
  *            2^i·3^j that are ≤ n + best. best starts at n (the maximal
  *            possible distance) and is tightened whenever a closer 3‑smooth
  *            number is found. The algorithm runs in O((log n)...
- * Range:     u8 n <= 141, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9343 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

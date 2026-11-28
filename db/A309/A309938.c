@@ -10,9 +10,9 @@
  *            adjacent parts differing by ±1. The function maps index n to row
  *            r and column k by the triangular index: r = min{R : R(R+1)/2 ≥
  *            n}, k = n – (r−1)r/2, and returns T(r,k)
- * Range:     u8 n <= 91, u16 n <= 1736, u32 n <= 6377, u64 n <= 20100,
+ * Range:     u8 n <= 253, u16 n <= 1736, u32 n <= 6377, u64 n <= 20100,
  *            u128 n <= 20100, big any n
- * Validated: standard, pass, 107 terms through n = 9824 (2026-11-03)
+ * Validated: full, pass, 20100 terms through n = 20100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

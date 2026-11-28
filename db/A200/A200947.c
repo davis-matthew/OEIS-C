@@ -10,7 +10,7 @@
  *            digit 0 for a remainder 1. Primes come from a sieve. a(0) = 0
  * Range:     u8 n <= 18, u16 n <= 52, u32 n <= 130, u64 n <= 310,
  *            u128 n <= 718, big any n
- * Validated: standard, pass, 66 terms through n = 9667 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

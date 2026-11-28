@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = n^2*(n^2-1)^2/2 for odd n; a(n) = n^2*(2*n^4-5*n^2+4)/4
  *            for even n
- * Range:     u8 none, u16 n <= 5, u32 n <= 44, u64 n <= 1000, u128 n <= 1000,
+ * Range:     u8 none, u16 n <= 5, u32 n <= 35, u64 n <= 1000, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

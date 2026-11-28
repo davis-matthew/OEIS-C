@@ -9,7 +9,7 @@
  *            decimal representation
  * Range:     u8 none, u16 none, u32 n <= 9592, u64 n <= 9592, u128 n <= 9592,
  *            big any n
- * Validated: full, pass, 9592 terms through n = 9592 (2026-11-03)
+ * Validated: full, pass, 9592 terms through n = 9592 (2026-11-20)
  * Helpers:   build_primes_upto, mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

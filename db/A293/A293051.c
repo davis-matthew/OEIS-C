@@ -13,7 +13,7 @@
  *            antidiagonals: i is the row (offset), j the colum...
  * Range:     i8 n <= 52, i16 n <= 102, i32 n <= 207, i64 n <= 493,
  *            i128 n <= 1272, big any n
- * Validated: standard, pass, 92 terms through n = 9152 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

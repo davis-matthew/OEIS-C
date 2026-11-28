@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (A084218(n) - 1) / 12 where A084218(n) = ∑_{d|n} g(d) and
  *            g(p^k) = 1 (k = 0) p^(4k) - p^(4k-2) (k ≥ 1)
- * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 477, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 16, u32 n <= 256, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 58 terms through n = 9712 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

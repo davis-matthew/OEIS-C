@@ -13,7 +13,7 @@
  *            T(0, 0)
  * Range:     i8 n <= 12, i16 n <= 39, i32 n <= 113, i64 n <= 394,
  *            i128 n <= 1274, big any n
- * Validated: standard, pass, 70 terms through n = 1204 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1274 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

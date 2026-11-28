@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 n <= 317, u32 n <= 7523, u64 n <= 7523,
  *            u128 n <= 7523, big any n
- * Validated: standard, pass, 60 terms through n = 7125 (2026-11-03)
+ * Validated: full, pass, 7523 terms through n = 7523 (2026-11-20)
  * Helpers:   digit_sum, factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

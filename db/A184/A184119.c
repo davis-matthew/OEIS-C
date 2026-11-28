@@ -8,7 +8,7 @@
  * Formula:   a(n) = floor((2+sqrt(2))*n - sqrt(2)/2) (Offset 1)
  * Range:     u8 n <= 3, u16 n <= 45, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 116 terms through n = 1761 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

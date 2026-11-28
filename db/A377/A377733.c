@@ -11,7 +11,7 @@
  *            found this way, both are checked exactly against...
  * Range:     u8 n <= 4, u16 n <= 29, u32 n <= 3510, u64 n <= 5242,
  *            u128 n <= 5242, big any n
- * Validated: standard, pass, 58 terms through n = 4535 (2026-11-10)
+ * Validated: full, pass, 5242 terms through n = 5242 (2026-11-20)
  * Helpers:   ctz_u64, factor_u64, is_square_u64, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

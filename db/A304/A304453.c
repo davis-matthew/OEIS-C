@@ -11,7 +11,7 @@
  *            10. * The sequence is defined for n ≥ 0 with a(0) = 0
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 46, u64 n <= 1534,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 51 terms through n = 9857 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

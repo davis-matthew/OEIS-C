@@ -7,7 +7,7 @@
  * Formula:   a(n) = n! * Σ_{k=0..⌊n/3⌋} (k+1)^(k-1) / (k! (n-3k)!)
  * Range:     u8 n <= 5, u16 n <= 8, u32 n <= 12, u64 n <= 19, u128 n <= 32,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 415 (2026-11-03)
+ * Validated: full, pass, 428 terms through n = 427 (2026-11-20)
  * Helpers:   ipow, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            with E_4 = 1 + 240*Sum_{k>=1} sigma_3(k) q^k)
  * Range:     i8 n <= 0, i16 n <= 1, i32 n <= 3, i64 n <= 8, i128 n <= 16,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 380 (2026-11-03)
+ * Validated: full, pass, 423 terms through n = 422 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

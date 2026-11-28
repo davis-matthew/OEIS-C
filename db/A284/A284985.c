@@ -7,7 +7,7 @@
  * Formula:   a(n) = 576*a(n-1) - a(n-2), a(0) = 0, a(1) = 24
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 7, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 346 (2026-11-03)
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            * simply return 0 to keep the function callable
  * Range:     u8 n <= 15, u16 n <= 32, u32 n <= 66, u64 n <= 82, u128 n <= 82,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 78 (2026-11-02)
+ * Validated: full, pass, 78 terms through n = 82 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

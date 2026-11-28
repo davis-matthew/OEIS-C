@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 4^(n-1) - Catalan(n) * n where Catalan(n) = C(2n,n)/(n+1)
  *            (n >= 3)
- * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 33, u128 n <= 64,
+ * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 33, u128 n <= 62,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 190 (2026-11-01)
+ * Validated: full, pass, 198 terms through n = 200 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

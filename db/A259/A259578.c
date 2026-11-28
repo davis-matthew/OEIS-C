@@ -8,9 +8,9 @@
  *            where T(m,n) = Sum_{k=0..m-1} floor((n*k+2)/m). The array is
  *            symmetric * and the sequence is obtained by traversing T(m,n) by
  *            antidiagonals
- * Range:     u8 n <= 546, u16 n <= 1830, u32 n <= 1830, u64 n <= 1830,
+ * Range:     u8 n <= 511, u16 n <= 1830, u32 n <= 1830, u64 n <= 1830,
  *            u128 n <= 1830, big any n
- * Validated: standard, pass, 96 terms through n = 1758 (2026-11-01)
+ * Validated: full, pass, 1830 terms through n = 1830 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

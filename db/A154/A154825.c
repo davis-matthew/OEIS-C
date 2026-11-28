@@ -7,7 +7,7 @@
  * Formula:   a(0)=1; for n>=1, a(n)=2*sum_{k=0}^{n-1} a(k)*a(n-1-k)-3*a(n-1)
  * Range:     i8 n <= 8, i16 n <= 13, i32 n <= 24, i64 n <= 46, i128 n <= 87,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

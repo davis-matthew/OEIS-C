@@ -11,7 +11,7 @@
  *            Sum_{k=0..m} binomial(m,k) * p(k+1) * q(m-k), a(n) = q(n-1)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 11, u64 n <= 18, u128 n <= 30,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 402 (2026-11-03)
+ * Validated: full, pass, 410 terms through n = 410 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

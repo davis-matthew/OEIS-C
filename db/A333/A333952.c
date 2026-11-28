@@ -12,7 +12,7 @@
  *            m > 1, A067824(m) = 2*H(m), where H = A074206...
  * Range:     u8 n <= 15, u16 n <= 44, u32 n <= 137, u64 n <= 291,
  *            u128 n <= 291, big any n
- * Validated: standard, pass, 64 terms through n = 280 (2026-11-08)
+ * Validated: full, pass, 291 terms through n = 291 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

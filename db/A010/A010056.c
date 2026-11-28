@@ -8,7 +8,7 @@
  * Formula:   a(n) is 1 if n is a Fibonacci number, 0 otherwise
  * Range:     u8 n <= 3, u16 n <= 57, u32 n <= 10946, u64 n <= 10946,
  *            u128 n <= 10946, big any n
- * Validated: standard, pass, 122 terms through n = 8963 (2026-11-01)
+ * Validated: full, pass, 10947 terms through n = 10946 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

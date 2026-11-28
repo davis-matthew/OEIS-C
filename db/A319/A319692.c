@@ -8,7 +8,7 @@
  * Formula:   a(n) = Product_{d|n, d<n} A000040(1+A001414(d))
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 59, u64 n <= 179,
  *            u128 n <= 719, big any n
- * Validated: standard, pass, 81 terms through n = 7536 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

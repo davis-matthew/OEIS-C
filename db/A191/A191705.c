@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, tabl
  * Formula:   not stated
- * Range:     u8 n <= 10, u16 n <= 28, u32 n <= 120, u64 n <= 406,
+ * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 120, u64 n <= 406,
  *            u128 n <= 1596, big any n
- * Validated: standard, pass, 66 terms through n = 4389 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-25)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -64,13 +64,9 @@ seq_t a(idx_t n)
     /*--- 4. Compute the common difference d2 = a_{r,2}-a_{r,1} = 4*base-2 ---*/
     seq_t d2 = (seq_t)4 * base - (seq_t)2;
 
-    /*--- 5. Compute 5^(c-1) -------------------------------------------------*/
-    seq_t pow5 = (seq_t)1;
-    for (idx_t i = 1; i < c; ++i)
-        pow5 *= (seq_t)5;
-
-    /*--- 6. Final value -----------------------------------------------------*/
-    /* (pow5 - 1) is divisible by 4 for c ≥ 2, so integer division is exact */
-    seq_t inc = d2 * (pow5 - (seq_t)1) / (seq_t)4;
+    /* (5^(c-1) - 1)/4 = 1 + 5 + ... + 5^(c-2): no division of a wrapped power */
+    seq_t geo = (seq_t)0, pw = (seq_t)1;
+    for (idx_t i = 1; i < c; ++i) { geo += pw; pw *= (seq_t)5; }
+    seq_t inc = d2 * geo;
     return base + inc;
 }

@@ -11,7 +11,7 @@
  *            K, doubling K until n terms are found. k...
  * Range:     u8 n <= 8, u16 n <= 1481, u32 n <= 2335, u64 n <= 2335,
  *            u128 n <= 2335, big any n
- * Validated: standard, pass, 64 terms through n = 2106 (2026-11-10)
+ * Validated: full, pass, 2335 terms through n = 2335 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            running reduced fraction S(k) = S(k-1) + (-1)^k/(2k+1), S(0) = 1
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 13, u64 n <= 23, u128 n <= 47,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 909 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

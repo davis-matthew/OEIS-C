@@ -10,7 +10,7 @@
  *            appearance (computed by scanning m with a hash set)
  * Range:     u8 n <= 78, u16 n <= 6482, u32 n <= 10810, u64 n <= 10810,
  *            u128 n <= 10810, big any n
- * Validated: standard, pass, 77 terms through n = 9285 (2026-11-08)
+ * Validated: full, pass, 10810 terms through n = 10810 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

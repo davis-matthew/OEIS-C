@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5^(n-3) * (n+1)^(n-5) * (16*n^3 + 87*n^2 + 172*n + 125)
  * Range:     u8 n <= 0, u16 n <= 4, u32 n <= 7, u64 n <= 12, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 306 (2026-11-01)
+ * Validated: full, pass, 313 terms through n = 312 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

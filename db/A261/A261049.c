@@ -8,7 +8,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k≥1} (1+x^k)^{p(k)}
  * Range:     u8 n <= 9, u16 n <= 18, u32 n <= 40, u64 n <= 89, u128 n <= 203,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 919 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

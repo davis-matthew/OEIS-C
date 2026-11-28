@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = (sigma_3(n) - sigma(n))/6
- * Range:     u8 n <= 6, u16 n <= 39, u32 n <= 2465, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 39, u32 n <= 1547, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9933 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -24,7 +24,11 @@ static idx_t cached_max = 0;
 /* Recompute sigma_1 and sigma_3 up to n */
 static void recompute_cache(idx_t n)
 {
-    /* Allocate arrays of size n+1 and zero them */
+    /* free the old arrays and go to at least twice the old bound (the old
+       code leaked them on every new n: out of memory at n = 6676) */
+    if (n < 2 * cached_max) n = 2 * cached_max;
+    mem_free(sigma1);
+    mem_free(sigma3);
     sigma1 = mem_new(seq_t, (size_t)(n + 1));
     sigma3 = mem_new(seq_t, (size_t)(n + 1));
     if (!sigma1 || !sigma3) {

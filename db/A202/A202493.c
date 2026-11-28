@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^n * (n+4) * (27*n^3 + 126*n^2 + 169*n + 62) / 256 (n>0)
  * Range:     u8 n <= 0, u16 n <= 2, u32 n <= 17, u64 n <= 45, u128 n <= 104,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 993 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

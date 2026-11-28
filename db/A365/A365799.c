@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = A000035( A365800(n) )
- * Range:     u8 n <= 120, u16 n <= 9690, u32 n <= 101025, u64 n <= 101025,
+ * Range:     u8 n <= 254, u16 n <= 65500, u32 n <= 101025, u64 n <= 101025,
  *            u128 n <= 101025, big any n
- * Validated: standard, pass, 136 terms through n = 9690 (2026-11-03)
+ * Validated: full, pass, 101025 terms through n = 101025 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

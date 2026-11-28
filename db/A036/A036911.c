@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = (binomial(4*n, 2*n) + (-1)^n * binomial(2*n, n)^2)/2
- * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 32,
+ * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 9, u64 n <= 17, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 820 (2026-11-01)
+ * Validated: full, pass, 826 terms through n = 825 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

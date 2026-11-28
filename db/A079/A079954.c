@@ -8,9 +8,9 @@
  *            2*(4^e4-1)))/2, where e4 = floor(log_4(n)), e2 =
  *            floor(log_2(n)). This implements the closed‑form description of
  *            A079954, the partial sums of A030301
- * Range:     u8 n <= 595, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 212, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 92 terms through n = 8045 (2026-11-01)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

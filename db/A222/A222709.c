@@ -8,7 +8,7 @@
  *            unrestricted partition number (p(k)=0 for k<0). For n<9, a(n)=0
  * Range:     u8 n <= 30, u16 n <= 60, u32 n <= 150, u64 n <= 445,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 939 (2026-11-03)
+ * Validated: full, pass, 992 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

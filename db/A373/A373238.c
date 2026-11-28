@@ -9,7 +9,7 @@
  *            max(0, n+200) for n <= 0. Offset: 1 (a(1) is the first term)
  * Range:     u8 n <= 23, u16 n <= 220, u32 n <= 220, u64 n <= 220,
  *            u128 n <= 220, big any n
- * Validated: full, pass, 220 terms through n = 220 (2026-11-03)
+ * Validated: full, pass, 220 terms through n = 220 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

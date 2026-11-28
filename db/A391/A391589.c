@@ -8,9 +8,9 @@
  * Formula:   a(n) = A003817(n) - A115873(n), where A115873(n) is the least k
  *            >= 1 with A048720(A065621(n),k) = n*k; computed by searching k
  *            from 1 upward (k <= A003817(n) < 2n)
- * Range:     u8 n <= 16, u16 n <= 1527, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 100 terms through n = 9950 (2026-11-10)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

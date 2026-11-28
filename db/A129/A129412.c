@@ -8,9 +8,9 @@
  * Formula:   a(n) = k where mean of 7 consecutive squares starting with k² is
  *            prime * That mean equals (k+3)² + 4. Hence a(n) consists of all
  *            k such that (k+3)² + 4 is prime
- * Range:     u8 n <= 6, u16 n <= 43, u32 n <= 4995, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 8518 (2026-11-03)
+ * Range:     u8 n <= 6, u16 n <= 43, u32 n <= 4430, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 7123
+ * Validated: full, timeout, 7123 terms through n = 7123 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = number of partitions of n into at most 5 pentagonal
  *            numbers
- * Range:     u8 n <= 264, u16 n <= 512, u32 n <= 512, u64 n <= 512,
+ * Range:     u8 n <= 246, u16 n <= 512, u32 n <= 512, u64 n <= 512,
  *            u128 n <= 512, big any n
- * Validated: standard, pass, 121 terms through n = 504 (2026-11-03)
+ * Validated: full, pass, 512 terms through n = 512 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

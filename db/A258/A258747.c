@@ -8,9 +8,9 @@
  * Formula:   a(0)=1; for n>0 n*a(n) = Σ_{k=1..n} ( Σ_{d|k} d*b(d) ) * a(n-k),
  *            where b(d) is the period‑12 sequence b(d) =
  *            [-1,0,0,0,-1,-3,-1,0,0,0,-1,-2] (indices start at 1)
- * Range:     i8 n <= 61, i16 n <= 4645, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 61, i16 n <= 4109, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9873 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

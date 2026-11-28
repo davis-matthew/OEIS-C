@@ -8,9 +8,9 @@
  *            digits: if n has k '1' digits and m '2' digits, then a(n) =
  *            2^(k-1) * (5·3^m - 3) for k>0, and a(n) = (5·3^m - 3)/2 for k =
  *            0
- * Range:     u8 n <= 133, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 79, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 8848 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

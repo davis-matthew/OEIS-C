@@ -10,7 +10,7 @@
  *            (k-1)^(n+1-k) read by rows, starting with n = 3
  * Range:     u8 n <= 14, u16 n <= 33, u32 n <= 77, u64 n <= 206,
  *            u128 n <= 584, big any n
- * Validated: standard, pass, 61 terms through n = 1037 (2026-11-01)
+ * Validated: full, pass, 1176 terms through n = 1178 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

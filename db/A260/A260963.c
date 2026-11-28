@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = kth integer k such that gcd(sigma(k), k*(k+1)/2 -
  *            sigma(k)) == 1
- * Range:     u8 n <= 8, u16 n <= 487, u32 n <= 8727, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 62, u32 n <= 8514, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9427 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -65,7 +65,8 @@ static void ensure_cache(idx_t needed)
     if (seq_cap == 0) {
         seq_cap = 64;
         seq_cache = mem_new(seq_t, seq_cap);
-    } else {
+    }
+    {
         while (seq_cap < needed)
             seq_cap <<= 1;               /* double capacity */
         seq_cache = mem_resize(seq_t, seq_cache, seq_cap);

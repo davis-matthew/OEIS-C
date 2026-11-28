@@ -10,9 +10,9 @@
  *            where A319677(n) = n / gcd(n, Uphi(n)) and Uphi is the unitary
  *            totient (A047994). The sequence is computed by a simple O(n·√n)
  *            algorithm
- * Range:     u8 n <= 358, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9475 (2026-11-01)
+ * Range:     u8 n <= 256, u16 n <= 47540, u32 n <= 47452, u64 n <= 47270,
+ *            u128 n <= 46812, big n <= 22220
+ * Validated: full, timeout, 22220 terms through n = 22220 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = number of k ≤ n whose greatest prime factor is ≤ ⌊log(n)⌋
  * Range:     u8 n <= 4499, u16 n <= 65536, u32 n <= 65536, u64 n <= 65536,
  *            u128 n <= 65536, big any n
- * Validated: standard, pass, 101 terms through n = 8349 (2026-11-01)
+ * Validated: full, pass, 65535 terms through n = 65536 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

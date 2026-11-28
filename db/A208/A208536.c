@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = ((n-1)^5 - (n-1))/5
- * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 91, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 85, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 208 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

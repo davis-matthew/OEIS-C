@@ -10,7 +10,7 @@
  *            c(n) = (3^(2n+1)+1)/4 satisfies c(0)=1, c(n)=9*c(n-1)-2
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 5, u64 n <= 8, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 191 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

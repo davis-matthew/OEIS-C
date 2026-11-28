@@ -10,9 +10,9 @@
  *            1 if e2 < 4, 2^{e2-1} otherwise; a(p^e) = φ(p-1) if e = 1;
  *            a(p^e) = φ(p-1) × (p^{e-1} – p^{e-2}) if e > 1; Here φ denotes
  *            Euler’s totient function, which is computed for t...
- * Range:     u8 n <= 511, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 256, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 8696 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

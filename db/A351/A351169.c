@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = ceil(2*n/7) for n>7; special cases: a(5)=5, a(6)=4,
  *            a(7)=3
- * Range:     u8 n <= 182, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 88 terms through n = 9648 (2026-11-01)
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

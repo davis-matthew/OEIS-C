@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 4, u16 n <= 15, u32 n <= 38, u64 n <= 84, u128 n <= 176,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 972 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -51,8 +51,10 @@ seq_t a(idx_t n)
         a_len   = 2;
     }
 
-    /* fill b_cache up to index n */
-    while (b_len <= n) {
+    /* b(i) needs the a-values below it, so b and a are extended together,
+       one step at a time, as calls in order would */
+    while (a_len <= n) {
+    while (b_len <= a_len) {
         seq_t b_val;
         for (;;) {
             if (a_idx_for_scan < a_len && a_cache[a_idx_for_scan] == cur_t) {
@@ -78,8 +80,8 @@ seq_t a(idx_t n)
         ++b_len;
     }
 
-    /* compute a_cache up to index n */
-    while (a_len <= n) {
+    /* the next a */
+    {
         seq_t b_val = b_cache[a_len]; /* b(a_len) */
         seq_t new_a = a_cache[a_len-1] + a_cache[a_len-2] + b_val * b_val;
         if (a_cap <= a_len) {
@@ -92,6 +94,7 @@ seq_t a(idx_t n)
         }
         a_cache[a_len] = new_a;
         ++a_len;
+    }
     }
 
     return a_cache[n];
@@ -108,8 +111,9 @@ seq_t a(idx_t n)
         a_cache.push_back((seq_t)3);
     }
 
-    /* ensure b_cache up to index n */
-    while ((idx_t)b_cache.size() <= n) {
+    /* b and a extended together (b(i) needs the a-values below it) */
+    while ((idx_t)a_cache.size() <= n) {
+    while (b_cache.size() <= a_cache.size()) {
         seq_t b_val;
         for (;;) {
             if (a_idx_for_scan < a_cache.size() && a_cache[a_idx_for_scan] == cur_t) {
@@ -125,11 +129,12 @@ seq_t a(idx_t n)
         b_cache.push_back(b_val);
     }
 
-    /* ensure a_cache up to index n */
-    while ((idx_t)a_cache.size() <= n) {
+    /* the next a */
+    {
         seq_t b_val = b_cache[a_cache.size()]; /* b(a_cache.size()) */
         seq_t new_a = a_cache.back() + a_cache[a_cache.size()-2] + b_val * b_val;
         a_cache.push_back(new_a);
+    }
     }
 
     return a_cache[n];

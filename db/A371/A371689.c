@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = parity of the (n-1)-st iterate of n under the accelerated
  *            Collatz map: f(m) = m/2 if m even, else (3*m+1)/2
- * Range:     u8 n <= 40, u16 n <= 8130, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 40, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9914 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

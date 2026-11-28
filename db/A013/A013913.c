@@ -7,7 +7,7 @@
  * Formula:   a(n) = 24^(5*n + 4)
  * Range:     u8 none, u16 none, u32 n <= 0, u64 n <= 1, u128 n <= 4,
  *            big any n
- * Validated: standard, pass, 24 terms through n = 48 (2026-11-01)
+ * Validated: full, pass, 51 terms through n = 50 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

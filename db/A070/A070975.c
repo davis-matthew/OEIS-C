@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn, changed
  * Formula:   a(n) = number of Collatz steps needed to reach 1 when starting
  *            from the n-th prime (prime(n))
- * Range:     u8 n <= 10, u16 n <= 1130, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 158, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 83 terms through n = 9471 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

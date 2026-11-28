@@ -9,9 +9,9 @@
  * Formula:   a(n) = number of ordered representations of 2*n+1 as p +
  *            choose(2k,k) + 2*choose(2m,m), where p is an odd prime, and k,m
  *            are non‑negative integers
- * Range:     u8 n <= 1142, u16 n <= 99999, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 126, u16 n <= 26841, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 106 terms through n = 9914 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

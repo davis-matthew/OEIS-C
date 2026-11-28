@@ -12,7 +12,7 @@
  *            total. The digits are built one at a time so that no inter...
  * Range:     u8 n <= 7, u16 n <= 12, u32 n <= 21, u64 n <= 41, u128 n <= 79,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1880 (2026-11-01)
+ * Validated: full, pass, 2002 terms through n = 2002 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

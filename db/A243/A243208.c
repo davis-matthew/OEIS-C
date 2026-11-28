@@ -10,9 +10,9 @@
  *            odd) * (3*n^2 - 9*n - 1)/32 + IF(n%3==1) * 2/9 The denominators
  *            288, 32, 9 have LCM 288, so the whole expression can be computed
  *            using integer arithmetic with a single division by 288
- * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 47, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 39, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 53 terms through n = 967 (2026-11-01)
+ * Validated: full, pass, 999 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

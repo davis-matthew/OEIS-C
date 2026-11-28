@@ -7,7 +7,7 @@
  * Formula:   a(n) = (n+1)^18 + n^18
  * Range:     u8 n <= 0, u16 n <= 0, u32 n <= 2, u64 n <= 10, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 9728 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

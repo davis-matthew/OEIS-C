@@ -8,7 +8,7 @@
  * Formula:   a(n) = Σ_{P Dyck, semilength n} ∏_{p∈peaks(P)} C(x_p , y_p)
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 11, u128 n <= 15,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 72 (2026-11-03)
+ * Validated: full, pass, 76 terms through n = 75 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

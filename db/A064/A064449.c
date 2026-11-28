@@ -7,7 +7,7 @@
  * Formula:   a(n) = gcd(phi(n!), phi(n^n), phi(lcm(1..n)))
  * Range:     u8 n <= 11, u16 n <= 17, u32 n <= 29, u64 n <= 83, u128 n <= 149,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 286 (2026-11-01)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   gcd, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

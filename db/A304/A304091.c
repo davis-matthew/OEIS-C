@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of proper divisors of n that are Lucas numbers
  *            (including 2)
- * Range:     u8 n <= 105, u16 n <= 9911, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 206, u16 n <= 64131, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9911 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

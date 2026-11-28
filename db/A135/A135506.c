@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = x(n+1)/x(n) - 1 where x(1)=1, x(k)=x(k-1)+lcm(x(k-1),k).
  *            See OEIS A135506
- * Range:     u8 n <= 254, u16 n <= 65534, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 104 terms through n = 9589 (2026-11-01)
+ * Range:     u8 n <= 254, u16 n <= 6092, u32 n <= 6082, u64 n <= 6068,
+ *            u128 n <= 6072, big n <= 6083
+ * Validated: full, timeout, 6083 terms through n = 6083 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

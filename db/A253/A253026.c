@@ -13,9 +13,9 @@
  *            n>=1,k>=1). * Here T(n,k) = (n-k)*4^(k-1)+(4^(k-1)-1)/3 for
  *            n>=k>=1 and T(n,k)=T(k,n). * The implementation converts the
  *            0‑based indices returned by * antidiagonal_coords to 1‑b...
- * Range:     u8 n <= 40, u16 n <= 161, u32 n <= 577, u64 n <= 2177,
+ * Range:     u8 n <= 40, u16 n <= 144, u32 n <= 577, u64 n <= 2177,
  *            u128 n <= 8449, big any n
- * Validated: standard, pass, 88 terms through n = 8911 (2026-11-01)
+ * Validated: full, pass, 10018 terms through n = 10018 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

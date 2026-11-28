@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 189, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 83 terms through n = 7208 (2026-11-03)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-22)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -43,7 +43,11 @@ static idx_t batch = 4096;
 /* Extend the stored sequence until it contains at least n entries */
 static void extend_to_n(idx_t n)
 {
-    while (seq_len < n)
+    /* a value v is complete once every k <= v has been processed, i.e. once
+       v < k_last; values at or above k_last can still be joined by smaller
+       ones from later k (the old loop stopped at seq_len >= n and could
+       return such a value: a(3068) = 4107 instead of 4106) */
+    while (seq_len < n || !((uint64_t)seq[n - 1] < (uint64_t)k_last))
     {
         idx_t k_start = k_last;
         idx_t k_end   = k_start + batch;

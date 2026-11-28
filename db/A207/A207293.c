@@ -8,8 +8,8 @@
  * Formula:   A207293 – primes p with digit sum s(p) prime but s(s(p)) not
  *            prime
  * Range:     u8 n <= 9, u16 n <= 1623, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9433 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9892
+ * Validated: full, timeout, 9892 terms through n = 9892 (2026-11-20)
  * Helpers:   digit_sum, is_prime_seq, sieve_primes
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 46, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 72 terms through n = 999 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -53,8 +53,10 @@ static void ensure_primes(idx_t n)
 
     /* Initialise with the first prime if the cache is empty. */
     if (prime_count == 0) {
-        if (prime_capacity == 0)
+        if (prime_capacity == 0) {
             prime_cache = (uint64_t *)malloc(16 * sizeof(uint64_t));
+            prime_capacity = 16;
+        }
         prime_cache[0] = 2;
         prime_count = 1;
         next_candidate = 3;

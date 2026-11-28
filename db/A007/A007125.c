@@ -12,7 +12,7 @@
  *            patterns are those with an even number of odd-length cycles...
  * Range:     u8 n <= 6, u16 n <= 9, u32 n <= 11, u64 n <= 15, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 26 terms through n = 26 (2026-11-01)
+ * Validated: full, pass, 26 terms through n = 26 (2026-11-20)
  * Helpers:   gcd_i64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

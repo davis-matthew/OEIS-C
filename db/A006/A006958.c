@@ -12,7 +12,7 @@
  *            intermediate value is nonnegative
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 27, u64 n <= 54, u128 n <= 107,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 2595 (2026-11-03)
+ * Validated: full, pass, 2752 terms through n = 2752 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

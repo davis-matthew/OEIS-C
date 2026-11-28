@@ -7,7 +7,7 @@
  * Formula:   a(n) = pi(n^3 - 1) - pi(n^2) for n > 1, a(0) = a(1) = 0
  * Range:     u8 n <= 12, u16 n <= 94, u32 n <= 110, u64 n <= 110,
  *            u128 n <= 110, big any n
- * Validated: standard, pass, 65 terms through n = 105 (2026-11-01)
+ * Validated: full, pass, 111 terms through n = 110 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            sum_{k=0}^n primorial_k, primorial_0 = 1, primorial_k (k>0) =
  *            primorial_{k-1} * prime_k. If prime(n+1) divides A143293(n),
  *            then a(n) = 0
- * Range:     u8 n <= 53, u16 n <= 4827, u32 n <= 6719, u64 n <= 10000,
+ * Range:     u8 n <= 53, u16 n <= 4804, u32 n <= 6553, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 93 terms through n = 9023 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

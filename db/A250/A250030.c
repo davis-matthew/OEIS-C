@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of iterations of A008474 needed to reach 5, /*
  *            starting from n. Initial values: a(5)=0, a(6)=3, a(7)=2,
- * Range:     u8 n <= 4736, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 129 terms through n = 9468 (2026-11-01)
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

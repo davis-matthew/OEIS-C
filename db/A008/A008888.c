@@ -9,7 +9,7 @@
  *            the sequence stops after reaching 0, which occurs at n = 178)
  * Range:     u8 n <= 3, u16 n <= 21, u32 n <= 110, u64 n <= 178,
  *            u128 n <= 178, big any n
- * Validated: full, pass, 179 terms through n = 178 (2026-11-02)
+ * Validated: full, pass, 179 terms through n = 178 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

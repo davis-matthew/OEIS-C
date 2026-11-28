@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 2, u16 n <= 167, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 58 terms through n = 958 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -88,7 +88,7 @@ seq_t a(idx_t n)
     static idx_t   next_k      = 0;    /* next k to try in 55*k+34 */
 
     /* Grow the array when needed (non‑class types). */
-    if (prime_count == prime_cap)
+    while (prime_cap < (size_t)n)
     {
         size_t new_cap = prime_cap ? prime_cap * 2 : 16;
         uint64_t *tmp = (uint64_t *)realloc(primes, new_cap * sizeof(uint64_t));

@@ -8,9 +8,9 @@
  *            0 A(k) = floor(k/731) + 1 for k ≥ 0 This follows from the
  *            product representation 1/Φ_731(x) =
  *            (1‑x)⁻¹·(1‑x⁷³¹)⁻¹·(1‑x¹⁷)·(1‑x⁴³)
- * Range:     i8 n <= 773, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 730, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 97 terms through n = 980 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = 5^floor((n-1)/2)
  * Range:     u8 n <= 8, u16 n <= 14, u32 n <= 28, u64 n <= 56, u128 n <= 112,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 1964 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

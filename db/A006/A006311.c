@@ -11,7 +11,7 @@
  *            eta_j; computed exactly modulo many primes q == 1 (mod p^...
  * Range:     i8 n <= 4, i16 n <= 5, i32 n <= 8, i64 n <= 11, i128 n <= 17,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 26 (2026-11-01)
+ * Validated: full, pass, 25 terms through n = 26 (2026-11-20)
  * Helpers:   nth_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

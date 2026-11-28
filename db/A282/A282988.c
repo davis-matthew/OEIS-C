@@ -11,7 +11,7 @@
  *            a(4) = T(3,1), a(5) = T(3,2), a(6) = T(3,3) * … * *...
  * Range:     u8 n <= 21, u16 n <= 45, u32 n <= 120, u64 n <= 325,
  *            u128 n <= 903, big any n
- * Validated: standard, pass, 82 terms through n = 8874 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

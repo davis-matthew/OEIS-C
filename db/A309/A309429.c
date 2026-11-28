@@ -8,9 +8,9 @@
  * Formula:   return the least prime p such that * p + reverse_{2n}(p) (in
  *            base 2n) is also prime * (Luhn prime for base 2n). The first
  *            term is p = 2 for n = 1
- * Range:     u8 n <= 2, u16 n <= 21, u32 n <= 953, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 21, u32 n <= 823, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 60 terms through n = 954 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

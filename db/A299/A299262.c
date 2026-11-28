@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = 1 for n = 0; a(n) = (6*n^3 + 9*n^2 + 2*n + (n%2?11:12)) /
  *            4 for n > 0
- * Range:     u8 n <= 2, u16 n <= 21, u32 n <= 964, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 21, u32 n <= 894, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 65 terms through n = 965 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

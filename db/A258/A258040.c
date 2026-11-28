@@ -10,9 +10,9 @@
  *            define * g(k) = Σ_{d|k} d * b(d‑1). * The required sequence
  *            satisfies * a(0) = 1 ; * for n ≥ 1 a(n) = (1/n) * Σ_{k=1}^{n}
  *            g(k) * a(n‑k). * This is the Euler transform of th...
- * Range:     i8 n <= 18, i16 n <= 60, i32 n <= 314, i64 n <= 1000,
+ * Range:     i8 n <= 18, i16 n <= 60, i32 n <= 270, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 844 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  *            odd let m = (n-1)/2 : a(n) = Catalan(m) * 3^(m+1)
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 19, u64 n <= 37, u128 n <= 73,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 1827 (2026-11-01)
+ * Validated: full, pass, 1856 terms through n = 1855 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

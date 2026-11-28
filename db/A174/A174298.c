@@ -10,7 +10,7 @@
  *            T (row 0 first element, then row 1, row 2, ...)
  * Range:     u8 n <= 15, u16 n <= 36, u32 n <= 78, u64 n <= 192,
  *            u128 n <= 531, big any n
- * Validated: standard, pass, 71 terms through n = 1316 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

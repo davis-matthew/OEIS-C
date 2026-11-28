@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{m≥1} p(n-10m) – Σ_{m≥1} p(n-11m)
  * Range:     u8 n <= 32, u16 n <= 62, u32 n <= 152, u64 n <= 448,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 67 terms through n = 809 (2026-11-03)
+ * Validated: full, pass, 991 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

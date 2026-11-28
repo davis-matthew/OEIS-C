@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = 2*A230414(n)
- * Range:     u8 n <= 248, u16 n <= 5714, u32 n <= 10079, u64 n <= 10079,
+ * Range:     u8 n <= 126, u16 n <= 5374, u32 n <= 10079, u64 n <= 10079,
  *            u128 n <= 10079, big any n
- * Validated: standard, pass, 91 terms through n = 9466 (2026-11-01)
+ * Validated: full, pass, 10080 terms through n = 10079 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

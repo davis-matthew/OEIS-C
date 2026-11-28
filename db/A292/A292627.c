@@ -12,7 +12,7 @@
  *            j^(i-2m) * C(i,2m) * C(2m,m)
  * Range:     u8 n <= 39, u16 n <= 72, u32 n <= 181, u64 n <= 425,
  *            u128 n <= 1159, big any n
- * Validated: standard, pass, 94 terms through n = 9836 (2026-11-01)
+ * Validated: full, pass, 9870 terms through n = 9869 (2026-11-20)
  * Helpers:   binomial, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

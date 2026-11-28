@@ -15,7 +15,7 @@
  *            (3 - x)·p(r-1,x) - p(r-2,x) (r ≥ 2). * a(n) is obtained by...
  * Range:     i8 n <= 14, i16 n <= 46, i32 n <= 173, i64 n <= 637,
  *            i128 n <= 1325, big any n
- * Validated: standard, pass, 71 terms through n = 1193 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

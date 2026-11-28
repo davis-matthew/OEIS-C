@@ -7,9 +7,9 @@
  * Formula:   a(n) = least k such that A080670(k) begins with n; found by a
  *            linear search over k, comparing the decimal digit string of
  *            A080670(k) with the digits of n
- * Range:     u8 n <= 19, u16 n <= 661, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 8812 (2026-11-08)
+ * Range:     u8 n <= 19, u16 n <= 661, u32 n <= 8409, u64 n <= 8400,
+ *            u128 n <= 8395, big n <= 8266
+ * Validated: full, timeout, 8266 terms through n = 8266 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            S). Then a(n) = ∏ p_i ^(∑_{j=0}^{S-1} b(j))
  * Range:     u8 n <= 15, u16 n <= 31, u32 n <= 73, u64 n <= 133,
  *            u128 n <= 261, big any n
- * Validated: standard, pass, 82 terms through n = 1888 (2026-11-01)
+ * Validated: full, pass, 2050 terms through n = 2051 (2026-11-20)
  * Helpers:   factor_u64, ipow, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

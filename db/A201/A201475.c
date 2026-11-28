@@ -9,7 +9,7 @@
  *            such primes by incrementing k and testing for primality
  * Range:     u8 n <= 2, u16 n <= 20, u32 n <= 1964, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 50 terms through n = 4654 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

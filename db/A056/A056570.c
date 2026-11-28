@@ -8,7 +8,7 @@
  *            Fibonacci(n)=Fibonacci(n-1)+Fibonacci(n-2)
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 17, u64 n <= 32, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 171 (2026-11-01)
+ * Validated: full, pass, 174 terms through n = 173 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

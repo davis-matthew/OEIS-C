@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(0)=0, a(1)=0; for n>1, a(n)=BigOmega((2*n^3+n)/3)
- * Range:     u8 n <= 8, u16 n <= 46, u32 n <= 1890, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 46, u32 n <= 1290, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 8976 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

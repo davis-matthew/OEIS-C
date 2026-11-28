@@ -10,7 +10,7 @@
  *            factorization
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 12, u64 n <= 26, u128 n <= 57,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 150 (2026-11-01)
+ * Validated: full, pass, 150 terms through n = 150 (2026-11-20)
  * Helpers:   valuation_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

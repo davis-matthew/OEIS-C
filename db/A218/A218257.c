@@ -7,7 +7,7 @@
  * Formula:   a(n) = tau(n^8-1) - tau(n^4-1) (tau = number of divisors)
  * Range:     u8 n <= 26, u16 n <= 3276, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9871 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mulmod_u128
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

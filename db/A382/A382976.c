@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{k>=1} (1 + (2^k + 1) * x^k)
  * Range:     u8 n <= 5, u16 n <= 11, u32 n <= 24, u64 n <= 51, u128 n <= 107,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 584 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

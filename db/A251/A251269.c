@@ -9,7 +9,7 @@
  *            with a(1)=35, a(2)=114, a(3)=313, a(4)=772, a(5)=1775
  * Range:     u8 n <= 2, u16 n <= 9, u32 n <= 25, u64 n <= 57, u128 n <= 121,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 207 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -42,7 +42,8 @@ static void ensure_cache(idx_t n)
         cache_cap = 64;
         cache = mem_new(seq_t, cache_cap);
         if (!cache) return;  /* in a full program you handle out‑of‑memory */
-    } else if (cache_cap < (size_t)n) {
+    }
+    if (cache_cap < (size_t)n) {
         size_t new_cap = cache_cap ? cache_cap * 2 : 64;
         while (new_cap < (size_t)n) new_cap *= 2;
         seq_t *tmp = mem_resize(seq_t, cache, new_cap);

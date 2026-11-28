@@ -10,9 +10,9 @@
  *            significant digit of the current number, appends the * sum of
  *            the digits of the current number modulo 10 as the * new least
  *            significant digit, and the window size is the * number of...
- * Range:     u8 n <= 69, u16 n <= 9461, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 99, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9461 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_sum, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

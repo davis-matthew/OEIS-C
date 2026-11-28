@@ -10,9 +10,9 @@
  *            n, otherwise 0. A344005(n) is the smallest m>0 such that n
  *            divides m*(m+1). The implementation caches A344005 values up to
  *            the largest n requested
- * Range:     u8 n <= 1875, u16 n <= 100000, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 256, u16 n <= 65536, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 137 terms through n = 10000 (2026-11-03)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(0)=1, a(1)=-1, a(2)=-1, a(n) = -a(n-2) - a(n-3) for n>=3
  * Range:     i8 n <= 27, i16 n <= 57, i32 n <= 113, i64 n <= 230,
  *            i128 n <= 463, big any n
- * Validated: standard, pass, 75 terms through n = 990 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

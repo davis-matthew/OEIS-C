@@ -8,9 +8,9 @@
  *            denominator of σ(m)/τ(m) equals 4, where σ is the sum of
  *            divisors and τ is the divisor count. Equivalently, τ(m) = 4 *
  *            gcd(σ(m), τ(m))
- * Range:     u8 n <= 5, u16 n <= 391, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 336, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9792 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem, num_divisors
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

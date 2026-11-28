@@ -8,9 +8,9 @@
  * Formula:   a(n) is multiplicative; for each prime power p^k, a(p^k) = 1 or
  *            –1 chosen to minimize |∑_{m≤p^k} a(m)|. If the minimum is
  *            attained by both signs, the rule a(p^k) = a(p^k–1) is used
- * Range:     i8 n <= 6328, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 6088, i16 n <= 10000, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9798 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Formula:   if n % 3 == 0 * a(n) = ((n+2)^2 * (n+1)^2 + 12*(floor(n/2)+1)^2
  *            + 8) / 24 * else * a(n) = ((n+2)^2 * (n+1)^2 +
  *            12*(floor(n/2)+1)^2) / 24
- * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 404, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 14, u32 n <= 254, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 57 terms through n = 9943 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

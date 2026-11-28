@@ -7,9 +7,9 @@
  * Formula:   a(n) = gcd(A011772(n), A344875(n)); A011772 by search for
  *            smallest m with n | m(m+1)/2, A344875 multiplicative with
  *            f(2^e)=2^(e+1)-1, f(p^e)=p^e-1
- * Range:     u8 n <= 24, u16 n <= 1067, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 24, u16 n <= 366, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 9488 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

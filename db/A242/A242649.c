@@ -9,7 +9,7 @@
  *            (d(m)=A000005(m))
  * Range:     u8 n <= 71, u16 n <= 5759, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 91 terms through n = 9604 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-24)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -80,6 +80,10 @@ static void ensure_precomputed(idx_t N)
 {
     if (precomputedMax >= N)
         return;
+    /* free the old divisor lists and go to at least twice the old bound
+       (the old code re-malloc'd every list per new N without freeing) */
+    for (idx_t i = 1; i <= precomputedMax; ++i) free(divisors_arr[i]);
+    if (N < 2 * precomputedMax) N = 2 * precomputedMax;
 
     /* resize arrays to hold data up to N */
     dCount = (idx_t *)realloc(dCount, (N + 1) * sizeof(idx_t));

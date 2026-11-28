@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = (d + (2n+1)/d)/2 - ⌊√(2n)⌋ where d is the smallest
  *            divisor of 2n+1 that is ≥ √(2n+1)
- * Range:     u8 n <= 146, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 127, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 104 terms through n = 8218 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   isqrt_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

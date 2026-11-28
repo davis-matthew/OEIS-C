@@ -10,7 +10,7 @@
  *            antidiagonals; with n = d(d+1)/2 + i, j = d - i: a(n) = A(i,j)
  * Range:     u8 n <= 8385, u16 n <= 15050, u32 n <= 15050, u64 n <= 15050,
  *            u128 n <= 15050, big any n
- * Validated: standard, pass, 121 terms through n = 9639 (2026-11-07)
+ * Validated: full, pass, 15051 terms through n = 15050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

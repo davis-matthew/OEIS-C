@@ -8,7 +8,7 @@
  * Formula:   a(n) = n such that Carmichael λ(n)+1 is prime (OEIS A263028)
  * Range:     u8 n <= 222, u16 n <= 39742, u32 n <= 39743, u64 n <= 39743,
  *            u128 n <= 39743, big any n
- * Validated: standard, pass, 93 terms through n = 9573 (2026-11-03)
+ * Validated: full, pass, 39743 terms through n = 39743 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime_u64, isqrt, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

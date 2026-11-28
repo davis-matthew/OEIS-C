@@ -12,7 +12,7 @@
  *            count_{k=1}^{d-1}k < n ≤ count_{k=1}^d k (d = diagonal...
  * Range:     u8 n <= 21, u16 n <= 78, u32 n <= 300, u64 n <= 1176,
  *            u128 n <= 4656, big any n
- * Validated: standard, pass, 73 terms through n = 4912 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

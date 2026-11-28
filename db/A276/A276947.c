@@ -7,9 +7,9 @@
  * Formula:   a(n) = A256450(n) - A256450(n-1), where A256450 (indexed from 0)
  *            lists numbers with a digit 1 in factorial base; computed by
  *            search with a cache
- * Range:     u8 n <= 2195, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
+ * Range:     u8 n <= 229, u16 n <= 5040, u32 n <= 5040, u64 n <= 5040,
  *            u128 n <= 5040, big any n
- * Validated: standard, pass, 136 terms through n = 4993 (2026-11-08)
+ * Validated: full, pass, 5040 terms through n = 5040 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

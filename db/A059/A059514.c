@@ -7,74 +7,57 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, easy, nonn
- * Formula:   not stated
- * Range:     u8 n <= 12, u16 n <= 14, u32 n <= 30, u64 n <= 1318,
+ * Formula:   iterate x = p/q -> p q / (digsum(p) + digsum(q) - 1) (lowest terms) from n;
+ *            a(n) = the first integer reached, 0 if the orbit cycles first (exact)
+ * Range:     u8 n <= 14, u16 n <= 30, u32 n <= 262, u64 n <= 1318,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9731 (2026-11-01)
- * Helpers:   digit_sum, gcd
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bigrat
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-/* 
- * Formula: a(n) is obtained by iterating f(p/q) = (p*q) / (S(p)+S(q)-1) 
- * where S(x) is the sum of decimal digits of x.  Start with n/1, keep the
- * fraction in lowest terms after each step, and return the first integer
- * reached (i.e., q == 1).  If the iteration enters a cycle that never
- * hits an integer, return 0.
- */
-#include <stdbool.h>
 #include <stdint.h>
-#include "../utils/digit_sum.h"
-#include "../utils/gcd.h"
+#include <stdlib.h>
+#include "../utils/bigrat.h"
 
-/* Compute the next fraction after applying f.  The result is reduced. */
-static inline void
-next_frac(seq_t p, seq_t q, seq_t *p2, seq_t *q2)
+static uint64_t digsum(const bn *x)
 {
-    seq_t prod = p * q;
-    seq_t s    = digit_sum(p) + digit_sum(q);
-    seq_t den  = s - (seq_t)1;
-    seq_t g    = gcd(prod, den);
-    *p2 = prod / g;
-    *q2 = den  / g;
+    unsigned char *d;
+    int k = bn_decimal(x, &d);
+    uint64_t s = 0;
+    for (int i = 0; i < k; i++) s += d[i];
+    free(d);
+    return s;
 }
 
-/* OEIS entry function. */
-seq_t
-a(idx_t n)
+static void f(br *x)
 {
-    seq_t p = (seq_t)n;
-    seq_t q = (seq_t)1;
+    uint64_t s = digsum(&x->num) + digsum(&x->den) - 1;
+    bn_mul(&x->num, &x->num, &x->den);
+    bn_set_u64(&x->den, s);
+    br_norm(x);
+}
 
-    /* Perform the first two steps of the iteration. */
-    seq_t tort_p, tort_q, hare_p, hare_q;
+static int same(const br *x, const br *y)
+{
+    return bn_cmp(&x->num, &y->num) == 0 && bn_cmp(&x->den, &y->den) == 0;
+}
 
-    next_frac(p, q, &tort_p, &tort_q);
-    if (tort_q == (seq_t)1)
-        return tort_p;
-
-    next_frac(tort_p, tort_q, &hare_p, &hare_q);
-    if (hare_q == (seq_t)1)
-        return hare_p;
-
-    /* Floyd's cycle detection. */
-    while (1) {
-        /* One step for the tortoise. */
-        next_frac(tort_p, tort_q, &tort_p, &tort_q);
-        if (tort_q == (seq_t)1)
-            return tort_p;
-
-        /* Two steps for the hare. */
-        next_frac(hare_p, hare_q, &hare_p, &hare_q);
-        if (hare_q == (seq_t)1)
-            return hare_p;
-        next_frac(hare_p, hare_q, &hare_p, &hare_q);
-        if (hare_q == (seq_t)1)
-            return hare_p;
-
-        /* Cycle detected without reaching an integer. */
-        if (tort_p == hare_p && tort_q == hare_q)
-            return (seq_t)0;
+/* Floyd: the hare checks every value it passes for an integer; a meeting of
+   tortoise and hare before any integer means the orbit cycles: 0 */
+seq_t a(idx_t n)
+{
+    br t = {{0}, {0}, 0}, h = {{0}, {0}, 0};
+    br_set_i64(&t, (int64_t)n, 1);
+    br_copy(&h, &t);
+    seq_t res = 0;
+    for (;;) {
+        f(&h); if (bn_cmp_u64(&h.den, 1) == 0) { res = br_num_seq(&h); break; }
+        f(&h); if (bn_cmp_u64(&h.den, 1) == 0) { res = br_num_seq(&h); break; }
+        f(&t);
+        if (same(&t, &h)) { res = 0; break; }
     }
+    br_free(&t); br_free(&h);
+    return res;
 }

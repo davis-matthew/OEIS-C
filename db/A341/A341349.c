@@ -9,7 +9,7 @@
  *            iff P == 2 (mod 3). Computed by a scan over k
  * Range:     u8 n <= 125, u16 n <= 16369, u32 n <= 16369, u64 n <= 16369,
  *            u128 n <= 16369, big any n
- * Validated: standard, pass, 90 terms through n = 9910 (2026-11-10)
+ * Validated: full, pass, 16369 terms through n = 16369 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

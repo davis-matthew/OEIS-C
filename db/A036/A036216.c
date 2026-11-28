@@ -8,7 +8,7 @@
  * Formula:   a(n) = 3^n * binomial(n+3, 3)
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 14, u64 n <= 32, u128 n <= 70,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 371 (2026-11-01)
+ * Validated: full, pass, 401 terms through n = 400 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

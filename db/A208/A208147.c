@@ -9,7 +9,7 @@
  *            the binary representation of x)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 23, u64 n <= 45, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 2242 (2026-11-01)
+ * Validated: full, pass, 2268 terms through n = 2268 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

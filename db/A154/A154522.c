@@ -8,9 +8,9 @@
  * Formula:   a(n) = the n‑th index k such that the smallest digit in prime(k)
  *            appears exactly twice. The function keeps a memoised table of
  *            all indices found so far
- * Range:     u8 n <= 11, u16 n <= 1735, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 11, u16 n <= 1371, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 8154 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_frequencies
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

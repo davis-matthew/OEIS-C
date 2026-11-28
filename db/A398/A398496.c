@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = the least k > 0 such that k*n is a factorial base Niven
  *            number
- * Range:     u8 n <= 28, u16 n <= 5812, u32 n <= 100000, u64 n <= 100000,
+ * Range:     u8 n <= 28, u16 n <= 1288, u32 n <= 100000, u64 n <= 100000,
  *            u128 n <= 100000, big any n
- * Validated: standard, pass, 101 terms through n = 9425 (2026-11-01)
+ * Validated: full, pass, 100000 terms through n = 100000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

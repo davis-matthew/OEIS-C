@@ -12,7 +12,7 @@
  *            prime factorizations (primes in increasing or...
  * Range:     u8 n <= 11, u16 n <= 25, u32 n <= 52, u64 n <= 52, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 52 (2026-11-08)
+ * Validated: full, pass, 52 terms through n = 52 (2026-11-20)
  * Helpers:   is_prime_u64, popcount_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

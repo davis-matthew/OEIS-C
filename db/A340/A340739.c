@@ -9,9 +9,9 @@
  * Formula:   a(n) = Min_{e>=1} f^e(x(n)) < x(n) where: x(n) = 6n+1 if n is
  *            odd (i.e., n % 2 == 1) 6n-1 if n is even f(x) = (3x+1) / 2^k
  *            with k the largest exponent such that 2^k divides (3x+1)
- * Range:     u8 n <= 4, u16 n <= 2244, u32 n <= 8194, u64 n <= 8194,
+ * Range:     u8 n <= 4, u16 n <= 116, u32 n <= 8194, u64 n <= 8194,
  *            u128 n <= 8194, big any n
- * Validated: standard, pass, 84 terms through n = 7898 (2026-11-01)
+ * Validated: full, pass, 8194 terms through n = 8194 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

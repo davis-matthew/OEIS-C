@@ -11,7 +11,7 @@
  *            1. This recursive relation is used for all n ≥ 0
  * Range:     u8 n <= 9, u16 n <= 11, u32 n <= 15, u64 n <= 21, u128 n <= 33,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 411 (2026-11-03)
+ * Validated: full, pass, 418 terms through n = 425 (2026-11-20)
  * Helpers:   binomial, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

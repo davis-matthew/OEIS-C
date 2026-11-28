@@ -11,7 +11,7 @@
  *            2*C(4j+1,j)/(3j+2), R4(n) = 0 otherwise (quarter-turn symmetric)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 23, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 490 (2026-11-01)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

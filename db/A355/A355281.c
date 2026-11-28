@@ -11,7 +11,7 @@
  *            b_k*c_{n-k}, a(n) = -c_n (n>=1)
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 20, u128 n <= 37,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 739 (2026-11-10)
+ * Validated: full, pass, 842 terms through n = 841 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

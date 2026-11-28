@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = min{k : Σ_{i=1}^k τ(i) ≥ n} (τ(i) = number of positive
  *            divisors of i)
- * Range:     u8 n <= 176, u16 n <= 7069, u32 n <= 7069, u64 n <= 7069,
+ * Range:     u8 n <= 249, u16 n <= 7069, u32 n <= 7069, u64 n <= 7069,
  *            u128 n <= 7069, big any n
- * Validated: standard, pass, 93 terms through n = 6824 (2026-11-03)
+ * Validated: full, pass, 7069 terms through n = 7069 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

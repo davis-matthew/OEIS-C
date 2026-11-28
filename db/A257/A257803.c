@@ -8,9 +8,9 @@
  * Formula:   a(n) = index k of the n-th odd term in A233271, where A233271 is
  *            b(0)=0, b(k+1) = b(k) + 1 + (number of 0's in binary expansion
  *            of b(k)); computed by direct iteration
- * Range:     u8 n <= 30, u16 n <= 4764, u32 n <= 7973, u64 n <= 7973,
+ * Range:     u8 n <= 30, u16 n <= 4295, u32 n <= 7973, u64 n <= 7973,
  *            u128 n <= 7973, big any n
- * Validated: standard, pass, 90 terms through n = 7892 (2026-11-07)
+ * Validated: full, pass, 7973 terms through n = 7973 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

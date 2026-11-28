@@ -12,7 +12,7 @@
  *            contains exactly one such pair), and each equal...
  * Range:     u8 n <= 3, u16 n <= 18, u32 n <= 100, u64 n <= 100,
  *            u128 n <= 100, big any n
- * Validated: standard, pass, 53 terms through n = 98 (2026-11-01)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

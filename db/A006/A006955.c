@@ -11,7 +11,7 @@
  *            the primes dividing 2n+1)
  * Range:     u8 n <= 11, u16 n <= 29, u32 n <= 89, u64 n <= 419,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 71 terms through n = 998 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

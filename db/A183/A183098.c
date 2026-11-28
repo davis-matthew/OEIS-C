@@ -9,7 +9,7 @@
  *            sum of powerful divisors, including 1)
  * Range:     u8 n <= 119, u16 n <= 16385, u32 n <= 16385, u64 n <= 16385,
  *            u128 n <= 16385, big any n
- * Validated: standard, pass, 116 terms through n = 9771 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16385 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -36,10 +36,9 @@ seq_t a(idx_t n)
     seq_t prodPower = 1;  /* product of (1 + Σ_{k=2}^{e} p^k)   – sum of powerful divisors, including 1 */
 
     uint64_t m = (uint64_t)n;
-    size_t pi = 0;
-
-    while (pi < sizeof(_PRIMES)/sizeof(_PRIMES[0]) && _PRIMES[pi] * _PRIMES[pi] <= m) {
-        uint64_t p = _PRIMES[pi];
+    /* trial division by every candidate up to sqrt(m) (the old loop used a
+       table of primes below 100, so 101^2 = 10201 was taken for a prime) */
+    for (uint64_t p = 2; p * p <= m; p += (p == 2 ? 1 : 2)) {
         if (m % p == 0) {
             uint64_t exp = 0;
             while (m % p == 0) {
@@ -69,7 +68,6 @@ seq_t a(idx_t n)
             }
             prodPower *= factorPower;
         }
-        pi++;
     }
 
     /* Remaining prime factor (if any) has exponent 1 */

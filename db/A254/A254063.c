@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(n+1)/2
  * Range:     u8 n <= 94, u16 n <= 750, u32 n <= 750, u64 n <= 750,
  *            u128 n <= 750, big any n
- * Validated: standard, pass, 74 terms through n = 745 (2026-11-03)
+ * Validated: full, pass, 750 terms through n = 750 (2026-11-20)
  * Helpers:   gcd_u32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

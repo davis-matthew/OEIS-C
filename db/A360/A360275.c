@@ -9,7 +9,7 @@
  *            6*2^(n-4) - 4), for n >= 8; otherwise a(n) = 0
  * Range:     u8 n <= 7, u16 n <= 8, u32 n <= 13, u64 n <= 23, u128 n <= 43,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 465 (2026-11-01)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   pow2, pow3
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

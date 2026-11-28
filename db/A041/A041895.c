@@ -11,7 +11,7 @@
  *            a(17)=597434111, a(18)=1141354369, a(19)=...
  * Range:     u8 n <= 5, u16 n <= 9, u32 n <= 19, u64 n <= 35, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 196 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -50,7 +50,7 @@ seq_t a(idx_t n) {
 
     /* Initial allocation and seed with known values */
     if (cache == NULL) {
-        size_t needed = (n + 1 > 20) ? (n + 1) : 20;
+        size_t needed = 20;
         cache = mem_new(seq_t, needed);
         for (idx_t i = 0; i < 20; ++i)
             cache[i] = init_values[i];

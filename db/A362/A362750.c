@@ -8,9 +8,9 @@
  *            27*a(n-6) - 15*a(n-7) + 13*a(n-8) - 4*a(n-9), initial values:
  *            a(1)=4, a(2)=16, a(3)=79, a(4)=336, a(5)=1144, a(6)=4351,
  *            a(7)=17224, a(8)=67936, a(9)=267919
- * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 38,
+ * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 408 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

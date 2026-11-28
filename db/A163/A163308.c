@@ -7,7 +7,7 @@
  * Formula:   a(n) = 16*a(n-1) - 59*a(n-2) with a(0) = 1, a(1) = 9
  * Range:     u8 n <= 2, u16 n <= 4, u32 n <= 9, u64 n <= 19, u128 n <= 38,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 848 (2026-11-03)
+ * Validated: full, pass, 986 terms through n = 985 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            antidiagonals downwards
  * Range:     u8 n <= 12, u16 n <= 32, u32 n <= 82, u64 n <= 216,
  *            u128 n <= 604, big any n
- * Validated: standard, pass, 71 terms through n = 9696 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10012 (2026-11-22)
  * Helpers:   build_primes_upto, ipow_i32, isqrt, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,20 +49,19 @@ static uint64_t primes_arr[300];
 static size_t primes_cnt;
 
 /* multiplicative order of 2 modulo an odd prime p */
+/* factor p-1 completely first, then divide the order by each of its primes
+   while 2 stays a root of 1 (the old loop stopped at q^2 > r with r already
+   reduced, and never tried 31 | 682: ord_683(2) = 22, not 682) */
 static seq_t order_mod_p(uint64_t p)
 {
-    uint64_t phi = p - 1;
-    uint64_t r = phi;
-    for (size_t fi = 0; fi < primes_cnt && primes_arr[fi] * primes_arr[fi] <= r; ++fi) {
-        uint64_t q = primes_arr[fi];
-        while (r % q == 0) {
-            seq_t v = powmod((seq_t)2, r / q, (seq_t)p);
-            if (v == (seq_t)1)
-                r /= q;
-            else
-                break;
-        }
-    }
+    uint64_t phi = p - 1, r = phi, m = phi, q, qs[64];
+    int nq = 0, i;
+    for (q = 2; q * q <= m; q++)
+        if (m % q == 0) { qs[nq++] = q; while (m % q == 0) m /= q; }
+    if (m > 1) qs[nq++] = m;
+    for (i = 0; i < nq; i++)
+        while (r % qs[i] == 0 && powmod((seq_t)2, r / qs[i], (seq_t)p) == (seq_t)1)
+            r /= qs[i];
     return (seq_t)r;
 }
 

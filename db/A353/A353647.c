@@ -7,9 +7,9 @@
  * Formula:   a(n) = Sum_{d|n} mu(n/d) * phi(sigma(d)) where mu is the Möbius
  *            function (A008683), sigma(d) is the sum of divisors of d, and
  *            phi is Euler's totient function
- * Range:     i8 n <= 59, i16 n <= 16384, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 59, i16 n <= 9239, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 102 terms through n = 9496 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, mobius, totient
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

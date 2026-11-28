@@ -9,9 +9,9 @@
  *            {-2,-1,1,-1,-2,-3}, d≥1 (period 6) * let A_k = Σ_{d|k} d*b_d
  *            (integer) * then a(n) = (1/n) * Σ_{k=1..n} A_k * a(n‑k) * This
  *            is the Euler transform recurrence for the sequence
- * Range:     i8 n <= 18, i16 n <= 774, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 18, i16 n <= 558, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 1000 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

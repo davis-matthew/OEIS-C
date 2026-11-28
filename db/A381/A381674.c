@@ -8,7 +8,7 @@
  * Formula:   a(n) = product{k < n : 1 < gcd(k,n) and rad(k) != rad(n)}
  * Range:     u8 n <= 9, u16 n <= 13, u32 n <= 21, u64 n <= 29, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 50 terms through n = 586 (2026-11-01)
+ * Validated: full, pass, 599 terms through n = 599 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

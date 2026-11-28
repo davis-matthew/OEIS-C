@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn
  * Formula:   a(n) = n*(3*n^3 - 5*n^2 + 9*n - 4)/6 if n is even, a(n) = n*(n -
  *            1)*(3*n^2 - 2*n + 7)/6 if n is odd
- * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 248, u64 n <= 1000,
+ * Range:     u8 n <= 3, u16 n <= 12, u32 n <= 194, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 50 terms through n = 931 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

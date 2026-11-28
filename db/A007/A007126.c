@@ -12,7 +12,7 @@
  *            and fixed points, which are added in closed form
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 12, u64 n <= 15, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 87 (2026-11-01)
+ * Validated: full, pass, 88 terms through n = 88 (2026-11-20)
  * Helpers:   gcd_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

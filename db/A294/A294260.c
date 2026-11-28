@@ -10,7 +10,7 @@
  *            only at pentagonal k
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 12, i64 n <= 20, i128 n <= 34,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 353 (2026-11-08)
+ * Validated: full, pass, 450 terms through n = 449 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

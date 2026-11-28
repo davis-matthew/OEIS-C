@@ -10,7 +10,7 @@
  *            products in exact 256-bit arithmetic)
  * Range:     i8 n <= 13, i16 n <= 20, i32 n <= 29, i64 n <= 42, i128 n <= 58,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 292 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

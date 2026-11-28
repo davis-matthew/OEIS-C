@@ -11,9 +11,9 @@
  *            - 1)/(p^(4^k)-1) where e = sum_k d_k 4^k is the base‑4 expansion
  *            of the exponent. The function is implemented directly from the
  *            multiplicative definition
- * Range:     u8 n <= 16, u16 n <= 738, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 85 terms through n = 9460 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

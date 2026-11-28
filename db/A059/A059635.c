@@ -11,7 +11,7 @@
  *            static cache, and returns the *n*‑th stored prime
  * Range:     u8 none, u16 n <= 346, u32 n <= 950, u64 n <= 950, u128 n <= 950,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 891 (2026-11-01)
+ * Validated: full, pass, 950 terms through n = 950 (2026-11-20)
  * Helpers:   gcd, is_prime, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

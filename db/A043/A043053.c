@@ -8,9 +8,9 @@
  * Formula:   a(n) = (s(n) + 1)/5 where s(n) is the n‑th base‑5 palindrome
  *            that starts with 4. The function constructs the palindrome
  *            directly and then returns (s + 1)/5
- * Range:     u8 n <= 7, u16 n <= 197, u32 n <= 937, u64 n <= 937,
+ * Range:     u8 n <= 7, u16 n <= 86, u32 n <= 937, u64 n <= 937,
  *            u128 n <= 937, big any n
- * Validated: standard, pass, 62 terms through n = 873 (2026-11-01)
+ * Validated: full, pass, 937 terms through n = 937 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = (-1)^n * A000110(n) (Bell numbers)
  * Range:     i8 n <= 5, i16 n <= 9, i32 n <= 15, i64 n <= 25, i128 n <= 42,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 411 (2026-11-03)
+ * Validated: full, pass, 577 terms through n = 576 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

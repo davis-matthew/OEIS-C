@@ -9,9 +9,9 @@
  *            exactly four distinct primes (tetraprimes). The function
  *            searches for primes starting at 2 until the n‑th such prime is
  *            found. Indexed as in OEIS: a(1) = 8647
- * Range:     u8 none, u16 n <= 29, u32 n <= 1914, u64 n <= 1914,
- *            u128 n <= 1914, big any n
- * Validated: standard, pass, 57 terms through n = 1808 (2026-11-01)
+ * Range:     u8 none, u16 n <= 29, u32 n <= 1790, u64 n <= 1784,
+ *            u128 n <= 1809, big n <= 1813
+ * Validated: full, timeout, 1813 terms through n = 1813 (2026-11-20)
  * Helpers:   mulmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

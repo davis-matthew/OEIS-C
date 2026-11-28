@@ -9,7 +9,7 @@
  *            360*C(n,6)+10710*C(n,7)+42000*C(n,8)+41580*C(n,9)+12600*C(n,10)
  * Range:     u8 none, u16 n <= 7, u32 n <= 17, u64 n <= 150, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 887 (2026-11-01)
+ * Validated: full, pass, 995 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

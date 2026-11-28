@@ -7,9 +7,9 @@
  * Formula:   a(n) = n-th k >= 1 with A327256(k) = 0, i.e. floor(2*k*sqrt(8))
  *            = 2*floor(k*sqrt(8)); found by a linear search using exact
  *            integer comparisons
- * Range:     u8 n <= 3, u16 n <= 46, u32 n <= 8385, u64 n <= 10000,
+ * Range:     u8 n <= 3, u16 n <= 46, u32 n <= 8191, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9874 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

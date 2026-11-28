@@ -9,9 +9,9 @@
  *            every factorisation m = a * b, the number a*b + a + b is prime.
  *            * No simple closed‑form formula is known; this implementation *
  *            lazily generates the sequence and caches the results
- * Range:     u8 n <= 26, u16 n <= 1283, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 1056, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9693 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, is_prime_u128, is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

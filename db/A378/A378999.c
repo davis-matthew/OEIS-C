@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of trailing 1-bits in binary representation of
  *            σ(n²)
- * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 5325, u64 n <= 20000,
+ * Range:     u8 n <= 6, u16 n <= 40, u32 n <= 1636, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 8505 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

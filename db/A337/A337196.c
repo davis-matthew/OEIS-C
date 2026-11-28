@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = v3(1 + A000265(σ(n))) (v3 = 3‑adic valuation)
- * Range:     u8 n <= 687, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9852 (2026-11-03)
+ * Range:     u8 n <= 107, u16 n <= 18479, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 51851
+ * Validated: full, timeout, 51851 terms through n = 51851 (2026-11-20)
  * Helpers:   mem, odd_part
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

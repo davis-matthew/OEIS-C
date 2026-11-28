@@ -9,9 +9,9 @@
  *            3767956*n^2 * + 2822996*n – 645120)*a(n‑2) * – 20736*(n‑2)*(3*n
  *            – 10)*(3*n – 8)*(2100*n^3 – 9977*n^2 + 12594*n – 4864)*a(n‑4) *
  *            * Initial values (offset 3): * a(3)=105, a(4)=8112...
- * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 27,
+ * Range:     u8 n <= 3, u16 n <= 4, u32 n <= 7, u64 n <= 14, u128 n <= 20,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 702 (2026-11-03)
+ * Validated: full, pass, 748 terms through n = 750 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

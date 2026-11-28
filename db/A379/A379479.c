@@ -8,9 +8,9 @@
  * Formula:   a(n) = n-th k with gcd(k, sigma(k), A003961(k)) = 1 and
  *            gcd(A003961(k)-2k, A003961(k)-sigma(k)) > 1; found by sequential
  *            search with a cache
- * Range:     u8 n <= 19, u16 n <= 894, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 19, u16 n <= 218, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 84 terms through n = 9665 (2026-11-10)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   gcd, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

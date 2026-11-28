@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   not stated
- * Range:     u8 n <= 196, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 131, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 97 terms through n = 841 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -37,6 +37,14 @@ seq_t a(idx_t n)
             max_n = 2;
         }
         return cache[n];
+    }
+
+    /* the initial values, which a first call with n > 2 has not set */
+    if (max_n < 2) {
+        cache = mem_resize(seq_t, cache, 3);
+        cache[1] = 1;
+        cache[2] = 1;
+        max_n = 2;
     }
 
     /* extend cache if needed */

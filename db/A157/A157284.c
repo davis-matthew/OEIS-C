@@ -6,45 +6,51 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, tabl, easy, less
- * Formula:   a(n) is the (row = r, col = k) entry of triangle T(r,k) = C(r,k)
- *            * Π_{j=1}^{k} ((r+1)^j – 1) / r^k, read row‐wise (r = 0,1,2,…)
- * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 25, u64 n <= 34, u128 n <= 63,
+ * Formula:   (m = 0) T(0,0) = 1; T(n,k) = C(n,k) Prod_{j=1..k} ((n+1)^j - 1)/n with
+ *            ((n+1)^j - 1)/n = Sum_{i<j} (n+1)^i
+ * Range:     u8 n <= 12, u16 n <= 18, u32 n <= 26, u64 n <= 34, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 343 (2026-11-01)
- * Helpers:   binomial
+ * Validated: full, pass, 351 terms through n = 350 (2026-11-25)
+ * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
 #include <stdint.h>
-#include "../utils/binomial.h"
+#include "../utils/mem.h"
 
-seq_t a(idx_t n)
+/* Pascal's triangle by additions (exact mod 2^w in fixed widths) */
+static seq_t *PC = NULL;
+static uint64_t R = 0;
+
+static seq_t C(uint64_t n, uint64_t k)
 {
-    /* Find the row r such that r(r+1)/2 ≤ n < (r+1)(r+2)/2.
-       (0‑based indexing of rows). */
-    idx_t r = 0;
-    while ((r + 1) * (r + 2) / 2 <= n) ++r;
-
-    /* Column (k) within the row. */
-    idx_t k = n - r * (r + 1) / 2;
-
-    /* Base case: first element of every row is 1. */
-    if (k == 0) return (seq_t)1;
-
-    /* Start with the binomial coefficient C(r,k). */
-    seq_t res = binomial(r, k);
-
-    /* Compute the product Π ((r+1)^j – 1) / r for j = 1…k. */
-    seq_t base   = (seq_t)(r + 1);
-    seq_t pow_val = 1;          /* holds (r+1)^(j-1) before each iteration */
-
-    for (idx_t j = 1; j <= k; ++j) {
-        pow_val = pow_val * base;                /* now (r+1)^j           */
-        seq_t numerator = pow_val - 1;           /* ((r+1)^j – 1)         */
-        res = res * numerator;                  /* Multiply numerator    */
-        res = res / (seq_t)r;                   /* Divide by r (exact)   */
+    if (k > n) return 0;
+    if (n > R || !PC) {
+        uint64_t NR = R ? R : 64;
+        while (NR < n) NR *= 2;
+        mem_free(PC);
+        PC = mem_new(seq_t, (NR + 1) * (NR + 1));
+        for (uint64_t i = 0; i <= NR; i++) {
+            PC[i * (NR + 1)] = 1;
+            for (uint64_t j = 1; j <= i; j++) PC[i * (NR + 1) + j] = PC[(i - 1) * (NR + 1) + j - 1] + (j < i ? PC[(i - 1) * (NR + 1) + j] : (seq_t)0);
+        }
+        R = NR;
     }
+    return PC[n * (R + 1) + k];
+}
 
-    return res;
+seq_t a(idx_t idx)
+{
+    uint64_t N = (uint64_t)idx, n = 0;
+    while ((n + 1) * (n + 2) / 2 <= N) n++;
+    uint64_t k = N - n * (n + 1) / 2;              /* row n >= 0, k = 0..n */
+    if (n == 0) return 1;
+    seq_t v = C(n, k);
+    for (uint64_t j = 1; j <= k; j++) {
+        seq_t s = 0, p = 1;
+        for (uint64_t i = 0; i < j; i++) { s += p; p *= (seq_t)(n + 1); }
+        v *= s;
+    }
+    return v;
 }

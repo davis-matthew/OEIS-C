@@ -7,7 +7,7 @@
  * Formula:   a(0) = 1, a(n) = prime(n)*a(n-1)^2 + a(n-1) (n ≥ 1)
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 4, u64 n <= 5, u128 n <= 6,
  *            big any n
- * Validated: standard, pass, 12 terms through n = 11 (2026-11-03)
+ * Validated: full, pass, 12 terms through n = 11 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

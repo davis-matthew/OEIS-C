@@ -8,9 +8,9 @@
  * Formula:   a(n) = least k>=1 such that g^k(n) < n, where g = A368877, g(m)
  *            = f^bitlength(m)(m), f(m) = m/2 if even, (3m+1)/2 if odd; -1 if
  *            none (found by iteration, capped)
- * Range:     u8 n <= 26, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 106 terms through n = 9307 (2026-11-10)
+ * Validated: full, pass, 9998 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

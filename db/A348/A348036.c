@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(n, A003968(n)), where A003968(p^e) = p * (p+1)^(e-1)
  *            and is multiplicative
- * Range:     u8 n <= 79, u16 n <= 19999, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 79, u16 n <= 2559, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 100 terms through n = 9956 (2026-11-01)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

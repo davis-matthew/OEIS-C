@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + 8^n + 64^n
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 5, u64 n <= 10, u128 n <= 21,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 534 (2026-11-01)
+ * Validated: full, pass, 554 terms through n = 553 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

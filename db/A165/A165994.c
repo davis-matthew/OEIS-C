@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = floor(prime(n) - sqrt(prime(n))) = prime(n) -
  *            floor_sqrt(prime(n)) - 1
- * Range:     u8 n <= 18, u16 n <= 1306, u32 n <= 78498, u64 n <= 78498,
+ * Range:     u8 n <= 18, u16 n <= 1900, u32 n <= 78498, u64 n <= 78498,
  *            u128 n <= 78498, big any n
- * Validated: standard, pass, 75 terms through n = 9554 (2026-11-01)
+ * Validated: full, pass, 78498 terms through n = 78498 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

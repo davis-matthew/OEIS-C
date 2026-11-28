@@ -7,7 +7,7 @@
  * Formula:   a(n) = Product_{k=1..n} binomial(n, floor(n/k))
  * Range:     u8 n <= 4, u16 n <= 6, u32 n <= 8, u64 n <= 12, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 148 (2026-11-01)
+ * Validated: full, pass, 161 terms through n = 160 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

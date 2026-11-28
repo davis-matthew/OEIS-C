@@ -10,7 +10,7 @@
  *            occurrences are recorded in one sweep
  * Range:     u8 n <= 9, u16 n <= 78, u32 n <= 325, u64 n <= 325,
  *            u128 n <= 325, big any n
- * Validated: standard, pass, 68 terms through n = 316 (2026-11-08)
+ * Validated: full, pass, 326 terms through n = 325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

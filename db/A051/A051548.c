@@ -7,7 +7,7 @@
  * Formula:   a(n) = LCM { tau(1), …, tau(n) }
  * Range:     u8 n <= 35, u16 n <= 1023, u32 n <= 4096, u64 n <= 4096,
  *            u128 n <= 4096, big any n
- * Validated: standard, pass, 72 terms through n = 4064 (2026-11-03)
+ * Validated: full, pass, 4097 terms through n = 4096 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

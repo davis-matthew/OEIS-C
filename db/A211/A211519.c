@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor(((n-1)^2)/4) + floor((n-2)/3) + 1 (offset 1)
- * Range:     u8 n <= 16, u16 n <= 295, u32 n <= 1001, u64 n <= 1001,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 1001, u64 n <= 1001,
  *            u128 n <= 1001, big any n
- * Validated: standard, pass, 72 terms through n = 862 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1001 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

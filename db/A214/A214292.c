@@ -10,7 +10,7 @@
  *            Equivalently T(n,k)=binom(n+1,k)*(n-2k)/(k+1)
  * Range:     i8 n <= 57, i16 n <= 195, i32 n <= 678, i64 n <= 2441,
  *            i128 n <= 9101, big any n
- * Validated: standard, pass, 82 terms through n = 9136 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -100,7 +100,15 @@ seq_t a(idx_t n)
         }
     }
 
-    /* Multiply remaining numerators; small enough for 128‑bit */
+    /* Multiply remaining numerators (under big the old 128-bit intermediates cut values past 2^128) */
+#ifdef __cplusplus
+    seq_t prod = 1;
+    for (uint64_t i = 0; i < len; ++i)
+        prod *= (seq_t)num[i];
+    if (sign < 0)
+        prod = -prod;
+    return prod;
+#else
     __int128 prod = 1;
     for (uint64_t i = 0; i < len; ++i)
         prod *= (__int128)num[i];
@@ -109,4 +117,5 @@ seq_t a(idx_t n)
         prod = -prod;
 
     return (seq_t)prod;
+#endif
 }

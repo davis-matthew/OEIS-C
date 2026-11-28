@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   a(n) = floor( (15*n^3 + floor_sqrt(125*n^6) + 6) / 12 )
- * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 734, u64 n <= 10000,
+ * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 547, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 54 terms through n = 9466 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

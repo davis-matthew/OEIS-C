@@ -9,9 +9,9 @@
  *            triangular indexing used by OEIS sequence A278715. The value is
  *            0 when gcd(h,k)≠1 or when the sum itself is 0. The
  *            implementation uses integer arithmetic only
- * Range:     i8 n <= 16, i16 n <= 3655, i32 n <= 4951, i64 n <= 4951,
+ * Range:     i8 n <= 16, i16 n <= 1082, i32 n <= 4951, i64 n <= 4951,
  *            i128 n <= 4951, big any n
- * Validated: standard, pass, 121 terms through n = 4101 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4951 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

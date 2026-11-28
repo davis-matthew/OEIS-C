@@ -12,7 +12,7 @@
  *            n = s^2...
  * Range:     u8 none, u16 n <= 2, u32 n <= 9, u64 n <= 192, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 792 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   jacobi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

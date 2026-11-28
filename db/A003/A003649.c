@@ -12,7 +12,7 @@
  *            form is also merged with (-a,b,-c), which gives the w...
  * Range:     u8 n <= 6083, u16 n <= 6083, u32 n <= 6083, u64 n <= 6083,
  *            u128 n <= 6083, big any n
- * Validated: standard, pass, 121 terms through n = 5843 (2026-11-01)
+ * Validated: full, pass, 6082 terms through n = 6083 (2026-11-20)
  * Helpers:   is_squarefree_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

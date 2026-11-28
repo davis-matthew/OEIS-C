@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = #{ k ∈ [n², (n+1)²−1] : A002828(k) odd }
- * Range:     u8 n <= 7, u16 n <= 97, u32 n <= 512, u64 n <= 512,
+ * Range:     u8 n <= 7, u16 n <= 127, u32 n <= 512, u64 n <= 512,
  *            u128 n <= 512, big any n
- * Validated: standard, pass, 102 terms through n = 476 (2026-11-01)
+ * Validated: full, pass, 513 terms through n = 512 (2026-11-20)
  * Helpers:   build_primes_upto, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,8 +8,8 @@
  * Formula:   a(n) = |{0 < k < n-2 : k + phi(n-k)/2 is a square}|, computed by
  *            brute force search
  * Range:     u8 n <= 65, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9921 (2026-11-01)
+ *            u128 n <= 10000, big n <= 8289
+ * Validated: full, timeout, 8289 terms through n = 8289 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

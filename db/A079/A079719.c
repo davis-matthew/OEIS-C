@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   a(n) = n + floor(Sum_{k<n} a(k)/2), a(0)=0
  * Range:     u8 n <= 12, u16 n <= 25, u32 n <= 53, u64 n <= 107,
- *            u128 n <= 216, big any n
- * Validated: standard, pass, 56 terms through n = 946 (2026-11-03)
+ *            u128 n <= 215, big any n
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

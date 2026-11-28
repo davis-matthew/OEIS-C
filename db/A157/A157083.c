@@ -12,7 +12,7 @@
  *            function generates the list on the first call and then re...
  * Range:     u8 none, u16 n <= 112, u32 n <= 309, u64 n <= 309, u128 n <= 309,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 307 (2026-11-01)
+ * Validated: full, pass, 309 terms through n = 309 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

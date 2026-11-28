@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = count of unordered pairs (i,j) with 0 ≤ i ≤ j and i^3 +
  *            j^3 = n
- * Range:     u8 n <= 63, u16 n <= 9807, u32 n <= 100080, u64 n <= 100080,
+ * Range:     u8 n <= 63, u16 n <= 32767, u32 n <= 100080, u64 n <= 100080,
  *            u128 n <= 100080, big any n
- * Validated: standard, pass, 143 terms through n = 9807 (2026-11-01)
+ * Validated: full, pass, 100081 terms through n = 100080 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

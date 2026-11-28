@@ -13,7 +13,7 @@
  *            obtained by unfolding the index n into the...
  * Range:     u8 n <= 58, u16 n <= 179, u32 n <= 644, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 94 terms through n = 1191 (2026-11-03)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

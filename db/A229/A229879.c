@@ -9,7 +9,7 @@
  *            …)
  * Range:     u8 n <= 2, u16 n <= 13, u32 n <= 993, u64 n <= 993,
  *            u128 n <= 993, big any n
- * Validated: standard, pass, 50 terms through n = 982 (2026-11-03)
+ * Validated: full, pass, 993 terms through n = 993 (2026-11-20)
  * Helpers:   is_prime_u64, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

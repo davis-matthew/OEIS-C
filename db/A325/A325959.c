@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = n - A325967(n), where A325967(n) is found by a subset-sum
  *            DP over the divisors of n
- * Range:     u8 n <= 254, u16 n <= 25000, u32 n <= 25000, u64 n <= 25000,
+ * Range:     u8 n <= 119, u16 n <= 21779, u32 n <= 25000, u64 n <= 25000,
  *            u128 n <= 25000, big any n
- * Validated: standard, pass, 103 terms through n = 8381 (2026-11-08)
+ * Validated: full, pass, 25000 terms through n = 25000 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

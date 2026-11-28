@@ -8,9 +8,9 @@
  *            a(n) = a(n-4) + 15 for n >= 11. Base values: a(1)=6, a(2)=9,
  *            a(3)=14, a(4)=17, a(5)=21, a(6)=24, a(7)=29, a(8)=32, a(9)=36,
  *            a(10)=40
- * Range:     u8 n <= 16, u16 n <= 4649, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 16, u16 n <= 4368, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9472 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

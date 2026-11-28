@@ -11,7 +11,7 @@
  *            (r-1)^k = 1 for r = 2
  * Range:     u8 n <= 8, u16 n <= 35, u32 n <= 1023, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9162 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

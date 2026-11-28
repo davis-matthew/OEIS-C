@@ -8,9 +8,9 @@
  * Formula:   a(n) = A003415(n) mod A276085(n), where A003415(n) = Sum_{p^e ||
  *            n} e*n/p and A276085(n) = Sum_{p^e || n} e*(product of primes <
  *            p)
- * Range:     u8 n <= 25, u16 n <= 1263, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 25, u16 n <= 275, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 109 terms through n = 8813 (2026-11-10)
+ * Validated: full, pass, 65536 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

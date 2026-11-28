@@ -8,7 +8,7 @@
  * Formula:   a(n) = Π_{i=0..7} ⌊(n+i)/8⌋!
  * Range:     u8 n <= 15, u16 n <= 21, u32 n <= 29, u64 n <= 43, u128 n <= 65,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 638 (2026-11-01)
+ * Validated: full, pass, 666 terms through n = 665 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

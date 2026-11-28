@@ -7,9 +7,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign, look
  * Formula:   a(n) = phi(A267099(n)) - phi(n)
- * Range:     i8 n <= 41, i16 n <= 2186, i32 n <= 19683, i64 n <= 19683,
+ * Range:     i8 n <= 41, i16 n <= 1700, i32 n <= 19683, i64 n <= 19683,
  *            i128 n <= 19683, big any n
- * Validated: standard, pass, 96 terms through n = 9048 (2026-11-01)
+ * Validated: full, pass, 19683 terms through n = 19683 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, ipow_u64_idx, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

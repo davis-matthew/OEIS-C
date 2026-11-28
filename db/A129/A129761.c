@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Fibbinary(n+1) – Fibbinary(n), where a Fibbinary number
  *            is an integer with no consecutive 1s in binary
- * Range:     u8 n <= 87, u16 n <= 6763, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 87, u16 n <= 4179, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 113 terms through n = 9236 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

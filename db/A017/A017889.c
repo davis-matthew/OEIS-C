@@ -8,7 +8,7 @@
  *            a(1..9)=0, a(10)=a(11)=a(12)=a(13)=1
  * Range:     u8 n <= 65, u16 n <= 110, u32 n <= 202, u64 n <= 385,
  *            u128 n <= 751, big any n
- * Validated: standard, pass, 81 terms through n = 957 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

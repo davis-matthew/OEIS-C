@@ -10,9 +10,9 @@
  *            the difference of the prime * counting function values at
  *            n*(p+1)/2 and n*(p-1)/2 is itself prime. * It uses a simple
  *            cache of primes up to the largest argument required for...
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 96 terms through n = 9191 (2026-11-01)
+ * Range:     u8 n <= 6618, u16 n <= 6470, u32 n <= 6538, u64 n <= 6582,
+ *            u128 n <= 6557, big n <= 6596
+ * Validated: full, timeout, 6596 terms through n = 6596 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

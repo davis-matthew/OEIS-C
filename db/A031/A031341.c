@@ -7,7 +7,7 @@
  * Formula:   a(n) = prime(8*n) – the 8*n‑th prime
  * Range:     u8 n <= 6, u16 n <= 817, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 8749 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

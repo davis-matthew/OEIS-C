@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n} phi(d) * 5^(n/d)
  * Range:     u8 n <= 3, u16 n <= 6, u32 n <= 13, u64 n <= 27, u128 n <= 55,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1418 (2026-11-03)
+ * Validated: full, pass, 1431 terms through n = 1430 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

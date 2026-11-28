@@ -11,9 +11,9 @@
  *            , n) - Sum_{m=2}^{k} (-1)^{k-m} * binom(k,m) *
  *            binom(binomial(m,2), n) This implements the definition of
  *            A325011
- * Range:     u8 n <= 9, u16 n <= 28, u32 n <= 69, u64 n <= 132, u128 n <= 132,
+ * Range:     u8 n <= 9, u16 n <= 28, u32 n <= 67, u64 n <= 132, u128 n <= 132,
  *            big any n
- * Validated: standard, pass, 72 terms through n = 118 (2026-11-01)
+ * Validated: full, pass, 132 terms through n = 132 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

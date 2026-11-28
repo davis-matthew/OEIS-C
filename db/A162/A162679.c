@@ -8,7 +8,7 @@
  *            x^{3k-1})
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 14, u64 n <= 64, u128 n <= 737,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 717 (2026-11-01)
+ * Validated: full, pass, 738 terms through n = 737 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

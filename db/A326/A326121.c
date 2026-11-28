@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{d|n, d<n} d^(n/d), with a(1)=0
  * Range:     u8 n <= 14, u16 n <= 29, u32 n <= 59, u64 n <= 122,
  *            u128 n <= 242, big any n
- * Validated: standard, pass, 66 terms through n = 988 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

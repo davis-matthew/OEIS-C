@@ -7,7 +7,7 @@
  * Formula:   a(n) = - (n-1)! * Σ_{k=1..min(4,n)} a(n-k)/(n-k)! (a(0)=1)
  * Range:     i8 n <= 7, i16 n <= 10, i32 n <= 16, i64 n <= 25, i128 n <= 41,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 482 (2026-11-03)
+ * Validated: full, pass, 501 terms through n = 500 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

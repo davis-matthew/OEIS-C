@@ -7,7 +7,7 @@
  * Formula:   a(n) = ∏_{p^e‖n} (p^(6e) - p^(6(e-1))) (Jordan function J₆)
  * Range:     u8 n <= 2, u16 n <= 6, u32 n <= 40, u64 n <= 1626,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 43 terms through n = 1823 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   factor_u64, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

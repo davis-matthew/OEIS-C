@@ -8,9 +8,9 @@
  * Formula:   a(n) = product_{p^k || n} ((1 + 3 p² + 2 k (p²-1) + (-1)^k
  *            (p²-1)) * p^{2k-2}) / 4 (sequence is multiplicative; this is the
  *            closed form for a single prime power)
- * Range:     u8 n <= 7, u16 n <= 143, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 7, u16 n <= 80, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 68 terms through n = 818 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

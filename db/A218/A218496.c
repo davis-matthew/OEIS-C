@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..n} 4 * (k+4)^(k-1) * C(n,k)
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 8, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 148 (2026-11-01)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   binomial, ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

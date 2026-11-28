@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = sum_{k=0..5} binomial(n-k, k) for n ≥ 9; a(5)=1, a(6)=6,
  *            a(7)=17, a(8)=33. (OEIS A038795)
- * Range:     u8 n <= 12, u16 n <= 29, u32 n <= 39, u64 n <= 39, u128 n <= 39,
- *            big any n
- * Validated: partial, pass, 35 terms through n = 39 (2026-11-01)
+ * Range:     u8 n <= 12, u16 n <= 29, u32 n <= 225, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 9996 terms through n = 10000 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

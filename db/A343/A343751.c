@@ -11,7 +11,7 @@
  *            antidiagonals. A(n,k) = Σ_{c₁+…+c_k=n} ∏_{i=1..k} prime(i)^{c_i}
  * Range:     u8 n <= 23, u16 n <= 48, u32 n <= 111, u64 n <= 264,
  *            u128 n <= 651, big any n
- * Validated: standard, pass, 82 terms through n = 9457 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

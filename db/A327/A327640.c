@@ -10,7 +10,7 @@
  *            d | d divides n and (n/d) is odd }
  * Range:     u8 n <= 44, u16 n <= 224, u32 n <= 944, u64 n <= 3464,
  *            u128 n <= 17324, big any n
- * Validated: standard, pass, 97 terms through n = 9971 (2026-11-01)
+ * Validated: full, pass, 20001 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

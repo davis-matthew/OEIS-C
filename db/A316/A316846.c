@@ -7,9 +7,9 @@
  * Formula:   k appears A123323(k) times; A123323(k) = Sum_{d|k}
  *            mu(d)*floor((k/d+1)^2/4). a(n) = k where the cumulative sum of
  *            A123323(1..k) first reaches n (search)
- * Range:     u8 n <= 267, u16 n <= 3000, u32 n <= 3000, u64 n <= 3000,
+ * Range:     u8 n <= 242, u16 n <= 3000, u32 n <= 3000, u64 n <= 3000,
  *            u128 n <= 3000, big any n
- * Validated: standard, pass, 100 terms through n = 2732 (2026-11-08)
+ * Validated: full, pass, 3000 terms through n = 3000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = binomial(n+7,7)/8 for odd n; a(n) =
  *            (binomial(n+7,7)+7*binomial(n/2+3,3))/8 for even n
- * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 103, u64 n <= 1000,
+ * Range:     u8 n <= 2, u16 n <= 8, u32 n <= 56, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 53 terms through n = 944 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

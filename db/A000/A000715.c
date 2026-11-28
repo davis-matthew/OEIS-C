@@ -12,7 +12,7 @@
  *            (1-x^2), (1-x^3) via prefix sums
  * Range:     u8 n <= 6, u16 n <= 17, u32 n <= 52, u64 n <= 178, u128 n <= 652,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 9033 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

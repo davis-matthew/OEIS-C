@@ -11,7 +11,7 @@
  *            3k(k+1)/2 = m} (-1)^(j+k) (2j+1)(2k+1). a(0) = 0
  * Range:     i8 n <= 7, i16 n <= 52, i32 n <= 4173, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9917 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

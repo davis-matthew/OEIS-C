@@ -11,7 +11,7 @@
  *            a(n) = T(m,k) with m the row and k the column satisfyi...
  * Range:     u8 n <= 20, u16 n <= 77, u32 n <= 252, u64 n <= 945,
  *            u128 n <= 3485, big any n
- * Validated: standard, pass, 79 terms through n = 6856 (2026-11-03)
+ * Validated: full, pass, 7381 terms through n = 7380 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n > 1) = Sum_{d|(n-1)} d * a((n-1)/d) (OEIS A038046)
  * Range:     u8 n <= 14, u16 n <= 58, u32 n <= 438, u64 n <= 6548,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9767 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

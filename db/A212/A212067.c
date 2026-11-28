@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = number of (w,x,y,z) with w^3 = x*y*z and 1≤w,x,y,z≤n
- * Range:     u8 n <= 7, u16 n <= 41, u32 n <= 1887, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 71 terms through n = 9707 (2026-11-01)
+ * Range:     u8 n <= 7, u16 n <= 41, u32 n <= 1625, u64 n <= 10000,
+ *            u128 n <= 9858, big n <= 5254
+ * Validated: full, timeout, 5255 terms through n = 5254 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

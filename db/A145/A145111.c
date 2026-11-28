@@ -12,7 +12,7 @@
  *            obtained by taking A(i,j) with i+j fixed and iterating i from 0
  * Range:     u8 n <= 86, u16 n <= 247, u32 n <= 773, u64 n <= 2620,
  *            u128 n <= 9444, big any n
- * Validated: standard, pass, 107 terms through n = 9688 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

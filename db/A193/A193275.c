@@ -7,9 +7,9 @@
  * Keywords:  sign
  * Formula:   a(n) = coefficient of x^{4n} in ψ(x²) * φ(x¹⁷) – x⁴ * φ(x) *
  *            ψ(x³⁴), n ≥ 0
- * Range:     i8 n <= 381, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
+ * Range:     i8 n <= 130, i16 n <= 1000, i32 n <= 1000, i64 n <= 1000,
  *            i128 n <= 1000, big any n
- * Validated: standard, pass, 116 terms through n = 975 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n even or ((n^2-1)/2 or (n^2+1)/2 is a perfect square)
- * Range:     u8 n <= 10, u16 n <= 65, u32 n <= 10001, u64 n <= 10001,
+ * Range:     u8 n <= 10, u16 n <= 98, u32 n <= 10001, u64 n <= 10001,
  *            u128 n <= 10001, big any n
- * Validated: standard, pass, 81 terms through n = 9888 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10001 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

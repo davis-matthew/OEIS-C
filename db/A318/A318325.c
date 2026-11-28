@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = Sum_{d|n} [mu(n/d) > 0]*(sigma(d)-d)
- * Range:     u8 n <= 16, u16 n <= 4225, u32 n <= 65536, u64 n <= 65537,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 65536, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 107 terms through n = 8558 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   factor_u64, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

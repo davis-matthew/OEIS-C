@@ -9,7 +9,7 @@
  *            greedy representation of n
  * Range:     u8 n <= 266, u16 n <= 12167, u32 n <= 12167, u64 n <= 12167,
  *            u128 n <= 12167, big any n
- * Validated: standard, pass, 108 terms through n = 9664 (2026-11-01)
+ * Validated: full, pass, 12168 terms through n = 12167 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

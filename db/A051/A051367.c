@@ -8,9 +8,9 @@
  * Formula:   a(n) = (1/120)*(32^n - 5*30^n + 10*29^n - 10*28^n + 5*27^n -
  *            26^n * - 10*16^n + 10*15^n + 35*8^n - 35*7^n - 50*4^n + 50*3^n *
  *            + 24*2^n - 24)
- * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 26,
+ * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 8, u64 n <= 14, u128 n <= 25,
  *            big any n
- * Validated: standard, pass, 32 terms through n = 625 (2026-11-01)
+ * Validated: full, pass, 661 terms through n = 660 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

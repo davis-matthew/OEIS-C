@@ -8,7 +8,7 @@
  *            {2,3,5,6,7}. The sequence is infinite
  * Range:     u8 n <= 3, u16 n <= 14, u32 n <= 152, u64 n <= 600,
  *            u128 n <= 600, big any n
- * Validated: standard, pass, 50 terms through n = 589 (2026-11-03)
+ * Validated: full, pass, 600 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

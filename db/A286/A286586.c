@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A006047(A048673(n)); A048673(n) = (A003961(n)+1)/2,
  *            A006047(m) = 2^r * 3^s where m in base 3 has r ones and s twos
- * Range:     u8 n <= 47, u16 n <= 7039, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 47, u16 n <= 1535, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 111 terms through n = 8083 (2026-11-08)
+ * Validated: full, pass, 8192 terms through n = 8192 (2026-11-20)
  * Helpers:   factor_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

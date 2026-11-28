@@ -8,7 +8,7 @@
  * Formula:   a(n) = lcm{phi(1), phi(2), …, phi(n)} (offset 1)
  * Range:     u8 n <= 18, u16 n <= 46, u32 n <= 82, u64 n <= 172,
  *            u128 n <= 316, big any n
- * Validated: standard, pass, 65 terms through n = 9454 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

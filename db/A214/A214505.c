@@ -10,9 +10,9 @@
  *            T_k = k*(k+1)/2. * The implementation checks whether n/4 or
  *            (n-1)/12 is triangular * by verifying that 1+8*m is a perfect
  *            square
- * Range:     i8 n <= 31, i16 n <= 8121, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 31, i16 n <= 8191, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 101 terms through n = 9363 (2026-11-01)
+ * Validated: full, pass, 65538 terms through n = 65537 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

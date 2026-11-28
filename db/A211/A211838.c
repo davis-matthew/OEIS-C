@@ -10,9 +10,9 @@
  *            835/24*n^2 + 317/6*n + 41. Equivalent integer form: a(n) = (n^6
  *            + 19*n^5 + 153*n^4 + 661*n^3 + 1670*n^2 + 2536*n + 1968) / 48.
  *            (The value is integer for all n≥1.)
- * Range:     u8 none, u16 n <= 3, u32 n <= 47, u64 n <= 210, u128 n <= 210,
+ * Range:     u8 none, u16 n <= 3, u32 n <= 37, u64 n <= 210, u128 n <= 210,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 209 (2026-11-01)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

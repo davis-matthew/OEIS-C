@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 27, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 70 terms through n = 995 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -66,7 +66,7 @@ seq_t a(idx_t n)
     static uint64_t curr        = 2;      /* next odd number to test for prime */
 
     /* Ensure enough capacity for the next element. */
-    if (sz + 1 > cap) {
+    while ((size_t)n > cap) {
         size_t newcap = (cap == 0) ? 8 : cap * 2;
         uint64_t *tmp = (uint64_t *)realloc(prime_cache, newcap * sizeof(uint64_t));
         if (!tmp) abort();          /* allocation failure */

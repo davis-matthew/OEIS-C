@@ -9,7 +9,7 @@
  *            a(p^2) then a(p^k) = p^(k-1) * a(p) else a(p^k) = a(p)
  * Range:     u8 n <= 4, u16 n <= 42, u32 n <= 1290, u64 n <= 1486,
  *            u128 n <= 1486, big any n
- * Validated: standard, pass, 63 terms through n = 1474 (2026-11-03)
+ * Validated: full, pass, 1486 terms through n = 1486 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -21,28 +21,52 @@
 #include <stdint.h>
 #include <stddef.h>
 
-/* Period of the Lucas‑4 sequence (initial vector 0,1,1,1) modulo mod (mod>1). */
+/* Period mod `mod` of the Lucas 4-step sequence A073817: 4, 1, 3, 7, ... with
+   each term the sum of the previous four (the traces of the powers of the
+   companion matrix). The old code walked the sequence starting 0, 1, 1, 1,
+   whose period can be a multiple of this one (316406 vs 562 mod 563). */
 static seq_t period_mod(uint64_t mod)
 {
     /* the walk is in 64 bits (in seq_t it timed out under big) */
     if (mod <= 1) return (seq_t)1;  /* a(1) = 1 */
-    /* initial state: a0=0,a1=1,a2=1,a3=1 */
-    uint64_t s0 = 0, s1 = 1, s2 = 1, s3 = 1;
+    uint64_t i0 = 4 % mod, i1 = 1 % mod, i2 = 3 % mod, i3 = 7 % mod;
+    uint64_t s0 = i0, s1 = i1, s2 = i2, s3 = i3;
     uint64_t period = 0;
     while (1) {
-        uint64_t nxt = (s0 + s1 + s2 + s3) % mod;
+        /* the sum is < 4 mod: reduce by subtraction, not division */
+        uint64_t nxt = s0 + s1;
+        if (nxt >= mod) nxt -= mod;
+        nxt += s2;
+        if (nxt >= mod) nxt -= mod;
+        nxt += s3;
+        if (nxt >= mod) nxt -= mod;
         s0 = s1;
         s1 = s2;
         s2 = s3;
         s3 = nxt;
         period++;
-        if (s0 == 0 && s1 == 1 % mod && s2 == 1 % mod && s3 == 1 % mod)
+        if (s0 == i0 && s1 == i1 && s2 == i2 && s3 == i3)
             return (seq_t)period;
     }
 }
 
-/* Period for a prime power p^e.  p is odd or 2 handled explicitly. */
+static seq_t period_prime_power_raw(uint32_t p, unsigned e);
+
+/* Period for a prime power p^e, memoised for p < 2^16, e < 4 (each n of a
+   b-file run would otherwise walk the sequence again for each factor) */
 static seq_t period_prime_power(uint32_t p, unsigned e)
+{
+    static seq_t memo[4][1u << 16];
+    static unsigned char have[4][1u << 16];
+    if (p < (1u << 16) && e < 4) {
+        if (!have[e][p]) { memo[e][p] = period_prime_power_raw(p, e); have[e][p] = 1; }
+        return memo[e][p];
+    }
+    return period_prime_power_raw(p, e);
+}
+
+/* Period for a prime power p^e.  p is odd or 2 handled explicitly. */
+static seq_t period_prime_power_raw(uint32_t p, unsigned e)
 {
     if (p == 2) {
         /* a(2^k) = 5 * 2^(k-1) for k>0 */

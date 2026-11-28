@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, easy, sign
  * Formula:   a(n) = n - digit_product(get_prime(n))
- * Range:     i8 n <= 31, i16 n <= 3550, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 31, i16 n <= 3512, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 81 terms through n = 9749 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   digit_product
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + Σ_{d|n-2} a(d) for n ≥ 3; a(1) = a(2) = 1
  * Range:     u8 n <= 31, u16 n <= 159, u32 n <= 1381, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 76 terms through n = 9800 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

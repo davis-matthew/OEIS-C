@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{i=0}^{n-1} A034968(i)
  * Range:     u8 n <= 67, u16 n <= 6455, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9774 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,9 +9,9 @@
  *            number of decimal digits of x. * Since digits(7^k) =
  *            ⌈k·log10(7)⌉ for k ≥ 1, this is equivalent to * the OEIS
  *            definition a(n) = 1 + Σ_{k=0..n} ⌈k·log10(7)⌉
- * Range:     u8 n <= 23, u16 n <= 392, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 8883 (2026-11-01)
+ * Range:     u8 n <= 23, u16 n <= 392, u32 n <= 7993, u64 n <= 7981,
+ *            u128 n <= 7992, big n <= 7994
+ * Validated: full, timeout, 7995 terms through n = 7994 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

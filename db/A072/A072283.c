@@ -8,7 +8,7 @@
  *            (digit → dots: 0→3, 1→1, 2→2, 3→2, 4→3, 5→2, 6→3, 7→4, 8→3, 9→2)
  * Range:     u8 n <= 50000, u16 n <= 50000, u32 n <= 50000, u64 n <= 50000,
  *            u128 n <= 50000, big any n
- * Validated: standard, pass, 106 terms through n = 9340 (2026-11-01)
+ * Validated: full, pass, 50001 terms through n = 50000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

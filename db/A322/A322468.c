@@ -9,9 +9,9 @@
  *            i ≤ j. * Offset: 1 – a(1) = 0. * The algorithm generates the
  *            sequence on demand using a min‑heap of streams, * each stream
  *            corresponding to a fixed starting index i and...
- * Range:     u8 n <= 10, u16 n <= 119, u32 n <= 603, u64 n <= 603,
+ * Range:     u8 n <= 10, u16 n <= 104, u32 n <= 603, u64 n <= 603,
  *            u128 n <= 603, big any n
- * Validated: standard, pass, 75 terms through n = 562 (2026-11-03)
+ * Validated: full, pass, 603 terms through n = 603 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

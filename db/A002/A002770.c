@@ -12,7 +12,7 @@
  *            3*Sum_{j=1..n-1} c(j)*c(n-j) / ((4n+1)*(2n-3...
  * Range:     i8 n <= 3, i16 n <= 4, i32 n <= 6, i64 n <= 9, i128 n <= 14,
  *            big any n
- * Validated: standard, pass, 29 terms through n = 151 (2026-11-03)
+ * Validated: full, pass, 151 terms through n = 152 (2026-11-20)
  * Helpers:   is_prime_u64, isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

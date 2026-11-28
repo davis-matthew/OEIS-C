@@ -12,7 +12,7 @@
  *            278125 a(5) = 27391 a(13) = 425791 a(6) = 3613...
  * Range:     u8 none, u16 n <= 8, u32 n <= 34, u64 n <= 86, u128 n <= 181,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 179 (2026-11-03)
+ * Validated: full, pass, 181 terms through n = 181 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

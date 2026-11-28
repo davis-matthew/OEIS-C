@@ -8,7 +8,7 @@
  *            = 1 Recurrence from OEIS (Peter Bala)
  * Range:     i8 n <= 5, i16 n <= 7, i32 n <= 12, i64 n <= 21, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 199 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 199 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

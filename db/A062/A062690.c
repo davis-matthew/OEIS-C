@@ -7,9 +7,9 @@
  * Keywords:  easy, nonn, base
  * Formula:   a(n) is the smallest triangular number T_k = k(k+1)/2 that
  *            contains the decimal string of n in its exact center
- * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 1028, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 61 terms through n = 9761 (2026-11-01)
+ * Range:     u8 n <= 3, u16 n <= 10, u32 n <= 1022, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8312
+ * Validated: full, timeout, 8313 terms through n = 8312 (2026-11-20)
  * Helpers:   num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

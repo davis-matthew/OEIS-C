@@ -9,7 +9,7 @@
  *            end of the iterated Scrabble-score map (computed by direct scan)
  * Range:     u8 n <= 455, u16 n <= 455, u32 n <= 455, u64 n <= 455,
  *            u128 n <= 455, big any n
- * Validated: standard, pass, 121 terms through n = 452 (2026-11-07)
+ * Validated: full, pass, 456 terms through n = 455 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

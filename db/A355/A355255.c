@@ -15,7 +15,7 @@
  *            starting from the binary word of length r represented by k
  * Range:     u8 n <= 8190, u16 n <= 8190, u32 n <= 8190, u64 n <= 8190,
  *            u128 n <= 8190, big any n
- * Validated: standard, pass, 143 terms through n = 8147 (2026-11-03)
+ * Validated: full, pass, 8191 terms through n = 8190 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  sign, easy
  * Formula:   a(n) = ((2*n+1)*a(n-1) - 5*(n-1)*a(n-2))/(n+2), with a(0) = 1,
  *            a(1) = 1. Recurrence is integer‐valued for all n
- * Range:     i8 n <= 10, i16 n <= 17, i32 n <= 33, i64 n <= 62, i128 n <= 115,
+ * Range:     i8 n <= 10, i16 n <= 17, i32 n <= 33, i64 n <= 62, i128 n <= 111,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 643 (2026-11-01)
+ * Validated: full, pass, 801 terms through n = 800 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = least common multiple of {1,3,5,…,2n-1}
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 13, u64 n <= 24, u128 n <= 48,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 166 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

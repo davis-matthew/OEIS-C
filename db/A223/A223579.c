@@ -8,7 +8,7 @@
  *            (z^6+15*z^5+115*z^4+405*z^3+964*z^2+660*z+720)/720
  * Range:     u8 none, u16 n <= 2, u32 n <= 4, u64 n <= 6, u128 n <= 9,
  *            big any n
- * Validated: standard, pass, 27 terms through n = 47 (2026-11-03)
+ * Validated: full, pass, 48 terms through n = 48 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

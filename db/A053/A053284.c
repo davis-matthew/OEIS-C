@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of q^n in Sum_{m>=0} (-1)^m q^{(m+1)^2} /
  *            ((1+q)(1+q^2)...(1+q^{2m+1}))
  * Range:     i8 n <= 61, i16 n <= 195, i32 n <= 663, i64 n <= 2374,
- *            i128 n <= 8844, big any n
- * Validated: standard, pass, 87 terms through n = 9661 (2026-11-03)
+ *            i128 n <= 8844, big n <= 7328
+ * Validated: full, timeout, 7329 terms through n = 7328 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 1924, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9390 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -31,6 +31,14 @@ static void ensure_sieve(idx_t limit)
 {
     if (limit <= sieve_limit)
         return;
+
+    /* the primes up to sqrt(limit) must be known before the new range can
+     * be sieved with them; a first call with a large limit finds them first */
+    {
+        size_t r = 1;
+        while ((r + 1) * (r + 1) <= (size_t)limit) ++r;
+        if (r >= 2 && r > sieve_limit && r < (size_t)limit) ensure_sieve((idx_t)r);
+    }
 
     size_t old_lim = sieve_limit;
     size_t new_lim = (size_t)limit;          /* limit fits in size_t for n≤1e4            */

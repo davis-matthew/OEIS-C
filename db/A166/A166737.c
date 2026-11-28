@@ -8,7 +8,7 @@
  * Formula:   a(n) = pi((n+1)^2 * log(n+1)) - pi(floor(n^2 * log(n)))
  * Range:     u8 n <= 141, u16 n <= 141, u32 n <= 141, u64 n <= 141,
  *            u128 n <= 141, big any n
- * Validated: standard, pass, 88 terms through n = 141 (2026-11-01)
+ * Validated: full, pass, 141 terms through n = 141 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

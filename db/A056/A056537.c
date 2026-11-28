@@ -9,7 +9,7 @@
  *            n, j = n - m(m-1)/2, and t(r,k) = (r-1)*(r+k) + floor(k^2/4) + 1
  * Range:     u8 n <= 135, u16 n <= 4950, u32 n <= 4950, u64 n <= 4950,
  *            u128 n <= 4950, big any n
- * Validated: standard, pass, 87 terms through n = 4811 (2026-11-07)
+ * Validated: full, pass, 4950 terms through n = 4950 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

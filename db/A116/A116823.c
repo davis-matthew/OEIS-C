@@ -11,7 +11,7 @@
  *            A(x)=-(x^3-7x^2+5x-1)x/((2x^2-4x+1)(x^2-3x+1))
  * Range:     u8 n <= 5, u16 n <= 10, u32 n <= 19, u64 n <= 37, u128 n <= 73,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 929 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

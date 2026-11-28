@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = A324121(A000265(n)) = gcd(m*d(m), sigma(m)), where m is
  *            the odd part of n
- * Range:     u8 n <= 44, u16 n <= 9064, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 44, u16 n <= 3464, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 121 terms through n = 9065 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   factor_u64, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

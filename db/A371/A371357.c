@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n - HammingWeight(n)) * binomial(2*n, n)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 12, u64 n <= 23, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 976 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, popcount_idx, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

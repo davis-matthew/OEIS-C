@@ -9,7 +9,7 @@
  *            binomial(n,4k)*binomial(5k,k)/(4k+1)
  * Range:     u8 n <= 9, u16 n <= 15, u32 n <= 26, u64 n <= 48, u128 n <= 91,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 971 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   binomial, gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -9,7 +9,7 @@
  *            satisfies gap1 > gap2 > gap3 > gap4 (strictly decreasing gaps)
  * Range:     u8 none, u16 n <= 171, u32 n <= 2000, u64 n <= 2000,
  *            u128 n <= 2000, big any n
- * Validated: standard, pass, 54 terms through n = 1903 (2026-11-01)
+ * Validated: full, pass, 2000 terms through n = 2000 (2026-11-20)
  * Helpers:   next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

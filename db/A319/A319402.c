@@ -11,8 +11,8 @@
  *            1/(1–x^F)) where the sum is taken over exactly 9 parts. This DP
  *            counts unordered partitions (order of summands does n...
  * Range:     u8 n <= 232, u16 n <= 17711, u32 n <= 17711, u64 n <= 17711,
- *            u128 n <= 17711, big any n
- * Validated: standard, pass, 84 terms through n = 9738 (2026-11-03)
+ *            u128 n <= 17711, big n <= 17379
+ * Validated: full, timeout, 17380 terms through n = 17379 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

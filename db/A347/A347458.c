@@ -9,7 +9,7 @@
  *            an integer
  * Range:     u8 n <= 119, u16 n <= 7559, u32 n <= 16415, u64 n <= 16415,
  *            u128 n <= 16415, big any n
- * Validated: standard, pass, 108 terms through n = 9805 (2026-11-01)
+ * Validated: full, pass, 16415 terms through n = 16415 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

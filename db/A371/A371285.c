@@ -9,7 +9,7 @@
  *            prime(d) and prime(d) is the d‑th prime (1‑based)
  * Range:     u8 n <= 12, u16 n <= 36, u32 n <= 150, u64 n <= 658,
  *            u128 n <= 2422, big any n
- * Validated: standard, pass, 72 terms through n = 9555 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least integer m > 0 such that prime(n)+m and prime(n+1)+m
  *            are both prime. The index offset is 2 (a(2) is the first term)
- * Range:     u8 n <= 49, u16 n <= 7208, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 49, u16 n <= 6532, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 78 terms through n = 9748 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Formula:   a(0)=0; a(n) = k if A005187(k) = n for some k, else 0, where
  *            A005187(k) = 2k - popcount(k) = Sum_{j>=0} floor(k/2^j).
  *            Computed by binary search, since A005187 is strictly increasing
- * Range:     u8 n <= 403, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
+ * Range:     u8 n <= 172, u16 n <= 8192, u32 n <= 8192, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 107 terms through n = 6790 (2026-11-07)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

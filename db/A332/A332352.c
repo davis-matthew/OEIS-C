@@ -8,7 +8,7 @@
  * Formula:   T(m,n) = Sum_{-m<i<m,-n<j<n, gcd(|i|,|j|)=2} (m-|i|)*(n-|j|)
  * Range:     u8 n <= 26, u16 n <= 350, u32 n <= 11325, u64 n <= 11325,
  *            u128 n <= 11325, big any n
- * Validated: standard, pass, 82 terms through n = 9987 (2026-11-01)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

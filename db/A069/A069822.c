@@ -8,7 +8,7 @@
  * Formula:   numbers k such that sigma(k) has appeared before
  * Range:     u8 n <= 38, u16 n <= 10547, u32 n <= 10547, u64 n <= 10547,
  *            u128 n <= 10547, big any n
- * Validated: standard, pass, 76 terms through n = 9679 (2026-11-03)
+ * Validated: full, pass, 10547 terms through n = 10547 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

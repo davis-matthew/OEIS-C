@@ -9,7 +9,7 @@
  *            A160239(4t+3)=2*A160239(2t+1)+8*A160239(t)
  * Range:     i8 n <= 9, i16 n <= 189, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 74 terms through n = 9285 (2026-11-07)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

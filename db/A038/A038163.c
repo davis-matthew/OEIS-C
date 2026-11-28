@@ -8,9 +8,9 @@
  *            3285 + (-1)^n*(30*n^2 + 270*n + 555)) Equivalent to: For even n
  *            = 2*k: a(n) = (4*k+5)*C(k+4,4)/5 For odd n = 2*k+1: a(n) =
  *            (15+4*k)*C(k+4,4)/5 C(m,4) = m*(m-1)*(m-2)*(m-3)/24
- * Range:     u8 n <= 4, u16 n <= 21, u32 n <= 251, u64 n <= 1000,
+ * Range:     u8 n <= 4, u16 n <= 21, u32 n <= 237, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 54 terms through n = 922 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

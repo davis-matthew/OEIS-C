@@ -8,7 +8,7 @@
  *            1412*n^2 + 2943*n + 3060)/90 (offset 3)
  * Range:     u8 none, u16 n <= 3, u32 n <= 19, u64 n <= 42, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 990 (2026-11-01)
+ * Validated: full, pass, 998 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

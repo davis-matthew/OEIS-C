@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(0)=1; for n≥1 a(n) = (n^4 + 14*n^3 + 83*n^2 + 214*n + 264) *
  *            2^(n‑7) / 3 (integers)
- * Range:     u8 n <= 0, u16 n <= 9, u32 n <= 21, u64 n <= 49, u128 n <= 108,
+ * Range:     u8 n <= 0, u16 n <= 9, u32 n <= 21, u64 n <= 49, u128 n <= 107,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 985 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

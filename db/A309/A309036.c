@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(A007504(n), A014285(n)) A007504(n) = sum_{k=1..n}
  *            prime(k) A014285(n) = sum_{k=1..n} k * prime(k)
- * Range:     u8 n <= 7, u16 n <= 41, u32 n <= 2188, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 41, u32 n <= 1186, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 105 terms through n = 9856 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

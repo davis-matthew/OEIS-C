@@ -7,9 +7,9 @@
  * Formula:   a(n) = n + k, where k is the number of zero positions (A288937)
  *            below a(n); A288937(j) = 1,2,4,5 for j<=4, else j*(j+1)/2 - 3*j
  *            + 8
- * Range:     u8 n <= 66, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 212, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9505 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

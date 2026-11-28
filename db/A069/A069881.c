@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn, base
  * Formula:   not stated
- * Range:     u8 n <= 6, u16 n <= 92, u32 n <= 3133, u64 n <= 15636,
+ * Range:     u8 n <= 6, u16 n <= 78, u32 n <= 3133, u64 n <= 15636,
  *            u128 n <= 15636, big any n
- * Validated: standard, pass, 61 terms through n = 9235 (2026-11-03)
+ * Validated: full, pass, 15636 terms through n = 15636 (2026-11-20)
  * Helpers:   is_palindrome_base, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

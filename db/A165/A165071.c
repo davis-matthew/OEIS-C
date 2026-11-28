@@ -10,7 +10,7 @@
  *            n in base‑7 sorted ascending)
  * Range:     u8 n <= 54, u16 n <= 16807, u32 n <= 16807, u64 n <= 16807,
  *            u128 n <= 16807, big any n
- * Validated: standard, pass, 90 terms through n = 9766 (2026-11-01)
+ * Validated: full, pass, 16808 terms through n = 16807 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

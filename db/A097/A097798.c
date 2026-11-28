@@ -6,8 +6,8 @@
  * Keywords:  nonn
  * Formula:   Number of partitions of n into abundant numbers
  * Range:     u8 n <= 131, u16 n <= 299, u32 n <= 757, u64 n <= 2187,
- *            u128 n <= 7013, big any n
- * Validated: standard, pass, 116 terms through n = 9897 (2026-11-03)
+ *            u128 n <= 7013, big n <= 8795
+ * Validated: full, timeout, 8796 terms through n = 8795 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

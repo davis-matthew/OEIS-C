@@ -7,9 +7,9 @@
  * Keywords:  nonn, frac
  * Formula:   a(n) = n * τ(n) / σ(n) reduced to simplest fraction, numerator
  *            only where τ(n) is the number of divisors and σ(n) is their sum
- * Range:     u8 n <= 35, u16 n <= 3599, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 1679, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9881 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

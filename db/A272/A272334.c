@@ -11,7 +11,7 @@
  *            exponent of p in the square root is floor((v + (p is...
  * Range:     u8 n <= 363, u16 n <= 1091, u32 n <= 1206, u64 n <= 1206,
  *            u128 n <= 1206, big any n
- * Validated: standard, pass, 121 terms through n = 1203 (2026-11-01)
+ * Validated: full, pass, 1206 terms through n = 1206 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -104,8 +104,11 @@ seq_t a(idx_t n) {
     if (n < 1) return 1;      /* defined only for n >= 1, but safe guard */
 
     seq_t result = 1;
-    for (int idx = 0; idx < prime_cnt && primes[idx] <= (int)n; ++idx) {
+    /* p^2 | 2^n - 1 needs p | n or a Wieferich p; the Wieferich primes 1093
+       and 3511 can exceed n (1093^2 | 2^364 - 1), so they are not cut off at n */
+    for (int idx = 0; idx < prime_cnt && (primes[idx] <= (int)n || primes[idx] <= 3511); ++idx) {
         int p = primes[idx];
+        if (p > (int)n && !wieferich[p]) continue;
         /* p must divide 2^n-1: ord_p(2) must divide n */
         uint64_t ord = orders[p];
         if (n % ord != 0) continue;

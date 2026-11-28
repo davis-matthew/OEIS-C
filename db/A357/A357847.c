@@ -8,8 +8,8 @@
  * Formula:   a(n) = sum_{m ≥ 1, m ≤ n/3, n≡m (mod 2)} C((n+m)/2 – 1, m – 1) *
  *            C((n−m)/2 – 1, m – 1) with a(0) = 1
  * Range:     u8 n <= 13, u16 n <= 22, u32 n <= 39, u64 n <= 73, u128 n <= 140,
- *            big any n
- * Validated: standard, pass, 55 terms through n = 3128 (2026-11-01)
+ *            big n <= 3181
+ * Validated: full, timeout, 3182 terms through n = 3181 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

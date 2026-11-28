@@ -7,7 +7,7 @@
  * Formula:   a(n) = 5^(n^2)+3^(n^2)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 3, u64 n <= 5, u128 n <= 7,
  *            big any n
- * Validated: standard, pass, 25 terms through n = 29 (2026-11-01)
+ * Validated: full, pass, 31 terms through n = 30 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

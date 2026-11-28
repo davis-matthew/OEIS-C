@@ -11,7 +11,7 @@
  *            (1+2∑_{k=1}^{31}x^k+x^32)/(1-3∑_{k=1}^{31}x^k+6x^32)
  * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 15, u64 n <= 31, u128 n <= 63,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 158 (2026-11-03)
+ * Validated: full, pass, 166 terms through n = 165 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

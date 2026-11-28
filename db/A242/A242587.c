@@ -7,7 +7,7 @@
  * Formula:   G.f.: 1/Product_{r>=1} (1-3*x^r)
  * Range:     u8 n <= 4, u16 n <= 9, u32 n <= 19, u64 n <= 39, u128 n <= 80,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 916 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

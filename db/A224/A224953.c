@@ -10,9 +10,9 @@
  *            ten possible prepended digits and all ten appended digits and
  *            counts how many of the resulting numbers are prime. It uses the
  *            helper function is_prime_big which handles arbitr...
- * Range:     u8 n <= 10, u16 n <= 1054, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 10, u16 n <= 1000, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 103 terms through n = 9905 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 9999 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

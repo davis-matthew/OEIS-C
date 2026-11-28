@@ -8,7 +8,7 @@
  * Formula:   a(0)=775; a(n)=2*4^(n+5)+91*2^(n+2)-1 (for n>0) (OEIS A177845)
  * Range:     u8 none, u16 n <= 2, u32 n <= 10, u64 n <= 26, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 949 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

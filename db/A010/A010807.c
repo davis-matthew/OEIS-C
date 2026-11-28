@@ -7,7 +7,7 @@
  * Formula:   a(n) = n^19
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 10, u128 n <= 106,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 892 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

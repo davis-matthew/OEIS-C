@@ -8,7 +8,7 @@
  *            b1<=...<=b5<=B below (B+1)^11+4, sort, dedupe; grow B as needed
  * Range:     u8 n <= 1, u16 n <= 6, u32 n <= 413, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 50 terms through n = 8886 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

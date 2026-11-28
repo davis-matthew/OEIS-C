@@ -9,9 +9,9 @@
  *            quarter‑squares (m^2 and m^2+m) up to a given bound and then
  *            binary–searches for the smallest m with enough
  *            non–quarter‑squares
- * Range:     u8 n <= 7, u16 n <= 1721, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 2047, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9620 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = [x^n] ∏_{j=1..n, k=1..n} (1 + x^(k^j))
  * Range:     u8 n <= 7, u16 n <= 13, u32 n <= 27, u64 n <= 55, u128 n <= 113,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 916 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

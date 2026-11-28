@@ -12,7 +12,7 @@
  *            node the code stores its run structure, its run-lengt...
  * Range:     u8 n <= 32, u16 n <= 92, u32 n <= 217, u64 n <= 247,
  *            u128 n <= 247, big any n
- * Validated: standard, pass, 79 terms through n = 240 (2026-11-08)
+ * Validated: full, pass, 247 terms through n = 247 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

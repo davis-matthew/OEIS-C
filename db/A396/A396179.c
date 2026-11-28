@@ -9,7 +9,7 @@
  *            4q(q-1)+j*q, j=0..7
  * Range:     u8 n <= 196, u16 n <= 5513, u32 n <= 5513, u64 n <= 5513,
  *            u128 n <= 5513, big any n
- * Validated: standard, pass, 95 terms through n = 5404 (2026-11-10)
+ * Validated: full, pass, 5513 terms through n = 5513 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

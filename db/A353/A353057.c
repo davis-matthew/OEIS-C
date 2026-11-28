@@ -9,7 +9,7 @@
  * Formula:   not stated
  * Range:     u8 none, u16 none, u32 n <= 146, u64 n <= 403, u128 n <= 403,
  *            big any n
- * Validated: standard, pass, 55 terms through n = 384 (2026-11-03)
+ * Validated: full, pass, 403 terms through n = 403 (2026-11-20)
  * Helpers:   get_digits, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

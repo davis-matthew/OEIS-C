@@ -11,7 +11,7 @@
  *            that order) if the child is < 1 and not seen before
  * Range:     u8 n <= 8098, u16 n <= 10052, u32 n <= 10052, u64 n <= 10052,
  *            u128 n <= 10052, big any n
- * Validated: standard, pass, 105 terms through n = 9675 (2026-11-01)
+ * Validated: full, pass, 10052 terms through n = 10052 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

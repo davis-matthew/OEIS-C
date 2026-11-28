@@ -11,7 +11,7 @@
  *            rows of this triangle in order
  * Range:     u8 n <= 11, u16 n <= 29, u32 n <= 68, u64 n <= 159,
  *            u128 n <= 443, big any n
- * Validated: standard, pass, 57 terms through n = 1200 (2026-11-03)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

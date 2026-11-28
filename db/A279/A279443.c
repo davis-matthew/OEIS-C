@@ -10,9 +10,9 @@
  *            -43820196*n^8 +30400020*n^7 +34251148*n^6 -99199296*n^5
  *            +98504496*n^4 -47779200*n^3 +9434880*n^2) / 362880 Note: For the
  *            first four values the numerator is zero
- * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 24, u128 n <= 141,
+ * Range:     u8 n <= 4, u16 n <= 5, u32 n <= 7, u64 n <= 24, u128 n <= 138,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

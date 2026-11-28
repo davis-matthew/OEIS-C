@@ -8,7 +8,7 @@
  *            non‑zero squares in exactly two distinct unordered ways
  * Range:     u8 n <= 61, u16 n <= 418, u32 n <= 418, u64 n <= 418,
  *            u128 n <= 418, big any n
- * Validated: standard, pass, 74 terms through n = 406 (2026-11-03)
+ * Validated: full, pass, 418 terms through n = 418 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

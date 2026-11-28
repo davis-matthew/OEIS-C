@@ -7,9 +7,9 @@
  * Formula:   a(n) = A000005(A360179(n)) mod 2, i.e. 1 iff A360179(n) is a
  *            perfect square; A360179 is computed by direct simulation of its
  *            recurrence
- * Range:     u8 n <= 5512, u16 n <= 40000, u32 n <= 40000, u64 n <= 40000,
+ * Range:     u8 n <= 458, u16 n <= 37128, u32 n <= 40000, u64 n <= 40000,
  *            u128 n <= 40000, big any n
- * Validated: standard, pass, 136 terms through n = 9861 (2026-11-10)
+ * Validated: full, pass, 40000 terms through n = 40000 (2026-11-20)
  * Helpers:   is_square, mem, num_divisors_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

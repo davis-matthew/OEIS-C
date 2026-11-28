@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n in which all parts are less
  *            than n/2 (i.e., partitions with parts <= floor((n-1)/2))
  * Range:     u8 n <= 17, u16 n <= 43, u32 n <= 127, u64 n <= 416,
- *            u128 n <= 1458, big any n
- * Validated: standard, pass, 64 terms through n = 8324 (2026-11-01)
+ *            u128 n <= 1458, big n <= 6090
+ * Validated: full, timeout, 6091 terms through n = 6090 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

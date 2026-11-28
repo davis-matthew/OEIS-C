@@ -13,7 +13,7 @@
  *            rows with state (previous row, previous vertical sums)
  * Range:     u8 none, u16 n <= 2, u32 n <= 12, u64 n <= 47, u128 n <= 120,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 199 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

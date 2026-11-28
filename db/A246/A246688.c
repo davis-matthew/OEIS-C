@@ -11,7 +11,7 @@
  *            simple closed form is known
  * Range:     u8 n <= 10772, u16 n <= 10772, u32 n <= 10772, u64 n <= 10772,
  *            u128 n <= 10772, big any n
- * Validated: standard, pass, 103 terms through n = 8956 (2026-11-03)
+ * Validated: full, pass, 10772 terms through n = 10772 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

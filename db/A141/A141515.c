@@ -8,7 +8,7 @@
  *            that p + 2 is composite
  * Range:     u8 n <= 37, u16 n <= 5682, u32 n <= 6970, u64 n <= 6970,
  *            u128 n <= 6970, big any n
- * Validated: standard, pass, 72 terms through n = 6263 (2026-11-03)
+ * Validated: full, pass, 6970 terms through n = 6970 (2026-11-20)
  * Helpers:   is_prime_seq, isqrt, mem, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

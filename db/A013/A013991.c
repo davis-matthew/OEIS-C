@@ -10,7 +10,7 @@
  *            16*a(n-4) - 16*a(n-5) + 7*a(n-6) (n ≥ 7)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 30, u128 n <= 58,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 1452 (2026-11-03)
+ * Validated: full, pass, 1492 terms through n = 1491 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

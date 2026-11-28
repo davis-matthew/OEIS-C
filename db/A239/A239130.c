@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = (1 + 2^n * y0) / 81 where * y0 = 41^(n+27) (mod 81)
  *            (domain n ≥ 0)
- * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 33, u64 n <= 65, u128 n <= 127,
+ * Range:     u8 n <= 11, u16 n <= 16, u32 n <= 33, u64 n <= 65, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 975 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2, powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

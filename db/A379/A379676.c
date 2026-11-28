@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = least k >= 2 such that (n+1)*(2*k+n)/2 is a triangular
  *            number
- * Range:     u8 n <= 0, u16 n <= 30, u32 n <= 8156, u64 n <= 10000,
+ * Range:     u8 n <= 0, u16 n <= 30, u32 n <= 8190, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 107 terms through n = 8938 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

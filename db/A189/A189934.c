@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 2*n + floor((2*n/5)*sqrt(5)) - Equivalent to a(n) = (n +
  *            floor(n*(csc(pi/5))^2) + floor(n*(cot(pi/5))^2))/2
- * Range:     u8 n <= 1, u16 n <= 28, u32 n <= 6758, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 28, u32 n <= 7327, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 91 terms through n = 9659 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

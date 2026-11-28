@@ -7,7 +7,7 @@
  * Formula:   a(2*k) = 3*2^k - 3, a(2*k+1) = 2^(k+2) - 3
  * Range:     u8 n <= 13, u16 n <= 29, u32 n <= 61, u64 n <= 125,
  *            u128 n <= 253, big any n
- * Validated: standard, pass, 65 terms through n = 994 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

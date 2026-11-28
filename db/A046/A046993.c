@@ -7,7 +7,7 @@
  * Formula:   a(n) = Π_{k=2}^{n-1} π(k) -- partial products of pi(n) (A046993)
  * Range:     u8 n <= 8, u16 n <= 12, u32 n <= 18, u64 n <= 28, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 556 (2026-11-03)
+ * Validated: full, pass, 599 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

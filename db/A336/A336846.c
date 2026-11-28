@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(sigma(A003961(n)), A000005(n)*A003961(n)), where
  *            A003961 maps prime(k) -> prime(k+1)
- * Range:     u8 n <= 11, u16 n <= 1715, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 11, u16 n <= 335, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 116 terms through n = 9575 (2026-11-08)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   gcd, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

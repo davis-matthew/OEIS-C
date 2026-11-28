@@ -9,7 +9,7 @@
  *            A001359(i)+A006512(j)
  * Range:     u8 n <= 70, u16 n <= 20177, u32 n <= 20177, u64 n <= 20177,
  *            u128 n <= 20177, big any n
- * Validated: standard, pass, 71 terms through n = 9887 (2026-11-03)
+ * Validated: full, pass, 20177 terms through n = 20177 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            recursion with sieves
  * Range:     u8 n <= 16, u16 n <= 318, u32 n <= 520, u64 n <= 520,
  *            u128 n <= 520, big any n
- * Validated: standard, pass, 85 terms through n = 520 (2026-11-07)
+ * Validated: full, pass, 520 terms through n = 520 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

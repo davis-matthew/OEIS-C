@@ -10,7 +10,7 @@
  *            d(k)=number of divisors of k
  * Range:     u8 n <= 47, u16 n <= 4956, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 75 terms through n = 4986 (2026-11-03)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   mem, num_divisors_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

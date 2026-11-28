@@ -7,9 +7,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = floor( (11*n^4 + 88*n^3 + 768*n^2 + 3168*n + 8640)/8640 *
  *            - ((n mod 2)*(n+1)*(n+3)*11)/96 * - ((n mod 3)*n*5)/54 )
- * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 631, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 5, u32 n <= 138, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 9763 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

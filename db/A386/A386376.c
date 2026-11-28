@@ -8,9 +8,9 @@
  * Formula:   a(n) = minimal k such that b(n,1) = n, and b(n,k+1) = b(n,k) +
  *            rad(b(n,k)) is squarefree. That is, a(n) = min{k ≥ 1 : b(n,k)
  *            has no squared prime factor}
- * Range:     u8 n <= 87, u16 n <= 87, u32 n <= 87, u64 n <= 87, u128 n <= 87,
- *            big any n
- * Validated: partial, pass, 87 terms through n = 87 (2026-11-01)
+ * Range:     u8 n <= 152, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_squarefree, radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

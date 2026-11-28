@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Perrin(n) mod n Perrin sequence: P(0)=3, P(1)=0, P(2)=2,
  *            P(k)=P(k-2)+P(k-3) (k≥3)
- * Range:     u8 n <= 284, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 255, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 110 terms through n = 9423 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

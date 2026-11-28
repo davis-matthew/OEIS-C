@@ -10,7 +10,7 @@
  *            primality until the n-th such prime is found
  * Range:     u8 none, u16 none, u32 n <= 5823, u64 n <= 5823, u128 n <= 5823,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 5601 (2026-11-03)
+ * Validated: full, pass, 5823 terms through n = 5823 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

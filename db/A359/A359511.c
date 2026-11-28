@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = Number of partitions of n into at most two positive
  *            Fibonacci numbers (the Fibonacci 1 is counted as a single type)
- * Range:     u8 n <= 97, u16 n <= 97, u32 n <= 97, u64 n <= 97, u128 n <= 97,
- *            big any n
- * Validated: partial, pass, 98 terms through n = 97 (2026-11-01)
+ * Range:     u8 n <= 239, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

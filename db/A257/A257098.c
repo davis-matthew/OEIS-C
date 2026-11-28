@@ -12,9 +12,9 @@
  *            coefficient satisfies f(0) = 1, f(1) = –1/2, f(e) = –½ ·
  *            Σ_{i=1}^{e-1} f(i)·f(e–i) (e ≥ 2) Each f(e) is stored as a
  *            reduced...
- * Range:     i8 n <= 255, i16 n <= 8191, i32 n <= 10000, i64 n <= 10000,
+ * Range:     i8 n <= 255, i16 n <= 4095, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9922 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   factor_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

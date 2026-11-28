@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=1..n} k^n * floor(n/k)^2
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 9, u64 n <= 15, u128 n <= 26,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 360 (2026-11-01)
+ * Validated: full, pass, 386 terms through n = 386 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

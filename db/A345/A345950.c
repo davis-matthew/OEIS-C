@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if A002034(d) < A002034(n) for all proper divisors d of
  *            n, else 0; since A002034 is monotone along divisibility, it
  *            suffices to test d = n/p for each prime p | n
- * Range:     u8 n <= 767, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 257, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 136 terms through n = 9208 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

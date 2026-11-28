@@ -6,9 +6,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, easy
  * Formula:   a(n) = n*11184810 + 7629217
- * Range:     u8 none, u16 none, u32 n <= 21, u64 n <= 21, u128 n <= 21,
+ * Range:     u8 none, u16 none, u32 n <= 383, u64 n <= 10000, u128 n <= 10000,
  *            big any n
- * Validated: partial, pass, 22 terms through n = 21 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

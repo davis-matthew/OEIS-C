@@ -8,7 +8,7 @@
  * Formula:   a(n) = (10^digits(n) - 1) / gcd(n, 10^digits(n) - 1)
  * Range:     u8 n <= 99, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 85 terms through n = 9933 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   gcd, num_digits0
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

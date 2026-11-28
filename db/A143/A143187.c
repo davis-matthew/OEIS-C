@@ -11,7 +11,7 @@
  *            2k. The triangle has T(r,0)=T(r,r)=1 and mirror symmetry
  * Range:     u8 n <= 1325, u16 n <= 1325, u32 n <= 1325, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 107 terms through n = 1276 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   triangular
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

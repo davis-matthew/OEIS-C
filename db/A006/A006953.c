@@ -10,7 +10,7 @@
  *            p^(1+v_p(2n)) over primes p with p-1 | 2n)
  * Range:     u8 n <= 5, u16 n <= 14, u32 n <= 35, u64 n <= 209,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 52 terms through n = 872 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

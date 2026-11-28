@@ -8,7 +8,7 @@
  *            a(n) = n−1 for n≡2 (mod 4)
  * Range:     u8 n <= 254, u16 n <= 20003, u32 n <= 20003, u64 n <= 20003,
  *            u128 n <= 20003, big any n
- * Validated: standard, pass, 88 terms through n = 9764 (2026-11-01)
+ * Validated: full, pass, 20004 terms through n = 20003 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

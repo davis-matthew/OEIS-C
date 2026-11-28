@@ -13,7 +13,7 @@
  *            n - #{m < n : m has no digit 1 in factorial base}]
  * Range:     u8 n <= 18, u16 n <= 82, u32 n <= 958, u64 n <= 5040,
  *            u128 n <= 5040, big any n
- * Validated: standard, pass, 89 terms through n = 4942 (2026-11-07)
+ * Validated: full, pass, 5041 terms through n = 5040 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

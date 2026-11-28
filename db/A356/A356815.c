@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{k=0..n} (-1)^k * (2*k-1)^(n-k) * binomial(n,k)
  * Range:     i8 n <= 5, i16 n <= 8, i32 n <= 12, i64 n <= 21, i128 n <= 35,
  *            big any n
- * Validated: standard, pass, 39 terms through n = 457 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 499 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

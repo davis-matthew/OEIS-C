@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  easy, nonn, cons
  * Formula:   a(n) = nth decimal digit of sqrt(51)-4
- * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9316 (2026-11-01)
+ * Range:     u8 n <= 6579, u16 n <= 6575, u32 n <= 6577, u64 n <= 6609,
+ *            u128 n <= 6573, big n <= 6580
+ * Validated: full, timeout, 6580 terms through n = 6580 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

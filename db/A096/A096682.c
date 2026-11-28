@@ -5,113 +5,51 @@
  *
  * Offset:    1    (a(1) is the first term)
  * Keywords:  base, nonn
- * Formula:   in this implementation we compute a(n) = the smallest positive
- *            integer k such that k*n consists only of the digits 0 and 3. We
- *            find that integer by a breadth‑first search on the remainders of
- *            numbers composed from the alphabet {0,3}. This yields the
- *            minimal multiple of n made of these digits; div...
- * Range:     u8 n <= 3, u16 n <= 22, u32 n <= 296, u64 n <= 2996,
+ * Formula:   a(n) = M/n, M the least positive multiple of n with only digits 0 and 3
+ * Range:     u8 n <= 6, u16 n <= 26, u32 n <= 296, u64 n <= 2996,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 69 terms through n = 8738 (2026-11-01)
- * Helpers:   none
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-25)
+ * Helpers:   bignum
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
-#include <stdbool.h>
 #include <stdint.h>
 #include <stdlib.h>
-#include <string.h>
+#include "../utils/bignum.h"
 
+/* BFS over remainders mod n of numbers written with digits 0 and 3, starting
+   from 3 and appending 0 before 3: the queue holds them in increasing order,
+   so the first to reach remainder 0 is the least such multiple M (one exists:
+   it is 3 times a 0/1-multiple of n).  a(n) = M/n, formed exactly. */
 seq_t a(idx_t n)
 {
-    if (n == 0) { /* undefined, but return 0 to avoid UB */
-        return 0;
-    }
-
-    /* Arrays to keep breadth‑first search state */
-    bool   *visited = (bool*)   malloc(n * sizeof(bool));
-    idx_t  *prev    = (idx_t*)  malloc(n * sizeof(idx_t));
-    unsigned char *digit = (unsigned char*) malloc(n * sizeof(unsigned char));
-    if (!visited || !prev || !digit) {
-        /* out of memory – return 0 as a safe fallback */
-        if (visited) free(visited);
-        if (prev)    free(prev);
-        if (digit)   free(digit);
-        return 0;
-    }
-    memset(visited, 0, n * sizeof(bool));
-
-    /* queue for BFS, implemented as a simple ring buffer */
-    idx_t *queue = (idx_t*) malloc(n * sizeof(idx_t));
-    if (!queue) {
-        free(visited); free(prev); free(digit);
-        return 0;
-    }
-    idx_t head = 0, tail = 0;
-    /* start with the single digit 3 (cannot start with 0) */
-    idx_t r0 = 3 % n;
-    visited[r0] = true;
-    prev[r0]    = (idx_t)-1;      /* sentinel for root */
-    digit[r0]   = 3;
-    queue[tail++] = r0;
-
-    idx_t foundrem = (idx_t)-1;
-    while (head != tail) {
-        idx_t r = queue[head++];
-        if (r == 0) {                 /* found the required remainder */
-            foundrem = r;
-            break;
-        }
-        /* try appending digits 0 and 3 */
-        for (int d = 0; d < 2; ++d) {
-            unsigned char dig = (d == 0 ? 0 : 3);
-            idx_t newr = (idx_t)(( (unsigned __int128)r * 10 + dig) % n);
-            if (!visited[newr]) {
-                visited[newr] = true;
-                prev[newr] = r;
-                digit[newr] = dig;
-                queue[tail++] = newr;
-            }
+    const unsigned D = 3;
+    uint64_t N = (uint64_t)n;
+    int64_t *par = (int64_t *)malloc(N * sizeof(int64_t));
+    unsigned char *dig = (unsigned char *)malloc(N), *vis = (unsigned char *)calloc(N, 1);
+    uint64_t *q = (uint64_t *)malloc(N * sizeof(uint64_t)), qh = 0, qt = 0;
+    uint64_t r0 = D % N;
+    vis[r0] = 1; par[r0] = -1; dig[r0] = (unsigned char)D; q[qt++] = r0;
+    while (!vis[0]) {
+        uint64_t r = q[qh++];
+        for (unsigned t = 0; t < 2 && !vis[0]; t++) {
+            unsigned d = t ? D : 0;
+            uint64_t s = (r * 10 + d) % N;
+            if (vis[s]) continue;
+            vis[s] = 1; par[s] = (int64_t)r; dig[s] = (unsigned char)d; q[qt++] = s;
         }
     }
-
-    if (foundrem == (idx_t)-1) {
-        /* No solution found – should not happen for valid n */
-        free(visited); free(prev); free(digit); free(queue);
-        return 0;
-    }
-
-    /* Reconstruct the digits of the smallest multiple from remainder 0 */
-    char *digits = (char*) malloc(n + 1);  /* +1 for safety */
-    size_t pos = 0;
-    idx_t cur = foundrem;  /* this will be 0 */
-    while (cur != (idx_t)-1) {
-        digits[pos++] = digit[cur];
-        cur = prev[cur];
-    }
-    /* Reverse to get the correct order (most significant first) */
-    for (size_t i = 0; i < pos / 2; ++i) {
-        char tmp = digits[i];
-        digits[i] = digits[pos - 1 - i];
-        digits[pos - 1 - i] = tmp;
-    }
-
-    /* Build the number M from its decimal digits */
-    seq_t M = 0;
-    for (size_t i = 0; i < pos; ++i) {
-        M = M * 10 + digits[i];
-    }
-
-    /* Compute a(n) = M / n */
-    seq_t result = M / (seq_t)n;
-
-    /* Clean up */
-    free(visited);
-    free(prev);
-    free(digit);
-    free(queue);
-    free(digits);
-
-    return result;
+    unsigned char *s = (unsigned char *)malloc(N + 1);
+    uint64_t len = 0;
+    for (int64_t r = 0; r >= 0; r = par[r]) s[len++] = dig[r];
+    bn M = {0}, Dn = {0}, Q = {0};
+    bn_set_u64(&M, 0);
+    for (uint64_t i = len; i-- > 0;) { bn_mul_u32(&M, 10); bn_add_u64(&M, s[i]); }
+    bn_set_u64(&Dn, N);
+    bn_divmod(&Q, NULL, &M, &Dn);
+    seq_t v = bn_to_seq(&Q);
+    free(par); free(dig); free(vis); free(q); free(s);
+    bn_free(&M); bn_free(&Dn); bn_free(&Q);
+    return v;
 }

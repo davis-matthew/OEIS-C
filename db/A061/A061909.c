@@ -8,9 +8,9 @@
  * Formula:   a(n) is the n-th integer whose square in long * multiplication
  *            produces no carries, i.e. for the decimal * digits d[i] of n the
  *            convolution sums * e_k = Σ_{i=0..k} d[i] * d[k-i] are all ≤ 9
- * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 15275, u64 n <= 15276,
+ * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 12564, u64 n <= 15276,
  *            u128 n <= 15276, big any n
- * Validated: standard, pass, 69 terms through n = 8777 (2026-11-03)
+ * Validated: full, pass, 15276 terms through n = 15276 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            T(n,k)=∑_{j=1..n} φ(j)⋅⌊n/j⌋^k by antidiagonals (OEIS A344479)
  * Range:     u8 n <= 24, u16 n <= 58, u32 n <= 157, u64 n <= 412,
  *            u128 n <= 1092, big any n
- * Validated: standard, pass, 82 terms through n = 9412 (2026-11-03)
+ * Validated: full, pass, 9870 terms through n = 9870 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,8 +10,8 @@
  *            algorithm is efficient for n up to 10 000 because the expected
  *            base m is < 200 on average
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 3, u64 n <= 18, u128 n <= 919,
- *            big any n
- * Validated: standard, pass, 33 terms through n = 8722 (2026-11-01)
+ *            big n <= 7697
+ * Validated: full, timeout, 7698 terms through n = 7697 (2026-11-20)
  * Helpers:   ipow, num_digits, num_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

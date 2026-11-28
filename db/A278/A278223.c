@@ -9,7 +9,7 @@
  *            (A046523(2n-1))
  * Range:     u8 n <= 1732, u16 n <= 32769, u32 n <= 32769, u64 n <= 32769,
  *            u128 n <= 32769, big any n
- * Validated: standard, pass, 131 terms through n = 8118 (2026-11-01)
+ * Validated: full, pass, 32769 terms through n = 32769 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

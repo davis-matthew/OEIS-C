@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(A003557(n), A048250(n)), where A003557(n) = n/rad(n)
  *            and A048250(n) = Product_{p|n} (p+1)
- * Range:     u8 n <= 20000, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 413, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9761 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

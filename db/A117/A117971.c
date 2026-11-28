@@ -8,9 +8,9 @@
  * Formula:   a(n) = 1 if n is odd, a(n) = smallest k>1 such that 2^n ≡
  *            2·3^(k-1) (mod 3^k), a(n) = 0 if no such k exists (conjectured
  *            only for n=0,2,8)
- * Range:     u8 n <= 7, u16 n <= 23, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 7, u16 n <= 23, u32 n <= 1133, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 120 terms through n = 9801 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

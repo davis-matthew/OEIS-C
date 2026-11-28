@@ -6,9 +6,9 @@
  * Keywords:  nonn, base, less
  * Formula:   a(n) is the nth positive integer n such that reverse(n³)+1 is
  *            prime
- * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 78, u64 n <= 10000,
+ * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 76, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9658 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

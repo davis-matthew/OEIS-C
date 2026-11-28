@@ -9,7 +9,7 @@
  *            (n-k+1)*A008292(n-1,k-1), A008292(1,1) = 1
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 3, u64 n <= 4, u128 n <= 4,
  *            big any n
- * Validated: standard, pass, 7 terms through n = 6 (2026-11-03)
+ * Validated: full, pass, 7 terms through n = 6 (2026-11-20)
  * Helpers:   ipow_u64, is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

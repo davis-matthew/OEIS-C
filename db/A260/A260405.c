@@ -10,9 +10,9 @@
  *            emitted in the order * they appear when rows n = 1, 2, … are
  *            processed. The sequence works * for arbitrary call order through
  *            a cache
- * Range:     u8 n <= 7, u16 n <= 1836, u32 n <= 18866, u64 n <= 18866,
+ * Range:     u8 n <= 7, u16 n <= 1791, u32 n <= 18866, u64 n <= 18866,
  *            u128 n <= 18866, big any n
- * Validated: standard, pass, 81 terms through n = 9841 (2026-11-03)
+ * Validated: full, pass, 18866 terms through n = 18866 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

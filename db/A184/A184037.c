@@ -9,7 +9,7 @@
  *            9*2^(n/2-1) + 9*2^(n-1) + 610 for n even
  * Range:     u8 none, u16 n <= 13, u32 n <= 29, u64 n <= 61, u128 n <= 118,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 115 (2026-11-01)
+ * Validated: full, pass, 118 terms through n = 118 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

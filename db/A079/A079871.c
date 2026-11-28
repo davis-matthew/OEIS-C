@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = ceil(n^(1/Omega(n)))^Omega(n) where Omega(n) is the total
  *            number of prime factors of n (with multiplicity)
- * Range:     u8 n <= 35, u16 n <= 2439, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 35, u16 n <= 215, u32 n <= 959, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 87 terms through n = 9328 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   bigomega, ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

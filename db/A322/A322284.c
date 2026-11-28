@@ -8,7 +8,7 @@
  * Formula:   a(n) = (n+1)*2^(n-2) + (1+(-1)^n)^(n/2-1) for n>1, a(1)=1
  * Range:     u8 n <= 6, u16 n <= 14, u32 n <= 29, u64 n <= 60, u128 n <= 123,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 3095 (2026-11-01)
+ * Validated: full, pass, 3280 terms through n = 3280 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

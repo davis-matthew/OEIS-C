@@ -10,7 +10,7 @@
  *            for n ≥ 5 (A080204)
  * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 28, u64 n <= 56, u128 n <= 112,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 299 (2026-11-03)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -27,7 +27,7 @@ seq_t a(idx_t n)
 {
     /* Initialise cache on first call. */
     if (cache == NULL) {
-        cache_cap = (n > 4 ? n : 4);
+        cache_cap = 4;
         cache = mem_new(seq_t, (cache_cap + 1));
         if (!cache) return (seq_t)0;   /* OOM safeguard */
 

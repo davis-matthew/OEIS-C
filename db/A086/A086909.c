@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   with d = A072330(n), a(n) = 2x for the least x > d with
  *            gcd(x,d)=1 and (x^2-d^2)/3 a perfect square (search)
- * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 5, u16 n <= 25, u32 n <= 480, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 1000 (2026-11-07)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   gcd, is_square, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

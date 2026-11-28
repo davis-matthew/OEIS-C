@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{d|n} p(d-1) where p(k) is the partition number of k
  * Range:     u8 n <= 17, u16 n <= 44, u32 n <= 128, u64 n <= 417,
  *            u128 n <= 1459, big any n
- * Validated: standard, pass, 64 terms through n = 8739 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,8 +7,8 @@
  * Formula:   a(n) = number of partitions of n into 10 nonzero squares. a(n) =
  *            [x^n y^10] product_{k>=1} 1/(1 - y x^(k^2))
  * Range:     u8 n <= 239, u16 n <= 1454, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 109 terms through n = 8927 (2026-11-01)
+ *            u128 n <= 10000, big n <= 9990
+ * Validated: full, timeout, 9991 terms through n = 9990 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

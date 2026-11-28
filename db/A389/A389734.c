@@ -9,9 +9,9 @@
  *            0‑prepended first differences of the composition associated with
  *            k (via the standard bijection with the binary representation)
  *            are all distinct
- * Range:     u8 n <= 65, u16 n <= 65, u32 n <= 65, u64 n <= 65, u128 n <= 65,
- *            big any n
- * Validated: partial, pass, 65 terms through n = 65 (2026-11-01)
+ * Range:     u8 n <= 103, u16 n <= 4976, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

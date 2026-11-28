@@ -7,9 +7,9 @@
  * Formula:   a(n) = (A055025(n+1) - 1)/4 Sequence A364868: numbers k such
  *            that 4*k+1 is the norm of a Gaussian prime (i.e., 4*k+1 is a
  *            prime ≡1 (mod 4) or the square of a prime ≡3 (mod 4))
- * Range:     u8 n <= 10, u16 n <= 64, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 10, u16 n <= 957, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 80 terms through n = 8798 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, is_prime_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

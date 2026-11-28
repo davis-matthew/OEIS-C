@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest k such that A000217(n+1) = A000217(n) +
  *            (A000217(n) mod k), or 0 if none exists
- * Range:     u8 n <= 11, u16 n <= 379, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 11, u16 n <= 181, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 77 terms through n = 9842 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

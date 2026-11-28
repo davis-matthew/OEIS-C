@@ -8,7 +8,7 @@
  * Formula:   a(n) = a(n-5)+a(n-6) with a(1)=a(2)=…=a(6)=1
  * Range:     u8 n <= 47, u16 n <= 91, u32 n <= 179, u64 n <= 354,
  *            u128 n <= 705, big any n
- * Validated: standard, pass, 81 terms through n = 934 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

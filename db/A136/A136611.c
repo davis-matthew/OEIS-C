@@ -10,9 +10,9 @@
  *            terms), then replacing each atomic number appearing in the
  *            factorisation, from left to right, by the next unused integer,
  *            starting from 4 and counting upward
- * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 7, u64 n <= 11, u128 n <= 17,
+ * Range:     u8 n <= 3, u16 n <= 7, u32 n <= 7, u64 n <= 11, u128 n <= 19,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 35 (2026-11-01)
+ * Validated: full, pass, 35 terms through n = 35 (2026-11-22)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,8 +6,8 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = a(n-1) + rev_decimal(a(n-1)), a(0) = 59
  * Range:     u8 n <= 1, u16 n <= 7, u32 n <= 19, u64 n <= 39, u128 n <= 84,
- *            big any n
- * Validated: standard, pass, 39 terms through n = 2241 (2026-11-01)
+ *            big n <= 2013
+ * Validated: full, timeout, 2014 terms through n = 2013 (2026-11-20)
  * Helpers:   reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

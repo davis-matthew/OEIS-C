@@ -12,7 +12,7 @@
  *            r*(r+1)/2 >= n k = n - (r*(r-1)/2) Then T(r,k) is computed as...
  * Range:     u8 n <= 234, u16 n <= 1491, u32 n <= 10011, u64 n <= 10011,
  *            u128 n <= 10011, big any n
- * Validated: standard, pass, 121 terms through n = 9762 (2026-11-01)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-20)
  * Helpers:   ipow_u64_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

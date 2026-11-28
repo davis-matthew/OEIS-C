@@ -9,9 +9,9 @@
  *            otherwise 0. For a given n we find the unique row r such that
  *            r*(r-1)/2 < n ≤ r*(r+1)/2, let c = n - r*(r-1)/2 (the column
  *            index, 1‑based). Then a(n) = r if (r+c) is even, e...
- * Range:     u8 n <= 91, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
+ * Range:     u8 n <= 253, u16 n <= 5050, u32 n <= 5050, u64 n <= 5050,
  *            u128 n <= 5050, big any n
- * Validated: standard, pass, 107 terms through n = 4832 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

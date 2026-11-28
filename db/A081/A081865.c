@@ -7,7 +7,7 @@
  * Formula:   a(n) = sigma_7(2n-1) (sum of 7th powers of all divisors of 2n-1)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 12, u64 n <= 283,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 39 terms through n = 9996 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

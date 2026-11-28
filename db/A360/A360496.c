@@ -8,7 +8,7 @@
  * Formula:   a(n) = n mod (1 + largest prime factor of n) (OEIS A360496)
  * Range:     u8 n <= 255, u16 n <= 6999, u32 n <= 6999, u64 n <= 6999,
  *            u128 n <= 6999, big any n
- * Validated: standard, pass, 101 terms through n = 6266 (2026-11-01)
+ * Validated: full, pass, 6999 terms through n = 6999 (2026-11-20)
  * Helpers:   largest_prime_factor
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

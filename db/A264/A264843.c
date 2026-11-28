@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = length of the nth consecutive run of squarefree numbers
  *            of the form 3k+1 (k ≥ 0)
- * Range:     u8 n <= 22, u16 n <= 6715, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 22, u16 n <= 5873, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 9629 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

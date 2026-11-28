@@ -12,7 +12,7 @@
  *            generating function G(z)=∑a(n)z^n
  * Range:     u8 n <= 6, u16 n <= 10, u32 n <= 18, u64 n <= 34, u128 n <= 66,
  *            big any n
- * Validated: standard, pass, 42 terms through n = 177 (2026-11-03)
+ * Validated: full, pass, 201 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -38,7 +38,7 @@ seq_t a(idx_t n)
         Conv[0] = A[0] * A[0];         /* conv(0) = 1*1 */
         last = 0;
     }
-    else {
+    {
         /* grow on demand, doubling until enough */
         while (cap <= (size_t)n) {
             size_t new_cap = cap * 2;

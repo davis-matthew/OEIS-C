@@ -11,9 +11,9 @@
  *            and not a perfect square (A079896). The function iterates over
  *            such D-values, finds the nth one and computes its period using
  *            the standard continued‑fraction algorithm
- * Range:     u8 n <= 24, u16 n <= 8004, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 24, u16 n <= 8064, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 94 terms through n = 9971 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

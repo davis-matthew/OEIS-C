@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn
  * Formula:   not stated
- * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 29, u128 n <= 56,
+ * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 15, u64 n <= 29, u128 n <= 52,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 249 (2026-11-03)
+ * Validated: full, pass, 301 terms through n = 300 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -89,6 +89,8 @@ seq_t a(idx_t n)
 {
     if (n == 0) return 0;          /* base case, works even if cache not allocated */
     ensure_cache(n);
+    cache[0] = 0;                  /* a(0), a(1): also when the first allocation was larger than 4 */
+    cache[1] = 1;
     compute_until(n);
     return cache[n];
 }

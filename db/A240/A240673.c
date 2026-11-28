@@ -12,7 +12,7 @@
  *            v(r,k) = ∏_{j=1..r, j≠k} prime(j)
  * Range:     u8 n <= 10, u16 n <= 21, u32 n <= 50, u64 n <= 121,
  *            u128 n <= 351, big any n
- * Validated: standard, pass, 61 terms through n = 9057 (2026-11-01)
+ * Validated: full, pass, 10440 terms through n = 10440 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

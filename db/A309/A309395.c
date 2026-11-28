@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of integer a in [1, floor((n-1)/2)] such that
  *            n(n-2a) is a perfect square
- * Range:     u8 n <= 9, u16 n <= 100, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 9, u16 n <= 129, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 116 terms through n = 881 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

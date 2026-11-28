@@ -6,9 +6,9 @@
  * Offset:    2    (a(2) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = min_{1 <= t <= n/2, gcd(t,n)=1} rad(t*(n-t))
- * Range:     u8 n <= 43, u16 n <= 1703, u32 n <= 8928, u64 n <= 8928,
+ * Range:     u8 n <= 43, u16 n <= 515, u32 n <= 8928, u64 n <= 8928,
  *            u128 n <= 8928, big any n
- * Validated: standard, pass, 89 terms through n = 8606 (2026-11-01)
+ * Validated: full, pass, 8927 terms through n = 8928 (2026-11-20)
  * Helpers:   radical
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

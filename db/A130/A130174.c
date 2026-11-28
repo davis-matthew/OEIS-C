@@ -8,7 +8,7 @@
  *            A055642(x) is the number of decimal digits in x
  * Range:     u8 n <= 74, u16 n <= 11316, u32 n <= 32768, u64 n <= 32768,
  *            u128 n <= 32768, big any n
- * Validated: standard, pass, 78 terms through n = 9270 (2026-11-03)
+ * Validated: full, pass, 32768 terms through n = 32768 (2026-11-20)
  * Helpers:   mem, num_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

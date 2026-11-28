@@ -9,7 +9,7 @@
  *            smallest cube m with (m & n) == n and k = m & ~n
  * Range:     u8 n <= 5, u16 n <= 61, u32 n <= 2005, u64 n <= 8192,
  *            u128 n <= 8192, big any n
- * Validated: standard, pass, 72 terms through n = 7911 (2026-11-01)
+ * Validated: full, pass, 8193 terms through n = 8192 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

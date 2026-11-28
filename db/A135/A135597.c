@@ -10,7 +10,7 @@
  *            the sequences b(·) for m = 1,2,3,…
  * Range:     u8 n <= 41, u16 n <= 86, u32 n <= 201, u64 n <= 484,
  *            u128 n <= 1209, big any n
- * Validated: standard, pass, 88 terms through n = 1259 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

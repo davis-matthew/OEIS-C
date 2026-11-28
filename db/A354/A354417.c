@@ -9,7 +9,7 @@
  *            squarefree numbers
  * Range:     u8 n <= 7, u16 n <= 11, u32 n <= 18, u64 n <= 33, u128 n <= 61,
  *            big any n
- * Validated: standard, pass, 45 terms through n = 1344 (2026-11-03)
+ * Validated: full, pass, 1433 terms through n = 1433 (2026-11-20)
  * Helpers:   build_spf, gcd, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

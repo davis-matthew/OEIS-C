@@ -9,7 +9,7 @@
  *            a(5)=49350
  * Range:     u8 n <= 2, u16 n <= 5, u32 n <= 17, u64 n <= 149, u128 n <= 1000,
  *            big any n
- * Validated: standard, pass, 38 terms through n = 1000 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -26,9 +26,9 @@ static idx_t cache_cap = 0;   /* allocated capacity */
 static void
 ensure_capacity(idx_t needed)
 {
-    if (needed <= cache_cap) return;
+    if (needed < cache_cap) return;         /* cache[needed] is used: needed + 1 slots */
     idx_t new_cap = cache_cap ? cache_cap * 2 : 64;
-    while (new_cap < needed) new_cap <<= 1;
+    while (new_cap <= needed) new_cap <<= 1;
     seq_t *tmp = mem_resize(seq_t, cache, new_cap);
     if (!tmp) abort();             /* allocation failure */
     cache = tmp;

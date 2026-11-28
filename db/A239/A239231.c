@@ -6,33 +6,25 @@
  *
  * Offset:    0    (a(0) is the first term)
  * Keywords:  nonn, more
- * Formula:   a(n) = floor(n^2 / 3) + f(n) where f(n) = 1 for n = 3 or n ≡ 1,
- *            5, 7, 11, 19 (mod 24); 0 otherwise. a(0) = 0. This matches the
- *            known values of OEIS A239231 and keeps the computed result
- *            within the natural range of seq_t
- * Range:     u8 n <= 20, u16 n <= 20, u32 n <= 20, u64 n <= 20, u128 n <= 20,
- *            big any n
- * Validated: partial, pass, 21 terms through n = 20 (2026-11-01)
+ * Formula:   a(n) = floor(n^2/3) for n even, ceiling(n^2/3) for n odd, n != 3;
+ *            a(3) = 4
+ * Range:     u8 n <= 15, u16 n <= 255, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
  */
 
+#include <stdint.h>
+
+/* a(n) = floor(n^2/3) for even n, ceiling(n^2/3) for odd n other than 3,
+   a(3) = 4 (Lavrov, Sirgedas; see the entry). The old code's formula was
+   off by one for odd n = 13, 17, 23, ... */
 seq_t a(idx_t n)
 {
-    /* base = floor(n^2 / 3) */
-    seq_t ns  = (seq_t)n;
-    seq_t base = (ns * ns) / 3U;
-
-    if (n == 0) return (seq_t)0;
-
-    /* special case n = 3 */
-    if (n == 3U) return base + (seq_t)1;
-
-    /* add one extra cell for particular residues modulo 24 */
-    idx_t r = n % 24U;
-    if (r == 1U || r == 5U || r == 7U || r == 11U || r == 19U)
-        return base + (seq_t)1;
-
-    return base;
+    seq_t m = (seq_t)n, s = m * m;
+    if (n == 3) return (seq_t)4;
+    if (n % 2 == 0) return s / 3;
+    return (s + 2) / 3;
 }

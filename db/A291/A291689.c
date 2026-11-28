@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the nth integer k (k ≥ 2) such that k^2 - k - 1, k^2 - k
  *            + 1, k^2 + k - 1, k^2 + k + 1 are all composite
- * Range:     u8 n <= 54, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 77 terms through n = 9998 (2026-11-01)
+ * Range:     u8 n <= 54, u16 n <= 6635, u32 n <= 6713, u64 n <= 6711,
+ *            u128 n <= 6674, big n <= 6714
+ * Validated: full, timeout, 6714 terms through n = 6714 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,9 +10,9 @@
  *            computed by brute‑forcing all x modulo 10^d where d = number of
  *            decimal digits of n. For each x it tests (x^3 mod 10^d) == n.
  *            The result is the first (smallest) x that meets...
- * Range:     u8 n <= 1, u16 n <= 10, u32 n <= 1106, u64 n <= 10000,
+ * Range:     u8 n <= 1, u16 n <= 10, u32 n <= 1000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 101 terms through n = 8125 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

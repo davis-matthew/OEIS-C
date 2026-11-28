@@ -8,7 +8,7 @@
  *            a(1)=21 a(n)=19*a(n-1) - 88*a(n-2) + 2^n (n>=2)
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 8, u64 n <= 17, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 33 terms through n = 891 (2026-11-03)
+ * Validated: full, pass, 901 terms through n = 900 (2026-11-20)
  * Helpers:   mem, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

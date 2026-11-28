@@ -12,7 +12,7 @@
  *            score sequences s_1<=...<=s_n with s_1+...+s_j >= C(j...
  * Range:     u8 n <= 8, u16 n <= 13, u32 n <= 22, u64 n <= 39, u128 n <= 72,
  *            big any n
- * Validated: standard, pass, 49 terms through n = 1636 (2026-11-03)
+ * Validated: full, pass, 1676 terms through n = 1675 (2026-11-20)
  * Helpers:   mem, totient_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

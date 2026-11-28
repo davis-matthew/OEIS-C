@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of partitions of n into 3 distinct triangular
  *            numbers
- * Range:     u8 n <= 86, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 103 terms through n = 7257 (2026-11-03)
+ * Range:     u8 n <= 139, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8135
+ * Validated: full, timeout, 8136 terms through n = 8135 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = Sum_{k=0..n} 5^(k*(n-k))
  * Range:     u8 n <= 3, u16 n <= 5, u32 n <= 7, u64 n <= 10, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 31 terms through n = 66 (2026-11-01)
+ * Validated: full, pass, 71 terms through n = 70 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

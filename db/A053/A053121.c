@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 79, u16 n <= 233, u32 n <= 742, u64 n <= 2558,
  *            u128 n <= 9319, big any n
- * Validated: standard, pass, 106 terms through n = 9235 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-22)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -54,11 +54,9 @@ seq_t a(idx_t n)
             /* Use 128‑bit arithmetic when available to avoid
                intermediate overflow; the conversion back to seq_t
                will naturally wrap if the value does not fit.      */
-#if defined(__SIZEOF_INT128__)
-            seq_t sum = (seq_t)((unsigned __int128)left + (unsigned __int128)right);
-#else
+            /* in seq_t: the old cast through unsigned __int128 cut values
+               past 2^128 under big (a(9320)) */
             seq_t sum = left + right;
-#endif
             curr[col] = sum;
         }
 

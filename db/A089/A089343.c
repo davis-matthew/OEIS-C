@@ -8,7 +8,7 @@
  * Formula:   a(n) = n*(8+3*10^n)/2 - 7*(10^n-1)/9
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 8, u64 n <= 17, u128 n <= 36,
  *            big any n
- * Validated: standard, pass, 35 terms through n = 793 (2026-11-01)
+ * Validated: full, pass, 997 terms through n = 996 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

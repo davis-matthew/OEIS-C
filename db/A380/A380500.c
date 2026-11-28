@@ -12,7 +12,7 @@
  *            upwards to the top‑right (i = 0, j = s)
  * Range:     u8 n <= 31, u16 n <= 60, u32 n <= 115, u64 n <= 269,
  *            u128 n <= 691, big any n
- * Validated: standard, pass, 82 terms through n = 9495 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11476 (2026-11-20)
  * Helpers:   ipow, totient_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

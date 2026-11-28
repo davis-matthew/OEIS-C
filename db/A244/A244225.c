@@ -9,9 +9,9 @@
  *            n, whether its greedy Catalan base representation contains the
  *            digit “1”. The values are stored incrementally so that arbitrary
  *            calls to a() in any order are fast
- * Range:     u8 n <= 475, u16 n <= 4862, u32 n <= 4862, u64 n <= 4862,
+ * Range:     u8 n <= 174, u16 n <= 4862, u32 n <= 4862, u64 n <= 4862,
  *            u128 n <= 4862, big any n
- * Validated: standard, pass, 92 terms through n = 4407 (2026-11-03)
+ * Validated: full, pass, 4863 terms through n = 4862 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

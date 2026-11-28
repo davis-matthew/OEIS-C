@@ -12,7 +12,7 @@
  *            product directly for each call
  * Range:     u8 n <= 24, u16 n <= 60, u32 n <= 180, u64 n <= 420,
  *            u128 n <= 1800, big any n
- * Validated: standard, pass, 90 terms through n = 4332 (2026-11-01)
+ * Validated: full, pass, 5000 terms through n = 5000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

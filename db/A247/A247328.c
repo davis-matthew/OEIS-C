@@ -6,9 +6,9 @@
  * Keywords:  nonn, changed
  * Formula:   a(n) = the nth odd deficient number. Computed by iterating over
  *            odd integers and keeping those with sigma(n) < 2n
- * Range:     u8 n <= 65, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
- *            u128 n <= 1000, big any n
- * Validated: standard, pass, 79 terms through n = 769 (2026-11-03)
+ * Range:     u8 n <= 64, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ *            u128 n <= 10000, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

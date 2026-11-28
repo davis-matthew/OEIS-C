@@ -11,7 +11,7 @@
  *            (r-k)·A(r-1,k-1) (1≤k≤r-1). * The offset is 0 – a(0)...
  * Range:     u8 n <= 22, u16 n <= 47, u32 n <= 109, u64 n <= 240,
  *            u128 n <= 643, big any n
- * Validated: standard, pass, 71 terms through n = 9701 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

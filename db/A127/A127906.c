@@ -7,7 +7,7 @@
  * Formula:   a(n) = n * (decimal value of binary representation of n)
  * Range:     u8 n <= 3, u16 n <= 15, u32 n <= 255, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 52 terms through n = 9259 (2026-11-01)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ilog2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of odd Collatz steps 3*k+1 that exceed the start
  *            value n
- * Range:     u8 n <= 26, u16 n <= 7902, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 26, u16 n <= 702, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 116 terms through n = 9612 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

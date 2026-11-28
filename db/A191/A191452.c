@@ -10,7 +10,7 @@
  *            determined from n by the antidiagonal ordering
  * Range:     u8 n <= 10, u16 n <= 36, u32 n <= 136, u64 n <= 528,
  *            u128 n <= 2080, big any n
- * Validated: standard, pass, 68 terms through n = 5030 (2026-11-01)
+ * Validated: full, pass, 5050 terms through n = 5050 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

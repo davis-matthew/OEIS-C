@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n) = Σ_{k=2..n} (-1)^k * k * a(⌊n/k⌋)
  * Range:     i8 n <= 27, i16 n <= 447, i32 n <= 8191, i64 n <= 8191,
  *            i128 n <= 8191, big any n
- * Validated: standard, pass, 74 terms through n = 7804 (2026-11-03)
+ * Validated: full, pass, 8191 terms through n = 8191 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

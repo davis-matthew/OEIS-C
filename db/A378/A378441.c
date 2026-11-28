@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = the n-th integer k such that the XOR‑Möbius transform of
  *            A318457 at k equals k, where A318457(m) = m XOR (σ(m) – m)
- * Range:     u8 n <= 10, u16 n <= 65, u32 n <= 6590, u64 n <= 20000,
+ * Range:     u8 n <= 10, u16 n <= 65, u32 n <= 6570, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 87 terms through n = 9916 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   factor_u64, ipow_idx, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

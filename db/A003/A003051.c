@@ -8,9 +8,9 @@
  * Keywords:  nonn, nice, easy
  * Formula:   a(n) = Sum_{ d|n } (floor(d/6) + 1 - [d ≡ 2 or 6 (mod 12)] + [d
  *            ≡ 4 (mod 12)])
- * Range:     u8 n <= 356, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 255, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 89 terms through n = 960 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

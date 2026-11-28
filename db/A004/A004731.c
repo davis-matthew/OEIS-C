@@ -9,7 +9,7 @@
  *            r(k)*(2k+1)/oddpart(k)
  * Range:     u8 n <= 9, u16 n <= 17, u32 n <= 33, u64 n <= 65, u128 n <= 129,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 282 (2026-11-01)
+ * Validated: full, pass, 303 terms through n = 302 (2026-11-20)
  * Helpers:   gcd_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

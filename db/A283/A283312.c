@@ -9,7 +9,7 @@
  *            = smallest unused positive integer otherwise
  * Range:     u8 n <= 144, u16 n <= 34383, u32 n <= 75000, u64 n <= 75000,
  *            u128 n <= 75000, big any n
- * Validated: standard, pass, 93 terms through n = 9792 (2026-11-03)
+ * Validated: full, pass, 75000 terms through n = 75000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

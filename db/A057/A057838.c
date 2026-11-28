@@ -11,7 +11,7 @@
  *            the divisors decides
  * Range:     u8 n <= 6, u16 n <= 85, u32 n <= 13925, u64 n <= 13925,
  *            u128 n <= 13925, big any n
- * Validated: standard, pass, 57 terms through n = 8298 (2026-11-07)
+ * Validated: full, pass, 13925 terms through n = 13925 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

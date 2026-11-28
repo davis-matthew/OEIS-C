@@ -10,9 +10,9 @@
  *            a(n-1). The sequence is calculated recursively: each a(n)
  *            depends only on earlier terms and the count of prior pairs with
  *            a specific product
- * Range:     u8 n <= 1309, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 511, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 114 terms through n = 9077 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

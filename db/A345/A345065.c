@@ -9,7 +9,7 @@
  *            A011772(d)*g(n/d). Computed over the divisors of n
  * Range:     i8 n <= 45, i16 n <= 1319, i32 n <= 10000, i64 n <= 10000,
  *            i128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 9403 (2026-11-10)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

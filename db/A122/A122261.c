@@ -10,7 +10,7 @@
  *            p-1 has no prime factor larger than 3
  * Range:     u8 n <= 12289, u16 n <= 12289, u32 n <= 12289, u64 n <= 12289,
  *            u128 n <= 12289, big any n
- * Validated: standard, pass, 121 terms through n = 9370 (2026-11-01)
+ * Validated: full, pass, 12289 terms through n = 12289 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            a(11)=6647
  * Range:     u8 n <= 4, u16 n <= 19, u32 n <= 210, u64 n <= 210,
  *            u128 n <= 210, big any n
- * Validated: standard, pass, 52 terms through n = 203 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -52,16 +52,16 @@ seq_t a(idx_t n)
        large enough so that the first n values and the 11 initial
        constants are all stored. */
     if (cache == NULL) {
-        size_t cap = ((size_t)(n > 11 ? n : 11)) + 1; /* +1 for index 0 */
+        size_t cap = 12;                              /* indices 0..11; extended below */
         cache = mem_new(seq_t, cap);
         if (!cache) return 0; /* allocation failure – return 0 */
         /* Zero initialize the whole array */
         mem_set(cache, 0, cap * sizeof(seq_t));
         /* Copy the initial values that we already know */
         size_t i;
-        for (i = 1; i <= (size_t)(n > 11 ? n : 11); ++i)
+        for (i = 1; i <= 11; ++i)
             cache[i] = init[i];
-        cache_max = (size_t)(n > 11 ? n : 11);
+        cache_max = 11;
     }
 
     /* If we are asked for a larger n, extend the cache and

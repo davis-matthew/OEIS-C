@@ -11,9 +11,9 @@
  *            (k+1)/2). The function finds the row r and column k that contain
  *            the nth element and evaluates the formula using integer
  *            arithmetic only
- * Range:     u8 n <= 1600, u16 n <= 1600, u32 n <= 1600, u64 n <= 1600,
+ * Range:     u8 n <= 1240, u16 n <= 1600, u32 n <= 1600, u64 n <= 1600,
  *            u128 n <= 1600, big any n
- * Validated: standard, pass, 110 terms through n = 1472 (2026-11-01)
+ * Validated: full, pass, 1600 terms through n = 1600 (2026-11-20)
  * Helpers:   isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

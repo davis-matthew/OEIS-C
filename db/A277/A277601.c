@@ -6,9 +6,9 @@
  * Keywords:  nonn, easy
  * Formula:   a(n) = A277595(n)/2, where A277595 = numbers whose last nonzero
  *            digit is 8 (found by search)
- * Range:     u8 n <= 27, u16 n <= 6864, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 27, u16 n <= 7279, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 8137 (2026-11-08)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

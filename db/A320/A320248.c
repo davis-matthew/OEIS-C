@@ -11,8 +11,8 @@
  *            programming convolution over the * quadratic forms; it works for
  *            all non‑negative n in O(24·n·√n) * time and O(n) space
  * Range:     u8 n <= 13, u16 n <= 38, u32 n <= 127, u64 n <= 958,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 63 terms through n = 9918 (2026-11-03)
+ *            u128 n <= 10000, big n <= 5251
+ * Validated: full, timeout, 5252 terms through n = 5251 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

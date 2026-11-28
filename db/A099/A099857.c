@@ -7,7 +7,7 @@
  * Formula:   a(n) = 0^n + 6*Fib(2*n) (with 0^0 = 1)
  * Range:     u8 n <= 4, u16 n <= 10, u32 n <= 22, u64 n <= 45, u128 n <= 91,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 2365 (2026-11-01)
+ * Validated: full, pass, 2392 terms through n = 2391 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            value a(n) is the Y‑coordinate of the quadratic Koch curve
  * Range:     u8 n <= 6311, u16 n <= 15625, u32 n <= 15625, u64 n <= 15625,
  *            u128 n <= 15625, big any n
- * Validated: standard, pass, 97 terms through n = 9733 (2026-11-03)
+ * Validated: full, pass, 15626 terms through n = 15625 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -13,7 +13,7 @@
  *            / 120 The sequence lists all distinct values of d...
  * Range:     u8 none, u16 none, u32 none, u64 n <= 20000, u128 n <= 20000,
  *            big any n
- * Validated: standard, pass, 61 terms through n = 9521 (2026-11-03)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

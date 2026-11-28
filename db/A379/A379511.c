@@ -8,7 +8,7 @@
  * Formula:   a(n) = floor(n*(2^(1/4)+2^(-1/4)))
  * Range:     u8 none, u16 none, u32 none, u64 n <= 10000, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 78 terms through n = 9984 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

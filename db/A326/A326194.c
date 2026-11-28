@@ -8,9 +8,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = 0 if gcd(n,σ(n)) = n * a(n) = 1 + a(gcd(n,σ(n)))
  *            otherwise * where σ(n) is the sum of divisors of n
- * Range:     u8 n <= 679, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
- *            u128 n <= 65537, big any n
- * Validated: standard, pass, 121 terms through n = 9627 (2026-11-01)
+ * Range:     u8 n <= 107, u16 n <= 17639, u32 n <= 65537, u64 n <= 65537,
+ *            u128 n <= 65537, big n <= 41091
+ * Validated: full, timeout, 41091 terms through n = 41091 (2026-11-20)
  * Helpers:   gcd
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

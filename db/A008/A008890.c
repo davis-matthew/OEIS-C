@@ -7,7 +7,7 @@
  * Formula:   a(n) = A001065(a(n-1)), a(0) = 168
  * Range:     u8 n <= 0, u16 n <= 11, u32 n <= 104, u64 n <= 175,
  *            u128 n <= 175, big any n
- * Validated: full, pass, 176 terms through n = 175 (2026-11-03)
+ * Validated: full, pass, 176 terms through n = 175 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

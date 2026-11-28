@@ -8,9 +8,9 @@
  *            1) if k=2r (even index) n = 3*2^r – 2 if k=2r+1 (odd index) Then
  *            a(n) = +1 when k is even or k==1, otherwise a(n) = –1. For all
  *            other n, a(n)=0
- * Range:     i8 n <= 511, i16 n <= 1025, i32 n <= 1025, i64 n <= 1025,
+ * Range:     i8 n <= 189, i16 n <= 1025, i32 n <= 1025, i64 n <= 1025,
  *            i128 n <= 1025, big any n
- * Validated: standard, pass, 122 terms through n = 971 (2026-11-01)
+ * Validated: full, pass, 1026 terms through n = 1025 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

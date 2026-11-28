@@ -12,7 +12,7 @@
  *            a(n) = T(i,j). The implementation avoids float...
  * Range:     u8 n <= 105, u16 n <= 562, u32 n <= 2558, u64 n <= 11175,
  *            u128 n <= 11324, big any n
- * Validated: standard, pass, 82 terms through n = 9733 (2026-11-03)
+ * Validated: full, pass, 11325 terms through n = 11324 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

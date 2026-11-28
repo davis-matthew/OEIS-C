@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   number of safe primes between squares of consecutive primes
- * Range:     u8 n <= 216, u16 n <= 10177, u32 n <= 10177, u64 n <= 10177,
- *            u128 n <= 10177, big any n
- * Validated: standard, pass, 100 terms through n = 8664 (2026-11-01)
+ * Range:     u8 n <= 216, u16 n <= 9220, u32 n <= 9081, u64 n <= 9154,
+ *            u128 n <= 9189, big n <= 9237
+ * Validated: full, timeout, 9237 terms through n = 9237 (2026-11-20)
  * Helpers:   build_primes_upto
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

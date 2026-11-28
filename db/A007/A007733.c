@@ -8,9 +8,9 @@
  * Formula:   a(n) = A002326((A000265(n) - 1)/2), where A000265(n) is the odd
  *            part of n, and A002326(m) is the multiplicative order of 2
  *            modulo (2m+1)
- * Range:     u8 n <= 268, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 256, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 100 terms through n = 968 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

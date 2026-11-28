@@ -9,7 +9,7 @@
  *            T(n,0) = 0 (n > 0) * T(n,k) = T(n,k-1) + T(n-1, n-k) (k > 0)
  * Range:     u8 n <= 32, u16 n <= 67, u32 n <= 138, u64 n <= 326,
  *            u128 n <= 795, big any n
- * Validated: standard, pass, 71 terms through n = 9969 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10010 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{i=0..n} (C(n,i) mod 2) * Fibonacci(2*i)
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 23, u64 n <= 46, u128 n <= 92,
  *            big any n
- * Validated: standard, pass, 47 terms through n = 943 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

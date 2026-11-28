@@ -9,9 +9,9 @@
  *            floor((sqrt(8n+1)-1)/2) and k = n - r*(r+1)/2. Then if 2*k ≤ r:
  *            a(n) = Lucas(2*k+1) else: a(n) = Σ_{t=0}^{2(r-k)}
  *            Lucas(2(r-k)-t+1) * C( (2*k-r)+(t)-1 , t )
- * Range:     u8 n <= 50, u16 n <= 164, u32 n <= 617, u64 n <= 1325,
+ * Range:     u8 n <= 50, u16 n <= 164, u32 n <= 551, u64 n <= 1325,
  *            u128 n <= 1325, big any n
- * Validated: standard, pass, 82 terms through n = 1295 (2026-11-01)
+ * Validated: full, pass, 1326 terms through n = 1325 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   not stated
  * Range:     u8 n <= 107, u16 n <= 1105, u32 n <= 1105, u64 n <= 1105,
  *            u128 n <= 1105, big any n
- * Validated: standard, pass, 80 terms through n = 1061 (2026-11-03)
+ * Validated: full, pass, 1105 terms through n = 1105 (2026-11-20)
  * Helpers:   isqrt_seq, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

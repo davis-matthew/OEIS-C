@@ -9,7 +9,7 @@
  *            growing prime sieve and a binary search over the prime list
  * Range:     u8 n <= 10000, u16 n <= 10000, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 121 terms through n = 9411 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -32,6 +32,14 @@ static void ensure_primes(size_t limit)
 {
     if (limit <= comp_size)
         return;
+
+    /* the primes up to sqrt(limit) must be known before the new range can
+     * be sieved with them; a first call with a large limit finds them first */
+    {
+        size_t r = 1;
+        while ((r + 1) * (r + 1) <= limit) ++r;
+        if (r > comp_size && r < limit) ensure_primes(r);
+    }
 
     /* extend the composite array */
     unsigned char *tmp = (unsigned char *)realloc(is_composite, limit + 1);

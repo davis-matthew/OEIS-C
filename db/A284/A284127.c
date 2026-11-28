@@ -10,7 +10,7 @@
  *            * P(m) = 2*P(m-1) + P(m-2) for m >= 2 * Offset: a(1) = 1
  * Range:     u8 n <= 28, u16 n <= 91, u32 n <= 351, u64 n <= 1326,
  *            u128 n <= 5151, big any n
- * Validated: standard, pass, 82 terms through n = 9757 (2026-11-03)
+ * Validated: full, pass, 11325 terms through n = 11325 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

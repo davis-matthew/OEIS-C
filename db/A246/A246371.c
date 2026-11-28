@@ -10,9 +10,9 @@
  *            = ∏ pk^ck (p_k is the k‑th prime). Then n is in the sequence iff
  *            n > ∏ p_{k-1}^ck. The function a(n) returns the nth term (offset
  *            1)
- * Range:     u8 n <= 37, u16 n <= 9999, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 37, u16 n <= 9572, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 86 terms through n = 9551 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

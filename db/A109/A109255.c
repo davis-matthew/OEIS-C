@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = (p^2 - 1)/12, where p is the nth prime congruent to 1
  *            (mod 4)
- * Range:     u8 none, u16 none, u32 n <= 3721, u64 n <= 10000,
+ * Range:     u8 none, u16 none, u32 n <= 3257, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 59 terms through n = 9996 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

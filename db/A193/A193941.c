@@ -8,7 +8,7 @@
  *            a(n)=a(n-1)+a(n-6) (generating function (1+x³)/(1−x−x⁶))
  * Range:     u8 n <= 23, u16 n <= 45, u32 n <= 89, u64 n <= 178,
  *            u128 n <= 355, big any n
- * Validated: standard, pass, 66 terms through n = 946 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

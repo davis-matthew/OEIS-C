@@ -11,9 +11,9 @@
  *            alternating sum: T(row, k) = Σ_{i=0}^{⌊k/row⌋} (-1)^i * C(6,i) *
  *            C(k+5-i·row,5). This function finds the row containing the
  *            n‑t...
- * Range:     u8 n <= 15, u16 n <= 304, u32 n <= 7400, u64 n <= 7400,
+ * Range:     u8 n <= 15, u16 n <= 129, u32 n <= 7400, u64 n <= 7400,
  *            u128 n <= 7400, big any n
- * Validated: standard, pass, 81 terms through n = 7285 (2026-11-01)
+ * Validated: full, pass, 7400 terms through n = 7400 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

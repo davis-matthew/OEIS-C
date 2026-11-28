@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = smallest prime p >= prime(n) such that p*prime(n)+2 is
  *            prime
- * Range:     u8 n <= 6, u16 n <= 50, u32 n <= 7061, u64 n <= 10000,
+ * Range:     u8 n <= 6, u16 n <= 50, u32 n <= 6537, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 72 terms through n = 9106 (2026-11-03)
+ * Validated: full, pass, 9999 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u128, is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

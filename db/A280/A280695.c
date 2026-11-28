@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   a(n) = n / A280694(n)
- * Range:     u8 n <= 255, u16 n <= 15127, u32 n <= 15127, u64 n <= 15127,
+ * Range:     u8 n <= 206, u16 n <= 15127, u32 n <= 15127, u64 n <= 15127,
  *            u128 n <= 15127, big any n
- * Validated: standard, pass, 118 terms through n = 9874 (2026-11-01)
+ * Validated: full, pass, 15127 terms through n = 15127 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

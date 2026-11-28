@@ -9,7 +9,7 @@
  * Formula:   a(n) = 15*a(n-3) - 70*a(n-6) + 120*a(n-9) - 64*a(n-12)
  * Range:     u8 none, u16 n <= 6, u32 n <= 25, u64 n <= 58, u128 n <= 122,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 205 (2026-11-03)
+ * Validated: full, pass, 210 terms through n = 210 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -69,8 +69,8 @@ seq_t a(idx_t n)
     if (n >= 1) {
         idx_t start = (computed < 1) ? 1 : computed + 1;
         if (start <= 21) {
-            if (n > 21) n = 21;  /* avoid out‑of‑bounds reading */
-            for (idx_t i = start; i <= n; ++i) buf[i] = init_val[i];
+            idx_t m = n > 21 ? 21 : n;  /* avoid out‑of‑bounds reading (n itself is kept) */
+            for (idx_t i = start; i <= m; ++i) buf[i] = init_val[i];
             if (n >= 21) start = 22;  /* next free position */
         }
     }

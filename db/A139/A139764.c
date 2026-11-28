@@ -6,9 +6,9 @@
  * Keywords:  nonn, nice
  * Formula:   a(n) = n if n is a Fibonacci number (1,2,3,5,…), * otherwise
  *            a(n) = a( n - (largest Fibonacci number < n) )
- * Range:     u8 n <= 376, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
+ * Range:     u8 n <= 232, u16 n <= 9999, u32 n <= 9999, u64 n <= 9999,
  *            u128 n <= 9999, big any n
- * Validated: standard, pass, 105 terms through n = 9572 (2026-11-01)
+ * Validated: full, pass, 9999 terms through n = 9999 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

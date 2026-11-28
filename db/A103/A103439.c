@@ -7,7 +7,7 @@
  * Formula:   a(n) = Σ_{i=0}^{n-1} Σ_{j=0}^{i} (i-j+1)^j (OEIS A103439)
  * Range:     u8 n <= 6, u16 n <= 11, u32 n <= 17, u64 n <= 28, u128 n <= 46,
  *            big any n
- * Validated: standard, pass, 43 terms through n = 583 (2026-11-03)
+ * Validated: full, pass, 601 terms through n = 600 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

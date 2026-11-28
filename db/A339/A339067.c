@@ -8,8 +8,8 @@
  * Formula:   T(n,k) = [x^n] t(x)^k where t(x) = Sum_{i>=1} A000081(i) x^i;
  *            flattened by rows, n -> (row r, column k)
  * Range:     u8 n <= 36, u16 n <= 93, u32 n <= 302, u64 n <= 1038,
- *            u128 n <= 3830, big any n
- * Validated: standard, pass, 82 terms through n = 9187 (2026-11-08)
+ *            u128 n <= 3830, big n <= 15013
+ * Validated: full, timeout, 15013 terms through n = 15013 (2026-11-20)
  * Helpers:   gcd_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

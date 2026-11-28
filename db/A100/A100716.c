@@ -5,9 +5,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  nonn
  * Formula:   not stated
- * Range:     u8 n <= 4, u16 n <= 179, u32 n <= 1000, u64 n <= 1000,
+ * Range:     u8 n <= 70, u16 n <= 1000, u32 n <= 1000, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 75 terms through n = 961 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -46,7 +46,12 @@ static void generate_next_prime(void)
             last_prime = nextprime_cand;
             /* compute p^p */
             seq_t power = 1;
-            for (idx_t i = 0; i < last_prime; ++i) power *= last_prime;
+            /* a power that overflows seq_t is stored as 0 ("never divides"):
+               its wrapped value would give false hits at the fixed widths */
+            for (idx_t i = 0; i < last_prime && power != 0; ++i) {
+                seq_t next = power * (seq_t)last_prime;
+                power = (next / (seq_t)last_prime == power) ? next : (seq_t)0;
+            }
 
             /* enlarge prime power array if necessary */
             if (prime_pw_len == prime_pw_cap) {
@@ -71,9 +76,13 @@ static void ensure_cached(idx_t n)
     }
 
     while (seq_len < n) {
+        /* the prime powers up to the candidate, as a call in order has */
+        while (last_prime < next_candidate) {
+            generate_next_prime();
+        }
         bool divisible = false;
         for (idx_t i = 0; i < prime_pw_len; ++i) {
-            if (next_candidate % prime_pw_buf[i] == 0) {
+            if (prime_pw_buf[i] != 0 && next_candidate % prime_pw_buf[i] == 0) {
                 divisible = true;
                 break;
             }

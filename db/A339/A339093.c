@@ -11,7 +11,7 @@
  *            seed. Both cumulative sums only grow, so once both e...
  * Range:     u8 n <= 185, u16 n <= 17733, u32 n <= 17733, u64 n <= 17733,
  *            u128 n <= 17733, big any n
- * Validated: standard, pass, 85 terms through n = 9764 (2026-11-08)
+ * Validated: full, pass, 17733 terms through n = 17733 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

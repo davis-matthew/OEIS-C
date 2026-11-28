@@ -7,8 +7,8 @@
  * Formula:   a(n) = nth number whose sum of squares of its decimal digits is
  *            a perfect square
  * Range:     u8 n <= 8, u16 n <= 2523, u32 n <= 10000, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 75 terms through n = 9689 (2026-11-01)
+ *            u128 n <= 10000, big n <= 3610
+ * Validated: full, timeout, 3610 terms through n = 3610 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

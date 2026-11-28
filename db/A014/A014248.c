@@ -9,9 +9,9 @@
  *            floor(n*(sqrt(2)+sqrt(3))/(sqrt(2)+sqrt(3)-1)) (B(n) is the
  *            Beatty sequence for alpha = sqrt(2)+sqrt(3); C(n) is the
  *            complementary Beatty sequence for beta = alpha/(alpha-1).)
- * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 2360, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 82 terms through n = 9730 (2026-11-03)
+ * Range:     u8 n <= 3, u16 n <= 9, u32 n <= 172, u64 n <= 10000,
+ *            u128 n <= 10000, big n <= 8526
+ * Validated: full, timeout, 8526 terms through n = 8526 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

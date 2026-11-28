@@ -12,7 +12,7 @@
  *            prime exponents
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 11, u64 n <= 16, u128 n <= 24,
  *            big any n
- * Validated: standard, pass, 37 terms through n = 122 (2026-11-01)
+ * Validated: full, pass, 131 terms through n = 130 (2026-11-20)
  * Helpers:   ipow_i64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            A256450(A273663(n)) (index of n in A273670)
  * Range:     u8 n <= 119, u16 n <= 5039, u32 n <= 5039, u64 n <= 5039,
  *            u128 n <= 5039, big any n
- * Validated: standard, pass, 105 terms through n = 4783 (2026-11-08)
+ * Validated: full, pass, 5040 terms through n = 5039 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

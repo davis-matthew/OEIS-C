@@ -9,7 +9,7 @@
  *            3 or 4 (Lagrange's theorem)
  * Range:     u8 n <= 16, u16 n <= 31, u32 n <= 62, u64 n <= 121,
  *            u128 n <= 121, big any n
- * Validated: standard, pass, 67 terms through n = 116 (2026-11-03)
+ * Validated: full, pass, 122 terms through n = 121 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

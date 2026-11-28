@@ -7,7 +7,7 @@
  * Formula:   a(n) = coefficient of x^n in ∏_{i≥1, j≥1} (1 + x^(i*prime(j)))
  * Range:     u8 n <= 27, u16 n <= 65, u32 n <= 179, u64 n <= 542,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 69 terms through n = 997 (2026-11-03)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

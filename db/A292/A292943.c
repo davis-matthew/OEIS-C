@@ -9,7 +9,7 @@
  * Formula:   a(1) = 0; a(n) = 2*a(A252463(n)) + [n == 3 (mod 6)] for n > 1
  * Range:     u8 n <= 28, u16 n <= 60, u32 n <= 138, u64 n <= 316,
  *            u128 n <= 732, big any n
- * Validated: standard, pass, 98 terms through n = 1937 (2026-11-08)
+ * Validated: full, pass, 2048 terms through n = 2048 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

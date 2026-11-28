@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = A000120(A263273(n)); A263273(n) = base-3 reversal of n
  *            (trailing zeros kept in place), a(0) = 0
- * Range:     u8 n <= 1000, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 244, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 145 terms through n = 9696 (2026-11-07)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

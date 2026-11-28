@@ -10,7 +10,7 @@
  *            integers are listed in increasing order. a(1) = 3, a(2) = 8287,
  * Range:     u8 n <= 1, u16 n <= 1, u32 n <= 2, u64 n <= 3, u128 n <= 3,
  *            big any n
- * Validated: standard, pass, 22 terms through n = 32 (2026-11-03)
+ * Validated: full, pass, 32 terms through n = 32 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

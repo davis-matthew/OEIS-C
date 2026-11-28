@@ -12,7 +12,7 @@
  *            a(3)=T(2,2), etc
  * Range:     u8 n <= 17, u16 n <= 37, u32 n <= 82, u64 n <= 212,
  *            u128 n <= 596, big any n
- * Validated: standard, pass, 71 terms through n = 9934 (2026-11-03)
+ * Validated: full, pass, 10011 terms through n = 10011 (2026-11-24)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
@@ -49,8 +49,11 @@ static void ensure_computed(idx_t r)
         if (!dp[i]) return;
         for (idx_t k = 1; k <= i; ++k) {
             seq_t total = (seq_t)0;
-            seq_t coeff_base = fact[i - 1];
+            /* coef = (i-1)!/(i-m)! kept as a running product, exact mod 2^w
+               (the old code divided wrapped factorials: SIGFPE at u64) */
+            seq_t coef = (seq_t)1;
             for (idx_t m = 1; m <= i; ++m) {
+                if (m >= 2) coef *= (seq_t)(i - m + 1);
                 if (m % k == 0) continue;
                 idx_t left_n = i - m;
                 seq_t left_val;
@@ -59,8 +62,7 @@ static void ensure_computed(idx_t r)
                 else
                     left_val = dp[left_n][k];
 
-                seq_t coef = coeff_base / fact[left_n];
-                total += left_val * coef;
+total += left_val * coef;
             }
             dp[i][k] = total;
         }

@@ -7,9 +7,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = Sum_{k=1..A003817(n)} [A048720(A065621(n),k) == n*k];
  *            computed by direct count
- * Range:     u8 n <= 16, u16 n <= 580, u32 n <= 16383, u64 n <= 16383,
+ * Range:     u8 n <= 16, u16 n <= 256, u32 n <= 16383, u64 n <= 16383,
  *            u128 n <= 16383, big any n
- * Validated: standard, pass, 115 terms through n = 9499 (2026-11-10)
+ * Validated: full, pass, 16383 terms through n = 16383 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

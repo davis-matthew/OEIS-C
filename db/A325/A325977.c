@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = (1/2)*(A034448(n)+A048250(n)-2*n)
- * Range:     i8 n <= 83, i16 n <= 16384, i32 n <= 16384, i64 n <= 16384,
+ * Range:     i8 n <= 83, i16 n <= 13649, i32 n <= 16384, i64 n <= 16384,
  *            i128 n <= 16384, big any n
- * Validated: standard, pass, 108 terms through n = 9822 (2026-11-01)
+ * Validated: full, pass, 16384 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

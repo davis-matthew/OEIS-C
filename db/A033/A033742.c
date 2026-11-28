@@ -7,8 +7,8 @@
  * Formula:   a(n) = coefficient of q^n in ∏_{d|30} θ₃(q^d) where θ₃(q) = 1 +
  *            2∑_{k≥1} q^{k²} The divisors of 30 are 1,2,3,5,6,10,15,30
  * Range:     u8 n <= 23, u16 n <= 143, u32 n <= 5519, u64 n <= 10000,
- *            u128 n <= 10000, big any n
- * Validated: standard, pass, 62 terms through n = 9451 (2026-11-03)
+ *            u128 n <= 10000, big n <= 8047
+ * Validated: full, timeout, 8048 terms through n = 8047 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

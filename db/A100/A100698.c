@@ -7,7 +7,7 @@
  * Formula:   a(n) = the n-th prime of the form k^3 - k + 1 (OEIS A100698)
  * Range:     u8 n <= 3, u16 n <= 16, u32 n <= 317, u64 n <= 1000,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 53 terms through n = 854 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

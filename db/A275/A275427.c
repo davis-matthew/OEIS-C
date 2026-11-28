@@ -10,7 +10,7 @@
  *            x³/6 + x⁹/9!)
  * Range:     u8 n <= 7, u16 n <= 9, u32 n <= 18, u64 n <= 29, u128 n <= 49,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 584 (2026-11-03)
+ * Validated: full, pass, 618 terms through n = 617 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

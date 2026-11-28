@@ -10,7 +10,7 @@
  *            terms and sieving the values seen
  * Range:     u8 n <= 50, u16 n <= 366, u32 n <= 366, u64 n <= 366,
  *            u128 n <= 366, big any n
- * Validated: standard, pass, 87 terms through n = 358 (2026-11-10)
+ * Validated: full, pass, 366 terms through n = 366 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

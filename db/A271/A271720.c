@@ -10,9 +10,9 @@
  * Formula:   b(1)=n, b(2)=13, b(m) = A020639(b(m-2)) + A006530(b(m-1)); a(n)
  *            = number of terms before the first of the trailing run of 4s
  *            (simulation)
- * Range:     u8 n <= 1354, u16 n <= 65536, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 250, u16 n <= 65535, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 94 terms through n = 9539 (2026-11-07)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            (digit k = n mod (k+1) after successive division)
  * Range:     u8 n <= 16, u16 n <= 69, u32 n <= 476, u64 n <= 9958,
  *            u128 n <= 10080, big any n
- * Validated: standard, pass, 82 terms through n = 9882 (2026-11-01)
+ * Validated: full, pass, 10081 terms through n = 10080 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -6,9 +6,9 @@
  * Offset:    1    (a(1) is the first term)
  * Keywords:  sign
  * Formula:   a(n) = A003415(n) - A001065(n)
- * Range:     i8 n <= 12, i16 n <= 698, i32 n <= 65536, i64 n <= 65537,
+ * Range:     i8 n <= 12, i16 n <= 190, i32 n <= 46348, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 88 terms through n = 9819 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

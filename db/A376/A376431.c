@@ -7,7 +7,7 @@
  * Formula:   a(n) = least odd prime divisor of prime(n)^prime(n)-1
  * Range:     u8 n <= 6, u16 n <= 6542, u32 n <= 6542, u64 n <= 6542,
  *            u128 n <= 6542, big any n
- * Validated: standard, pass, 92 terms through n = 6237 (2026-11-01)
+ * Validated: full, pass, 6542 terms through n = 6542 (2026-11-20)
  * Helpers:   next_prime, powmod_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

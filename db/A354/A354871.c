@@ -6,9 +6,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = gcd(A056239(n), A258851(n)); A056239(n) = Sum_{p^e||n}
  *            e*pi(p), A258851(n) = Sum_{p^e||n} e*pi(p)*n/p. a(1) = 0
- * Range:     u8 n <= 1617, u16 n <= 65537, u32 n <= 65537, u64 n <= 65537,
+ * Range:     u8 n <= 125, u16 n <= 11519, u32 n <= 65537, u64 n <= 65537,
  *            u128 n <= 65537, big any n
- * Validated: standard, pass, 116 terms through n = 9076 (2026-11-10)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   prime_pi
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

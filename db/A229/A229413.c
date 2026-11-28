@@ -12,7 +12,7 @@
  *            of size m. The required value is a(n) = dp[3n]
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 5, u64 n <= 8, u128 n <= 14,
  *            big any n
- * Validated: standard, pass, 30 terms through n = 141 (2026-11-03)
+ * Validated: full, pass, 151 terms through n = 150 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

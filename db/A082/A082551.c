@@ -8,9 +8,9 @@
  * Formula:   a(n) = sign(sigma(n) - n) where sigma(n) is the sum of all
  *            divisors of n. * This is equivalent to a(n) = sign(sigma(n) -
  *            2*n)
- * Range:     i8 n <= 232, i16 n <= 65536, i32 n <= 65537, i64 n <= 65537,
+ * Range:     i8 n <= 130, i16 n <= 18479, i32 n <= 65537, i64 n <= 65537,
  *            i128 n <= 65537, big any n
- * Validated: standard, pass, 89 terms through n = 9645 (2026-11-01)
+ * Validated: full, pass, 65537 terms through n = 65537 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

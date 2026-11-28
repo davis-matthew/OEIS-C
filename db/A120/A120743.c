@@ -7,7 +7,7 @@
  * Formula:   not stated
  * Range:     i8 n <= 4, i16 n <= 9, i32 n <= 19, i64 n <= 37, i128 n <= 77,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 97 (2026-11-03)
+ * Validated: full, pass, 100 terms through n = 100 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

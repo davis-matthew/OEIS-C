@@ -12,7 +12,7 @@
  *            = 4*floor(n/3) + (n%3) + 1
  * Range:     i8 n <= 12287, i16 n <= 12287, i32 n <= 12287, i64 n <= 12287,
  *            i128 n <= 12287, big any n
- * Validated: standard, pass, 92 terms through n = 9863 (2026-11-08)
+ * Validated: full, pass, 12288 terms through n = 12287 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

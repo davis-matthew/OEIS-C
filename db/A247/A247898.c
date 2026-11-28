@@ -7,9 +7,9 @@
  * Formula:   a(n) = A247678(n+1) - A247678(n), where A247678 lists the odd
  *            composites == 4 (mod 9), i.e. composites of the form 18*m+13;
  *            found by a linear scan
- * Range:     u8 n <= 5, u16 n <= 2548, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 5, u16 n <= 2547, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 97 terms through n = 8457 (2026-11-07)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_seq
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

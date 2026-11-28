@@ -8,7 +8,7 @@
  * Formula:   a(n) = 1095-2^(n-2)*33885+4^(n-2)*(15876*n^2-69930*n+118080)
  * Range:     u8 n <= 1, u16 n <= 2, u32 n <= 8, u64 n <= 22, u128 n <= 53,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 998 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

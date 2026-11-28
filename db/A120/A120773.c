@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2^(n^2) - 3^n
  * Range:     i8 n <= 2, i16 n <= 3, i32 n <= 5, i64 n <= 7, i128 n <= 11,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 35 (2026-11-01)
+ * Validated: full, pass, 36 terms through n = 35 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

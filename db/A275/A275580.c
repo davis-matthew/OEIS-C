@@ -5,9 +5,9 @@
  * Offset:    0    (a(0) is the first term)
  * Keywords:  easy, nonn, changed
  * Formula:   a(0) = 1; a(n) = a(n‑1) + floor(sqrt( Sum_{i=0}^{n‑1} a(i) ))
- * Range:     u8 n <= 7, u16 n <= 37, u32 n <= 51, u64 n <= 10000,
+ * Range:     u8 n <= 7, u16 n <= 37, u32 n <= 625, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 68 terms through n = 9251 (2026-11-03)
+ * Validated: full, pass, 10001 terms through n = 10000 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -10,7 +10,7 @@
  *            a(2)=T(2,1)=3, a(3)=T(2,2)=1, …
  * Range:     u8 n <= 17, u16 n <= 59, u32 n <= 179, u64 n <= 644,
  *            u128 n <= 1275, big any n
- * Validated: standard, pass, 74 terms through n = 1158 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

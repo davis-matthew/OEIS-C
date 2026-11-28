@@ -10,7 +10,7 @@
  *            rev(p)
  * Range:     u8 none, u16 none, u32 n <= 13, u64 n <= 10000, u128 n <= 10000,
  *            big any n
- * Validated: standard, pass, 44 terms through n = 9697 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, is_prime, is_prime_u64, mem, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

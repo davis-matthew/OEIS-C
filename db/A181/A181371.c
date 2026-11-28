@@ -11,7 +11,7 @@
  *            triangle is read row‑by‑row and flattened
  * Range:     u8 n <= 11, u16 n <= 36, u32 n <= 132, u64 n <= 465,
  *            u128 n <= 1770, big any n
- * Validated: standard, pass, 66 terms through n = 9287 (2026-11-03)
+ * Validated: full, pass, 10201 terms through n = 10200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -12,7 +12,7 @@
  *            otherwise : let r = n – 16; L = 4 + r/9, d = r%9 +...
  * Range:     u8 n <= 8, u16 n <= 29, u32 n <= 72, u64 n <= 160, u128 n <= 333,
  *            big any n
- * Validated: standard, pass, 58 terms through n = 982 (2026-11-01)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

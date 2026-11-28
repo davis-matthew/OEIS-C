@@ -11,7 +11,7 @@
  *            5633, 9477, 13245, 20281, 27573, 43177, 62025, 98157
  * Range:     u8 none, u16 n <= 13, u32 n <= 39, u64 n <= 93, u128 n <= 200,
  *            big any n
- * Validated: standard, pass, 46 terms through n = 176 (2026-11-03)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

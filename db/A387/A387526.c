@@ -10,9 +10,9 @@
  *            value of the substring, replace it in k, and check if the
  *            resulting number is prime. The first n numbers satisfying this
  *            property are stored in a static array for fast futur...
- * Range:     u8 n <= 27, u16 n <= 2575, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 27, u16 n <= 2082, u32 n <= 10000, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 73 terms through n = 9850 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

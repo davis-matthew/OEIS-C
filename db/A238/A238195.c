@@ -12,7 +12,7 @@
  *            k*(k-1)/2 ≥ pos l = pos - (k-1)*(k-2)/2 Let d = gcd(...
  * Range:     i8 n <= 4, i16 n <= 11, i32 n <= 37, i64 n <= 106, i128 n <= 326,
  *            big any n
- * Validated: standard, pass, 52 terms through n = 4944 (2026-11-01)
+ * Validated: full, pass, 4950 terms through n = 4951 (2026-11-20)
  * Helpers:   ipow_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

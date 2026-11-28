@@ -8,9 +8,9 @@
  *            Computed as a(n) = A046523(A028387(n)) where A028387(n) = n +
  *            (n+1)^2 A046523(m) = minimal integer having the same multiset of
  *            exponents as m
- * Range:     u8 n <= 14, u16 n <= 269, u32 n <= 5000, u64 n <= 5000,
+ * Range:     u8 n <= 14, u16 n <= 254, u32 n <= 5000, u64 n <= 5000,
  *            u128 n <= 5000, big any n
- * Validated: standard, pass, 135 terms through n = 4966 (2026-11-01)
+ * Validated: full, pass, 5001 terms through n = 5000 (2026-11-20)
  * Helpers:   factor_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

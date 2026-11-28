@@ -9,9 +9,9 @@
  * Formula:   a(n) = (n-1) - 2 * f * cnt_f where f = frequency of a(n-1) among
  *            the first n-1 terms, cnt_f = number of distinct terms that have
  *            frequency f
- * Range:     i8 n <= 171, i16 n <= 7132, i32 n <= 7132, i64 n <= 10000,
- *            i128 n <= 751, big any n
- * Validated: standard, pass, 88 terms through n = 9840 (2026-11-03)
+ * Range:     i8 n <= 171, i16 n <= 5272, i32 n <= 5272, i64 n <= 10000,
+ *            i128 n <= 171, big any n
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

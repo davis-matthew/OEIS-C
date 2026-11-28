@@ -8,7 +8,7 @@
  *            (block number), and k = n - (m-1)*m/2 (offset within the block)
  * Range:     u8 n <= 8255, u16 n <= 11475, u32 n <= 11475, u64 n <= 11475,
  *            u128 n <= 11475, big any n
- * Validated: standard, pass, 103 terms through n = 9408 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

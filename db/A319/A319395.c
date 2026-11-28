@@ -8,9 +8,9 @@
  * Formula:   a(n) = number of unordered pairs of positive Fibonacci numbers
  *            whose sum is n (count the solutions to n = f + g with f,g ∈
  *            {1,2,3,5,8,…}, f ≤ g)
- * Range:     u8 n <= 1582, u16 n <= 17711, u32 n <= 17711, u64 n <= 17711,
+ * Range:     u8 n <= 246, u16 n <= 17711, u32 n <= 17711, u64 n <= 17711,
  *            u128 n <= 17711, big any n
- * Validated: standard, pass, 103 terms through n = 9698 (2026-11-03)
+ * Validated: full, pass, 17712 terms through n = 17711 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

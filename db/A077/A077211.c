@@ -7,7 +7,7 @@
  * Formula:   a(1) = 1; a(n+1) = (floor(sqrt(n * a(n))) + 1)²
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 12, u64 n <= 20, u128 n <= 34,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 429 (2026-11-03)
+ * Validated: full, pass, 450 terms through n = 450 (2026-11-20)
  * Helpers:   ipow_i32, mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,9 +8,9 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = least b ∈ {2,…,10} such that the base‑b expansion of n,
  *            interpreted as a decimal integer, is prime; a(n) = 0 if none
- * Range:     u8 n <= 8, u16 n <= 46, u32 n <= 10000, u64 n <= 10000,
+ * Range:     u8 n <= 8, u16 n <= 46, u32 n <= 1032, u64 n <= 10000,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 111 terms through n = 9487 (2026-11-03)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   is_prime_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

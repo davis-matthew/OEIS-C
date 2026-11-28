@@ -7,9 +7,9 @@
  * Formula:   a(n) = A126760(n) + A323881(n), where A323881 is the Dirichlet
  *            inverse g of A126760 = f: g(1)=1, g(n) = -Sum_{d|n, d>1}
  *            f(d)*g(n/d). Computed over the divisors of n
- * Range:     u8 n <= 594, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
+ * Range:     u8 n <= 517, u16 n <= 20000, u32 n <= 20000, u64 n <= 20000,
  *            u128 n <= 20000, big any n
- * Validated: standard, pass, 121 terms through n = 9402 (2026-11-08)
+ * Validated: full, pass, 20000 terms through n = 20000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -8,7 +8,7 @@
  * Formula:   a(n) = Catalan(n) * (2^(n+1)+(-1)^n) / 3
  * Range:     u8 n <= 4, u16 n <= 7, u32 n <= 13, u64 n <= 24, u128 n <= 45,
  *            big any n
- * Validated: standard, pass, 41 terms through n = 1071 (2026-11-01)
+ * Validated: full, pass, 1113 terms through n = 1112 (2026-11-20)
  * Helpers:   catalan, pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

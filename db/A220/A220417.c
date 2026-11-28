@@ -10,7 +10,7 @@
  *            i increasing)
  * Range:     i8 n <= 30, i16 n <= 58, i32 n <= 141, i64 n <= 386,
  *            i128 n <= 1091, big any n
- * Validated: standard, pass, 82 terms through n = 2669 (2026-11-01)
+ * Validated: full, pass, 2926 terms through n = 2926 (2026-11-20)
  * Helpers:   ipow, isqrt
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

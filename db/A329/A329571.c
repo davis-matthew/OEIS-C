@@ -10,7 +10,7 @@
  *            A329570(n) and a(n) = A003418(P))
  * Range:     u8 n <= 6, u16 n <= 12, u32 n <= 22, u64 n <= 46, u128 n <= 88,
  *            big any n
- * Validated: standard, pass, 60 terms through n = 2183 (2026-11-03)
+ * Validated: full, pass, 2308 terms through n = 2308 (2026-11-20)
  * Helpers:   build_primes_upto, factor_u64, ipow, is_prime_u128, is_prime_u64, next_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

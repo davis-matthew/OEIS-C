@@ -9,7 +9,7 @@
  *            (number of preferential arrangements)
  * Range:     u8 n <= 5, u16 n <= 7, u32 n <= 12, u64 n <= 19, u128 n <= 31,
  *            big any n
- * Validated: standard, pass, 36 terms through n = 396 (2026-11-03)
+ * Validated: full, pass, 426 terms through n = 425 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

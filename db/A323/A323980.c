@@ -8,7 +8,7 @@
  * Formula:   a(n) = coefficient of q^n in (1-q)^36*(1-q^3)^8*(1-q^6)^2
  * Range:     i8 n <= 1, i16 n <= 3, i32 n <= 12, i64 n <= 72, i128 n <= 72,
  *            big any n
- * Validated: full, pass, 73 terms through n = 72 (2026-11-02)
+ * Validated: full, pass, 73 terms through n = 72 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

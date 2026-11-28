@@ -11,7 +11,7 @@
  *            cycle type lambda induces on {0,1}^n: k*c...
  * Range:     u8 n <= 2, u16 n <= 3, u32 n <= 3, u64 n <= 4, u128 n <= 5,
  *            big any n
- * Validated: standard, pass, 8 terms through n = 8 (2026-11-01)
+ * Validated: full, pass, 8 terms through n = 8 (2026-11-20)
  * Helpers:   gcd_u64, ipow_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

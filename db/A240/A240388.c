@@ -7,9 +7,9 @@
  * Keywords:  nonn, look, easy
  * Formula:   a(n) = A002487(3*n) / 2 (Stern's diatomic sequence at 3n,
  *            halved)
- * Range:     u8 n <= 3525, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
+ * Range:     u8 n <= 1584, u16 n <= 16384, u32 n <= 16384, u64 n <= 16384,
  *            u128 n <= 16384, big any n
- * Validated: standard, pass, 145 terms through n = 8382 (2026-11-01)
+ * Validated: full, pass, 16385 terms through n = 16384 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -7,7 +7,7 @@
  * Formula:   a(n) = 2 * (2*n + 2) ^ floor((n-1)/2)
  * Range:     u8 n <= 4, u16 n <= 8, u32 n <= 14, u64 n <= 24, u128 n <= 40,
  *            big any n
- * Validated: standard, pass, 40 terms through n = 622 (2026-11-01)
+ * Validated: full, pass, 641 terms through n = 640 (2026-11-20)
  * Helpers:   ipow
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

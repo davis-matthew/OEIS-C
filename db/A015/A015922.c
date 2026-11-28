@@ -7,7 +7,7 @@
  * Formula:   a(n) = the nth positive integer k such that 2^k == 8 (mod k)
  * Range:     u8 n <= 30, u16 n <= 2554, u32 n <= 29055, u64 n <= 29055,
  *            u128 n <= 29055, big any n
- * Validated: standard, pass, 72 terms through n = 9830 (2026-11-01)
+ * Validated: full, pass, 29055 terms through n = 29055 (2026-11-20)
  * Helpers:   powmod
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

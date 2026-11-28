@@ -8,9 +8,9 @@
  * Formula:   T(n,k) = A000069^{-1}( A341288(A000069(n), A000069(k)) ), where
  *            A000069^{-1}(m) = floor(m/2)+1; the array is read by
  *            antidiagonals
- * Range:     u8 n <= 8384, u16 n <= 8385, u32 n <= 8385, u64 n <= 8385,
+ * Range:     u8 n <= 8256, u16 n <= 8385, u32 n <= 8385, u64 n <= 8385,
  *            u128 n <= 8385, big any n
- * Validated: standard, pass, 94 terms through n = 8302 (2026-11-10)
+ * Validated: full, pass, 8385 terms through n = 8385 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

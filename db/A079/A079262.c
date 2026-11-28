@@ -11,7 +11,7 @@
  *            calls (in any order) are fast
  * Range:     u8 n <= 16, u16 n <= 24, u32 n <= 40, u64 n <= 72, u128 n <= 136,
  *            big any n
- * Validated: standard, pass, 56 terms through n = 205 (2026-11-03)
+ * Validated: full, pass, 208 terms through n = 207 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

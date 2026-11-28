@@ -10,9 +10,9 @@
  *            is obtained by reading the array “A(n,k)” * by ascending
  *            antidiagonals – for each d = n + k the entries * are taken in
  *            the order (d,0),(d‑1,1),…,(0,d)
- * Range:     i8 n <= 5355, i16 n <= 11475, i32 n <= 11475, i64 n <= 11475,
+ * Range:     i8 n <= 5252, i16 n <= 11475, i32 n <= 11475, i64 n <= 11475,
  *            i128 n <= 11475, big any n
- * Validated: standard, pass, 94 terms through n = 9677 (2026-11-01)
+ * Validated: full, pass, 11476 terms through n = 11475 (2026-11-20)
  * Helpers:   gcd, reverse_digits_idx
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

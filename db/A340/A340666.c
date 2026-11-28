@@ -11,7 +11,7 @@
  *            A340666
  * Range:     u8 n <= 39, u16 n <= 81, u32 n <= 197, u64 n <= 472,
  *            u128 n <= 1191, big any n
- * Validated: standard, pass, 94 terms through n = 9689 (2026-11-01)
+ * Validated: full, pass, 20301 terms through n = 20300 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

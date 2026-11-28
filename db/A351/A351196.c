@@ -7,7 +7,7 @@
  * Formula:   a(n) = Sum_{p | n, p prime} p^8
  * Range:     u8 n <= 1, u16 n <= 4, u32 n <= 16, u64 n <= 256,
  *            u128 n <= 10000, big any n
- * Validated: standard, pass, 48 terms through n = 9579 (2026-11-01)
+ * Validated: full, pass, 10000 terms through n = 10000 (2026-11-20)
  * Helpers:   build_primes_upto, ipow, ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

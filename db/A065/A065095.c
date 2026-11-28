@@ -9,7 +9,7 @@
  *            (ceil(x) = (x + k – 1)/k when dividing by k)
  * Range:     u8 n <= 15, u16 n <= 46, u32 n <= 155, u64 n <= 563,
  *            u128 n <= 1000, big any n
- * Validated: standard, pass, 61 terms through n = 931 (2026-11-03)
+ * Validated: full, pass, 1000 terms through n = 1000 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

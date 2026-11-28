@@ -10,7 +10,7 @@
  *            = 2^(2q+1) + 2^q
  * Range:     u8 n <= 11, u16 n <= 23, u32 n <= 47, u64 n <= 95, u128 n <= 113,
  *            big any n
- * Validated: standard, pass, 54 terms through n = 111 (2026-11-01)
+ * Validated: full, pass, 114 terms through n = 113 (2026-11-20)
  * Helpers:   pow2
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

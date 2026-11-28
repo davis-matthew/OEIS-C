@@ -8,7 +8,7 @@
  * Formula:   a(n) = is_prime(n) + is_even(n)
  * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
  *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 117 terms through n = 8534 (2026-11-01)
+ * Validated: full, pass, 100001 terms through n = 100000 (2026-11-20)
  * Helpers:   is_prime
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

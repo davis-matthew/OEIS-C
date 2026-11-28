@@ -11,7 +11,7 @@
  *            each term are treated as decimal digits
  * Range:     u8 n <= 1, u16 n <= 3, u32 n <= 7, u64 n <= 254, u128 n <= 254,
  *            big any n
- * Validated: standard, pass, 34 terms through n = 253 (2026-11-03)
+ * Validated: full, pass, 255 terms through n = 254 (2026-11-20)
  * Helpers:   mem, num_digits, num_digits_u32_to_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

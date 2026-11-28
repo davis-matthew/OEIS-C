@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of solutions to n = x^2 + y^2 + (3z^2 - z)/2 with
  *            x,y,z ≥ 0
- * Range:     u8 n <= 63, u16 n <= 8983, u32 n <= 50000, u64 n <= 50000,
- *            u128 n <= 50000, big any n
- * Validated: standard, pass, 117 terms through n = 8983 (2026-11-01)
+ * Range:     u8 n <= 63, u16 n <= 16383, u32 n <= 50000, u64 n <= 50000,
+ *            u128 n <= 50000, big n <= 17963
+ * Validated: full, timeout, 17964 terms through n = 17963 (2026-11-20)
  * Helpers:   ipow_i32
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

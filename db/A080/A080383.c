@@ -7,9 +7,9 @@
  * Keywords:  nonn
  * Formula:   a(n) = number of j (0 ≤ j ≤ n) such that C(n,⌊n/2⌋) is divisible
  *            by C(n,j)
- * Range:     u8 n <= 100000, u16 n <= 100000, u32 n <= 100000,
- *            u64 n <= 100000, u128 n <= 100000, big any n
- * Validated: standard, pass, 118 terms through n = 8895 (2026-11-01)
+ * Range:     u8 n <= 54393, u16 n <= 54677, u32 n <= 54390, u64 n <= 53719,
+ *            u128 n <= 53716, big n <= 54186
+ * Validated: full, timeout, 54187 terms through n = 54186 (2026-11-20)
  * Helpers:   build_primes, build_spf
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

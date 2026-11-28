@@ -10,7 +10,7 @@
  *            2n – a with inclusion–exclusion on bounded compositions
  * Range:     u8 n <= 7, u16 n <= 14, u32 n <= 30, u64 n <= 61, u128 n <= 124,
  *            big any n
- * Validated: standard, pass, 48 terms through n = 200 (2026-11-01)
+ * Validated: full, pass, 200 terms through n = 200 (2026-11-20)
  * Helpers:   binomial
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

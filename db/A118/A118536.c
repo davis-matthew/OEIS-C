@@ -8,7 +8,7 @@
  * Formula:   a(1)=1; a(n)=reverse(a(n-1))+36 for n>1
  * Range:     u8 n <= 3, u16 n <= 25, u32 n <= 500, u64 n <= 500,
  *            u128 n <= 500, big any n
- * Validated: standard, pass, 58 terms through n = 462 (2026-11-03)
+ * Validated: full, pass, 500 terms through n = 500 (2026-11-20)
  * Helpers:   mem, reverse_digits
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

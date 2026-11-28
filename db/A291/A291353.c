@@ -7,7 +7,7 @@
  * Keywords:  nonn, base
  * Formula:   a(n) = 9*(10^(44*n)-1)/89
  * Range:     u8 none, u16 none, u32 none, u64 none, u128 none, big any n
- * Validated: standard, pass, 18 terms through n = 22 (2026-11-01)
+ * Validated: full, pass, 22 terms through n = 22 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

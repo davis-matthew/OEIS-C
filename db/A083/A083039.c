@@ -7,7 +7,7 @@
  * Formula:   a(n) = 1 + [2|n] + [3|n] (number of divisors of n that are ≤ 3)
  * Range:     u8 n <= 12000, u16 n <= 12000, u32 n <= 12000, u64 n <= 12000,
  *            u128 n <= 12000, big any n
- * Validated: standard, pass, 106 terms through n = 9474 (2026-11-01)
+ * Validated: full, pass, 12000 terms through n = 12000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

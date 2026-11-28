@@ -9,7 +9,7 @@
  *            values: a(0)=0, a(1)=1, a(2)=1, a(3)=2, a(4)=5, a(5)=12, a(6)=25
  * Range:     u8 n <= 9, u16 n <= 19, u32 n <= 40, u64 n <= 85, u128 n <= 175,
  *            big any n
- * Validated: standard, pass, 53 terms through n = 903 (2026-11-01)
+ * Validated: full, pass, 1001 terms through n = 1000 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

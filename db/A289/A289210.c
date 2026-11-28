@@ -9,7 +9,7 @@
  *            E6(q)=1−504∑_{m≥1}σ₅(m)q^m
  * Range:     i8 n <= 0, i16 n <= 1, i32 n <= 3, i64 n <= 7, i128 n <= 14,
  *            big any n
- * Validated: standard, pass, 28 terms through n = 417 (2026-11-03)
+ * Validated: full, pass, 421 terms through n = 420 (2026-11-20)
  * Helpers:   mem
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

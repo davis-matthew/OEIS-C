@@ -8,7 +8,7 @@
  *            tracking A248227 incrementally with a running tail sum of 1/h^4
  * Range:     u8 n <= 79, u16 n <= 300, u32 n <= 300, u64 n <= 300,
  *            u128 n <= 300, big any n
- * Validated: standard, pass, 74 terms through n = 252 (2026-11-07)
+ * Validated: full, pass, 300 terms through n = 300 (2026-11-20)
  * Helpers:   none
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.

@@ -11,7 +11,7 @@
  *            constant)
  * Range:     u8 n <= 17, u16 n <= 39, u32 n <= 83, u64 n <= 199,
  *            u128 n <= 541, big any n
- * Validated: standard, pass, 67 terms through n = 1160 (2026-11-01)
+ * Validated: full, pass, 1275 terms through n = 1275 (2026-11-20)
  * Helpers:   isqrt_u64
  *
  * Sequence data from the OEIS (https://oeis.org), licensed CC BY-SA 4.0.
